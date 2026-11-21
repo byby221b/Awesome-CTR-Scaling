@@ -6,7 +6,7 @@
 
 Systems, serving infrastructure and hardware-aware optimization.
 
-52 papers · Updated 2026-11-21
+53 papers · Updated 2026-11-22
 
 <a id="paper-2510-18239"></a>
 
@@ -215,3 +215,7 @@ Systems, serving infrastructure and hardware-aware optimization.
 <a id="paper-2611-26096"></a>
 
 - **From Sessions to Serving: Integrating LLM-Based Embeddings into Retrieval for Production Content Recommendation**: LSER adds pretrained-LLM session and history embeddings to an existing retrieval user tower alongside learned sequence encoders. A nearline path asynchronously refreshes user vectors to incorporate recent behavior. An ablation across the production multi-content catalog supports the incremental value of the LLM features, without numerical gains stated in the abstract. It provides an integration pattern for richer retrieval representations while keeping representation refresh outside the synchronous serving path. — [Paper](https://arxiv.org/abs/2611.26096) (Autodesk · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-23910"></a>
+
+- **MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems**: MLE agents propose, implement, train and evaluate changes to industrial search rankers, while engineers retain objective design and final review. Parallel experiments, an online-calibrated objective and context engineering address long feedback cycles and diminishing returns. One campaign completed 1,097 experiments and accepted 325; the best model improved search volume by 0.23% online. The earlier acceptance-rate comparison uses a different objective and search constraint. This is a practical approach to exploring scalable ranking architectures, not evidence that autonomous search universally outperforms engineers. — [Paper](https://arxiv.org/abs/2611.23910) (Meta · arXiv 2026). Reading priority: Unrated.

@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-11-21",
+    "updated": "2026-11-22",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -59615,6 +59615,366 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.18972"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.25738",
+      "title": "CACO: Coverage-Aware Coordinated Optimization for Continuous Generative Retrieval",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Hunan University; Huazhong Agricultural University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.25738"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Continuous generative retrievers powered by flow matching and diffusion sample multiple queries in item embedding space for parallel approximate nearest-neighbor (ANN) search under fixed retrieval budgets. However, optimizing distribution diversity or target-level interest separation ignores set-level retrieval geometry: sampled queries collapse onto overlapping ANN neighborhoods, while discrete top-K lookup and single-target supervision block end-to-end coverage optimization. We introduce CACO (Coverage-Aware Coordinated Optimization), a lightweight self-supervised post-training framework that coordinates queries from frozen flow-matching and diffusion retrievers toward complementary item coverage with negligible additional inference latency. CACO uses empirical retrieval frequencies across sampled reference queries as a relevance proxy, formulating a label-free coverage objective that improves recall across all 30 backbone-dataset settings in offline greedy selection experiments. To avoid the inference overhead of generating a large query pool, CACO employs a coordinated query adjustment network that combines inter-query bidirectional attention with gated relative directions, finally updating queries by bounded tangent-space projection and spherical retraction. During training, CACO applies tangential antithetic perturbations and measures each query's marginal gain via counterfactual single-query replacement, yielding an unbiased gradient estimator of smoothed set coverage across non-differentiable ANN search. On eight public benchmarks and an in-house 24-partition streaming industrial dataset, CACO improves Recall@100 by up to 23.7% and Recall@400 by up to 23.9% over the strongest baseline, cuts inter-query overlap by 53.3%-64.9%, and adds only 0.5%-3.0% inference latency.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.25738v1",
+        "source_title": "CACO: Coverage-Aware Coordinated Optimization for Continuous Generative Retrieval",
+        "source_version": "v1",
+        "retrieved_at": "2026-11-21T23:11:03Z",
+        "license": null
+      },
+      "source_dates": {
+        "published_at": "2026-11-19T08:48:29Z",
+        "updated_at": "2026-11-19T08:48:29Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.25738v1",
+        "verified_at": "2026-11-21T23:11:03Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "CACO coordinates the queries produced by frozen flow-matching or diffusion retrievers so that a fixed retrieval budget covers complementary items. A lightweight adjustment network learns from label-free coverage estimates and counterfactual query replacement through non-differentiable ANN search. On eight public benchmarks and a 24-partition industrial dataset, it reports up to 23.7% Recall@100 improvement and 0.5–3.0% extra inference latency. It offers a way to improve generative recommendation coverage without simply issuing more queries.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.25738v1"
+          ]
+        },
+        "zh": {
+          "text": "CACO 调整冻结的流匹配或扩散召回器生成的多条查询，让固定召回预算覆盖更多互补商品。轻量网络用无标签覆盖估计和单查询替换来学习，跨过近似最近邻检索不可微的环节。在八个公开基准和一个含 24 个分区的工业数据集上，论文报告 Recall@100 最高提高 23.7%，推理延迟增加 0.5%–3.0%。可借鉴的是先减少查询间的重复召回，再考虑增加查询数量。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.25738v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-21T23:11:03Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.25738"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.23910",
+      "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
+      "collection": "related",
+      "category": "engineering-serving",
+      "affiliation": "Meta",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.23910"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "The typical workflow for improving large-scale ranking and recommendation models is slow and tedious: an engineer forms a hypothesis, implements it as a code change, trains a model, and evaluates it both offline and online, often relying on their own intuition and experience along the way. Autonomous LLM agents promise to speed this up by running the loop on their own, but it is still unclear whether they can do this in industry-scale systems rather than on benchmarks or small proxy tasks. We build human-on-the-loop machine learning engineer (MLE) agents that propose, implement, train, and evaluate model changes on large-scale search rankers. Engineers retain control over objective design, search direction, and final-model review. We identify three obstacles that make this industry setting challenging: feedback takes hours per experiment, offline metrics do not always predict online impact, and improvements saturate after the early wins. We address these with parallel training runs, an objective calibrated to match online impact, and careful context engineering. In one campaign, the system ran 1,097 completed candidate experiments and accepted 325, a 29.6\\% acceptance rate compared with 15.6\\% in the earlier campaign under a different objective and search constraint. Its best model increases search volume by 0.23\\% in an A/B test of large scale. Several improvements were architectural changes the team had never tried, drawn from the broader industry and literature, suggesting that MLE agents can explore regions of the design space that human intuition overlooks. We find that the design of the harness around the model matters: intuition suggests that a stronger underlying model is enough, but in our experience, the design of the loop around it is just as critical. More broadly, our work shows that autonomous agents can do real machine-learning engineering in industry-scale systems.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.23910v1",
+        "source_title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
+        "source_version": "v1",
+        "retrieved_at": "2026-11-21T23:11:03Z",
+        "license": null
+      },
+      "source_dates": {
+        "published_at": "2026-11-18T06:00:43Z",
+        "updated_at": "2026-11-18T06:00:43Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.23910v1",
+        "verified_at": "2026-11-21T23:11:03Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "MLE agents propose, implement, train and evaluate changes to industrial search rankers, while engineers retain objective design and final review. Parallel experiments, an online-calibrated objective and context engineering address long feedback cycles and diminishing returns. One campaign completed 1,097 experiments and accepted 325; the best model improved search volume by 0.23% online. The earlier acceptance-rate comparison uses a different objective and search constraint. This is a practical approach to exploring scalable ranking architectures, not evidence that autonomous search universally outperforms engineers.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.23910v1"
+          ]
+        },
+        "zh": {
+          "text": "MLE 智能体为工业搜索排序模型提出改动、写代码、训练并评估，工程师仍负责目标设计和最终审核。系统用并行实验、贴近线上效果的目标及上下文管理，处理反馈慢和收益递减。一轮实验完成 1,097 个候选并接受 325 个，最佳模型在线上使搜索量提高 0.23%；与早期接受率的对比使用了不同目标和搜索约束。它提供了扩大排序架构探索范围的实践方法，不能据此认定自动搜索普遍优于工程师。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.23910v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-21T23:11:03Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.23910"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.26106",
+      "title": "AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of Science and Technology of China; Kuaishou",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.26106"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context decoding repeatedly reads a growing KV cache. FP4 reduces cache storage and traffic but needs block scaling to handle its limited dynamic range. Applying FP4 to multi-head latent attention (MLA) requires reconciling different K/V scaling requirements on a shared latent. Existing approaches address this mismatch through dequantization or separate encodings, adding execution or storage overhead. We present AscMLA, which combines asymmetric K/V scaling with pipelined scale delivery to process a single FP4 payload directly. AscMLA uses 38.2% less cache memory than FP8 and achieves geometric-mean speedups of 1.35x over TRT-LLM's FP8 and 1.26x over CAKE's NVFP4 MLA kernels.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.26106v1",
+        "source_title": "AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling",
+        "source_version": "v1",
+        "retrieved_at": "2026-11-21T23:11:03Z",
+        "license": null
+      },
+      "source_dates": {
+        "published_at": "2026-11-19T13:37:28Z",
+        "updated_at": "2026-11-19T13:37:28Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.26106v1",
+        "verified_at": "2026-11-21T23:11:03Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "AscMLA reconciles different key/value scaling requirements on a shared multi-head latent attention cache using asymmetric scaling and pipelined scale delivery. It processes one FP4 payload directly, reporting 38.2% less cache memory than FP8 and geometric-mean kernel speedups of 1.35× over TRT-LLM FP8 and 1.26× over CAKE NVFP4. The transferable lesson for long-sequence serving is to design quantization around shared-cache layout and kernel execution; CTR gains are not evaluated.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.26106v1"
+          ]
+        },
+        "zh": {
+          "text": "AscMLA 针对多头潜在注意力中键和值共用缓存、却需要不同缩放方式的问题，用非对称缩放和流水化缩放参数传递直接处理一份 FP4 数据。摘要报告缓存内存比 FP8 少 38.2%，内核几何平均加速比分别为 TRT-LLM FP8 的 1.35 倍和 CAKE NVFP4 的 1.26 倍。长序列服务可借鉴其缓存布局与量化内核协同设计；论文未验证 CTR 收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.26106v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-21T23:11:03Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.26106"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.24496",
+      "title": "Harvesting Expert-Parallel Bubbles for Fine-Tuning",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "McGill University; ETH Zurich; EPFL",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.24496"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "GPUs are expensive, yet latency-critical large language model (LLM) inference leaves part of them idle. Colocation reclaims this capacity by running best-effort work, such as fine-tuning, alongside serving. Many leading LLMs now use a Mixture-of-Experts (MoE) architecture, which adds a new source of idle time. Under expert parallelism, MoE experts are spread across GPUs, and because the router sends uneven numbers of tokens to each GPU, lightly loaded GPUs wait for the most loaded one. Even after applying load balancing solutions, such bubbles still take 8--13% of prefill time.\n  We present BubbleTea, the first colocation system that leverages expert-parallel bubbles for fine-tuning. Unlike existing colocation systems, which make one scheduling decision for all GPUs per forward pass, BubbleTea predicts each GPU's bubble at every layer from the router's token assignment, and fills it with short chunks of fine-tuning work that reuse the weights already loaded for serving. We also introduce compiler passes that automatically derive these chunks from the served LLM as-is, without porting each model architecture to a separate training engine.\n  Our evaluation on three MoE models, served on four A100 GPUs, shows that fine-tuning throughput with BubbleTea is 1.9--6.2$\\times$ faster than with LLMStation, a state-of-the-art colocation system. BubbleTea keeps p90 inference latency within 10% of serving alone in 50 of 63 workloads, compared to 44 for LLMStation. On bursty production traces, BubbleTea trains 3.3$\\times$ faster than LLMStation and 14$\\times$ faster than a stock trainer colocated under CUDA MPS, with p90 inference latency staying within 7% of serving alone.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.24496v1",
+        "source_title": "Harvesting Expert-Parallel Bubbles for Fine-Tuning",
+        "source_version": "v1",
+        "retrieved_at": "2026-11-21T23:11:03Z",
+        "license": null
+      },
+      "source_dates": {
+        "published_at": "2026-11-18T14:24:23Z",
+        "updated_at": "2026-11-18T14:24:23Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.24496v1",
+        "verified_at": "2026-11-21T23:11:03Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "BubbleTea predicts per-GPU idle intervals at each MoE layer from router token assignments and fills them with short fine-tuning chunks that reuse serving weights. On three MoE models across four A100 GPUs, it reports 1.9–6.2× the fine-tuning throughput of LLMStation. Inference p90 latency remains within 10% of serving alone in 50 of 63 workloads, so the latency bound is not universal. The approach suggests how sparse recommendation deployments might reuse expert-parallel idle capacity, but recommendation workloads are not tested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.24496v1"
+          ]
+        },
+        "zh": {
+          "text": "BubbleTea 根据路由分配预测每层、每张 GPU 等待其他专家的空闲时间，再插入复用服务权重的短微调任务。三个 MoE 模型、四张 A100 的实验中，微调吞吐为 LLMStation 的 1.9–6.2 倍；63 组负载中有 50 组的推理 p90 延迟增幅不超过单独服务的 10%，并非所有负载都满足这一界限。稀疏推荐部署可参考这种空闲算力复用，但论文未测试推荐负载。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.24496v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-21T23:11:03Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.24496"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.20616",
+      "title": "GEAR$^2$: Pruned Experts Live On through Gated Reuse of Activated Experts and a Missing-Mass Residual",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Beihang University; Peking University; Tsinghua University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.20616"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Mixture-of-Experts (MoE) Large Language Models (LLMs) activate only a few experts per token while generally keeping all the experts in GPU memory for high efficiency. Expert pruning reduces this GPU memory footprint cost, yet discards the contribution of pruned experts. Existing remedies either rely on static substitutes, merge experts at the cost of altering their functions, or require costly recovery training. In this paper, we find that the functionalities of pruned experts can be efficiently reconstructed from the activated remaining experts. We propose GEAR (Gated Expert Activation Reuse), which reuses the scaled outputs of reliable activated experts without any training or additional expert computation. In addition, we propose GEAR$^2$ to further recover what reuse cannot express with an ultra-lightweight residual. On five MoE LLMs from 16B to 106B parameters with 25% and 50% of experts pruned, GEAR improves over its training-free counterparts in nearly every setting (up to 4 pp.) in terms of accuracy, and GEAR$^2$ outperforms baseline approaches (up to 2.75 pp.) in every setting on nine zero-shot benchmarks, with larger advantages (up to 2.72 pp. higher) under more aggressive pruning (up to 50%).",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.20616v1",
+        "source_title": "GEAR$^2$: Pruned Experts Live On through Gated Reuse of Activated Experts and a Missing-Mass Residual",
+        "source_version": "v1",
+        "retrieved_at": "2026-11-21T23:11:03Z",
+        "license": null
+      },
+      "source_dates": {
+        "published_at": "2026-11-16T06:40:09Z",
+        "updated_at": "2026-11-16T06:40:09Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.20616v1",
+        "verified_at": "2026-11-21T23:11:03Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "GEAR reconstructs pruned-expert contributions by scaling and reusing outputs of already activated experts, without training or extra expert computation. GEAR² adds a lightweight residual for the missing component. Across five 16B–106B MoE language models with 25% or 50% of experts pruned, it reports stronger zero-shot accuracy than evaluated alternatives on nine benchmarks. This offers a compression mechanism worth testing for sparse recommendation models; transfer to CTR has not been demonstrated.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.20616v1"
+          ]
+        },
+        "zh": {
+          "text": "GEAR 缩放并复用已激活专家的输出，近似恢复被剪专家的贡献，不需要训练或额外专家计算；GEAR² 再用轻量残差补偿复用无法表达的部分。实验覆盖五个 160 亿至 1,060 亿参数的 MoE 语言模型、25% 和 50% 专家剪枝比例，以及九个零样本基准，报告准确率优于所比较方案。其贡献复用机制值得在稀疏推荐压缩中验证，但尚无 CTR 迁移结果。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.20616v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-21T23:11:03Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.20616"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.23035",
+      "title": "Storing the Gemma 4 K=V Cache Once: Exact Global-KV Memory Savings in a Paged Serving Engine with Unchanged Attention Kernels",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "San José State University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.23035"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "In the global attention layers of Gemma 4 31B, the value is the normalized key projection, and the key is the value scaled by a fixed weight, with rotary position encoding on one quarter of its dimensions. The Gemma 4 report states that this design reduces the global KV cache by up to 37.5%, but the open serving engines that we checked still store a full key and a full value: 1,024 values per KV head and token. We store one 640-value row instead, exact in real arithmetic, and an unchanged paged attention kernel reads it through two overlapping strided views as its key cache and its value cache. In a vLLM prototype with the 16-bit 31B model, the outputs are bit-identical to an emulation of the same arithmetic on the stock cache, 2 of 432 final answers differ from the stock engine (within its run-to-run noise), and the steady decode KV memory per request falls by a factor of 1.34 to 1.40 at 32K to 64K tokens. On a prefill/decode pair of two A100 GPUs with NIXL transfer and CPU offload, a decode engine with a full 15 GiB pool ran 1.38 times the stock decode tokens per step for 16K-token prompts (repeated to 0.06%) and 1.24 times for 8K-token prompts; a model of the vLLM block pool predicted both ratios to within 1% (the engine was 0.7% to 0.9% higher) and matched the change between them. The eager decode throughput rose by 1.30 and 1.11 times, and on this path the compact engine gave the same output tokens as the emulation for 8 prompts at batch 1. The run-time prototype makes an eager step 4% to 9% slower at equal batch, and the method does not yet stack with an 8-bit KV cache at the default scale.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.23035v2",
+        "source_title": "Storing the Gemma 4 K=V Cache Once: Exact Global-KV Memory Savings in a Paged Serving Engine with Unchanged Attention Kernels",
+        "source_version": "v2",
+        "retrieved_at": "2026-11-21T23:11:03Z",
+        "license": null
+      },
+      "source_dates": {
+        "published_at": "2026-11-17T16:36:28Z",
+        "updated_at": "2026-11-19T16:34:27Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2611.23035v2",
+        "verified_at": "2026-11-21T23:11:03Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "This study exploits Gemma 4’s tied global-attention keys and values to store one 640-value row instead of separate 1,024-value caches per head and token, using overlapping views with unchanged attention kernels. A 16-bit vLLM prototype reduces steady decode KV memory per request by a factor of 1.34–1.40 at 32K–64K tokens. Equal-batch eager steps are 4–9% slower, and the method does not yet combine with 8-bit KV at default scale. It illustrates architecture-aware cache reuse, with benefits dependent on this model’s algebraic structure.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.23035v2"
+          ]
+        },
+        "zh": {
+          "text": "这项工作利用 Gemma 4 全局注意力中键和值的关联，把每个头、每个 token 的 1,024 个缓存值合并为一行 640 个值，并通过重叠视图沿用注意力内核。16 位 vLLM 原型在 32K–64K 长度下，原缓存内存是压缩后每请求内存的 1.34–1.40 倍；但相同批量的即时执行步骤慢 4%–9%，默认缩放下还不能叠加 8 位缓存。可借鉴的是利用架构中的代数关系复用缓存，收益依赖该模型的具体结构。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.23035v2"
+          ]
+        }
+      },
+      "added_at": "2026-11-21T23:11:03Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.23035"
       },
       "change_history": [],
       "reading_tier": null

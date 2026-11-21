@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-354 papers · Updated 2026-11-21
+358 papers · Updated 2026-11-22
 
 <a id="paper-2606-16825"></a>
 
@@ -1423,3 +1423,19 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-18972"></a>
 
 - **NVFP4-MLA: Unified FP4 KV-Cache Storage and Attention Computation for Multi-Head Latent Attention**: NVFP4-MLA co-designs FP4 latent-KV storage and attention computation using selective residual compensation and two-dimensional quantization blocks. On DeepSeek-R1 and Kimi-K3 it matches BF16 MLA mean accuracy across nine benchmarks while compressing cache by 3.20x and 3.05x. Rubin GPU attention-kernel speedups over FP8 reach 2.82x and 2.71x. It offers a transferable approach to jointly budget cache and arithmetic precision, with hardware- and model-specific results rather than demonstrated recommendation gains. — [Paper](https://arxiv.org/abs/2611.18972) (NVIDIA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-26106"></a>
+
+- **AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling**: AscMLA reconciles different key/value scaling requirements on a shared multi-head latent attention cache using asymmetric scaling and pipelined scale delivery. It processes one FP4 payload directly, reporting 38.2% less cache memory than FP8 and geometric-mean kernel speedups of 1.35× over TRT-LLM FP8 and 1.26× over CAKE NVFP4. The transferable lesson for long-sequence serving is to design quantization around shared-cache layout and kernel execution; CTR gains are not evaluated. — [Paper](https://arxiv.org/abs/2611.26106) (University of Science and Technology of China; Kuaishou · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-24496"></a>
+
+- **Harvesting Expert-Parallel Bubbles for Fine-Tuning**: BubbleTea predicts per-GPU idle intervals at each MoE layer from router token assignments and fills them with short fine-tuning chunks that reuse serving weights. On three MoE models across four A100 GPUs, it reports 1.9–6.2× the fine-tuning throughput of LLMStation. Inference p90 latency remains within 10% of serving alone in 50 of 63 workloads, so the latency bound is not universal. The approach suggests how sparse recommendation deployments might reuse expert-parallel idle capacity, but recommendation workloads are not tested. — [Paper](https://arxiv.org/abs/2611.24496) (McGill University; ETH Zurich; EPFL · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-20616"></a>
+
+- **GEAR$^2$: Pruned Experts Live On through Gated Reuse of Activated Experts and a Missing-Mass Residual**: GEAR reconstructs pruned-expert contributions by scaling and reusing outputs of already activated experts, without training or extra expert computation. GEAR² adds a lightweight residual for the missing component. Across five 16B–106B MoE language models with 25% or 50% of experts pruned, it reports stronger zero-shot accuracy than evaluated alternatives on nine benchmarks. This offers a compression mechanism worth testing for sparse recommendation models; transfer to CTR has not been demonstrated. — [Paper](https://arxiv.org/abs/2611.20616) (Beihang University; Peking University; Tsinghua University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-23035"></a>
+
+- **Storing the Gemma 4 K=V Cache Once: Exact Global-KV Memory Savings in a Paged Serving Engine with Unchanged Attention Kernels**: This study exploits Gemma 4’s tied global-attention keys and values to store one 640-value row instead of separate 1,024-value caches per head and token, using overlapping views with unchanged attention kernels. A 16-bit vLLM prototype reduces steady decode KV memory per request by a factor of 1.34–1.40 at 32K–64K tokens. Equal-batch eager steps are 4–9% slower, and the method does not yet combine with 8-bit KV at default scale. It illustrates architecture-aware cache reuse, with benefits dependent on this model’s algebraic structure. — [Paper](https://arxiv.org/abs/2611.23035) (San José State University · arXiv 2026). Reading priority: Unrated.

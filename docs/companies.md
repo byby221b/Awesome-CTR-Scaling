@@ -6,7 +6,7 @@
 
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
-- [Meta](#company-meta) (70)
+- [Meta](#company-meta) (71)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (31)
 - [Alibaba](#company-alibaba) (69)
 - [Meituan](#company-meituan) (11)
@@ -14,7 +14,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Google](#company-google) (28)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (2)
-- [Kuaishou](#company-kuaishou) (44)
+- [Kuaishou](#company-kuaishou) (45)
 - [Huawei](#company-huawei) (17)
 - [Baidu](#company-baidu) (11)
 - [Shopee](#company-shopee) (4)
@@ -191,6 +191,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models](topics/efficiency-deployment.md#paper-2611-26531) · 2026 · Core
 - [Intelligent Embedding Pruning for Large-Scale Recommendation Models](topics/efficiency-deployment.md#paper-2611-25288) · 2026 · Core
 - [Learning Generative Ranking Policies for Whole-Page Optimization](related/retrieval-reranking-scaling.md#paper-2611-25527) · 2026 · Related
+- [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](related/engineering-serving.md#paper-2611-23910) · 2026 · Related
 
 <a id="company-bytedance-tiktok"></a>
 
@@ -460,6 +461,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [KuaiRecV2: Benchmarking Large-Scale Continual Learning for Diversified and Multi-task Recommendation](related/other.md#paper-2611-16795) · 2026 · Related
 - [From Tokens to Behaviors: Rethinking Generative Recommendation for User Trajectory Prediction](related/generative-recommendation.md#paper-2611-16159) · 2026 · Related
 - [Exploration of Reinforcement Learning in Generative Recommendation Models](related/generative-recommendation.md#paper-2611-19742) · 2026 · Related
+- [AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling](related/architecture-innovations-beyond-recommendation.md#paper-2611-26106) · 2026 · Related
 
 <a id="company-huawei"></a>
 

@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-140 papers · Updated 2026-11-21
+141 papers · Updated 2026-11-22
 
 <a id="paper-2605-12617"></a>
 
@@ -567,3 +567,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2611-25256"></a>
 
 - **LQ-Rec: Late Quantization for Sequential Recommendation**: LQ-Rec keeps sequence encoding and scoring continuous and quantizes only the item side into semantic IDs, avoiding autoregressive code generation. Its error decomposition and pairwise ordering analysis connect quantization to ranking loss. Across four public benchmarks, longer IDs improve quality, and one model supports different compression budgets without retraining. The transferable idea is to decouple representation learning from storage precision when scaling recommendation retrieval. — [Paper](https://arxiv.org/abs/2611.25256) · [Conference](https://www3.cs.stonybrook.edu/~icdm2026/PosterwDemo/list.htm) (Toyota Motor North America; University of California San Diego · ICDM 2026). Reading priority: Unrated.
+
+<a id="paper-2611-25738"></a>
+
+- **CACO: Coverage-Aware Coordinated Optimization for Continuous Generative Retrieval**: CACO coordinates the queries produced by frozen flow-matching or diffusion retrievers so that a fixed retrieval budget covers complementary items. A lightweight adjustment network learns from label-free coverage estimates and counterfactual query replacement through non-differentiable ANN search. On eight public benchmarks and a 24-partition industrial dataset, it reports up to 23.7% Recall@100 improvement and 0.5–3.0% extra inference latency. It offers a way to improve generative recommendation coverage without simply issuing more queries. — [Paper](https://arxiv.org/abs/2611.25738) (Hunan University; Huazhong Agricultural University · arXiv 2026). Reading priority: Unrated.
