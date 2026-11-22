@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-64 papers · Updated 2026-11-22
+65 papers · Updated 2026-11-23
 
 <a id="paper-2603-04816"></a>
 
@@ -263,3 +263,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2611-25527"></a>
 
 - **Learning Generative Ranking Policies for Whole-Page Optimization**: Whole-page policy improvement decomposes a local page-level objective into position-specific targets that compare candidates at the same partial page by the complete pages they induce. This trains a generator to account for item competition and complementarity without enumerating all pages. It outperforms evaluated generative reranking baselines on two public datasets and industrial logs. The relevance to ranking scaling is tractable optimization of combinatorial page decisions rather than isolated item scores. — [Paper](https://arxiv.org/abs/2611.25527) (Meta · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-20702"></a>
+
+- **When the Bill Falls: Reusing the Old Index Defers,Never Avoids, Re-encoding in Complete Embedding-Model Migration**: This study audits adapters and window reranking when upgrading a vector index to a new embedding model. If migration must finish, reusing the old index only postpones corpus re-encoding; it does not remove that work. Experiments across passage, code and Natural Questions corpora motivate rules for choosing reuse strategies and reranking depth, with cost predictions checked in pre-registered replays. Quality gaps transfer less reliably across corpus scales and must be measured on the serving index. The findings inform capacity and rollout planning for large retrieval systems rather than demonstrating ranking-model gains. — [Paper](https://arxiv.org/abs/2611.20702) (Northwestern Polytechnical University · arXiv 2026). Reading priority: Unrated.

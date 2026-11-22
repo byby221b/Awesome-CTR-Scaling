@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-358 papers · Updated 2026-11-22
+364 papers · Updated 2026-11-23
 
 <a id="paper-2606-16825"></a>
 
@@ -670,7 +670,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2610-16890"></a>
 
-- **FORGE: Procedural Weight Generation for Sparse MoE Inference**: FORGE proposes a hardware unit that regenerates approximate MoE expert weights from compact rotor parameters instead of loading full tensors. With 30% of FFN layers replaced, the authors estimate 1.3–2.8x system throughput at matched GPU count and 1.10–1.15x lower short-context per-user decode latency, with downstream accuracy losses. The verified SystemVerilog design is a hardware proposal; these system estimates are not measured recommender deployment gains. — [Paper](https://arxiv.org/abs/2610.16890) (University of Wisconsin-Madison; Korea University; NVIDIA · arXiv 2026). Reading priority: Unrated.
+- **FORGE: Procedural Weight Generation for Sparse MoE Inference**: FORGE proposes a hardware unit that regenerates approximate MoE expert weights from compact rotor parameters instead of loading full tensors. With 30% of FFN layers replaced, the authors estimate 1.3–2.8x system throughput at matched GPU count and 1.10–1.15x lower short-context per-user decode latency, with downstream accuracy losses. The verified SystemVerilog design is a hardware proposal; these system estimates are not measured recommender deployment gains. — [Paper](https://arxiv.org/abs/2610.16890) (University of Wisconsin-Madison; Korea University; NVIDIA · ASPLOS 2027). Reading priority: Unrated.
 
 <a id="paper-2610-17425"></a>
 
@@ -998,7 +998,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2611-06828"></a>
 
-- **Systolic Linear Attention: Co-Designing Tile-Grouped Gated Delta Attention for TPUs**: SLA co-designs gated-delta linear attention for TPU systolic units: 256-wide keys shared by grouped value heads, tile-grouped decay gates and matrix-based chunk solves in a fused kernel. On TPU v7x, SLA-R4 layers are reported 1.6–2.5x faster than the open Tokamax KDA kernel. In a 2,048-chip study of 6.5B–63.1B sparse MoE models, training is 11–24% faster at similar perplexity. The results concern TPU-aligned attention design, not measured recommendation gains. — [Paper](https://arxiv.org/abs/2611.06828) (Google · arXiv 2026). Reading priority: Unrated.
+- **Systolic Linear Attention: Co-Designing Tile-Grouped Gated Delta Attention for TPUs**: SLA co-designs gated-delta linear attention for TPUs using 256-wide shared keys, shared write gates, tile-grouped decay and fused exact chunk inversion. Version 2 distinguishes the baselines: exact SLA-R4 layers run 2.1–2.6x faster than MaxText KDA and 1.4–2.4x faster than Tokamax KDA on TPU v7x, with 49–61% less temporary HBM. In the 2,048-chip, 6.5B–63.1B nominal-parameter MoE study, training is 11–24% faster than MaxText and 4–21% faster than Tokamax; perplexity matches on three paired seeds at 12.5B and stays within 3% at other scales. Hardware-aligned sequence operators are relevant to scaling, but recommendation gains are untested. — [Paper](https://arxiv.org/abs/2611.06828) (Google · arXiv 2026). Reading priority: Unrated.
 
 <a id="paper-2611-05906"></a>
 
@@ -1439,3 +1439,27 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-23035"></a>
 
 - **Storing the Gemma 4 K=V Cache Once: Exact Global-KV Memory Savings in a Paged Serving Engine with Unchanged Attention Kernels**: This study exploits Gemma 4’s tied global-attention keys and values to store one 640-value row instead of separate 1,024-value caches per head and token, using overlapping views with unchanged attention kernels. A 16-bit vLLM prototype reduces steady decode KV memory per request by a factor of 1.34–1.40 at 32K–64K tokens. Equal-batch eager steps are 4–9% slower, and the method does not yet combine with 8-bit KV at default scale. It illustrates architecture-aware cache reuse, with benefits dependent on this model’s algebraic structure. — [Paper](https://arxiv.org/abs/2611.23035) (San José State University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-23386"></a>
+
+- **Chorus: Shared N-gram Embeddings with Layer-wise Adaptation**: Chorus expands language-model capacity with one shared table of embeddings for short token sequences, while hidden-state-dependent rescaling and a separate projection let each layer use the table differently. Across the reported comparisons, 1.2B table parameters outperform Engram and FactorEngram with 9.6B; combining Chorus with Ember reduces table-optimizer memory by 99.2% versus AdamW without degrading training performance. Shared sparse lookup capacity with layer-specific adaptation is a possible design direction for large recommendation embeddings, but CTR gains are not evaluated. — [Paper](https://arxiv.org/abs/2611.23386) (DualverseAI · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-24479"></a>
+
+- **Every Query Routes Itself: Accelerating Video Diffusion Transformers with Per-Query Routed Sparse Attention**: PQRS reduces video-transformer attention cost by clustering keys only and letting each query select its own key clusters. Centroids approximate omitted clusters; a key-centric execution scheme groups matching query selections into dense GPU tasks. On four Wan and HunyuanVideo models, the paper reports 1.66–2.10x end-to-end speedup with the best dense-output fidelity among evaluated sparse methods. Query-specific selection combined with regular GPU execution may inform long-history ranking kernels; the evidence is from video diffusion, not recommendation. — [Paper](https://arxiv.org/abs/2611.24479) (Tsinghua University; Harbin Institute of Technology, Shenzhen; Sangfor Technologies · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-24256"></a>
+
+- **Spark-H3: Adaptive Block Sparse Attention for Video Diffusion Models**: Spark-H3 addresses errors from fixed token groups and uniform compression in block-sparse video attention. Spark-Reblock groups tokens by attention preference while retaining regular blocks, and Spark-Reweight calibrates compressed key-value representations and their attention mass. On MiniMax-H3 with 20 denoising steps, 345 frames and 1344x768 resolution, 10% exact-block density gives 2.49x DiT speedup at 24.81 dB PSNR; 20% gives 2.26x at 26.76 dB. Adaptive grouping and calibrated compression are transferable ideas for long-sequence ranking, with recommendation benefits still untested. — [Paper](https://arxiv.org/abs/2611.24256) (Peking University; Nanjing University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-17930"></a>
+
+- **Token2Tile: Token-Wise Sparse Attention with Tile Execution through a Low-Rank Space for Video DiTs**: Token2Tile reconciles per-query sparse selection with GPU tile execution. An online low-rank query-key space supports clustering, scoring and residual approximation; the union of query-specific selections allocates exact work before packing selected keys into tiles. On MiniMax-H3 and Wan2.1-14B, it reports 1.48–1.54x end-to-end speedup over dense FlashAttention-3, with VBench scores within 0.5 points of dense. This suggests a way to preserve individual sequence-query preferences while using efficient block kernels, but the experiments do not establish CTR-ranking improvements. — [Paper](https://arxiv.org/abs/2611.17930) (Beijing Institute of Technology; NVIDIA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-20415"></a>
+
+- **Augmenting Pretrained Language Models with N-gram Embeddings through Incremental Training**: This paper adds n-gram embeddings to already pretrained language models through incremental training, rather than requiring joint pretraining from scratch. It studies table learning rate, vocabulary size and injection position, finding that the preferred configuration differs from pretraining and that new knowledge is stored mainly in the added tables while general backbone ability is retained. The transferable idea is to grow lookup-based capacity around an existing backbone; applications to recommendation feature tables or behavior sequences remain an inference, not an evaluated result. — [Paper](https://arxiv.org/abs/2611.20415) (Shanghai Jiao Tong University; Huawei · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-20307"></a>
+
+- **PoCoAttn: Position-Content Collaborative Sparse Attention for Fast and High-Fidelity Video Generation**: PoCoAttn separates video attention into an input-stable positional prior and an input-dependent residual. It retrieves positional keys from offline-calibrated tables, selects content keys online, compensates for discarded keys and allocates sparsity budgets across denoising steps. Across four video diffusion models and three tasks, the paper reports up to 4.1x attention and 2.0x denoising speedup over dense FlashAttention-3, with a better speed-fidelity trade-off than evaluated sparse baselines. Offline-online separation may inform reusable structure in long-sequence ranking, but the positional prior and gains require recommendation-specific validation. — [Paper](https://arxiv.org/abs/2611.20307) (Purdue University · arXiv 2026). Reading priority: Unrated.

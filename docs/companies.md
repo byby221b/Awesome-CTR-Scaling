@@ -15,7 +15,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (2)
 - [Kuaishou](#company-kuaishou) (45)
-- [Huawei](#company-huawei) (17)
+- [Huawei](#company-huawei) (18)
 - [Baidu](#company-baidu) (11)
 - [Shopee](#company-shopee) (4)
 - [Coupang](#company-coupang) (4)
@@ -35,7 +35,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Liquid AI](#company-liquid-ai) (5)
 - [IBM (MIT-IBM Computing Research Lab)](#company-ibm-mit-ibm-computing-research-lab) (5)
 - [Perplexity AI](#company-perplexity-ai) (1)
-- [NVIDIA](#company-nvidia) (19)
+- [NVIDIA](#company-nvidia) (20)
 - [StepFun](#company-stepfun) (1)
 - [Adobe Research](#company-adobe-research) (2)
 - [Unbox AI](#company-unbox-ai) (2)
@@ -83,7 +83,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [SEA AI Lab](#company-sea-ai-lab) (2)
 - [Airun Intelligence Labs](#company-airun-intelligence-labs) (1)
 - [DoorDash](#company-doordash) (1)
-- [DualverseAI](#company-dualverseai) (1)
+- [DualverseAI](#company-dualverseai) (2)
 - [InfRec](#company-infrec) (1)
 - [Preferred Networks](#company-preferred-networks) (1)
 - [X Square Robot](#company-x-square-robot) (1)
@@ -116,6 +116,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Toyota Motor North America](#company-toyota) (1)
 - [Autodesk](#company-autodesk) (1)
 - [Prior Labs](#company-prior-labs) (1)
+- [Sangfor Technologies](#company-sangfor) (1)
 
 <a id="company-meta"></a>
 
@@ -484,6 +485,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [RACE: Ranking-Uncertainty Aware Capacity-Adaptive Customization for Efficient Sequential Recommendation](related/knowledge-distillation-compression.md#paper-2611-18244) · 2026 · Related
 - [Lost in a Few Heads: Diagnosing and Repairing Block Selection in Sparse Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-21917) · 2026 · Related
 - [Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference](topics/efficiency-deployment.md#paper-2611-23339) · 2026 · Core
+- [Augmenting Pretrained Language Models with N-gram Embeddings through Incremental Training](related/architecture-innovations-beyond-recommendation.md#paper-2611-20415) · 2026 · Related
 
 <a id="company-baidu"></a>
 
@@ -682,7 +684,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [MegaFlux: Skew-Resilient MoE Megakernels via Pipelined Expert Replication](related/engineering-serving.md#paper-2610-00671) · 2026 · Related
 - [NCCL M2N: A Layout- and Topology-Aware Collective for Distributed Tensor Resharding](related/engineering-serving.md#paper-2610-07516) · 2026 · Related
 - [ReplaySSM: Cache SSM Inputs, Not State](related/architecture-innovations-beyond-recommendation.md#paper-2610-13778) · 2026 · Related
-- [FORGE: Procedural Weight Generation for Sparse MoE Inference](related/architecture-innovations-beyond-recommendation.md#paper-2610-16890) · 2026 · Related
+- [FORGE: Procedural Weight Generation for Sparse MoE Inference](related/architecture-innovations-beyond-recommendation.md#paper-2610-16890) · 2027 · Related
 - [KPage: Cross-Block Page Compaction for Hardware-Efficient Sparse Attention](related/engineering-serving.md#paper-2610-28096) · 2026 · Related
 - [Improving the Expressive Power of Hybrid Sequence Models via Multi-Hop Retrieval](related/architecture-innovations-beyond-recommendation.md#paper-2610-25250) · 2026 · Related
 - [Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI](related/architecture-innovations-beyond-recommendation.md#paper-2610-38095) · 2026 · Related
@@ -697,6 +699,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Release Sooner, Expose Less: Offloading MoE Dispatch in NCCL-EP under Dual-Batch Overlap](related/architecture-innovations-beyond-recommendation.md#paper-2611-12362) · 2026 · Related
 - [Evolving Infra: Agent-Adaptive LLM Serving at Scale](related/architecture-innovations-beyond-recommendation.md#paper-2611-12304) · 2026 · Related
 - [NVFP4-MLA: Unified FP4 KV-Cache Storage and Attention Computation for Multi-Head Latent Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-18972) · 2026 · Related
+- [Token2Tile: Token-Wise Sparse Attention with Tile Execution through a Low-Rank Space for Video DiTs](related/architecture-innovations-beyond-recommendation.md#paper-2611-17930) · 2026 · Related
 
 <a id="company-stepfun"></a>
 
@@ -1006,6 +1009,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## DualverseAI
 
 - [CopyLoop: Fast Looped Transformer Decoding via Context Copying and Shallow Screening](related/architecture-innovations-beyond-recommendation.md#paper-2610-38822) · 2026 · Related
+- [Chorus: Shared N-gram Embeddings with Layer-wise Adaptation](related/architecture-innovations-beyond-recommendation.md#paper-2611-23386) · 2026 · Related
 
 <a id="company-infrec"></a>
 
@@ -1203,3 +1207,9 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## Prior Labs
 
 - [Towards Reliable Scaling Laws for Tabular Foundation Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-24214) · 2026 · Related
+
+<a id="company-sangfor"></a>
+
+## Sangfor Technologies
+
+- [Every Query Routes Itself: Accelerating Video Diffusion Transformers with Per-Query Routed Sparse Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-24479) · 2026 · Related
