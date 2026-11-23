@@ -9,9 +9,9 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Meta](#company-meta) (71)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (31)
 - [Alibaba](#company-alibaba) (69)
-- [Meituan](#company-meituan) (11)
+- [Meituan](#company-meituan) (13)
 - [Tencent](#company-tencent) (36)
-- [Google](#company-google) (28)
+- [Google](#company-google) (29)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (2)
 - [Kuaishou](#company-kuaishou) (45)
@@ -24,7 +24,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Pinterest](#company-pinterest) (6)
 - [Yandex](#company-yandex) (6)
 - [JD](#company-jd) (7)
-- [VK](#company-vk) (1)
+- [VK](#company-vk) (2)
 - [Microsoft](#company-microsoft) (11)
 - [Walmart](#company-walmart) (2)
 - [Snap](#company-snap) (4)
@@ -117,6 +117,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Autodesk](#company-autodesk) (1)
 - [Prior Labs](#company-prior-labs) (1)
 - [Sangfor Technologies](#company-sangfor) (1)
+- [Flower Labs](#company-flower-labs) (2)
 
 <a id="company-meta"></a>
 
@@ -319,6 +320,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Residual Trajectory Distillation for Generative Retrieval](related/generative-recommendation.md#paper-2609-39319) · 2026 · Related
 - [CAST: History-Adaptive Spectral Clipping for LLM Pretraining](related/architecture-innovations-beyond-recommendation.md#paper-2610-19761) · 2026 · Related
 - [Latent Residual Reasoning for Ranking in Generative Recommendation](topics/efficiency-deployment.md#paper-2610-36890) · 2026 · Core
+- [SDG: State-Dependent Gating at Chunk Boundaries for Linear Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-26637) · 2026 · Related
+- [LongCat Recall Sparse Attention: Co-Designing Key Organization and Retrieval for Long-Context Inference](related/architecture-innovations-beyond-recommendation.md#paper-2611-27233) · 2026 · Related
 
 <a id="company-tencent"></a>
 
@@ -393,6 +396,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [GINGER: Spicing Up Graph-Based Vector Search](related/retrieval-reranking-scaling.md#paper-2611-08306) · 2026 · Related
 - [What Gets Hacked in a Collaborative Reward for LLM Recommenders: The Part That Does Not Depend on the User](related/generative-recommendation.md#paper-2611-07588) · 2026 · Related
 - [MV-IVF: Multi-Vector Retrieval via Multi-Vector Clustering](related/retrieval-reranking-scaling.md#paper-2611-09040) · 2026 · Related
+- [ERA: Embed, Route, Adapt for Cold-Start Cross-Model Latent Retrieval](related/retrieval-reranking-scaling.md#paper-2611-26919) · 2026 · Related
 
 <a id="company-linkedin"></a>
 
@@ -574,6 +578,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## VK
 
 - [Long-Term Optimization for Large-Scale GR](related/generative-recommendation.md#paper-2607-02818) · 2026 · Related
+- [Deep Cross-Division Network for Product-and-Ratio Feature Interactions in Industrial Ranking](topics/scalable-architecture.md#paper-2611-27514) · 2026 · Core
 
 <a id="company-microsoft"></a>
 
@@ -1213,3 +1218,10 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## Sangfor Technologies
 
 - [Every Query Routes Itself: Accelerating Video Diffusion Transformers with Per-Query Routed Sparse Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-24479) · 2026 · Related
+
+<a id="company-flower-labs"></a>
+
+## Flower Labs
+
+- [$\\mathtt{DistP}$: Scaling Local-Update Training with Zero-Shot Hyperparameter Transfer](related/architecture-innovations-beyond-recommendation.md#paper-2611-27808) · 2026 · Related
+- [DPMA: Learning to Compress Mixture-of-Experts Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-27759) · 2026 · Related

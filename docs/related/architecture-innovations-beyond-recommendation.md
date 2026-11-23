@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-364 papers · Updated 2026-11-23
+371 papers · Updated 2026-11-24
 
 <a id="paper-2606-16825"></a>
 
@@ -1463,3 +1463,31 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-20307"></a>
 
 - **PoCoAttn: Position-Content Collaborative Sparse Attention for Fast and High-Fidelity Video Generation**: PoCoAttn separates video attention into an input-stable positional prior and an input-dependent residual. It retrieves positional keys from offline-calibrated tables, selects content keys online, compensates for discarded keys and allocates sparsity budgets across denoising steps. Across four video diffusion models and three tasks, the paper reports up to 4.1x attention and 2.0x denoising speedup over dense FlashAttention-3, with a better speed-fidelity trade-off than evaluated sparse baselines. Offline-online separation may inform reusable structure in long-sequence ranking, but the positional prior and gains require recommendation-specific validation. — [Paper](https://arxiv.org/abs/2611.20307) (Purdue University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-27131"></a>
+
+- **Distillation with Errors: Sparse Unbiased Backpropagation for Knowledge Distillation**: DWE reduces distillation output-head backpropagation using sparse paired gradient estimates that exploit zero-sum logit gradients and remain unbiased. Geometry-aware pairing and stratified sampling reduce variance. Off-policy tests report up to 1.95x output-head speedup and 10.4–15.7% lower training time than full-vocabulary distillation; on-policy output-head speedup reaches 2.20x, with competitive downstream performance. Sparse unbiased output gradients may inform large-item-vocabulary generative recommendation, which is not evaluated here. — [Paper](https://arxiv.org/abs/2611.27131) (University of Science and Technology of China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-27962"></a>
+
+- **Model Carving: Training Transformers That Optimize Their Own Topology**: Model Carving learns scalar gates for attention and MLP sublayers during pretraining, removing sublayers to learn a heterogeneous topology jointly with weights. Tests cover standard Transformers from 140M to 2.7B parameters and looped models from 140M to 1.3B. Reported carved models beat dense baselines trained with up to 1.7x compute, use up to 34% fewer FLOPs per token and decode up to 1.6x faster without quality loss in the tested settings. Learning where to spend depth may inform ranking architecture scaling; CTR gains remain untested. — [Paper](https://arxiv.org/abs/2611.27962) (Harvard University; New York University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-27808"></a>
+
+- **$\\mathtt{DistP}$: Scaling Local-Update Training with Zero-Shot Hyperparameter Transfer**: DistP transfers hyperparameters from smaller models to communication-efficient local-update training across width and depth. With averaging, the inner learning rate transfers across synchronization intervals, but increasing local batch size and adding workers follow different rules. Momentum outer optimizers can require joint inner/outer retuning when batch size or local steps change. At 823M parameters, reported language-model loss falls 8.1% and mean downstream accuracy improves 10% relative to baselines without larger-scale retuning. This offers a conditional scaling recipe for distributed training, not validated CTR gains. — [Paper](https://arxiv.org/abs/2611.27808) (University of Cambridge; Science of Fundamental AI Research Lab (SOFAIR); Zuse Institute Berlin; CNRS; ENS, PSL Research University; INRIA; Flower Labs · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-27759"></a>
+
+- **DPMA: Learning to Compress Mixture-of-Experts Models**: DPMA compresses MoE models under a global expert budget by jointly learning expert pruning, parameter merging, routing-weight absorption and layer-wise allocation. Calibration matches the original outputs while original weights stay frozen. Across four MoE models, eight multiple-choice benchmarks and five compression ratios, it has the best average accuracy among evaluated methods on every model; at 75% expert reduction, gains over the strongest baseline reach 6.7 percentage points. Joint compression and routing allocation may inform sparse ranking deployment, which is not evaluated here. — [Paper](https://arxiv.org/abs/2611.27759) (Ikerlan Technology Research Center; University of the Basque Country UPV/EHU; University of Cambridge; Science of Fundamental AI Research Lab (SOFAIR); HiTZ Basque Center for Language Technology - Ixa; Flower Labs · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-26637"></a>
+
+- **SDG: State-Dependent Gating at Chunk Boundaries for Linear Attention**: SDG makes linear-attention forgetting depend on the memory change across each chunk, applying element-wise gates at chunk boundaries while retaining parallel computation within chunks. Fused kernels cover Gated DeltaNet, Kimi Delta Attention, Gated DeltaNet-2 and Mamba-3. Experiments on 1.3B models trained on 100B tokens report gains in language modeling, retrieval and long-context tasks. Memory-aware forgetting may inform long user-sequence models, but recommendation benefits are untested. — [Paper](https://arxiv.org/abs/2611.26637) (Peking University; Meituan · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-27738"></a>
+
+- **Average-Depth Variable Execution via Request-Local Token Routing**: AVERT routes each token through selected Transformer layers while targeting a request-level mean-depth budget; skipped blocks use residual adapters and write no layer KV entry. One checkpoint batches requests with different budgets. Across three LLaMA backbones, six metrics and 13 budgets it is best or tied in 206 of 234 comparisons, with mean absolute request-budget error at most 1.15 percentage points. Mixed budgets reduce decode time per token by 4.3–21.2% when separate budget groups underfill batches. Request-aware adaptive depth may inform serving, but ranking gains are untested. — [Paper](https://arxiv.org/abs/2611.27738) (Shandong University; Qingdao University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-27233"></a>
+
+- **LongCat Recall Sparse Attention: Co-Designing Key Organization and Retrieval for Long-Context Inference**: LRSA reduces the search cost within sparse attention by incrementally indexing time buckets, organizing keys into balanced groups and retrieving pages before refining the final candidates. Its SGLang integration overlaps index construction with computation and reuses compatible prefix indices. At 1024K context, the paper reports 4.70x faster key selection than DSA and 35.60x faster combined selection and attention than full attention. These operator-level results suggest index-aware long-sequence designs; they are not end-to-end recommendation speedups. — [Paper](https://arxiv.org/abs/2611.27233) (Meituan · arXiv 2026). Reading priority: Unrated.

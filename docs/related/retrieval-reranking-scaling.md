@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-65 papers · Updated 2026-11-23
+66 papers · Updated 2026-11-24
 
 <a id="paper-2603-04816"></a>
 
@@ -267,3 +267,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2611-20702"></a>
 
 - **When the Bill Falls: Reusing the Old Index Defers,Never Avoids, Re-encoding in Complete Embedding-Model Migration**: This study audits adapters and window reranking when upgrading a vector index to a new embedding model. If migration must finish, reusing the old index only postpones corpus re-encoding; it does not remove that work. Experiments across passage, code and Natural Questions corpora motivate rules for choosing reuse strategies and reranking depth, with cost predictions checked in pre-registered replays. Quality gaps transfer less reliably across corpus scales and must be measured on the serving index. The findings inform capacity and rollout planning for large retrieval systems rather than demonstrating ranking-model gains. — [Paper](https://arxiv.org/abs/2611.20702) (Northwestern Polytechnical University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-26919"></a>
+
+- **ERA: Embed, Route, Adapt for Cold-Start Cross-Model Latent Retrieval**: ERA adapts a new query encoder to an existing document index using a small set of diverse anchor documents, a geometry-preserving adapter and a router that escalates difficult queries. Across five BEIR datasets it matches or improves the tested conversion baselines. With a 20% nominal escalation budget, reported latency falls from about 160 ms to 38–86 ms, including 1.2 ms adapter/router overhead. This is relevant to retrieval-model migration and serving budgets; recommendation ranking gains are not evaluated. — [Paper](https://arxiv.org/abs/2611.26919) (Google · arXiv 2026). Reading priority: Unrated.
