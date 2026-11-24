@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-371 papers · Updated 2026-11-24
+381 papers · Updated 2026-11-25
 
 <a id="paper-2606-16825"></a>
 
@@ -14,7 +14,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2606-16768"></a>
 
-- **Taming Curvature: Architecture Warm-Up for Stable Transformer Training**: This work connects Transformer training instability to sudden increases in optimizer-preconditioned curvature. A warm-started Hessian estimator makes curvature tracking practical at large scale, and the resulting observations motivate architecture warm-up: progressively adding depth to control curvature, reducing loss spikes and divergence without slowing convergence in the reported experiments. — [Paper](https://arxiv.org/abs/2606.16768) (2026). Reading priority: Read as needed.
+- **Taming Curvature: Architecture Warm-Up for Stable Transformer Training**: This work connects Transformer training instability to sudden increases in optimizer-preconditioned curvature. A warm-started Hessian estimator makes curvature tracking practical at large scale, and the resulting observations motivate architecture warm-up: progressively adding depth to control curvature, reducing loss spikes and divergence without slowing convergence in the reported experiments. — [Paper](https://arxiv.org/abs/2606.16768) (ICLR 2026). Reading priority: Read as needed.
 
 <a id="paper-2606-16429"></a>
 
@@ -1491,3 +1491,43 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-27233"></a>
 
 - **LongCat Recall Sparse Attention: Co-Designing Key Organization and Retrieval for Long-Context Inference**: LRSA reduces the search cost within sparse attention by incrementally indexing time buckets, organizing keys into balanced groups and retrieving pages before refining the final candidates. Its SGLang integration overlaps index construction with computation and reuses compatible prefix indices. At 1024K context, the paper reports 4.70x faster key selection than DSA and 35.60x faster combined selection and attention than full attention. These operator-level results suggest index-aware long-sequence designs; they are not end-to-end recommendation speedups. — [Paper](https://arxiv.org/abs/2611.27233) (Meituan · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-28115"></a>
+
+- **NOVA: Normalization-Aware Output-Guided Attention Acceleration for Video Diffusion Transformers**: NOVA approximates normalized attention output with key/value centroids, then uses a residual proxy that accounts for both numerator and denominator error to select blocks for exact refinement. Unselected blocks retain centroid contributions under the same normalization. Across five video diffusion Transformers, it reports up to 1.55 dB higher PSNR than the strongest sparse baseline and up to 1.82x end-to-end speedup on H100. The transferable idea is output-error-aware attention budgeting; recommendation benefits remain untested. — [Paper](https://arxiv.org/abs/2611.28115) (Shanghai Jiao Tong University; Huawei; Institute of Computing Technology, Chinese Academy of Sciences; Shanghai Qizhi Institute · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-30844"></a>
+
+- **DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers**: DyLoMo-DiT combines repeated, shared middle layers with sparse experts and varies recursion depth across diffusion noise levels. At matched parameter and compute budgets on ImageNet 256x256, it reduces FID by 11–24% relative to DiT and 36–56% relative to DiT-MoE. The architecture suggests jointly allocating parameter capacity and repeated computation, rather than treating depth and expert count independently. These are image-generation results, not demonstrated recommendation gains. — [Paper](https://arxiv.org/abs/2611.30844) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-29280"></a>
+
+- **QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens**: QASparse shares importance estimation across attention heads while adapting budgets and retained tokens to each query region. Local budget regression estimates computation needs, boundary voting refines candidates near the cutoff without changing the selection size, and specialized kernels execute the dynamic patterns. Experiments report better benchmark scores and faster prefill attention than sparse baselines. For long-sequence recommendation, this suggests separating shared estimation from local budget decisions; transfer is not experimentally established. — [Paper](https://arxiv.org/abs/2611.29280) (Beijing Institute of Technology; Uppsala University; National University of Defense Technology; Nanjing University of Science and Technology; Tsinghua University; Georgia Institute of Technology; Hohai University; Shenzhen University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-28522"></a>
+
+- **DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving**: DisSparse makes probability-mass-based top-p sparse attention usable in vLLM through decoupled selection, a two-stream pipeline, a histogram selection kernel and token relocation. Across tested long- and medium-context models, block selection is 1.17–1.80x faster than prior top-p methods, and maximum batch size reaches up to 8x dense vLLM under the same memory budget. These are selection-time and capacity results, not an equivalent end-to-end speedup. Its relevance is engineering adaptive sparse budgets for long histories. — [Paper](https://arxiv.org/abs/2611.28522) (University of California, Riverside · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-28595"></a>
+
+- **DRAM: Memory-Efficient Muon via Rank Reallocation in Principal-Random Subspaces**: DRAM reduces Muon optimizer state by combining leading gradient directions with random directions in their orthogonal complement. Under a fixed rank budget, it shifts capacity from principal directions early in training toward random coverage later, keeping momentum and matrix-sign normalization inside the subspace. Across three pre-training scales and nine fine-tuning settings it reports the best tested low-memory performance. This offers an optimizer-state reduction strategy for scaling training; CTR-specific benefits are not established. — [Paper](https://arxiv.org/abs/2611.28595) (Nanjing University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-30634"></a>
+
+- **Rewirable Circuits in Transformers with Loom Attention**: LoomFormer lets each attention head read earlier heads through a per-token matrix memory before attending across tokens, producing coupled vector and matrix residual streams. Language-model experiments match Transformers trained with over 3x compute and recent residual-stream baselines trained with roughly 1.7–2.8x compute. A 2.8B model trained on 300B tokens uses 2% extra FLOPs. The transferable idea is richer cross-depth information routing at small arithmetic overhead; the evidence does not establish CTR gains. — [Paper](https://arxiv.org/abs/2611.30634) (Beijing University of Posts and Telecommunications; ColorfulClouds Technology · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-31154"></a>
+
+- **Attention Latent Feedback**: Attention Latent Feedback lets each sublayer read deeper-layer outputs from the previous token. Training uses two parallel passes; decoding uses one pass with cached states. On MoE models up to 4B parameters, held-out loss falls by 0.022–0.024 nats with about 1.1% extra decoding FLOPs; the 4B model’s average accuracy across 17 benchmarks rises from 45.1% to 47.0%. This suggests reusing already-computed deep states in sequential architectures, with recommendation transfer still untested. — [Paper](https://arxiv.org/abs/2611.31154) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-29664"></a>
+
+- **Position-Skipped Distillation of Sparse-Attention Indexers: Train Short, Serve Long**: Position-skipped distillation trains sparse-attention indexers on short sequences with random gaps in position IDs, exposing both indexer and frozen teacher to long-range positional offsets without long inputs. On DeepSeek-V2-Lite, 8K training matches a 64K-trained indexer at 64K with roughly 6x less training compute per token. Llama-3.1-8B remains 0.6 perplexity behind the stronger 32K run. Quantized key scans accelerate a component, while decoding benefits require long contexts and concurrent streams. The idea targets cheaper long-history indexer training, not established CTR gains. — [Paper](https://arxiv.org/abs/2611.29664) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-28625"></a>
+
+- **IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM Serving**: IndexerStage moves sparse-attention indexer keys out of GPU memory and stages only the current layer through shared buffers, with admission constrained by both memory and transfer budgets. On 16 serving and 16 backing H800 GPUs, it reaches 1.08–1.14x decode throughput relative to host-memory HiSparse across 16K–64K inputs, and 1.31x with mixed lengths. At fixed batch size 24, streaming adds 2.42% time per token. The transferable lesson is to budget indexer state and transfer jointly when scaling long-sequence serving. — [Paper](https://arxiv.org/abs/2611.28625) (Hunan University; Tencent · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-30581"></a>
+
+- **A Pipeline-Parallel System for Depth-Recurrent Models**: Loop-PP schedules each revisit to a shared pipeline stage separately and separates communication posting from waiting, supporting the cyclic execution graph of depth-recurrent models. It is bit-identical to a single-stage reference. Across 8B–60B MoE models, peak memory falls by up to 32.8% and the best observed throughput rises by 12.7% at fixed compute budget. The system is relevant to distributing looped recommendation architectures, although the reported experiments do not establish recommendation-specific gains. — [Paper](https://arxiv.org/abs/2611.30581) (Tencent · arXiv 2026). Reading priority: Unrated.

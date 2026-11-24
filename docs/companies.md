@@ -6,22 +6,22 @@
 
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
-- [Meta](#company-meta) (71)
+- [Meta](#company-meta) (72)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (31)
-- [Alibaba](#company-alibaba) (69)
+- [Alibaba](#company-alibaba) (70)
 - [Meituan](#company-meituan) (13)
-- [Tencent](#company-tencent) (36)
+- [Tencent](#company-tencent) (38)
 - [Google](#company-google) (29)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (2)
 - [Kuaishou](#company-kuaishou) (45)
-- [Huawei](#company-huawei) (18)
+- [Huawei](#company-huawei) (19)
 - [Baidu](#company-baidu) (11)
 - [Shopee](#company-shopee) (4)
 - [Coupang](#company-coupang) (4)
 - [Netflix](#company-netflix) (3)
 - [Tubi](#company-tubi) (1)
-- [Pinterest](#company-pinterest) (6)
+- [Pinterest](#company-pinterest) (7)
 - [Yandex](#company-yandex) (6)
 - [JD](#company-jd) (7)
 - [VK](#company-vk) (2)
@@ -118,6 +118,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Prior Labs](#company-prior-labs) (1)
 - [Sangfor Technologies](#company-sangfor) (1)
 - [Flower Labs](#company-flower-labs) (2)
+- [ColorfulClouds Technology](#company-colorfulclouds) (1)
 
 <a id="company-meta"></a>
 
@@ -194,6 +195,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Intelligent Embedding Pruning for Large-Scale Recommendation Models](topics/efficiency-deployment.md#paper-2611-25288) · 2026 · Core
 - [Learning Generative Ranking Policies for Whole-Page Optimization](related/retrieval-reranking-scaling.md#paper-2611-25527) · 2026 · Related
 - [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](related/engineering-serving.md#paper-2611-23910) · 2026 · Related
+- [HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation](related/knowledge-distillation-compression.md#paper-2611-29094) · 2026 · Related
 
 <a id="company-bytedance-tiktok"></a>
 
@@ -304,6 +306,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [RecMem: Recurrent Memory Compression for Long-Sequence Generative Recommendation](topics/efficiency-deployment.md#paper-2611-17921) · 2026 · Core
 - [Learning to Reason with Predictive Gains for Generative Recommendation](related/generative-recommendation.md#paper-2611-21441) · 2026 · Related
 - [DNA: Unlocking Depth Scaling in CTR Models](topics/scalable-architecture.md#paper-2611-25659) · 2026 · Core
+- [PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search](related/retrieval-reranking-scaling.md#paper-2611-28645) · 2026 · Related
 
 <a id="company-meituan"></a>
 
@@ -363,6 +366,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [TokenFormer V2: Breaking the Resolution-Complexity Dilemma in Unified Recommendation](topics/unified-feature-sequence-modeling.md#paper-2611-19074) · 2026 · Core
 - [CONCORD-Rec: Catalog-Conditioned Modality Utility for Semantic-ID Diffusion Recommendation](related/generative-recommendation.md#paper-2611-23710) · 2026 · Related
 - [CARE: Contrastive-Anchored Residual Encoding with Listwise Reconstruction for Retrieval-Oriented Semantic IDs](related/retrieval-reranking-scaling.md#paper-2611-20721) · 2026 · Related
+- [IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-28625) · 2026 · Related
+- [A Pipeline-Parallel System for Depth-Recurrent Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-30581) · 2026 · Related
 
 <a id="company-google"></a>
 
@@ -490,6 +495,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Lost in a Few Heads: Diagnosing and Repairing Block Selection in Sparse Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-21917) · 2026 · Related
 - [Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference](topics/efficiency-deployment.md#paper-2611-23339) · 2026 · Core
 - [Augmenting Pretrained Language Models with N-gram Embeddings through Incremental Training](related/architecture-innovations-beyond-recommendation.md#paper-2611-20415) · 2026 · Related
+- [NOVA: Normalization-Aware Output-Guided Attention Acceleration for Video Diffusion Transformers](related/architecture-innovations-beyond-recommendation.md#paper-2611-28115) · 2026 · Related
 
 <a id="company-baidu"></a>
 
@@ -549,6 +555,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [MESH](related/retrieval-reranking-scaling.md#paper-2607-12392) · 2026 · Related
 - [FORTE: A Production Framework for Feature Evaluation and Deprecation in Industrial Recommender Systems](related/engineering-serving.md#paper-2610-13806) · 2026 · Related
 - [PinGER: Token-Efficient Generative Retrieval with Semantic IDs](related/generative-recommendation.md#paper-2610-33435) · 2026 · Related
+- [Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents](topics/efficiency-deployment.md#paper-2611-29613) · 2026 · Core
 
 <a id="company-yandex"></a>
 
@@ -1225,3 +1232,9 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [$\\mathtt{DistP}$: Scaling Local-Update Training with Zero-Shot Hyperparameter Transfer](related/architecture-innovations-beyond-recommendation.md#paper-2611-27808) · 2026 · Related
 - [DPMA: Learning to Compress Mixture-of-Experts Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-27759) · 2026 · Related
+
+<a id="company-colorfulclouds"></a>
+
+## ColorfulClouds Technology
+
+- [Rewirable Circuits in Transformers with Loom Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-30634) · 2026 · Related

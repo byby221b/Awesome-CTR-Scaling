@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-11-24",
+    "updated": "2026-11-25",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -1750,6 +1750,14 @@
       "name": "Flower Labs",
       "affiliation_aliases": [
         "Flower Labs"
+      ],
+      "legacy_entries": []
+    },
+    {
+      "id": "colorfulclouds",
+      "name": "ColorfulClouds Technology",
+      "affiliation_aliases": [
+        "ColorfulClouds Technology"
       ],
       "legacy_entries": []
     }
@@ -3927,31 +3935,31 @@
       ],
       "original_abstract": {
         "status": "verified",
-        "text": "Accurately capturing feature interactions is essential in recommender systems, and recent trends show that scaling up model capacity could be a key driver for next-level predictive performance. While prior work has explored various model architectures to capture multi-granularity feature interactions, relatively little attention has been paid to efficient feature handling and scaling model capacity without incurring excessive inference latency. In this paper, we address this by presenting Zenith, a scalable and efficient ranking architecture that learns complex feature interactions with minimal runtime overhead. Zenith is designed to handle a few high-dimensional Prime Tokens with Token Fusion and Token Boost modules, which exhibits superior scaling laws compared to other state-of-the-art ranking methods, thanks to its improved token heterogeneity. Its real-world effectiveness is demonstrated by deploying the architecture to TikTok Live, a leading online livestreaming platform that attracts billions of users globally. Our A/B test shows that Zenith achieves +1.05%/-1.10% in online CTR AUC and Logloss, and realizes +9.93% gains in Quality Watch Session / User and +8.11% in Quality Watch Duration / User.",
+        "text": "Accurately capturing feature interactions is essential in recommender systems, and recent trends show that scaling up model capacity could be a key driver for next-level predictive performance. While prior work has explored various model architectures to capture multi-granularity feature interactions, relatively little attention has been paid to efficient feature handling and scaling model capacity without incurring excessive inference latency. In this paper, we address this challenge by presenting Zenith, a scalable and efficient ranking architecture that learns complex feature interactions with minimal runtime overhead. Zenith uses Sparse Mixture-of-Experts (SMoE) as a common capacity-scaling mechanism across feature interaction and long-sequence encoding, while adapting its parameterization to each token regime. The Feature Interaction Unit applies tokenwise attention and SMoE to a small, fixed set of high-dimensional Prime Tokens. In contrast, the Sequence Encoding Unit processes thousands of temporal tokens with SMoE-based query, key, and value projections and an SMoE-based feed-forward network. For the livestreaming-specific delayed-feedback problem, Zenith's Target Modeling Unit efficiently connects timely but incomplete short-horizon supervision with complete long-horizon supervision. Its real-world effectiveness is demonstrated through deployment on TikTok Live, a leading online livestreaming platform that attracts billions of users globally. Our online A/B test achieves gains of 9.93% in Quality Watch Session / User and 8.11% in Quality Watch Duration / User.",
         "language": "en",
-        "source_url": "https://arxiv.org/abs/2601.21285v3",
-        "retrieved_at": "2026-10-02T04:49:36Z",
-        "license": "CC0-1.0",
+        "source_url": "https://arxiv.org/abs/2601.21285v4",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "CC-BY-NC-ND-4.0",
         "source_title": "Zenith: Scaling up Ranking Models for Billion-scale Livestreaming Recommendation",
-        "source_version": "v3"
+        "source_version": "v4"
       },
       "summaries": {
         "en": {
-          "text": "Zenith focuses on scaling livestream-ranking models without letting token processing dominate latency. It represents features with a small number of high-dimensional Prime Tokens and uses Token Fusion and Token Boost to learn their interactions. The architecture studies how preserving token heterogeneity can support larger capacity under practical serving constraints.",
+          "text": "Zenith v4 describes sparse mixture-of-experts capacity scaling across feature interaction and long-sequence encoding. A few high-dimensional Prime Tokens use tokenwise attention and experts, while temporal sequences use expert-based query/key/value projections and feed-forward networks. A target-modeling unit connects incomplete short-horizon supervision with complete long-horizon feedback. TikTok Live A/B tests report 9.93% higher Quality Watch Session/User and 8.11% higher Quality Watch Duration/User. This revision clarifies the architecture; these online gains are not presented as new gains over v3.",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-10-02",
+          "updated_at": "2026-11-25",
           "source_urls": [
-            "https://arxiv.org/abs/2601.21285v3"
+            "https://arxiv.org/abs/2601.21285v4"
           ]
         },
         "zh": {
-          "text": "Zenith 将直播推荐特征组织成少量高维 Prime Tokens，再通过 Token Fusion 和 Token Boost 学习复杂交互。其重点是在保留 token 差异性的同时控制处理开销，研究模型容量增大后，如何仍满足直播排序的线上延迟约束。",
+          "text": "Zenith v4 将稀疏专家用于特征交互与长序列编码的容量扩展：少量高维 Prime Tokens 使用逐词元注意力和专家，时间序列则在查询、键、值投影及前馈网络中使用专家。目标建模单元连接及时但不完整的短期监督与完整的长期反馈。TikTok Live A/B 测试报告人均高质量观看会话和时长分别提高9.93%、8.11%。本次修订明确了架构描述，这些线上数字并非相对 v3 新增的收益。",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-10-02",
+          "updated_at": "2026-11-25",
           "source_urls": [
-            "https://arxiv.org/abs/2601.21285v3"
+            "https://arxiv.org/abs/2601.21285v4"
           ]
         }
       },
@@ -3971,14 +3979,25 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-11-24T23:11:08Z",
+          "kind": "paper_revision",
+          "fields": [
+            "original_abstract",
+            "source_dates",
+            "summaries"
+          ],
+          "source_url": "https://arxiv.org/abs/2601.21285v4",
+          "source_version": "v4"
         }
       ],
       "source_dates": {
         "published_at": "2026-01-29T05:36:49Z",
-        "updated_at": "2026-02-05T03:44:28Z",
-        "source_version": "v3",
-        "source_url": "https://arxiv.org/abs/2601.21285v3",
-        "verified_at": "2026-10-02T04:49:36Z"
+        "updated_at": "2026-11-22T20:38:27Z",
+        "source_version": "v4",
+        "source_url": "https://arxiv.org/abs/2601.21285v4",
+        "verified_at": "2026-11-24T23:11:08Z"
       },
       "reading_tier": "prioritize"
     },
@@ -18667,7 +18686,7 @@
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "",
-      "venue": "",
+      "venue": "ICLR",
       "year": 2026,
       "tags": [],
       "links": [
@@ -18722,6 +18741,14 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-11-24T23:11:08Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ee8493dfdca7ead9f06c235725f98033-Abstract-Conference.html"
         }
       ],
       "source_dates": {
@@ -51274,38 +51301,38 @@
       ],
       "original_abstract": {
         "status": "verified",
-        "text": "Learned sparse embeddings are a powerful alternative to dense retrieval, yet they have fallen behind single-vector and late interaction models. One reason for their limited adoption is that they are notoriously difficult to train, generally requiring very tight conditions to converge. We present a recipe for training Splade-like encoders on modern backbones and data that achieves a better efficiency-effectiveness trade-off. We discuss the role of logit distribution and its impact on the training stability and the final sparsity of the encoder. We also introduce a new per-position fan-out control - a hard cap on how many vocabulary dimensions each position may emit. We further apply a simple vocabulary merging strategy that removes redundant entries - such as case and word-boundary variants of the same word - which are common in cased BPE-based backbones. We apply our recipe to the LateOn backbone and training data, obtaining SPARSEUP, a sparse encoder that reaches 56.4 average nDCG@10 on BEIR-13, the highest we know of among public vocabulary-based sparse encoders below 150M parameters.",
+        "text": "Learned sparse embeddings are a powerful alternative to dense retrieval, yet they have fallen behind single-vector and late interaction models. One reason for their limited adoption is that they are notoriously difficult to train, generally requiring very tight conditions to converge. We present a recipe for training SPLADE-like encoders on modern backbones and data that achieves a better efficiency-effectiveness trade-off. We discuss the role of the logit distribution and its impact on training stability and the final sparsity of the encoder. We also introduce a new per-position fan-out control - a hard cap on how many vocabulary dimensions each position may emit. Finally, we merge redundant vocabulary entries, such as case and word-boundary variants of the same word, which are common in cased BPE-based backbones. Together, these three ingredients let us train SPARSEUP, a new family of sparse encoders built on ModernBERT and fine-tuned on LateOn's data. We then scale SPARSEUP with large-scale contrastive pre-training, distillation, and Matryoshka-style training. The resulting SPARSEUP-v2 reaches 57.2 average nDCG@10 on BEIR-15, matching LateOn, the best public retriever under 150M parameters we know of, while being an order of magnitude more efficient.",
         "language": "en",
-        "source_url": "https://arxiv.org/abs/2611.09680v1",
+        "source_url": "https://arxiv.org/abs/2611.09680v2",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "CC-BY-4.0",
         "source_title": "SPARSEUP: Towards Better Recipes for Training Modern Learned Sparse Retrievers",
-        "source_version": "v1",
-        "retrieved_at": "2026-11-09T23:08:27Z",
-        "license": "CC-BY-4.0"
+        "source_version": "v2"
       },
       "source_dates": {
         "published_at": "2026-11-06T16:27:29Z",
-        "updated_at": "2026-11-06T16:27:29Z",
-        "source_version": "v1",
-        "source_url": "https://arxiv.org/abs/2611.09680v1",
-        "verified_at": "2026-11-09T23:08:27Z"
+        "updated_at": "2026-11-23T17:02:51Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2611.09680v2",
+        "verified_at": "2026-11-24T23:11:08Z"
       },
       "summaries": {
         "en": {
-          "text": "SPARSEUP develops a training recipe for vocabulary-based sparse retrievers on modern backbones. It studies how logit distributions affect convergence and sparsity, caps the number of vocabulary dimensions emitted at each position, and merges redundant vocabulary variants. Applied to the LateOn backbone and training data, it reports 56.4 average nDCG@10 on BEIR-13 for an encoder below 150M parameters. For scalable retrieval, the useful connection is between stable training, explicit emission sparsity and index cost; the reported evidence concerns text retrieval rather than recommendation ranking.",
+          "text": "SPARSEUP combines logit-distribution-aware training, a cap on vocabulary fan-out per position and redundant-vocabulary merging to stabilize learned sparse encoders. The v2 revision adds large-scale contrastive pre-training, distillation and Matryoshka-style training. SPARSEUP-v2 reports 57.2 average nDCG@10 on BEIR-15, matching LateOn while being an order of magnitude more efficient according to the authors. This supports scalable sparse candidate retrieval; the earlier BEIR-13 score is not directly comparable because the benchmark set changed.",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-10",
+          "updated_at": "2026-11-25",
           "source_urls": [
-            "https://arxiv.org/abs/2611.09680v1"
+            "https://arxiv.org/abs/2611.09680v2"
           ]
         },
         "zh": {
-          "text": "SPARSEUP 改进现代骨干上的词表稀疏检索训练：分析 logit 分布对收敛和稀疏度的影响，限制每个位置能激活的词表维度数，并合并大小写、词边界等冗余词项。应用于 LateOn 骨干与训练数据后，低于 150M 参数的编码器在 BEIR-13 上达到平均 56.4 nDCG@10。可借鉴点是把训练稳定性、显式稀疏约束与索引成本一起设计；现有证据来自文本检索，尚非推荐排序实验。",
+          "text": "SPARSEUP 通过关注输出分布、限制每个位置输出的词表维数、合并冗余词项来稳定稀疏编码器训练。v2 修订加入大规模对比预训练、蒸馏和套娃式训练。作者报告 SPARSEUP-v2 在 BEIR-15 上的平均 nDCG@10 为57.2，与 LateOn 相当，效率高一个数量级。该路线可用于扩展稀疏候选召回；由于评测集合改变，不能直接把此前 BEIR-13 的分数与新版相减解释为增益。",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-10",
+          "updated_at": "2026-11-25",
           "source_urls": [
-            "https://arxiv.org/abs/2611.09680v1"
+            "https://arxiv.org/abs/2611.09680v2"
           ]
         }
       },
@@ -51314,7 +51341,19 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.09680"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-11-24T23:11:08Z",
+          "kind": "paper_revision",
+          "fields": [
+            "original_abstract",
+            "source_dates",
+            "summaries"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.09680v2",
+          "source_version": "v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -60985,6 +61024,914 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.27233"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.28555",
+      "title": "The abc index: Exact Retrieval for Learned Sparse Representations",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "University of Pisa",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.28555"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "In learned sparse retrieval (LSR), queries have tens of terms with learned weights, on which classic dynamic pruning is believed to fail, and approximate indexes such as Seismic and HNSW are considered faster than exact ones. We challenge this view with abc, an exact index built only from standard IR techniques: term-at-a-time (TAAT) evaluation, Block-Max MaxScore, binary packing and doc-id reordering. They are combined in a new design and engineered for modern CPUs. On MS MARCO encoded with four LSR models, the abc index is the fastest exact index at every k: 6.5-84x faster than the exact search of Qdrant, 13-55x faster than that of Lucene, and 2.9-18x faster than BMP with an index 5-7x smaller. Against approximate indexes, it takes 1.5-3.6x less space, and its latency grows much more slowly with k: they are up to 4.3x faster at k=10, but at k=1000 it overtakes them, by up to 7.4x. Exactness comes with an extra benefit: there are no parameters to tune.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.28555v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "source_title": "The abc index: Exact Retrieval for Learned Sparse Representations",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-21T04:21:29Z",
+        "updated_at": "2026-11-21T04:21:29Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.28555v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "The abc index combines term-at-a-time evaluation, Block-Max MaxScore, binary packing and document-ID reordering for exact learned-sparse retrieval on CPUs. Across four MS MARCO encoders, it is faster than the tested exact indexes. Approximate indexes remain up to 4.3x faster at k=10, while abc is up to 7.4x faster at k=1000. This offers a candidate-generation option when ranking needs large, exact candidate sets; the advantage depends on retrieval depth.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28555v1"
+          ]
+        },
+        "zh": {
+          "text": "abc 索引把逐词求值、分块上界剪枝、二进制压缩和文档编号重排结合起来，在 CPU 上执行精确稀疏检索。四种 MS MARCO 编码器的实验中，它快于所比较的精确索引。近似索引在只取10个结果时仍可快4.3倍；取1000个时，abc 最多反超7.4倍。对需要大候选集的排序流程，可借鉴其精确召回设计，但收益取决于召回数量。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28555v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.28555"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.28645",
+      "title": "PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Alibaba; Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences; University of Amsterdam",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.28645"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Product search is a crucial component of large-scale e-commerce platforms, where first-stage retrieval should achieve high recall while ensuring efficient online deployment. Sparse retrieval remains attractive for this setting due to its interpretability and deployability, yet it suffers from severe vocabulary mismatch challenges, especially for short queries and product titles. Large language models (LLMs) offer strong semantic capabilities, but directly applying them to sparse retrieval in product search introduces new challenges: (i) semantic expansion may distort critical literal signals such as brand names and model identifiers; and (ii) learning meaningful sparse representations is difficult in the high-dimensional vocabulary space induced by this http URL address these challenges, we propose PROSPER, a framework that uses LLMs as sparse retrievers for product search while explicitly preserving lexical fidelity. PROSPER combines (i) a literal residual network that alleviates lexical expansion hallucination by reinforcing underweighted literal terms through a residual compensation mechanism; and (ii) a lexical focusing window that uses top-k selection for rapid early sparsification and effective training initialization. Extensive offline evaluations and large-scale online A/B tests demonstrate that PROSPER consistently improves over existing sparse retrievers, and provides revenue gains for industrial hybrid retrieval systems.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.28645v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "CC-BY-4.0",
+        "source_title": "PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-21T08:14:41Z",
+        "updated_at": "2026-11-21T08:14:41Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.28645v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "PROSPER uses LLMs for sparse first-stage product retrieval while preserving literal matches such as brands and model identifiers. A residual component reinforces underweighted literal terms, and a top-k lexical window encourages early sparsification. Offline evaluations and online A/B tests report retrieval improvements and revenue gains in industrial hybrid retrieval, without numerical magnitudes in the abstract. Its relevance to scaling is combining semantic expansion with deployable sparse recall while protecting exact product intent.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28645v1"
+          ]
+        },
+        "zh": {
+          "text": "PROSPER 用大语言模型做商品搜索的首阶段稀疏召回，同时保留品牌、型号等字面信息。残差分支补强权重偏低的原词，词表窗口通过 top-k 选择尽早形成稀疏表示。离线评测和线上 A/B 测试报告了召回改进及工业混合检索的收入收益，摘要未给出幅度。可借鉴的是把语义扩展接入可部署的稀疏召回，同时避免改写关键商品意图。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28645v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.28645"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.29462",
+      "title": "MoR4Rec: Mixture-of-Recursion for Sequential Recommendation",
+      "collection": "core",
+      "category": "scalable-architecture",
+      "affiliation": "University of Delhi; K.R. Mangalam University; National Institute of Technology Warangal",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Loop Scaling",
+        "Sequence Modeling",
+        "Attention"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.29462"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sequential recommender systems aim to predict a user's next interaction by modeling temporal dependencies in historical behavior sequences. To capture such dependencies, recent approaches increasingly rely on attention-based architectures, particularly transformers. While effective at modeling long-range sequential patterns, these models apply a fixed computation depth to all interaction items, treating them as equally complex. However, user behavior is inherently heterogeneous, with many interactions following simple repetitive patterns, whereas others require modeling higher-order dependencies. This mismatch leads to inefficient utilization of model capacity and unnecessary computational overhead, particularly in deep transformer-based architectures. To address this issue, we propose MoR4Rec, a sequential recommendation framework based on a Mixture-of-Recursion paradigm, which enables item-wise adaptive computation through a shared transformer backbone. A learned routing mechanism dynamically assigns each item to an appropriate recursion depth, allocating deeper computation to complex interactions while processing simpler patterns more efficiently. To improve computational efficiency, we develop a cascade-based strategy with key-value sharing across recursion steps. We further introduce a gated attention mechanism that adaptively regulates contextual information during recursive sequence modeling. Extensive experiments on three benchmark datasets show that MoR4Rec consistently outperforms strong transformer-based baselines, achieving average gains of 2.28% in Recall@5, 2.50% in NDCG@5, and 2.0% in MRR@5 over the strongest baseline. The improvements remain consistent across top-10 and top-20 recommendation cutoffs, while comparisons with vanilla transformers demonstrate the computational efficiency of adaptive recursive processing.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.29462v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "CC-BY-4.0",
+        "source_title": "MoR4Rec: Mixture-of-Recursion for Sequential Recommendation",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-22T13:02:59Z",
+        "updated_at": "2026-11-22T13:02:59Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.29462v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "MoR4Rec routes individual interaction items to different recursion depths through a shared Transformer, with cascade-based key/value sharing and gated attention. On three sequential-recommendation benchmarks it reports average improvements of 2.28% Recall@5, 2.50% NDCG@5 and 2.0% MRR@5 over the strongest baseline. Comparisons with vanilla Transformers support computational efficiency without an abstract-level speedup figure. It offers a way to scale effective sequence-model depth by allocating more computation to complex interactions.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.29462v1"
+          ]
+        },
+        "zh": {
+          "text": "MoR4Rec 让每个交互条目选择不同的递归深度，反复使用同一 Transformer，并通过级联键值共享和门控注意力减少冗余计算。在三个序列推荐基准上，相对最强基线的 Recall@5、NDCG@5、MRR@5 平均分别提高2.28%、2.50%、2.0%。论文还与普通 Transformer 比较了计算效率，摘要未给出加速倍数。可借鉴的是按交互复杂度分配计算，让有效深度扩展不必依赖逐层增加参数。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.29462v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.29462"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.29613",
+      "title": "Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Pinterest",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Architecture",
+        "Training Efficiency",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.29613"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Web-scale recommender models evolve primarily through retraining or fine-tuning. We propose \\emph{weight coding}, a methodology for model evolution through direct, executable weight edits. A large language model (LLM) agent inspects model structure and parameters, formulates hypotheses, and implements edits using evaluation feedback. The loop progresses from localized changes to targeted searches and composition, allowing edited components to adapt to one another. A cached engine enables rapid forward evaluation without backpropagation. On Pinterest's 147M-parameter Image Search two-tower retriever, weight coding improves held-out recall@10 of production model by up to 15.0 percentage points (+24\\% relative) with few edits in about 1/4 GPU hours of a full post-training finetune, while a common launch only improves around 1\\%. After reinitializing the entire 13.6M-parameter interaction module randomly while retaining the surrounding trained model, searching 2,448 mixing and normalization parameters yields 9.8 points above production. Offline gains span the full funnel including dense retrieval, generative retrieval and ranking, with up to 1.37B learnable parameters and different edits for each architecture. Steering edits provide explicit control of model performance over segments like freshness and product. Weight coding requires no serving change and online A/B tests increase saves per user from the edited retrieval source by 8.4\\% to 10.7\\%, aligned with the target business objectives. Our results establish weight coding as a practical and useful tool for model development and and behavioral control in a real web-scale production system, with potential to extend to both pre-training and post-training stages across the funnel.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.29613v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "source_title": "Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-22T17:11:38Z",
+        "updated_at": "2026-11-22T17:11:38Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.29613v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Weight coding lets an LLM agent inspect and directly edit recommender weights using evaluation feedback and cached forward passes without backpropagation. On Pinterest’s 147M-parameter image retriever it raises held-out recall@10 by up to 15 percentage points with about one quarter of full post-training fine-tuning GPU hours. Online tests increase saves per user from the edited retrieval source by 8.4–10.7%. Results extend across retrieval and ranking models up to 1.37B parameters, suggesting a complementary model-improvement path without serving changes.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.29613v1"
+          ]
+        },
+        "zh": {
+          "text": "Weight coding 让大语言模型代理检查并直接修改推荐模型权重，通过评测反馈和缓存前向计算搜索改动，无需反向传播。Pinterest 的1.47亿参数图像召回模型上，留出集 recall@10 最多提高15个百分点，约耗费完整后训练微调四分之一的 GPU 小时。线上测试中，来自被修改召回源的人均收藏提高8.4%–10.7%。实验覆盖最高13.7亿参数的召回和排序模型，为不改服务流程的模型改进提供了补充路径。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.29613v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.29613"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.29094",
+      "title": "HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation",
+      "collection": "related",
+      "category": "knowledge-distillation-compression",
+      "affiliation": "Meta; University of Toronto",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.29094"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Knowledge distillation (KD) is widely used to transfer knowledge from large teacher models to smaller student models, facilitating efficient serving of machine learning systems. In the context of ads recommendation, privileged features distillation (PFD) extends KD by allowing the teacher model to leverage privileged features, i.e., features available only during training, to enhance distillation performance. However, in real-world scenarios, privileged features often have limited coverage and exhibit heterogeneous distributions, resulting in training examples of varying importance for distillation and model learning. We propose Heterogeneous Mixture-of-Experts Privileged Feature Distillation (HME-PFD), a novel approach that incorporates privileged features into the routing module of a Mixture-of-Experts-based student model. Our method introduces both hard-coded and learnable routing modules, enabling the student to dynamically determine expert assignment based on the availability and values of privileged features. This design allows the student model to better handle the heterogeneous data scenario, where privileged features are partially observed, by differentiating between high- and low-signal samples. Extensive experiments on two post-click conversion prediction tasks demonstrate that HME-PFD consistently outperforms baseline methods. Our results show that leveraging privileged features for expert routing in the student model leads to improved model performance, even when privileged features are incomplete or sparse.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.29094v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "source_title": "HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-21T23:32:01Z",
+        "updated_at": "2026-11-21T23:32:01Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.29094v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "HME-PFD addresses incomplete, heterogeneous training-only features in advertising distillation. It uses these privileged features in hard-coded or learned routing for a mixture-of-experts student, differentiating samples by available training signal. Experiments on two post-click conversion tasks outperform the compared baselines, with no numerical gains specified in the abstract. The transferable idea is to adapt how teacher knowledge is assigned across heterogeneous samples when compressing recommendation models.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.29094v1"
+          ]
+        },
+        "zh": {
+          "text": "HME-PFD 面向广告蒸馏中仅训练时可用、且覆盖不完整的特征。它用这些特征指导学生模型的专家路由，提供固定规则和可学习路由两种方式，让训练信号不同的样本得到不同处理。两个点击后转化预测任务上优于所比较的基线，摘要未列出增益数值。可借鉴的是压缩推荐模型时，按样本可用信息分配教师知识。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.29094v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.29094"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.28115",
+      "title": "NOVA: Normalization-Aware Output-Guided Attention Acceleration for Video Diffusion Transformers",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Shanghai Jiao Tong University; Huawei; Institute of Computing Technology, Chinese Academy of Sciences; Shanghai Qizhi Institute",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.28115"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Video diffusion transformers (vDiTs) have become the main backbone for video generation. The quadratic cost of self-attention limits their efficiency at high resolutions and long durations. Existing sparse attention methods often rely on preserving high attention weights. However, these criteria do not fully capture the fidelity of the final value-weighted output, whose error depends jointly on changes to the attention numerator and the softmax denominator.\nWe propose NOVA, a coarse-to-fine sparse attention framework that first approximates the full normalized output using size-weighted key/value centroids. Building on this estimate, we construct a residual proxy that accounts for coupled numerator-denominator errors by centering value contributions around the estimated output. This proxy guides the selection of query-key blocks for refinement under a predefined block budget for each query cluster. Selected blocks are evaluated through exact token-level computation, while the remaining blocks contribute through their centroids under a shared softmax normalization. On five vDiTs, NOVA achieves the best PSNR, SSIM, and LPIPS among sparse attention methods, improving PSNR by up to 1.55\\,dB over the strongest baseline, while delivering up to 1.82$\\times$ end-to-end speedup on an H100 GPU.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.28115v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "source_title": "NOVA: Normalization-Aware Output-Guided Attention Acceleration for Video Diffusion Transformers",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-18T06:46:33Z",
+        "updated_at": "2026-11-18T06:46:33Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.28115v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "NOVA approximates normalized attention output with key/value centroids, then uses a residual proxy that accounts for both numerator and denominator error to select blocks for exact refinement. Unselected blocks retain centroid contributions under the same normalization. Across five video diffusion Transformers, it reports up to 1.55 dB higher PSNR than the strongest sparse baseline and up to 1.82x end-to-end speedup on H100. The transferable idea is output-error-aware attention budgeting; recommendation benefits remain untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28115v1"
+          ]
+        },
+        "zh": {
+          "text": "NOVA 先用键值聚类中心近似归一化后的注意力输出，再同时考虑分子与分母误差，选择需要精确计算的块；其余块仍以聚类中心参与同一归一化。五种视频扩散 Transformer 上，相对最强稀疏基线的 PSNR 最多提高1.55 dB，H100 上端到端最多加速1.82倍。可借鉴的是按输出误差分配注意力预算，推荐任务收益仍需验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28115v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.28115"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.30844",
+      "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.30844"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Diffusion Transformers (DiTs) scale model capacity by increasing both parameter count and computation. Mixture-of-Experts (MoE) variants expand parameter capacity while keeping per-token computation roughly fixed, but still require substantial parameter storage. In this paper, we propose Dynamic Looped MoE DiT (DyLoMo-DiT), which reuses parameters rather than adding them: a weight-shared loop repeatedly applies the middle layers, while sparse experts allocate parameter capacity across tokens. This design deepens the network without adding parameters, freeing the parameter budget for other uses, such as more experts or more distinct layers. It also allocates compute dynamically, varying the number of passes across noise levels. Experiments show that DyLoMo-DiT makes more effective use of parameter and compute budgets, with further gains from assigning more passes to low-noise steps. On ImageNet $256\\times256$, DyLoMo-DiT reduces FID by 11-24% relative to DiT and 36-56% relative to DiT-MoE at matched parameter and compute budgets. For text-to-image generation, a scaled DyLoMo-DiT achieves a higher GenEval score than FLUX.1 (0.714 vs. 0.673), with less than one tenth of its active parameters (1.05B vs. 12B).",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.30844v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "source_title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-23T15:27:20Z",
+        "updated_at": "2026-11-23T15:27:20Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.30844v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "DyLoMo-DiT combines repeated, shared middle layers with sparse experts and varies recursion depth across diffusion noise levels. At matched parameter and compute budgets on ImageNet 256x256, it reduces FID by 11–24% relative to DiT and 36–56% relative to DiT-MoE. The architecture suggests jointly allocating parameter capacity and repeated computation, rather than treating depth and expert count independently. These are image-generation results, not demonstrated recommendation gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.30844v1"
+          ]
+        },
+        "zh": {
+          "text": "DyLoMo-DiT 将共享中间层的反复计算与稀疏专家结合，并按扩散噪声水平调整循环次数。在参数量与计算预算匹配的 ImageNet 256×256 实验中，FID 相对 DiT 降低11%–24%，相对 DiT-MoE 降低36%–56%。可借鉴的是联合安排专家容量与重复计算次数，避免独立决定深度和专家数量。这些结果来自图像生成，尚不能视为推荐收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.30844v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.30844"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.29280",
+      "title": "QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Beijing Institute of Technology; Uppsala University; National University of Defense Technology; Nanjing University of Science and Technology; Tsinghua University; Georgia Institute of Technology; Hohai University; Shenzhen University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.29280"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-sequence inference in large language models is constrained by the high cost of prefilling, where dense attention scales quadratically with context length. Exploiting similarity across attention heads offers a way to reduce redundant computation. Prior approaches in this direction have relied on localized query observations to determine head-level computation reuse or budget allocation. However, inter-head similarity does not imply uniform query requirements, leaving adaptation to varying budget needs and selection preferences across query regions a key challenge. We introduce QASparse, a Query-Adaptive Sparse attention mechanism with hardware-efficient execution. QASparse preserves the efficiency of shared cross-head importance estimation while adapting computational budgets and token selections to query requirements, and it executes these dynamic sparse decisions through dedicated kernels. Its query adaptivity stems from two complementary innovations: Local Budget Regression models local variations in computational demand along query positions to estimate budgets for different query regions and attention heads; Boundary Voting lets queries within each head vote over candidates near the selection cutoff using actual query/key scores, refining the retained set while preserving the initial selection size. To reduce the execution overhead of dynamic budgets, we further design length-specialized selection kernels that efficiently support query-adaptive sparse patterns across context lengths. Together, these designs efficiently combine shared estimation with local decisions while adapting both how much attention is computed and which interactions are retained. Experimental results demonstrate improved benchmark scores and faster prefill attention computation compared with existing sparse attention baselines.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.29280v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "source_title": "QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-22T06:57:46Z",
+        "updated_at": "2026-11-22T06:57:46Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.29280v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "QASparse shares importance estimation across attention heads while adapting budgets and retained tokens to each query region. Local budget regression estimates computation needs, boundary voting refines candidates near the cutoff without changing the selection size, and specialized kernels execute the dynamic patterns. Experiments report better benchmark scores and faster prefill attention than sparse baselines. For long-sequence recommendation, this suggests separating shared estimation from local budget decisions; transfer is not experimentally established.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.29280v1"
+          ]
+        },
+        "zh": {
+          "text": "QASparse 在注意力头之间共享重要性估计，同时按查询区域调整计算预算和保留的词元。局部预算回归估计所需计算量，边界投票在不改变保留数量的情况下调整临界候选，专用算子执行动态稀疏模式。实验报告了更好的基准分数和更快的预填充注意力。长序列推荐可借鉴“共享估计、局部决策”的设计，迁移效果尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.29280v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.29280"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.28522",
+      "title": "DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of California, Riverside",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.28522"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context LLM inference is bottlenecked by the memory demands of the key-value (KV) cache, whose size scales linearly with context length. Dynamic sparse attention reduces this bottleneck by fetching and attending only to a critical subset of tokens. The dominant primitive in dynamic sparse attention research and deployment is fixed-budget top-$k$ selection, which is favored because its deterministic block count aligns with the static memory allocation that systems like vLLM rely on. Top-$k$ uses a fixed budget regardless of how attention mass is distributed across heads, layers, and decode steps, leading to either wasted bandwidth on heads with peaky attention or dropped context on heads with diffuse attention. Top-$p$ (nucleus) selection adapts naturally to this variation but has seen limited adoption in production serving systems due to two system-level challenges: variable block counts that break deterministic block allocation and computationally expensive selection kernels that exceed the cost of attention itself. We present DisSparse, a serving system that integrates top-$p$ sparse attention into vLLM end-to-end. DisSparse decouples block selection from the scheduler's critical path, hides selection latency behind layer computation via a two-stream pipeline, and introduces a single-pass histogram-based top-$p$ kernel. We further observe intra-block sparsity, the inflation of selection budgets caused by mixing high- and low-importance tokens within fixed-size KV cache blocks, and address it with a token relocation kernel guided by accumulated prefill attention scores. Across long- and medium-context benchmarks on multiple models, DisSparse achieves 1.17x to 1.80x speedup in sparsity analysis (block selection) over state-of-the-art top-$p$ methods with negligible accuracy loss and supports up to 8x larger maximum batch sizes than dense vLLM under the same memory budget.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.28522v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "CC-BY-4.0",
+        "source_title": "DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-21T03:18:37Z",
+        "updated_at": "2026-11-21T03:18:37Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.28522v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "DisSparse makes probability-mass-based top-p sparse attention usable in vLLM through decoupled selection, a two-stream pipeline, a histogram selection kernel and token relocation. Across tested long- and medium-context models, block selection is 1.17–1.80x faster than prior top-p methods, and maximum batch size reaches up to 8x dense vLLM under the same memory budget. These are selection-time and capacity results, not an equivalent end-to-end speedup. Its relevance is engineering adaptive sparse budgets for long histories.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28522v1"
+          ]
+        },
+        "zh": {
+          "text": "DisSparse 将按累计概率质量选取内容的 top-p 稀疏注意力接入 vLLM，通过拆分选择与调度、双流流水线、直方图选择算子和词元重排控制开销。长短上下文模型实验中，块选择比既有 top-p 方法快1.17–1.80倍，同等内存预算下最大批量可达稠密 vLLM 的8倍。这分别是选择耗时与容量结果，不能当作同倍数的端到端提速；长历史建模可借鉴其自适应稀疏预算的执行设计。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28522v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.28522"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.28595",
+      "title": "DRAM: Memory-Efficient Muon via Rank Reallocation in Principal-Random Subspaces",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Nanjing University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.28595"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Memory-efficient Muon methods aim to reduce storage overhead while preserving strong performance, yet existing approaches compromise either convergence guarantees or practical efficiency. In this paper, we focus on subspace optimization for Muon, where the choice of subspace determines the gradient information retained for updating. To preserve dominant information while providing the coverage needed for stochastic convergence guarantees, we construct a principal-random subspace that combines leading singular directions of the stochastic gradient with random directions sampled from their orthogonal complement. Under a fixed rank budget, there is a trade-off between principal exploitation and complementary coverage, making rank allocation important for practical optimization. Our key observation is that the preferred balance shifts from principal-heavy early in training to random-heavy later. Motivated by this shift, we propose \\dram, a memory-efficient Muon optimizer that reallocates principal and random ranks across stages while maintaining momentum and performing matrix-sign normalization entirely in the subspace. Theoretically, we establish convergence guarantees for general rank-allocation schedules with nondecreasing coverage factors, obtaining rates of $O(T^{-1/4})$ in the stochastic setting and $O(T^{-1/2})$ in the deterministic setting, with fixed allocation as a special case. Using a simple linear reallocation schedule, \\dram achieves the best low-memory performance across three pre-training scales and nine fine-tuning settings.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.28595v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "source_title": "DRAM: Memory-Efficient Muon via Rank Reallocation in Principal-Random Subspaces",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-21T06:01:30Z",
+        "updated_at": "2026-11-21T06:01:30Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.28595v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "DRAM reduces Muon optimizer state by combining leading gradient directions with random directions in their orthogonal complement. Under a fixed rank budget, it shifts capacity from principal directions early in training toward random coverage later, keeping momentum and matrix-sign normalization inside the subspace. Across three pre-training scales and nine fine-tuning settings it reports the best tested low-memory performance. This offers an optimizer-state reduction strategy for scaling training; CTR-specific benefits are not established.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28595v1"
+          ]
+        },
+        "zh": {
+          "text": "DRAM 把梯度的主要方向与其正交补空间中的随机方向结合，在低维子空间中保存动量并执行 Muon 的矩阵符号归一化。总秩预算固定，训练早期偏重主要方向，后期增加随机方向的覆盖。三个预训练规模和九种微调设置中，它取得了所比较低内存方法中的最佳表现。可借鉴的是随训练阶段调整优化器状态的压缩方式，CTR 任务收益尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28595v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.28595"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.30634",
+      "title": "Rewirable Circuits in Transformers with Loom Attention",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Beijing University of Posts and Telecommunications; ColorfulClouds Technology",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.30634"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "We propose loom attention, which allows a Transformer to dynamically rewire its circuits at every token by interweaving a head's vertical attention over the outputs of earlier heads (to obtain its query, key and value) with its horizontal attention over tokens. We instantiate vertical attention efficiently with normalized and gated linear attention over a per-token matrix memory, which stores the compressed head outputs and serves as a second residual stream. This yields LoomFormer, a dual-stream architecture that splits control and content between the vector and matrix streams. Across model sizes and training token budgets in language modeling and downstream tasks, LoomFormer matches Transformers trained with over 3x compute and recent residual-stream baselines (HC/mHC, MUDDFormer, AttnRes) trained with ~1.7-2.8x. For example, trained on the same 300B tokens with only 2% extra FLOPs, LoomPythia-2.8B achieves ~1.6x the average downstream gain of mHC-Pythia-2.8B over Pythia-2.8B, and matches (0-shot) or surpasses (5-shot) Pythia-12B. Code is available at this https URL",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.30634v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "CC-BY-4.0",
+        "source_title": "Rewirable Circuits in Transformers with Loom Attention",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-23T13:00:54Z",
+        "updated_at": "2026-11-23T13:00:54Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.30634v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "LoomFormer lets each attention head read earlier heads through a per-token matrix memory before attending across tokens, producing coupled vector and matrix residual streams. Language-model experiments match Transformers trained with over 3x compute and recent residual-stream baselines trained with roughly 1.7–2.8x compute. A 2.8B model trained on 300B tokens uses 2% extra FLOPs. The transferable idea is richer cross-depth information routing at small arithmetic overhead; the evidence does not establish CTR gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.30634v1"
+          ]
+        },
+        "zh": {
+          "text": "LoomFormer 让注意力头先通过每个词元的矩阵记忆读取前面各头的输出，再跨词元计算注意力，形成向量与矩阵两条残差通路。语言模型实验中，它匹配了使用超过3倍计算量的普通 Transformer，以及约1.7–2.8倍计算量的近期残差方案。28亿参数、3000亿训练词元的设置仅增加2%浮点运算量。可借鉴的是以较小运算开销加强跨深度信息传递，实验并未验证 CTR 收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.30634v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.30634"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.31154",
+      "title": "Attention Latent Feedback",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.31154"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "During autoregressive decoding, the deeper representations of the previous token have already been computed, yet shallow layers at the current token cannot read them directly because standard self-attention connects positions only at the same depth. We introduce Attention Latent Feedback (ALF), an architecture that allows every sublayer to attend to the outputs of the deeper layers at the previous position. Training unrolls this cross-position recurrence into two parallel passes, whereas decoding remains single-pass using cached previous-token states. Across mixture-of-experts models with up to 4.0B parameters, ALF lowers held-out loss by 0.022-0.024 nats over the standard residual with about 1.1% decoding FLOP overhead, and consistently outperforms prior final-state feedback across all three scales on both standard and attention residual backbones. On MoE-1.6B, ALF matches a $1.38\\times$ larger baseline token budget, and on MoE-4.0B it lifts average accuracy across seventeen downstream benchmarks from 45.1% to 47.0%. Analysis further reveals that intermediate and nearby deeper layers drive most of this benefit, allowing a fixed nearest-window variant to retain 89%-94% of the gain at linear read cost while learned attention widens its margin with scale.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.31154v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "CC-BY-4.0",
+        "source_title": "Attention Latent Feedback",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-23T18:21:05Z",
+        "updated_at": "2026-11-23T18:21:05Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.31154v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Attention Latent Feedback lets each sublayer read deeper-layer outputs from the previous token. Training uses two parallel passes; decoding uses one pass with cached states. On MoE models up to 4B parameters, held-out loss falls by 0.022–0.024 nats with about 1.1% extra decoding FLOPs; the 4B model’s average accuracy across 17 benchmarks rises from 45.1% to 47.0%. This suggests reusing already-computed deep states in sequential architectures, with recommendation transfer still untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31154v1"
+          ]
+        },
+        "zh": {
+          "text": "Attention Latent Feedback 让每个子层读取前一个词元已经算出的更深层表示。训练展开为两次并行计算，解码则缓存旧状态、保持单次计算。在最高40亿参数的稀疏专家模型上，留出损失下降0.022–0.024 nats，解码运算量约增加1.1%；40亿参数模型的17项基准平均准确率从45.1%升至47.0%。可借鉴的是复用序列中已经算出的深层状态，推荐迁移效果仍待验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31154v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.31154"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.29664",
+      "title": "Position-Skipped Distillation of Sparse-Attention Indexers: Train Short, Serve Long",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.29664"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Top-k sparse attention relies on an indexer, a lightweight per-layer module that ranks cached tokens so attention covers only the k highest-scoring ones. Indexers are usually distilled from dense attention at the full serving length, so every training step pays for long-context dense attention. We show that when an indexer is distilled on short sequences, its failure to generalise to longer contexts is driven mainly by rotary positional encoding (RoPE), not by degraded content matching. We propose position-skipped distillation: the indexer and the frozen teacher see short sequences whose position IDs contain a randomly placed gap, so neither ever processes more than the short training length. On DeepSeek-V2-Lite and Qwen3-30B-A3B, an indexer distilled on 8K tokens this way matches a 32K-distilled indexer to within about 0.5 perplexity up to 32K, and on DeepSeek-V2-Lite matches a 64K-distilled indexer at 64K with roughly 6x less training compute per token. On Llama-3.1-8B it trails the stronger 32K run by 0.6 perplexity, and at 64K simple position compression is often as good, so the main gain is training cost rather than quality. We also quantise indexer keys to 3-4 bits without retraining and score them with a fused integer kernel: at 4 bits, perplexity changes by at most 0.05 and the scan is 1.6-2.2x faster than half precision. In a current serving engine, the indexer speeds up decoding only for long contexts with multiple concurrent streams.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.29664v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "source_title": "Position-Skipped Distillation of Sparse-Attention Indexers: Train Short, Serve Long",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-22T18:12:28Z",
+        "updated_at": "2026-11-22T18:12:28Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.29664v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Position-skipped distillation trains sparse-attention indexers on short sequences with random gaps in position IDs, exposing both indexer and frozen teacher to long-range positional offsets without long inputs. On DeepSeek-V2-Lite, 8K training matches a 64K-trained indexer at 64K with roughly 6x less training compute per token. Llama-3.1-8B remains 0.6 perplexity behind the stronger 32K run. Quantized key scans accelerate a component, while decoding benefits require long contexts and concurrent streams. The idea targets cheaper long-history indexer training, not established CTR gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.29664v1"
+          ]
+        },
+        "zh": {
+          "text": "位置跳跃蒸馏在短序列的位置编号中随机留出间隔，让稀疏注意力索引器和冻结教师接触更大的位置差，同时不处理长输入。DeepSeek-V2-Lite 上，8K训练在64K评测中匹配64K训练的索引器，每词元训练计算约少6倍；Llama-3.1-8B 仍落后较强32K方案0.6困惑度。键量化加速的是扫描环节，解码收益需要长上下文和并发流。可借鉴的是降低长历史索引器训练成本，不能据此推断 CTR 提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.29664v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.29664"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.28625",
+      "title": "IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM Serving",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Hunan University; Tencent",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.28625"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context sparse-attention serving can remain limited by graphics processing unit (GPU) memory after attention data is offloaded. DeepSeek Sparse Attention retains Indexer-K state to select the tokens that attention will read. Its indexer scans this growing state in full at every layer and decode step. A full scan requires the current layer's state, however, not simultaneous residency of every layer.\nWe present IndexerStage, a serving runtime that externalizes Indexer-K state while preserving native GPU score, top-k, and attention kernels. It stages completed pages through shared execution buffers and preserves new entries locally. Joint memory-and-transfer admission checks storage and each layer's transfer demand before accepting a growing batch. The backing tier gathers pages; the model-serving GPU controls transfer timing and byte budgets.\nWe implement IndexerStage in SGLang on 16 model-serving and 16 backing H800 GPUs. Across 16K--64K inputs, local streaming storage occupies 0.65--0.70 GiB per model-serving GPU. Relative to host-memory-backed HiSparse, batch size increases by 12.28--23.08% and decode throughput in tokens per second (TPS) reaches 1.08--1.14x. At 64K with the latent-KV backing path fixed, the larger batch achieves 1.10x decode TPS; enabling streaming at batch size 24 adds 2.42% to time per output token. Mixed-length dynamic serving increases mean generating batch size by 12.07% and delivers 1.31x decode TPS.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.28625v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "source_title": "IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM Serving",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-21T07:23:05Z",
+        "updated_at": "2026-11-21T07:23:05Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.28625v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "IndexerStage moves sparse-attention indexer keys out of GPU memory and stages only the current layer through shared buffers, with admission constrained by both memory and transfer budgets. On 16 serving and 16 backing H800 GPUs, it reaches 1.08–1.14x decode throughput relative to host-memory HiSparse across 16K–64K inputs, and 1.31x with mixed lengths. At fixed batch size 24, streaming adds 2.42% time per token. The transferable lesson is to budget indexer state and transfer jointly when scaling long-sequence serving.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28625v1"
+          ]
+        },
+        "zh": {
+          "text": "IndexerStage 将稀疏注意力索引器的键移出 GPU，只经共享缓冲区送入当前层需要的数据，并同时按内存与传输预算接纳请求。使用16张服务 H800 和16张后备 H800 时，16K–64K输入的解码吞吐为主机内存版 HiSparse 的1.08–1.14倍，混合长度场景为1.31倍；固定批量24时，流式传输会增加2.42%的每词元耗时。可借鉴的是扩展长序列服务时，把索引状态和传输成本一起计入预算。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28625v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.28625"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.30581",
+      "title": "A Pipeline-Parallel System for Depth-Recurrent Models",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Tencent",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.30581"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Depth-recurrent (Looped) models raise effective depth by applying a shared stack of blocks several times. Scaling them usually requires pipeline parallelism, but commonly used interleaved 1F1B is drawn for an acyclic stage graph in which each micro-batch enters each stage once. Once that stack is split across stages, the same stage is visited several times on one micro-batch and later stages feed earlier ones: native 1F1B has no slot for the extra visit, cannot rank a first iteration against a second, and its neighbour-only send/receive order has no back edge to the first stage, so the arrangement stalls or fires out of order. We present Loop-PP, which rebuilds both the timetable and the communication for this cyclic layout. It schedules different iterations of the same stage separately, specializes a 1F1B skeleton into a globally consistent order over those visits, and emits a static instruction stream per rank that separates posting from waiting so communication overlaps local compute. Loop-PP is bit-identical to a single-stage reference. On 8B-60B MoE models, it lowers peak memory by as much as 32.8\\%, and with compute budget fixed, the best observed throughput rises by 12.7\\%.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.30581v1",
+        "retrieved_at": "2026-11-24T23:11:08Z",
+        "license": "CC-BY-4.0",
+        "source_title": "A Pipeline-Parallel System for Depth-Recurrent Models",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-11-23T12:24:10Z",
+        "updated_at": "2026-11-23T12:24:10Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.30581v1",
+        "verified_at": "2026-11-24T23:11:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Loop-PP schedules each revisit to a shared pipeline stage separately and separates communication posting from waiting, supporting the cyclic execution graph of depth-recurrent models. It is bit-identical to a single-stage reference. Across 8B–60B MoE models, peak memory falls by up to 32.8% and the best observed throughput rises by 12.7% at fixed compute budget. The system is relevant to distributing looped recommendation architectures, although the reported experiments do not establish recommendation-specific gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.30581v1"
+          ]
+        },
+        "zh": {
+          "text": "Loop-PP 为循环深度模型中同一流水线阶段的多次访问分别排程，并将通信发起与等待分开，支持共享层反复计算形成的环状执行关系。结果与单阶段参考实现逐位一致。在80亿至600亿参数的稀疏专家模型上，峰值内存最多下降32.8%，固定计算预算下观察到的最佳吞吐提高12.7%。可借鉴的是循环推荐架构的分布式执行方式，现有实验未验证推荐专属收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-25",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.30581v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-24T23:11:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.30581"
       },
       "change_history": [],
       "reading_tier": null

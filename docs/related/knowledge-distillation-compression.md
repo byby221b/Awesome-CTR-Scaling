@@ -6,7 +6,7 @@
 
 Transferring, compressing and deploying larger recommendation models.
 
-17 papers · Updated 2026-11-24
+18 papers · Updated 2026-11-25
 
 <a id="paper-2411-16122"></a>
 
@@ -75,3 +75,7 @@ Transferring, compressing and deploying larger recommendation models.
 <a id="paper-2611-18244"></a>
 
 - **RACE: Ranking-Uncertainty Aware Capacity-Adaptive Customization for Efficient Sequential Recommendation**: RACE uses the stability of top-K prediction distributions as a proxy for instance complexity, then predicts this ranking uncertainty from early-layer features. It adapts both model channels and input-history length through channel sensitivity estimation and progressive sequence filtering. Experiments on four datasets report better accuracy, efficiency and adaptability than the evaluated baselines. This suggests a way to allocate recommendation inference capacity by request difficulty; the abstract does not establish production-scale CTR gains. — [Paper](https://arxiv.org/abs/2611.18244) (Zhejiang University; Huawei Technologies Co., Ltd. · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-29094"></a>
+
+- **HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation**: HME-PFD addresses incomplete, heterogeneous training-only features in advertising distillation. It uses these privileged features in hard-coded or learned routing for a mixture-of-experts student, differentiating samples by available training signal. Experiments on two post-click conversion tasks outperform the compared baselines, with no numerical gains specified in the abstract. The transferable idea is to adapt how teacher knowledge is assigned across heterogeneous samples when compressing recommendation models. — [Paper](https://arxiv.org/abs/2611.29094) (Meta; University of Toronto · arXiv 2026). Reading priority: Unrated.

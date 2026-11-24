@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-66 papers · Updated 2026-11-24
+68 papers · Updated 2026-11-25
 
 <a id="paper-2603-04816"></a>
 
@@ -218,7 +218,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 
 <a id="paper-2611-09680"></a>
 
-- **SPARSEUP: Towards Better Recipes for Training Modern Learned Sparse Retrievers**: SPARSEUP develops a training recipe for vocabulary-based sparse retrievers on modern backbones. It studies how logit distributions affect convergence and sparsity, caps the number of vocabulary dimensions emitted at each position, and merges redundant vocabulary variants. Applied to the LateOn backbone and training data, it reports 56.4 average nDCG@10 on BEIR-13 for an encoder below 150M parameters. For scalable retrieval, the useful connection is between stable training, explicit emission sparsity and index cost; the reported evidence concerns text retrieval rather than recommendation ranking. — [Paper](https://arxiv.org/abs/2611.09680) (Linkup · arXiv 2026). Reading priority: Unrated.
+- **SPARSEUP: Towards Better Recipes for Training Modern Learned Sparse Retrievers**: SPARSEUP combines logit-distribution-aware training, a cap on vocabulary fan-out per position and redundant-vocabulary merging to stabilize learned sparse encoders. The v2 revision adds large-scale contrastive pre-training, distillation and Matryoshka-style training. SPARSEUP-v2 reports 57.2 average nDCG@10 on BEIR-15, matching LateOn while being an order of magnitude more efficient according to the authors. This supports scalable sparse candidate retrieval; the earlier BEIR-13 score is not directly comparable because the benchmark set changed. — [Paper](https://arxiv.org/abs/2611.09680) (Linkup · arXiv 2026). Reading priority: Unrated.
 
 <a id="paper-2611-10405"></a>
 
@@ -271,3 +271,11 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2611-26919"></a>
 
 - **ERA: Embed, Route, Adapt for Cold-Start Cross-Model Latent Retrieval**: ERA adapts a new query encoder to an existing document index using a small set of diverse anchor documents, a geometry-preserving adapter and a router that escalates difficult queries. Across five BEIR datasets it matches or improves the tested conversion baselines. With a 20% nominal escalation budget, reported latency falls from about 160 ms to 38–86 ms, including 1.2 ms adapter/router overhead. This is relevant to retrieval-model migration and serving budgets; recommendation ranking gains are not evaluated. — [Paper](https://arxiv.org/abs/2611.26919) (Google · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-28555"></a>
+
+- **The abc index: Exact Retrieval for Learned Sparse Representations**: The abc index combines term-at-a-time evaluation, Block-Max MaxScore, binary packing and document-ID reordering for exact learned-sparse retrieval on CPUs. Across four MS MARCO encoders, it is faster than the tested exact indexes. Approximate indexes remain up to 4.3x faster at k=10, while abc is up to 7.4x faster at k=1000. This offers a candidate-generation option when ranking needs large, exact candidate sets; the advantage depends on retrieval depth. — [Paper](https://arxiv.org/abs/2611.28555) (University of Pisa · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-28645"></a>
+
+- **PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search**: PROSPER uses LLMs for sparse first-stage product retrieval while preserving literal matches such as brands and model identifiers. A residual component reinforces underweighted literal terms, and a top-k lexical window encourages early sparsification. Offline evaluations and online A/B tests report retrieval improvements and revenue gains in industrial hybrid retrieval, without numerical magnitudes in the abstract. Its relevance to scaling is combining semantic expansion with deployable sparse recall while protecting exact product intent. — [Paper](https://arxiv.org/abs/2611.28645) (Alibaba; Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences; University of Amsterdam · arXiv 2026). Reading priority: Unrated.
