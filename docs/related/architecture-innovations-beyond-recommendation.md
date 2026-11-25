@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-381 papers · Updated 2026-11-25
+392 papers · Updated 2026-11-26
 
 <a id="paper-2606-16825"></a>
 
@@ -34,7 +34,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2606-25010"></a>
 
-- **Emergent Capabilities Arise Randomly from Learning Sparse Attention Patterns**: The paper links abrupt capability gains to the sudden discovery of task-relevant sparse attention patterns during training. Synthetic-task experiments show that these learning events are stochastic and depend on context length, pattern sparsity and head count, offering a mechanistic explanation for why smooth aggregate loss improvements can coexist with apparently abrupt downstream emergence. — [Paper](https://arxiv.org/abs/2606.25010) (2026). Reading priority: Read as needed.
+- **Emergent Capabilities Arise Randomly from Learning Sparse Attention Patterns**: The paper links abrupt capability gains to the sudden discovery of task-relevant sparse attention patterns during training. Synthetic-task experiments show that these learning events are stochastic and depend on context length, pattern sparsity and head count, offering a mechanistic explanation for why smooth aggregate loss improvements can coexist with apparently abrupt downstream emergence. — [Paper](https://arxiv.org/abs/2606.25010) (NeurIPS 2026). Reading priority: Read as needed.
 
 <a id="paper-2606-25008"></a>
 
@@ -42,7 +42,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2606-29858"></a>
 
-- **Smooth Scaling Laws Hide Stepwise Token Learning**: This study explains smooth language-model scaling through many localized token-learning transitions occurring at different times. Sigmoid fits to contextualized token losses yield a learning-time distribution that reconstructs aggregate loss trends, and reshaping training data around when tokens become learnable demonstrates that the same microscopic signal can also guide more efficient training. — [Paper](https://arxiv.org/abs/2606.29858) (2026). Reading priority: Read as needed.
+- **Smooth Scaling Laws Hide Stepwise Token Learning**: This study explains smooth language-model scaling through many localized token-learning transitions occurring at different times. Sigmoid fits to contextualized token losses yield a learning-time distribution that reconstructs aggregate loss trends, and reshaping training data around when tokens become learnable demonstrates that the same microscopic signal can also guide more efficient training. — [Paper](https://arxiv.org/abs/2606.29858) (NeurIPS 2026). Reading priority: Read as needed.
 
 <a id="paper-2603-04971"></a>
 
@@ -1506,7 +1506,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2611-28522"></a>
 
-- **DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving**: DisSparse makes probability-mass-based top-p sparse attention usable in vLLM through decoupled selection, a two-stream pipeline, a histogram selection kernel and token relocation. Across tested long- and medium-context models, block selection is 1.17–1.80x faster than prior top-p methods, and maximum batch size reaches up to 8x dense vLLM under the same memory budget. These are selection-time and capacity results, not an equivalent end-to-end speedup. Its relevance is engineering adaptive sparse budgets for long histories. — [Paper](https://arxiv.org/abs/2611.28522) (University of California, Riverside · arXiv 2026). Reading priority: Unrated.
+- **DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving**: DisSparse makes probability-mass-based top-p sparse attention usable in vLLM through decoupled selection, a two-stream pipeline, a histogram selection kernel and token relocation. Across tested long- and medium-context models, block selection is 1.17–1.80x faster than prior top-p methods, and maximum batch size reaches up to 8x dense vLLM under the same memory budget. These are selection-time and capacity results, not an equivalent end-to-end speedup. Its relevance is engineering adaptive sparse budgets for long histories. — [Paper](https://arxiv.org/abs/2611.28522) (University of California, Riverside · NeurIPS 2026). Reading priority: Unrated.
 
 <a id="paper-2611-28595"></a>
 
@@ -1531,3 +1531,47 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-30581"></a>
 
 - **A Pipeline-Parallel System for Depth-Recurrent Models**: Loop-PP schedules each revisit to a shared pipeline stage separately and separates communication posting from waiting, supporting the cyclic execution graph of depth-recurrent models. It is bit-identical to a single-stage reference. Across 8B–60B MoE models, peak memory falls by up to 32.8% and the best observed throughput rises by 12.7% at fixed compute budget. The system is relevant to distributing looped recommendation architectures, although the reported experiments do not establish recommendation-specific gains. — [Paper](https://arxiv.org/abs/2611.30581) (Tencent · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-32063"></a>
+
+- **Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration**: Integral DeltaNet combines a rapidly updated delta-rule state with an integral state retaining a weighted history, then adaptively mixes them at readout. A chunkwise parallel formulation supports efficient training. Models with 340M and 1.3B parameters trained on 15B and 100B tokens improve language, recall and long-context evaluations over recurrent baselines. The transferable idea is multi-timescale recurrent memory for long histories; recommendation effectiveness remains untested. — [Paper](https://arxiv.org/abs/2611.32063) (KAIST; KRAFTON AI; University of Wisconsin–Madison · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-31513"></a>
+
+- **How to build and train your recurrent-depth model: A fixed-point perspective**: This work identifies recurrent-depth input injection with Halpern fixed-point iteration. Under a Lipschitz operator and a slowly vanishing step size, its convergence guarantee permits a backpropagation window growing only polylogarithmically with depth. Derived row- and spectral-norm constraints motivate the Sparrow optimizer, reported as an efficient Muon/MuonH replacement. It offers conditional design guidance for training shared-depth models; the guarantee does not apply to arbitrary unconstrained networks. — [Paper](https://arxiv.org/abs/2611.31513) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-32572"></a>
+
+- **Breaking Routing And Inter-device Dependencies in Mixture-of-Experts**: BRAID-MoE delays expert-output combination to the next block and routes early, creating room to overlap dispatch and combination with attention. At matched compute, tested small MoEs incur 0.5–1% higher validation loss; checkpoint adaptation largely recovers accuracy. Converted Qwen3-30B-A3B reaches up to 1.29x prefill and 1.37x decode speedups on one or two four-H100 nodes. This offers a communication-aware sparse architecture, with model-quality and hardware conditions retained. — [Paper](https://arxiv.org/abs/2611.32572) (Sorbonne Université; Concordia University; Mila; CNRS · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-31770"></a>
+
+- **ET: Efficient Transfer from Softmax to Hybrid Attention**: ET converts pretrained softmax attention to a hybrid of exact local/shared-key attention and a gated global linear correction. It freezes original weights and calibrates new parameters by alternating least squares on unlabeled samples. DeiT variants remain within 0.25 percentage points of teacher accuracy; SD3.5 Medium matches teacher GenEval after 0.73 A100 GPU-hours of gradient-free conversion with 1.39x inference speedup. The DiT-XL/2 result additionally uses 250 LoRA updates. Transfer to recommendation needs separate validation. — [Paper](https://arxiv.org/abs/2611.31770) (Clemson University; University of Ottawa; PayPal; actAVA AI; CLAIM Lab · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-32035"></a>
+
+- **DeCo-Attention: Decompose to Compensate for Low-Precision Attention**: DeCo-Attention compensates query/key rounding errors along a few principal directions, appending correction channels so FP4 matrix multiplication corrects attention scores while computing them. Softmax kernel optimization converts arithmetic savings into speed. On Wan2.2, reported kernel speedups are 2.13–2.82x and end-to-end generation speedups 1.55–1.80x across the specified GPUs and precision configurations. It suggests hardware-aware low-precision attention design; these are video-generation results, not CTR measurements. — [Paper](https://arxiv.org/abs/2611.32035) (NVIDIA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-31869"></a>
+
+- **RankServe: Rank-Aware CPU-GPU Scheduling for Memory-Constrained MoE Serving**: RankServe schedules compressed MoE experts by GPU-residency savings per byte, comparing residency against either CPU execution or transfer followed by GPU execution. It adapts to routing demand and handles heterogeneous fixed ranks without padding. On three models and batch sizes 1–32 on one CPU-GPU platform, per-model geometric-mean speedups are 1.69–2.29x for first-token latency and 1.71–2.48x for output-token latency versus the fastest baseline per configuration. It informs memory-constrained sparse serving, not demonstrated recommendation gains. — [Paper](https://arxiv.org/abs/2611.31869) (Stevens Institute of Technology; Northeastern University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-32866"></a>
+
+- **Weight Scale Rebalancing: Transferable Training Recipes for Transformers**: UDV-Rebalance inserts a diagonal scale matrix between paired Transformer weights and periodically normalizes the outer factors. A dimension-based rule fitted on CIFAR ViTs transfers across architectures, domains, optimizers and language pretraining up to 1.3B parameters. It outperforms tested normalization baselines and matches vanilla models tuned separately per target. The potential value for scaling recommendation is reducing repeated hyperparameter search; that application is not evaluated. — [Paper](https://arxiv.org/abs/2611.32866) (Umeå University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-32969"></a>
+
+- **Eliciting the Recall Capacity of Linear Attention**: This study separates linear-attention memory capacity from whether language training elicits associative recall. Synthetic tests show substantial recall capacity, including thousands of associations at scale. In-context sentence repetition and context-sensitive loss reweighting improve recall benchmarks without changing architecture, token budget or optimization steps, at a slight cost to general language modeling. Long-history recommendation may benefit from explicit recall incentives, but that transfer is a hypothesis rather than a reported result. — [Paper](https://arxiv.org/abs/2611.32969) (ELLIS Institute Tübingen; Max Planck Institute for Intelligent Systems; Tübingen AI Center; KTH Royal Institute of Technology · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-32989"></a>
+
+- **AVQ-Attention-2: Adaptive Vector-Quantized Attention with Exact Local Blocks and Linear-Cost Training**: AVQ-Attention-2 combines exact local attention with adaptive clustered-key attention using cluster means. For N tokens and M clusters, it reduces training as well as inference to O(NM), instead of quadratic attention, and supports insertion into pretrained Transformers without fine-tuning. Experiments report speedups over FlashAttention with little to no quality loss across tested lengths. It offers a long-sequence approximation whose cost depends on cluster count; recommendation benefits are untested. — [Paper](https://arxiv.org/abs/2611.32989) (University of Amsterdam; Qualcomm AI Research; University of Technology Nuremberg · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-32324"></a>
+
+- **When Exact Token Importance Is Not Enough: Limits of Top-K Selection in LLM Attention**: This work shows that independently ranking even exact single-token importance can select a poor attention subset because weights renormalize jointly. Exhaustive audits on three frozen language-model families find better same-budget Top-4 supports, and a one-swap audit detects 157 of 164 qualifying cases. Larger-budget experiments examine predictive fidelity at K=128 and 256. The practical insight is to evaluate jointly retained history items, with guarantees and exhaustive evidence limited to the stated constructions and candidate pools. — [Paper](https://arxiv.org/abs/2611.32324) (GREYC; CNRS; Université de Caen Normandie · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-31977"></a>
+
+- **Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth**: Distill to Loop initializes shared-depth students from pretrained diffusion Transformers and supervises every loop toward the teacher, enabling adjustable test-time depth and loop guidance. On SD3-medium, a student with about 37% of teacher parameters matches the average of four generation metrics with two to four loops; two loops use about 58% of teacher compute. It suggests converting existing large models into reusable-depth models, while recommendation transfer remains untested. — [Paper](https://arxiv.org/abs/2611.31977) (Virginia Tech · arXiv 2026). Reading priority: Unrated.

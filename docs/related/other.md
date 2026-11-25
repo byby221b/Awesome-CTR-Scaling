@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-23 papers · Updated 2026-11-25
+24 papers · Updated 2026-11-26
 
 <a id="paper-2411-13700"></a>
 
@@ -99,3 +99,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2611-16795"></a>
 
 - **KuaiRecV2: Benchmarking Large-Scale Continual Learning for Diversified and Multi-task Recommendation**: KuaiRecV2 evaluates recommendation under continual learning, diversity and multi-task demands. Its industrial dataset combines million-scale multimodal items, 30 days of interactions and a changing video candidate pool. The benchmark jointly measures retrieval accuracy, diversity and task performance instead of treating a single offline score as sufficient progress. This provides a more realistic setting for testing scaled recommendation models under distribution shifts; it is a benchmark contribution, not evidence that a particular model improves online outcomes. — [Paper](https://arxiv.org/abs/2611.16795) · [Venue](https://neurips.cc/virtual/2026/poster/139710) (University of Science and Technology of China; Kuaishou Technology · NeurIPS 2026). Reading priority: Unrated.
+
+<a id="paper-2611-31951"></a>
+
+- **User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems**: UF2O maintains separate recommendation views for multiple foundation models and combines their scores adaptively for each user, avoiding direct alignment of heterogeneous embedding spaces. Combining four foundation models on four datasets improves static and sequential recommendation, with gains up to 7% over the strongest fusion baseline. Its contribution is user-specific score fusion of complementary representations; the evidence does not establish industrial serving or scaling-law gains. — [Paper](https://arxiv.org/abs/2611.31951) (KAIST · arXiv 2026). Reading priority: Unrated.

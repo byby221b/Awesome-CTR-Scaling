@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-11-25",
+    "updated": "2026-11-26",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -1758,6 +1758,38 @@
       "name": "ColorfulClouds Technology",
       "affiliation_aliases": [
         "ColorfulClouds Technology"
+      ],
+      "legacy_entries": []
+    },
+    {
+      "id": "etsy",
+      "name": "Etsy",
+      "affiliation_aliases": [
+        "Etsy"
+      ],
+      "legacy_entries": []
+    },
+    {
+      "id": "krafton-ai",
+      "name": "KRAFTON AI",
+      "affiliation_aliases": [
+        "KRAFTON AI"
+      ],
+      "legacy_entries": []
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "affiliation_aliases": [
+        "PayPal"
+      ],
+      "legacy_entries": []
+    },
+    {
+      "id": "actava-ai",
+      "name": "actAVA AI",
+      "affiliation_aliases": [
+        "actAVA AI"
       ],
       "legacy_entries": []
     }
@@ -12935,7 +12967,7 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "Alibaba",
-      "venue": "",
+      "venue": "EMNLP (Industry)",
       "year": 2026,
       "tags": [],
       "links": [
@@ -12993,6 +13025,14 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-11-25T23:10:23Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://aclanthology.org/2026.emnlp-industry.38/"
         }
       ],
       "source_dates": {
@@ -17124,7 +17164,7 @@
       "collection": "related",
       "category": "engineering-serving",
       "affiliation": "Microsoft",
-      "venue": "",
+      "venue": "EMNLP (Industry)",
       "year": 2026,
       "tags": [],
       "links": [
@@ -17179,6 +17219,14 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-11-25T23:10:23Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://aclanthology.org/2026.emnlp-industry.157/"
         }
       ],
       "source_dates": {
@@ -19062,7 +19110,7 @@
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "",
-      "venue": "",
+      "venue": "NeurIPS",
       "year": 2026,
       "tags": [],
       "links": [
@@ -19117,6 +19165,14 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-11-25T23:10:23Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://neurips.cc/virtual/2026/poster/154003"
         }
       ],
       "source_dates": {
@@ -19206,7 +19262,7 @@
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "",
-      "venue": "",
+      "venue": "NeurIPS",
       "year": 2026,
       "tags": [],
       "links": [
@@ -19261,6 +19317,14 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-11-25T23:10:23Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://neurips.cc/virtual/2026/poster/152417"
         }
       ],
       "source_dates": {
@@ -61522,7 +61586,7 @@
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "University of California, Riverside",
-      "venue": "arXiv",
+      "venue": "NeurIPS",
       "year": 2026,
       "tags": [],
       "links": [
@@ -61573,7 +61637,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.28522"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-11-25T23:10:23Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://neurips.cc/virtual/2026/poster/148193"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -61932,6 +62005,919 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.30581"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.31940",
+      "title": "MELODI: Similarity-Identity Decoupling for Lightweight Ranking",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Amazon",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Architecture",
+        "Feature Interaction",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.31940"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "For latency-constrained candidate ranking, we propose a similarity-identity decoupling framework that separates target-history compatibility from target-only information. We study two orders for computing pooled similarity, similarity-then-pool and pool-then-similarity, and identify linearity of the similarity operator in its history argument, for each fixed target, as sufficient for their equivalence, justifying the cheaper pool-then-similarity form. We instantiate the framework as multi-head efficient lightweight operator for decoupling identity and similarity (MELODI), whose similarity branch combines target-conditioned multi-head history pooling with a single residual-free cross layer that is linear in its pooled-history input and whose identity branch is problem-dependent. On public benchmark datasets, MELODI matches or surpasses the evaluated target-aware and target-agnostic baselines. On two large-scale industrial datasets, its area under the precision-recall curve (AUPRC), normalised discounted cumulative gain (NDCG), and recall values are equal to or higher than those of the evaluated target-aware baselines. Processor measurements show lower latency than the evaluated candidate-conditioned baselines at large candidate counts, further reduced by request-local history reuse.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.31940v1",
+        "source_version": "v1",
+        "source_title": "MELODI: Similarity-Identity Decoupling for Lightweight Ranking",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T04:44:33Z",
+        "updated_at": "2026-11-24T04:44:33Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.31940v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "MELODI separates target-history similarity from target-only information. Linearity in the history argument, for each fixed target, permits pooling history before computing similarity. Its target-conditioned pooling and residual-free cross layer match or outperform evaluated baselines on public and two industrial datasets, with lower measured processor latency at large candidate counts and further request-local reuse savings. The result supports cheaper candidate ranking under the stated linearity condition; the abstract gives no numerical latency reduction.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31940v1"
+          ]
+        },
+        "zh": {
+          "text": "MELODI 将候选与历史的相似度和候选自身信息分开。对固定候选，若相似度算子关于历史输入是线性的，就能先汇总历史再计算相似度。它在公开及两个工业数据集上匹配或超过所比较的基线，大候选量下处理器延迟更低，请求内复用历史还能进一步省时。可借鉴的是在明确的线性条件下减少排序计算，摘要未给出延迟降幅。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31940v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.31940"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.32590",
+      "title": "LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation",
+      "collection": "core",
+      "category": "foundation-models-multi-scenario",
+      "affiliation": "Alibaba",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "MoE",
+        "Multi-task",
+        "Multi-scenario",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.32590"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Modern industrial recommendation systems typically divide retrieval and ranking into two separate cascaded stages, leading to inconsistent optimization objectives, redundant encoding of user sequences, and a waste of computational resources. Previous efforts have investigated using Transformers to model both retrieval and ranking simultaneously. However, these studies still face two major limitations: (1) Since retrieval and ranking share a single Transformer backbone, the gradient conflict arises when the gradient directions of the two tasks are inconsistent. (2) When gradient conflict occurs, the model cannot determine a reliable direction for gradient updates. To this end, we propose a Unified Retrieval and Ranking approach for Multi-scenario Industrial Recommendation, termed as LazUnirec. Specifically, we construct task-shared and task-private parameters on the Transformer backbone to mitigate the gradient conflict. Wherein, for the attention components, we propose LoRA-modulated attention, enabling retrieval and ranking to share attention parameters while preserving task-private parameters. For the feed-forward networks (FFN), we present task-adaptive sparse mixture-of-experts (MoE) to mitigate gradient conflict by constructing task-shared and task-private experts. Moreover, we propose an uncertainty estimation that evaluates the gradient reliability of the retrieval and ranking, thereby guiding the model toward a more reliable gradient update direction when gradient conflict occurs. In addition, knowledge distillation from ranking to retrieval further enables cross-task knowledge transfer. Extensive offline experiments and online A/B testing demonstrate the effectiveness and superiority of LazUnirec. LazUnirec has been deployed in online multi-scenario industrial recommendation system and currently delivers significant gains for the platform.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.32590v1",
+        "source_version": "v1",
+        "source_title": "LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T13:26:54Z",
+        "updated_at": "2026-11-24T13:26:54Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.32590v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "LazUnirec unifies retrieval and ranking with shared and private Transformer parameters. LoRA-modulated attention, task-adaptive sparse experts and uncertainty-based gradient-reliability estimates address conflicting task updates; ranking-to-retrieval distillation transfers knowledge. Offline experiments, online A/B tests and deployment in a multi-scenario industrial system support its effectiveness, without numerical gains in the abstract. It is relevant to sharing sequence encoding and model capacity while retaining task-specific adaptation.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32590v1"
+          ]
+        },
+        "zh": {
+          "text": "LazUnirec 用共享与私有 Transformer 参数统一召回和排序。低秩适配注意力、按任务分配的稀疏专家，以及梯度可靠性估计用于缓解任务冲突，排序向召回的蒸馏进一步传递知识。论文报告了离线实验、线上 A/B 测试和工业多场景部署，摘要未给出收益数值。可借鉴的是复用序列编码与模型容量，同时保留任务所需的独立调整。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32590v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.32590"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.32855",
+      "title": "Speculative Decoding for Semantic-ID-Based Generative Recommendations",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Etsy",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Test-time Compute",
+        "Generative Rec",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.32855"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommender systems with Semantic IDs (SIDs) represent each item as a short sequence of $L$ discrete tokens and use a sequence model to predict the next item's tokens from a user's history. Industry-scale deployments typically use these models to retrieve multiple candidates per request with constrained beam search. However, this incurs a fixed cost of $L$ sequential model calls per request, and accuracy degrades as the SID generator becomes less sharp, without a guarantee on how close the output is to the exact top-$K$. Production systems therefore cannot detect degraded retrieval for individual requests.\nWe propose SIDECAR, which uses approximate draft candidates and a tree-attention pass to score the entire draft in a single model call, memory permitting. This pass bounds the probability of every unexplored SID prefix and certifies the exact top-$K$ if the draft contains them. Otherwise, a branch-and-bound fallback expands only the parts of the trie that can still change the output, reaching certification within at most $L$ calls for any draft. Moreover, under a budget of $M$ tokens per call and $Y$ calls, which for $Y = L$ matches the resources of a beam search of width $M$, SIDECAR announces a factor $1 + \\delta$ within which its list will be exact at every rank. Depending on model sharpness, SIDECAR returns the exact top-$K$ using a fraction of beam search's calls or memory. Even when the budget is too small to recover the exact top-$K$, SIDECAR, unlike beam search, reports the announced factor, allowing the serving system to stop early once a quality target or latency limit is reached.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.32855v1",
+        "source_version": "v1",
+        "source_title": "Speculative Decoding for Semantic-ID-Based Generative Recommendations",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T15:57:21Z",
+        "updated_at": "2026-11-24T15:57:21Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.32855v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "SIDECAR scores draft semantic-ID candidates with tree attention and bounds unexplored prefixes, certifying the model’s exact top-K when possible. If needed, branch-and-bound expands only prefixes that can change the output, with at most L calls for L-token IDs under the stated memory conditions. With bounded tokens and calls, it reports a rank-wise approximation factor. This makes retrieval compute adjustable with an explicit model-score guarantee, rather than guaranteeing downstream user utility.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32855v1"
+          ]
+        },
+        "zh": {
+          "text": "SIDECAR 用树注意力一次评估草稿语义 ID，并为尚未探索的前缀计算概率上界；条件满足时，可确认模型的精确 top-K。否则只扩展可能改变结果的分支，在文中内存条件下，L个词元的 ID 最多需L次调用。给定词元和调用预算时，还能报告逐名次的近似保证。可借鉴的是让召回计算量可调且有模型分数依据，这不等于保证真实用户收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32855v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.32855"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.31951",
+      "title": "User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "KAIST",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.31951"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Can recommender systems benefit from combining a collection of foundation models within and across modalities? While different foundation models may capture complementary aspects of item metadata, we find that naively combining their representations yields only marginal gains over using a single foundation model. We make a key observation: the users who benefit vary across foundation models. Motivated by this observation, we introduce UF2O, a user-adaptive approach for fusing multiple foundation models for recommendation. In a nutshell, UF2O models the contribution of each foundation model as user-specific by maintaining separate recommendation views and adaptively combining their scores for each user. By performing fusion at the score level, UF2O can also fuse heterogeneous foundation models without directly aligning their representation spaces. Extensive experiments that jointly combine four foundation models on four datasets show that UF2O outperforms existing fusion approaches in both static and sequential recommendation settings, with improvements of up to 7% over the strongest fusion baseline. The code, datasets, and supplementary materials for our work are available at this https URL.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.31951v1",
+        "source_version": "v1",
+        "source_title": "User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T04:57:30Z",
+        "updated_at": "2026-11-24T04:57:30Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.31951v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "UF2O maintains separate recommendation views for multiple foundation models and combines their scores adaptively for each user, avoiding direct alignment of heterogeneous embedding spaces. Combining four foundation models on four datasets improves static and sequential recommendation, with gains up to 7% over the strongest fusion baseline. Its contribution is user-specific score fusion of complementary representations; the evidence does not establish industrial serving or scaling-law gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31951v1"
+          ]
+        },
+        "zh": {
+          "text": "UF2O 为不同基座模型保留独立推荐视图，再按用户调整各视图分数的组合，避免直接对齐异构嵌入空间。四个模型、四个数据集的静态与序列推荐实验中，相对最强融合基线最多提升7%。可借鉴的是按用户利用表征的互补性，现有证据未证明工业服务效率或规模定律方面的收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31951v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.31951"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.32063",
+      "title": "Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "KAIST; KRAFTON AI; University of Wisconsin–Madison",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.32063"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Linear attention replaces softmax attention with a linear formulation, enabling linear-time computation with a fixed-size recurrent state instead of a growing key-value cache. These computational and memory advantages have attracted growing interest in linear attention for long-context language modeling. However, compressing past information into a fixed-size state causes memory collisions that hinder long-context understanding. Although DeltaNet mitigates memory collisions through delta-rule updates and Gated DeltaNet extends this approach with gating, these mechanisms may also discard information relevant to future predictions. To address this limitation, we introduce Integral DeltaNet, which maintains two complementary recurrent states: a fast-updating delta state that captures current key-value associations and an integral state that preserves a weighted history of the delta state. At readout, the model adaptively combines these states to access information across different timescales. We further derive a chunkwise parallel formulation that enables hardware-efficient training. We evaluate Integral DeltaNet using 340M and 1.3B parameter models trained from scratch on 15B and 100B FineWeb-Edu tokens, respectively. Comparisons with strong recurrent baselines show improved overall performance in language modeling, commonsense reasoning, real-world and synthetic retrieval, long-context understanding, and length extrapolation. We also compare training throughput and activation memory, as well as decoding latency and memory.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.32063v1",
+        "source_version": "v1",
+        "source_title": "Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T06:50:52Z",
+        "updated_at": "2026-11-24T06:50:52Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.32063v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Integral DeltaNet combines a rapidly updated delta-rule state with an integral state retaining a weighted history, then adaptively mixes them at readout. A chunkwise parallel formulation supports efficient training. Models with 340M and 1.3B parameters trained on 15B and 100B tokens improve language, recall and long-context evaluations over recurrent baselines. The transferable idea is multi-timescale recurrent memory for long histories; recommendation effectiveness remains untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32063v1"
+          ]
+        },
+        "zh": {
+          "text": "Integral DeltaNet 保留两份循环状态：一份快速更新当前键值关系，另一份累积前者的加权历史，读取时再自适应组合。分块并行形式支持高效训练。3.4亿与13亿参数模型分别训练150亿与1000亿词元后，在语言、召回和长上下文评测中优于循环基线。长历史推荐可借鉴这种多时间尺度记忆，推荐效果尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32063v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.32063"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.31513",
+      "title": "How to build and train your recurrent-depth model: A fixed-point perspective",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.31513"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Recurrent-depth models are trained with truncated backpropagation, yet it remains unclear why this works. We show that input injection, commonly used in recurrent-depth models, is exactly Halpern iteration, and that a slowly vanishing stepsize provably converges with a backpropagation window polylogarithmic in the depth. The guarantees require a Lipschitz operator, which for SwiGLU leads to a weight constraint in both row and spectral norm, while only a row norm constraint for gates. Based on these constraints, we develop an optimizer tailored to each parameter group, Sparrow, which provides a drop-in replacement of Muon/MuonH with no overhead, that speeds up training even beyond recurrent models.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.31513v1",
+        "source_version": "v1",
+        "source_title": "How to build and train your recurrent-depth model: A fixed-point perspective",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-23T20:19:19Z",
+        "updated_at": "2026-11-23T20:19:19Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.31513v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "This work identifies recurrent-depth input injection with Halpern fixed-point iteration. Under a Lipschitz operator and a slowly vanishing step size, its convergence guarantee permits a backpropagation window growing only polylogarithmically with depth. Derived row- and spectral-norm constraints motivate the Sparrow optimizer, reported as an efficient Muon/MuonH replacement. It offers conditional design guidance for training shared-depth models; the guarantee does not apply to arbitrary unconstrained networks.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31513v1"
+          ]
+        },
+        "zh": {
+          "text": "论文把循环深度模型中的输入注入解释为一种固定点迭代。在算子满足 Lipschitz 条件、步长缓慢衰减时，其收敛保证允许反向传播窗口仅随深度按多对数增长。由此导出的行范数与谱范数约束进一步形成 Sparrow 优化器，作者报告它可高效替代 Muon/MuonH。可借鉴的是共享深度模型的训练设计，但保证不适用于任意未受约束的网络。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31513v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.31513"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.32572",
+      "title": "Breaking Routing And Inter-device Dependencies in Mixture-of-Experts",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Sorbonne Université; Concordia University; Mila; CNRS",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.32572"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "As Mixture-of-Experts (MoE) models scale, Expert Parallelism (EP) becomes increasingly important for distributing experts across devices. However, the resulting token dispatch and combine operations can become a major bottleneck during inference. Overlapping these communication phases with computation is constrained by the sequential dependencies of standard MoE architectures. We introduce BRAID-MoE, an architecture that pairs laddered residual connections with early routing to relax these dependencies. Laddered residuals enable each expert combine to be deferred to the following block, while early routing computes the next routing decision from the pre-combine residual, with experts still receiving the updated post-combine hidden state. This creates an extended communication window in which the preceding combine and next dispatch can execute back-to-back on a dedicated communication stream, overlapping attention computation. On Qwen3-shaped MoEs with 0.4B-A0.1B and 2.5B-A0.5B parameters, BRAID closely matches sequential training at matched compute, with validation-loss increases of only 1% and 0.5%, respectively. We further demonstrate that existing MoE checkpoints can be adapted to BRAID with limited additional training, largely recovering their original accuracy. On a converted Qwen3-30B-A3B model, BRAID achieves speedups of up to 1.29$\\times$ in prefill and 1.37$\\times$ in decode, and at least 1.12$\\times$ across diverse workloads and EP configurations on one or two four-H100 nodes. It outperforms competing overlap strategies in all tested settings, with the strongest gains when communication is a major latency bottleneck and its duration approaches the available computation window. These results demonstrate that early routing enables more effective communication-computation overlap in MoE inference at a modest cost in model quality.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.32572v1",
+        "source_version": "v1",
+        "source_title": "Breaking Routing And Inter-device Dependencies in Mixture-of-Experts",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T13:15:59Z",
+        "updated_at": "2026-11-24T13:15:59Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.32572v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "BRAID-MoE delays expert-output combination to the next block and routes early, creating room to overlap dispatch and combination with attention. At matched compute, tested small MoEs incur 0.5–1% higher validation loss; checkpoint adaptation largely recovers accuracy. Converted Qwen3-30B-A3B reaches up to 1.29x prefill and 1.37x decode speedups on one or two four-H100 nodes. This offers a communication-aware sparse architecture, with model-quality and hardware conditions retained.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32572v1"
+          ]
+        },
+        "zh": {
+          "text": "BRAID-MoE 把专家输出合并推迟到下一块，并提前做路由，让通信能与注意力计算重叠。同等计算预算下，测试的小型稀疏专家模型验证损失高0.5%–1%；已有模型经过适配训练后大体恢复准确率。转换后的 Qwen3-30B-A3B 在一到两个四卡 H100 节点上，预填充和解码最多分别加速1.29倍、1.37倍。可借鉴的是让稀疏架构配合通信执行，同时保留质量与硬件条件。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32572v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.32572"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.31770",
+      "title": "ET: Efficient Transfer from Softmax to Hybrid Attention",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Clemson University; University of Ottawa; PayPal; actAVA AI; CLAIM Lab",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.31770"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Converting pretrained softmax Transformers to efficient attention often causes substantial performance degradation, while recovery typically requires costly fine-tuning. We propose ET (Efficient Transfer), a framework for high-fidelity attention conversion with minimal optimization cost. ET combines exact local and shared-key softmax attention with a mean-anchored, scan-free global linear correction and adaptive gating, achieving linear complexity in sequence length. To preserve pretrained knowledge, ET freezes pretrained weights and calibrates only newly introduced parameters through alternating least squares on a small set of unlabeled samples, without gradient updates. On ImageNet-1K, ET achieves 79.64% and 81.55% top-1 accuracy on DeiT-S and DeiT-B, respectively, within 0.25 percentage points of their softmax teachers. At $768\\times768$, ET outperforms T$^5$ by 3.59 percentage points at comparable inference FLOPs, without gradient-based fine-tuning. On DiT-XL/2, ET achieves an FID-50K of 2.59 with only 250 LoRA updates. On Stable Diffusion 3.5 Medium, ET matches the teacher's GenEval score at 1K resolution with just 0.73 A100 GPU-hours of gradient-free conversion and a 1.39$\\times$ inference speedup.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.31770v1",
+        "source_version": "v1",
+        "source_title": "ET: Efficient Transfer from Softmax to Hybrid Attention",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T01:23:55Z",
+        "updated_at": "2026-11-24T01:23:55Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.31770v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "ET converts pretrained softmax attention to a hybrid of exact local/shared-key attention and a gated global linear correction. It freezes original weights and calibrates new parameters by alternating least squares on unlabeled samples. DeiT variants remain within 0.25 percentage points of teacher accuracy; SD3.5 Medium matches teacher GenEval after 0.73 A100 GPU-hours of gradient-free conversion with 1.39x inference speedup. The DiT-XL/2 result additionally uses 250 LoRA updates. Transfer to recommendation needs separate validation.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31770v1"
+          ]
+        },
+        "zh": {
+          "text": "ET 将预训练 softmax 注意力转为局部及共享键的精确注意力，加上门控全局线性修正；冻结原权重，只用无标签样本和交替最小二乘校准新增参数。DeiT 的准确率距教师不超过0.25个百分点；SD3.5 Medium 用0.73个 A100 GPU小时无梯度转换后匹配教师 GenEval，推理加速1.39倍。DiT-XL/2 的结果另用了250次低秩适配更新，不能把所有实验都说成无需梯度训练。推荐迁移仍需验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31770v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.31770"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.32035",
+      "title": "DeCo-Attention: Decompose to Compensate for Low-Precision Attention",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "NVIDIA",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.32035"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Self-attention over tens of thousands of tokens dominates the generation time of video diffusion transformers, because its cost grows quadratically with sequence length. The FP4 matrix products of modern GPUs can speed up attention, but the 4-bit rounding of the queries Q and the keys K introduces large errors. We show that the exponential in softmax amplifies the error of their product QK, which therefore dominates the attention error. We propose DeCo-Attention, a co-design of algorithm and system for low-precision attention. DeCo-Attention is training-free and compensates the rounding error of Q and K along a few principal directions found by a per-head eigendecomposition. The lightweight compensation terms are appended to Q and K as extra channels, so the FP4 matrix product corrects its own rounding error while it computes the attention scores. Once the products run in FP4, the softmax bounds the kernel, and we optimize the softmax so that the gain of FP4 computation translates into realized speedup. With QK in FP4, we implement DeCo-Attention with the rest of attention in FP8 on GB300 and VR200 and in FP4 on RTX PRO 6000. On Wan2.2, these kernels run 2.13x, 2.49x, and 2.82x faster than BF16 attention, and the whole generation runs 1.55x, 1.68x, and 1.80x faster. On four video generation models, the FP8 configuration achieves LPIPS comparable to prior 8-bit QK methods, and the fully FP4 configuration lower LPIPS than prior fully 4-bit kernels.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.32035v1",
+        "source_version": "v1",
+        "source_title": "DeCo-Attention: Decompose to Compensate for Low-Precision Attention",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T06:18:09Z",
+        "updated_at": "2026-11-24T06:18:09Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.32035v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "DeCo-Attention compensates query/key rounding errors along a few principal directions, appending correction channels so FP4 matrix multiplication corrects attention scores while computing them. Softmax kernel optimization converts arithmetic savings into speed. On Wan2.2, reported kernel speedups are 2.13–2.82x and end-to-end generation speedups 1.55–1.80x across the specified GPUs and precision configurations. It suggests hardware-aware low-precision attention design; these are video-generation results, not CTR measurements.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32035v1"
+          ]
+        },
+        "zh": {
+          "text": "DeCo-Attention 沿少量主方向补偿查询和键的量化误差，把修正项附加为通道，使 FP4 矩阵乘法同时计算并修正注意力分数，再优化 softmax 算子。Wan2.2 在文中指定的 GPU 和精度配置下，算子加速2.13–2.82倍，端到端生成加速1.55–1.80倍。可借鉴的是联合设计低精度误差补偿与硬件执行；这些是视频生成结果，不是 CTR 测量。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32035v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.32035"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.31869",
+      "title": "RankServe: Rank-Aware CPU-GPU Scheduling for Memory-Constrained MoE Serving",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Stevens Institute of Technology; Northeastern University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.31869"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Mixture-of-Experts (MoE) models scale model capacity through sparse expert activation, but their large expert pools impose substantial memory requirements during inference. Low-rank compression reduces the memory footprint of Mixture-of-Experts (MoE) models. However, the heterogeneous expert ranks create unequal storage, transfer, and execution costs. Under limited GPU memory, expert popularity and transfer cost alone cannot determine which experts are most valuable to retain. We present RankServe, a CPU-GPU serving system for compressed MoE checkpoints with fixed expert ranks. Its key insight is to value GPU residency against the cheaper nonresident path, CPU execution or weight transfer followed by GPU execution, under each expert's rank and token load. RankServe aggregates the resulting estimated savings over routing demand and prioritizes experts by savings per byte. It updates residency from recent routing history and selects miss paths using current token loads, allowing temporary GPU execution without cache admission. A variable-rank runtime executes heterogeneous factors through grouped matrix multiplications without common-rank padding. Implemented on vLLM, RankServe is evaluated on three MoE models against six serving systems on a single CPU-GPU platform. Across five batch sizes from 1 to 32, it achieves per-model geometric-mean speedups of $1.69$--$2.29\\times$ in time to first token (TTFT) and $1.71$--$2.48\\times$ in time per output token (TPOT), relative to the fastest baseline for each configuration and metric.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.31869v1",
+        "source_version": "v1",
+        "source_title": "RankServe: Rank-Aware CPU-GPU Scheduling for Memory-Constrained MoE Serving",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T03:21:07Z",
+        "updated_at": "2026-11-24T03:21:07Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.31869v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "RankServe schedules compressed MoE experts by GPU-residency savings per byte, comparing residency against either CPU execution or transfer followed by GPU execution. It adapts to routing demand and handles heterogeneous fixed ranks without padding. On three models and batch sizes 1–32 on one CPU-GPU platform, per-model geometric-mean speedups are 1.69–2.29x for first-token latency and 1.71–2.48x for output-token latency versus the fastest baseline per configuration. It informs memory-constrained sparse serving, not demonstrated recommendation gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31869v1"
+          ]
+        },
+        "zh": {
+          "text": "RankServe 按每字节显存驻留带来的节省选择专家，同时比较留在 CPU 执行和传到 GPU 执行两条备用路径，并无需补齐到同一秩即可处理不同压缩秩的专家。在单一 CPU–GPU 平台、三个模型及1–32批量设置中，相对各配置最快基线，每模型几何平均的首词元与后续词元延迟加速分别为1.69–2.29倍、1.71–2.48倍。可借鉴于显存受限的稀疏服务，推荐收益尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31869v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.31869"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.32866",
+      "title": "Weight Scale Rebalancing: Transferable Training Recipes for Transformers",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Umeå University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.32866"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Training Transformers requires careful hyperparameter tuning, which becomes increasingly costly for large models. We introduce UDV-Rebalance (UDVR), a reparameterization that inserts an auxiliary diagonal matrix $D$ between naturally paired weight matrices $(U,V)$ appearing throughout Transformer architectures. UDVR periodically rebalances the factors to maintain unit-norm columns in $U$ and unit-norm rows in $V$, with $D$ absorbing the corresponding scales. With rebalancing, a single hyperparameter setting of UDVR remains effective across model scales, architectures, and data distributions. This yields a tuning-free rule that adapts to each weight matrix using only its dimensions. We fit this rule once on ViT models trained on CIFAR-10 and CIFAR-100, and it remains valid when the activation function or the optimizer is changed. The same rule transfers to new image domains in DomainNet, to ViT, Swin, and MaxViT on ImageNet, and to language-model pretraining with up to 1.3B parameters. UDVR consistently outperforms Weight Normalization and $\\sigma$Reparam and matches a vanilla baseline whose hyperparameters are swept on each target model.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.32866v1",
+        "source_version": "v1",
+        "source_title": "Weight Scale Rebalancing: Transferable Training Recipes for Transformers",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T16:03:02Z",
+        "updated_at": "2026-11-24T16:03:02Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.32866v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "UDV-Rebalance inserts a diagonal scale matrix between paired Transformer weights and periodically normalizes the outer factors. A dimension-based rule fitted on CIFAR ViTs transfers across architectures, domains, optimizers and language pretraining up to 1.3B parameters. It outperforms tested normalization baselines and matches vanilla models tuned separately per target. The potential value for scaling recommendation is reducing repeated hyperparameter search; that application is not evaluated.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32866v1"
+          ]
+        },
+        "zh": {
+          "text": "UDV-Rebalance 在成对权重中间加入对角尺度矩阵，定期归一化两侧权重，把尺度集中到中间矩阵。基于 CIFAR 上 ViT 拟合的维度规则，迁移到其他架构、领域、优化器及最高13亿参数语言预训练后仍有效，并匹配了逐目标调参的普通模型。可借鉴的是减少扩展模型时重复搜索超参数的成本，推荐任务尚未评测。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32866v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.32866"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.32969",
+      "title": "Eliciting the Recall Capacity of Linear Attention",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "ELLIS Institute Tübingen; Max Planck Institute for Intelligent Systems; Tübingen AI Center; KTH Royal Institute of Technology",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.32969"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Linear attention models exhibit a disproportionate deficit relative to softmax attention in associative recall (AR) in language modeling. We investigate this gap through natural language evaluations, synthetic recall tasks, and targeted training interventions. Using a synthetic setting, we quantify the role of state-size in how many items can be recalled from memory and find a similar empirical scaling across the tested linear-attention architectures. Testing this relationship reveals that even a single layer at scale can learn to retrieve thousands of associations across long distances. Yet, standard language model training does not reliably teach a linear model to copy from context, whereas a comparable softmax model learns to do so. Considering this, we strengthen recall supervision during training through in-context sentence repetition and context-sensitive loss reweighting. Both methods improve recall-intensive benchmark performance and narrow the long-distance AR gap to the softmax baseline without changing the architecture, token budget, or number of optimization steps, at a slight cost to general language modeling. These targeted changes to training can thus elicit substantial but underutilized retrieval capacity in linear-attention models. These findings suggest that, although linear-attention architectures have substantial capacity for recall, their inductive biases and the demands of language model training make it difficult to develop this capability without dedicated incentives.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.32969v1",
+        "source_version": "v1",
+        "source_title": "Eliciting the Recall Capacity of Linear Attention",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T17:07:06Z",
+        "updated_at": "2026-11-24T17:07:06Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.32969v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "This study separates linear-attention memory capacity from whether language training elicits associative recall. Synthetic tests show substantial recall capacity, including thousands of associations at scale. In-context sentence repetition and context-sensitive loss reweighting improve recall benchmarks without changing architecture, token budget or optimization steps, at a slight cost to general language modeling. Long-history recommendation may benefit from explicit recall incentives, but that transfer is a hypothesis rather than a reported result.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32969v1"
+          ]
+        },
+        "zh": {
+          "text": "研究区分了线性注意力能存多少关联，以及普通语言训练是否让它学会读取这些关联。合成任务显示，大规模设置下它可召回数千个关联；上下文句子重复和按上下文重加权损失能在不改架构、词元预算或训练步数的情况下改善召回，但会略损一般语言建模。长历史推荐可考虑加入明确的召回训练信号，这仍是迁移设想而非论文已验证结论。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32969v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.32969"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.32989",
+      "title": "AVQ-Attention-2: Adaptive Vector-Quantized Attention with Exact Local Blocks and Linear-Cost Training",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of Amsterdam; Qualcomm AI Research; University of Technology Nuremberg",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.32989"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Attention costs $\\mathcal{O}(N^2)$ in the number of tokens. Vector-quantized attention reduces this to $\\mathcal{O}(NM)$ by clustering the $N$ keys, attending to the $M$ codewords instead, and its adaptive form, AVQ-attention, concentrates codebook resolution where a query's attention mass actually falls. We present AVQ-Attention-2, a better design that merges it with exact local attention and attends to the mean of each cluster's keys rather than to a codeword. We show three improvements: consistently better quality at comparable cost; training that now also costs $\\mathcal{O}(NM)$ rather than $\\mathcal{O}(N^2)$; and an approximation accurate enough that the layer can be dropped into a pretrained transformer without fine-tuning. Across a variety of sequence lengths the result is competitive not merely with other approximate attention but with exact dense attention, running faster than FlashAttention at little to no loss in quality.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.32989v1",
+        "source_version": "v1",
+        "source_title": "AVQ-Attention-2: Adaptive Vector-Quantized Attention with Exact Local Blocks and Linear-Cost Training",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T17:18:25Z",
+        "updated_at": "2026-11-24T17:18:25Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.32989v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "AVQ-Attention-2 combines exact local attention with adaptive clustered-key attention using cluster means. For N tokens and M clusters, it reduces training as well as inference to O(NM), instead of quadratic attention, and supports insertion into pretrained Transformers without fine-tuning. Experiments report speedups over FlashAttention with little to no quality loss across tested lengths. It offers a long-sequence approximation whose cost depends on cluster count; recommendation benefits are untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32989v1"
+          ]
+        },
+        "zh": {
+          "text": "AVQ-Attention-2 将局部精确注意力与自适应聚类键结合，并使用每簇键的均值。若有N个词元、M个簇，训练和推理成本都降为 O(NM)，还可不微调直接接入预训练 Transformer。实验报告在测试长度下，比 FlashAttention 更快且质量损失很小或没有损失。可借鉴的是同时降低长序列训练与推理成本，但成本仍取决于簇数，推荐效果未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32989v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.32989"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.32324",
+      "title": "When Exact Token Importance Is Not Enough: Limits of Top-K Selection in LLM Attention",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "GREYC; CNRS; Université de Caen Normandie",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.32324"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context language models often retain only a limited set of past token positions for an attention query. A common strategy scores positions individually and keeps the highest-ranked K. Yet attention weights are renormalized over the chosen set: two individually important positions need not form the best pair. We ask whether independent ranking suffices even when each importance score measures the exact downstream change in next-token predictions caused by deleting that position alone. It does not. A four-position construction makes the ranked pair incur 133.2 times the Kullback-Leibler (KL) divergence of the optimal pair, and a parametric family proves that this multiplicative gap is unbounded. An exact exchange identity and preference reversals for every K >= 2 explain the interaction. In exhaustive frozen-model audits of SmolLM2, Gemma, and Qwen, exact-singleton Top-4 leaves at least 10% relative improvement within a fully enumerated 24-position candidate pool in 55/60, 49/60, and 60/60 cases, respectively. SwapCert, a same-budget one-swap audit, detects 157/164 such cases and returns directly checkable improving supports. A KL-margin certificate relates support fidelity to next-token stability; larger-budget, multi-layer cached-decoding experiments measure predictive fidelity at K = 128 and 256. These results establish joint support quality as an essential object of analysis for sparse attention and motivate downstream-aware support selection under inference constraints.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.32324v1",
+        "source_version": "v1",
+        "source_title": "When Exact Token Importance Is Not Enough: Limits of Top-K Selection in LLM Attention",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T10:15:39Z",
+        "updated_at": "2026-11-24T10:15:39Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.32324v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "This work shows that independently ranking even exact single-token importance can select a poor attention subset because weights renormalize jointly. Exhaustive audits on three frozen language-model families find better same-budget Top-4 supports, and a one-swap audit detects 157 of 164 qualifying cases. Larger-budget experiments examine predictive fidelity at K=128 and 256. The practical insight is to evaluate jointly retained history items, with guarantees and exhaustive evidence limited to the stated constructions and candidate pools.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32324v1"
+          ]
+        },
+        "zh": {
+          "text": "论文指出，即使单个词元的重要性算得精确，独立排序后取前K个也可能选不好，因为保留集合内的注意力会重新归一化。三个冻结语言模型家族的小候选池穷举中存在更好的同预算 Top-4 集合，单次交换审计识别出164例中的157例；另在K为128、256时检查预测保真度。可借鉴的是联合评估保留的历史条目，穷举证据和保证仍受文中构造与候选池范围限制。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.32324v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.32324"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.31977",
+      "title": "Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Virginia Tech",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.31977"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Looped transformers reuse one block of shared weights along the depth of the network. Recent looped diffusion transformers are trained from scratch, which repeats the full pretraining cost although strong pretrained non-looped diffusion transformers exist. We propose Distill to Loop (Dooop), which distills a pretrained non-looped diffusion transformer into a looped student whose blocks are initialized from the teacher's. We cast distillation as a fixed-point iteration toward the teacher, in which the output after every loop is trained toward the teacher, and each loop is one step of an ordinary differential equation in depth. As a result, one model runs any number of loops at test time without retraining, and the higher-order ODE solvers of diffusion model sampling can be applied along the depth dimension for better results. Meanwhile, because a looped model produces an output after every loop, we also construct loop guidance between the outputs of different loop counts, which improves the generated samples at little extra compute. On SD3-medium, a looped student with about 37% of the teacher's parameters matches the teacher on average over GenEval, ImageReward, PickScore and HPSv2.1 with two to four loops, and with two loops it uses about 58% of the teacher's compute. And on a four-step SD3-medium, loop guidance raises the average of the four metrics from 88.2 to 99.2.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.31977v1",
+        "source_version": "v1",
+        "source_title": "Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth",
+        "retrieved_at": "2026-11-25T23:10:23Z",
+        "license": "http://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T05:26:11Z",
+        "updated_at": "2026-11-24T05:26:11Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.31977v1",
+        "verified_at": "2026-11-25T23:10:23Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Distill to Loop initializes shared-depth students from pretrained diffusion Transformers and supervises every loop toward the teacher, enabling adjustable test-time depth and loop guidance. On SD3-medium, a student with about 37% of teacher parameters matches the average of four generation metrics with two to four loops; two loops use about 58% of teacher compute. It suggests converting existing large models into reusable-depth models, while recommendation transfer remains untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31977v1"
+          ]
+        },
+        "zh": {
+          "text": "Distill to Loop 从预训练扩散 Transformer 初始化共享深度学生，并让每一轮输出都学习教师，从而支持测试时调整循环次数和跨循环引导。SD3-medium 上，参数约为教师37%的学生用两到四轮即可匹配四项生成指标的平均表现；两轮时计算量约为教师58%。可借鉴的是把已有大模型转为可重复使用深度的模型，推荐迁移尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-26",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.31977v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-25T23:10:23Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.31977"
       },
       "change_history": [],
       "reading_tier": null

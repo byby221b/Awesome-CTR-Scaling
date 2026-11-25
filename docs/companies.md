@@ -8,7 +8,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [Meta](#company-meta) (72)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (31)
-- [Alibaba](#company-alibaba) (70)
+- [Alibaba](#company-alibaba) (71)
 - [Meituan](#company-meituan) (13)
 - [Tencent](#company-tencent) (38)
 - [Google](#company-google) (29)
@@ -29,18 +29,18 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Walmart](#company-walmart) (2)
 - [Snap](#company-snap) (4)
 - [Xiaohongshu](#company-xiaohongshu) (10)
-- [Amazon](#company-amazon) (8)
+- [Amazon](#company-amazon) (9)
 - [Capital One](#company-capital-one) (2)
 - [Shopify](#company-shopify) (3)
 - [Liquid AI](#company-liquid-ai) (5)
 - [IBM (MIT-IBM Computing Research Lab)](#company-ibm-mit-ibm-computing-research-lab) (5)
 - [Perplexity AI](#company-perplexity-ai) (1)
-- [NVIDIA](#company-nvidia) (20)
+- [NVIDIA](#company-nvidia) (21)
 - [StepFun](#company-stepfun) (1)
 - [Adobe Research](#company-adobe-research) (2)
 - [Unbox AI](#company-unbox-ai) (2)
 - [Kimi](#company-kimi) (1)
-- [Qualcomm AI Research](#company-qualcomm-ai-research) (2)
+- [Qualcomm AI Research](#company-qualcomm-ai-research) (3)
 - [Apple](#company-apple) (2)
 - [Infinigence AI](#company-infinigence-ai) (2)
 - [Orbital Industries](#company-orbital-industries) (1)
@@ -119,6 +119,10 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Sangfor Technologies](#company-sangfor) (1)
 - [Flower Labs](#company-flower-labs) (2)
 - [ColorfulClouds Technology](#company-colorfulclouds) (1)
+- [Etsy](#company-etsy) (1)
+- [KRAFTON AI](#company-krafton-ai) (1)
+- [PayPal](#company-paypal) (1)
+- [actAVA AI](#company-actava-ai) (1)
 
 <a id="company-meta"></a>
 
@@ -307,6 +311,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Learning to Reason with Predictive Gains for Generative Recommendation](related/generative-recommendation.md#paper-2611-21441) · 2026 · Related
 - [DNA: Unlocking Depth Scaling in CTR Models](topics/scalable-architecture.md#paper-2611-25659) · 2026 · Core
 - [PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search](related/retrieval-reranking-scaling.md#paper-2611-28645) · 2026 · Related
+- [LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-32590) · 2026 · Core
 
 <a id="company-meituan"></a>
 
@@ -646,6 +651,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [QASP: Query-Adaptive Robust Vector Search Policy](related/retrieval-reranking-scaling.md#paper-2607-29606) · 2027 · Related
 - [User Embeddings are Superpositions of Interpretable Behavioral Modes](related/other.md#paper-2611-08487) · 2026 · Related
 - [Cluster-Guided Decoding with Trust-Region Constraints for Personalized Recommendation](related/retrieval-reranking-scaling.md#paper-2611-22163) · 2026 · Related
+- [MELODI: Similarity-Identity Decoupling for Lightweight Ranking](topics/efficiency-deployment.md#paper-2611-31940) · 2026 · Core
 
 <a id="company-capital-one"></a>
 
@@ -712,6 +718,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Evolving Infra: Agent-Adaptive LLM Serving at Scale](related/architecture-innovations-beyond-recommendation.md#paper-2611-12304) · 2026 · Related
 - [NVFP4-MLA: Unified FP4 KV-Cache Storage and Attention Computation for Multi-Head Latent Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-18972) · 2026 · Related
 - [Token2Tile: Token-Wise Sparse Attention with Tile Execution through a Low-Rank Space for Video DiTs](related/architecture-innovations-beyond-recommendation.md#paper-2611-17930) · 2026 · Related
+- [DeCo-Attention: Decompose to Compensate for Low-Precision Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-32035) · 2026 · Related
 
 <a id="company-stepfun"></a>
 
@@ -745,6 +752,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [The Key to Going Linear](related/architecture-innovations-beyond-recommendation.md#paper-2607-07706) · 2026 · Related
 - [RankLane: Efficient MoE Prefill on Accelerators with Ranked Expert Capacities](related/architecture-innovations-beyond-recommendation.md#paper-2611-00421) · 2026 · Related
+- [AVQ-Attention-2: Adaptive Vector-Quantized Attention with Exact Local Blocks and Linear-Cost Training](related/architecture-innovations-beyond-recommendation.md#paper-2611-32989) · 2026 · Related
 
 <a id="company-apple"></a>
 
@@ -1238,3 +1246,27 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## ColorfulClouds Technology
 
 - [Rewirable Circuits in Transformers with Loom Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-30634) · 2026 · Related
+
+<a id="company-etsy"></a>
+
+## Etsy
+
+- [Speculative Decoding for Semantic-ID-Based Generative Recommendations](topics/efficiency-deployment.md#paper-2611-32855) · 2026 · Core
+
+<a id="company-krafton-ai"></a>
+
+## KRAFTON AI
+
+- [Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration](related/architecture-innovations-beyond-recommendation.md#paper-2611-32063) · 2026 · Related
+
+<a id="company-paypal"></a>
+
+## PayPal
+
+- [ET: Efficient Transfer from Softmax to Hybrid Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-31770) · 2026 · Related
+
+<a id="company-actava-ai"></a>
+
+## actAVA AI
+
+- [ET: Efficient Transfer from Softmax to Hybrid Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-31770) · 2026 · Related

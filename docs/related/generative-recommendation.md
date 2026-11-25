@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-141 papers · Updated 2026-11-25
+141 papers · Updated 2026-11-26
 
 <a id="paper-2605-12617"></a>
 
@@ -146,7 +146,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2607-11392"></a>
 
-- **CRID (Beyond Semantic IDs)**: CRID separates each document identifier into a semantic cluster and a business-value rank within that cluster. This produces collision-free identifiers that can be updated through local reranking, while an analysis of cluster size explains the balance between personalized preferences and statistical priors; large-scale Taobao experiments connect identifier design to retrieval and business outcomes. — [Paper](https://arxiv.org/abs/2607.11392) (Alibaba · 2026). Reading priority: Read first.
+- **CRID (Beyond Semantic IDs)**: CRID separates each document identifier into a semantic cluster and a business-value rank within that cluster. This produces collision-free identifiers that can be updated through local reranking, while an analysis of cluster size explains the balance between personalized preferences and statistical priors; large-scale Taobao experiments connect identifier design to retrieval and business outcomes. — [Paper](https://arxiv.org/abs/2607.11392) (Alibaba · EMNLP (Industry) 2026). Reading priority: Read first.
 
 <a id="paper-2607-11326"></a>
 

@@ -6,7 +6,7 @@
 
 Systems, serving infrastructure and hardware-aware optimization.
 
-53 papers · Updated 2026-11-25
+53 papers · Updated 2026-11-26
 
 <a id="paper-2510-18239"></a>
 
@@ -50,7 +50,7 @@ Systems, serving infrastructure and hardware-aware optimization.
 
 <a id="paper-2607-10044"></a>
 
-- **FlashTrie**: FlashTrie removes the CPU bottleneck in trie-constrained beam search for generative retrieval. A compressed, integer-oriented trie stays in GPU memory while cooperative kernels expand, validate and prune beams on-device, allowing wider searches over very large valid-identifier catalogs without the latency of repeated CPU traversal and host coordination. — [Paper](https://arxiv.org/abs/2607.10044) (Microsoft · 2026). Reading priority: Worth reading.
+- **FlashTrie**: FlashTrie removes the CPU bottleneck in trie-constrained beam search for generative retrieval. A compressed, integer-oriented trie stays in GPU memory while cooperative kernels expand, validate and prune beams on-device, allowing wider searches over very large valid-identifier catalogs without the latency of repeated CPU traversal and host coordination. — [Paper](https://arxiv.org/abs/2607.10044) (Microsoft · EMNLP (Industry) 2026). Reading priority: Worth reading.
 
 <a id="paper-2602-22647"></a>
 
