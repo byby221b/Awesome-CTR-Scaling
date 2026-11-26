@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-392 papers · Updated 2026-11-26
+404 papers · Updated 2026-11-27
 
 <a id="paper-2606-16825"></a>
 
@@ -1575,3 +1575,51 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-31977"></a>
 
 - **Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth**: Distill to Loop initializes shared-depth students from pretrained diffusion Transformers and supervises every loop toward the teacher, enabling adjustable test-time depth and loop guidance. On SD3-medium, a student with about 37% of teacher parameters matches the average of four generation metrics with two to four loops; two loops use about 58% of teacher compute. It suggests converting existing large models into reusable-depth models, while recommendation transfer remains untested. — [Paper](https://arxiv.org/abs/2611.31977) (Virginia Tech · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-33542"></a>
+
+- **RankCast: Phase-Aware Rank Balancing in MoE Serving**: RankCast retains top-priority experts while balancing remaining routes according to phase: token load in prefill and active expert count in decoding. On Qwen3-235B-A22B at EP8 and Qwen3.5-397B-A17B at EP16, it removes over 75% of excess prefill load, raises input throughput by up to 19%, and reduces decode time per output token by 10%, with under one percentage point quality loss. Phase-specific balancing may inform sparse ranking serving, but recommendation transfer is untested. — [Paper](https://arxiv.org/abs/2611.33542) (University of Illinois Urbana-Champaign; Meituan · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-34615"></a>
+
+- **PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving**: PipeAxes independently controls pipeline compute slices and communication row groups, combining interleaved prefill/decode with a Hadamard INT4 codec. Evaluation covers 97 replays and 5,016 requests on A800, RTX 4090 and RTX 3090; a mixed 64K workload reduces short-request p95 time to first token from 129.8 seconds to 512 ms. This suggests separating batching and transfer granularity in ranking pipelines; gains depend on the tested workload and hardware, not a universal throughput multiplier. — [Paper](https://arxiv.org/abs/2611.34615) (Zhejiang University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-34051"></a>
+
+- **Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability**: Stable GDN-2 traces recurrent instability to asymmetric erasure and combines symmetric non-expansive erasure with decay-regulated residual writing. It bounds recurrent state growth by O(sqrt(T)), where T is sequence length, while retaining chunkwise parallelism. At about 1.6B parameters, it improves 128K RULER by 6.80 points in recurrent models and nine-task average accuracy by 0.62 points in hybrid models over GDN-2. The state-control mechanism is relevant to long-history ranking, which remains untested. — [Paper](https://arxiv.org/abs/2611.34051) (MemTensor; USTC; HKUST(GZ); SUSTech; SJTU; HKUST; kexue.fm · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-33625"></a>
+
+- **State Space Attention: Learning Context-Dependent Memory Retention**: State Space Attention learns a bounded memory of past representations and rescales retention scores using each new context chunk, with soft-to-hard or hard selection training. Retrieval and reasoning results are usually within a few points of full attention, beating equal-budget recent windows and matching or exceeding windows with roughly four times the budget; small-model RULER remains a notable gap. Context-dependent retention may help bounded-memory user histories, but recommendation transfer is untested. — [Paper](https://arxiv.org/abs/2611.33625) (Harvard University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-33257"></a>
+
+- **One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks**: SWGDN replaces short convolutions with sliding-window attention to construct content-dependent local query/key/value mixtures, without changing delta-state updates or chunkwise parallel algorithms. On GDN2 and KDA, consecutive learning pairs become more similar and multiple benchmark results improve over the original baselines. Repeated local evidence may strengthen memory associations in long-history models, but no CTR experiment is established. — [Paper](https://arxiv.org/abs/2611.33257) (Xi’an Jiaotong-Liverpool University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-34923"></a>
+
+- **Mixture-of-Loops Transformer**: MoLT uses key/value memory to connect loops; its KV variant removes same-position cross-loop dependence, while U-MoLT separates memory construction from prediction readout. In 400B-token pretraining, the 700M variant achieves 1.7x validation cross-entropy token efficiency, and the 3B MoE improves ten-task accuracy by 2.1 percentage points over OLMo3. The near-equal inference latency result applies to about 113M models. It offers reusable-depth design ideas, with ranking transfer untested. — [Paper](https://arxiv.org/abs/2611.34923) (Huazhong University of Science & Technology; ByteDance Seed; University of Toronto · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-33896"></a>
+
+- **Looped Models are Fast Multi-Token Predictors**: Floodgates trains shallow loops with low-rank adaptation to draft several masked future tokens in parallel, then verifies with deeper loops while reusing deep prefix caches. Across seven models, five benchmarks, batch sizes and greedy/sampled decoding, it is the fastest lossless method in most tested cases, with a maximum 7.5x acceleration. It suggests multi-token drafting for looped generative rankers, contingent on suitable all-depth training; recommendation transfer is untested. — [Paper](https://arxiv.org/abs/2611.33896) (EPFL; University of Maryland; KAIST · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-34276"></a>
+
+- **Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation**: This study combines gated inner-loop updates and cross-stage residuals with allocating saved parameters to more routed experts. Matched-budget studies favor a single-pass core at 25–35% of unrolled depth. After 1T tokens, 69B MLA and 51B KDA MoE models improve four-benchmark averages by 1.16 and 2.29 percentage points over parameter/FLOP-matched non-recurrent baselines. It informs compute-controlled sparse ranking experiments, but does not isolate loop reuse from every coupled design choice. — [Paper](https://arxiv.org/abs/2611.34276) (Meituan · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-34821"></a>
+
+- **LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?**: LoopTitan controls network shape, residual scale and optimizer when evaluating parameter revisit in MoE. In its matched-budget recipe a non-revisit control retains all gains; with added compute, a deeper non-revisit model obtains 90.2% of the revisit gain under Muon. The Phase 1 study motivates stronger depth/expert/optimizer controls for ranking scaling experiments rather than a universal conclusion that looping cannot help. — [Paper](https://arxiv.org/abs/2611.34821) (Shanghai Artificial Intelligence Laboratory; Singapore Management University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-34492"></a>
+
+- **FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models**: FlyingStart fits a closed-form linear map on a frozen recurrent-depth model to initialize each token from the previous token’s converged state, costing under 5% of one loop. With unchanged iteration and stopping rules, Huginn-0125 uses 14–19% fewer decoding layers at matched accuracy and gains 16–18% batched throughput in two engines. Fixed-point guarantees rely on the analyzed contraction conditions; reuse may inform iterative ranking, but recommendation transfer is untested. — [Paper](https://arxiv.org/abs/2611.34492) (University of Illinois Urbana-Champaign; University of Tübingen; Xi’an Jiaotong University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-34667"></a>
+
+- **Learning to Be Truncated: Preparing LLM Checkpoints for SVD Compression**: LLift prepares checkpoints for multiple SVD compression ratios by teacher-guided fine-tuning at one rank, merging updates while preserving excluded weight components, then reusing SVD decompositions at different ranks. LLaMA-7B improves across three ratios, with extensions to other model families, sizes and operators. It suggests amortizing preparation across ranking deployment budgets; preparation still requires training, and CTR transfer is untested. — [Paper](https://arxiv.org/abs/2611.34667) (EcoCloud, EPFL · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-33268"></a>
+
+- **JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention**: JetDiffusion combines trainable sparse NVFP4 attention with fused kernels; at 90% sparsity the attention operator is 8–29x faster than FlashAttention across tested hardware. Its 273x end-to-end result on Wan2.1-14B/RTX 5090 additionally combines linear quantization and step distillation through staged adaptation. Sparse low-bit kernels may inform long-history serving, but the combined video-system speedup is not an isolated attention gain or demonstrated ranking result. — [Paper](https://arxiv.org/abs/2611.33268) (University of California, San Diego; Carnegie Mellon University; University of Wisconsin–Madison; National University of Singapore · arXiv 2026). Reading priority: Unrated.

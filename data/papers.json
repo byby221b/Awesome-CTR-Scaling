@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-11-26",
+    "updated": "2026-11-27",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -1790,6 +1790,14 @@
       "name": "actAVA AI",
       "affiliation_aliases": [
         "actAVA AI"
+      ],
+      "legacy_entries": []
+    },
+    {
+      "id": "memtensor",
+      "name": "MemTensor",
+      "affiliation_aliases": [
+        "MemTensor"
       ],
       "legacy_entries": []
     }
@@ -62918,6 +62926,790 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.31977"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.33628",
+      "title": "Multi-Modal Causal Disentanglement for Multi-Domain Sequential Audio Recommendation",
+      "collection": "core",
+      "category": "foundation-models-multi-scenario",
+      "affiliation": "NetEase Cloud Music; Hangzhou Dianzi University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Architecture",
+        "Multi-scenario",
+        "Sequence Modeling"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.33628"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Modern music platforms expose users to heterogeneous audio content domains such as songs, playlists, and podcasts. Multi-domain sequential recommendation (MDSR) seeks to exploit such cross-domain behavior, yet two obstacles persist in practice. First, joint optimization across heterogeneous domains is prone to negative transfer, with high-traffic domains dominating the shared parameter space and suppressing weaker domains. Second, conventional ID-based collaborative signals fail to bridge domains that are semantically related but exhibit little behavioral overlap. This paper presents CAMAR, a multi-modal causal disentanglement framework for multi-domain audio recommendation. From a causal perspective, user behavior is modeled as the joint outcome of a domain-invariant preference and domain-specific preferences. Guided by this view, CAMAR factorizes user representations into domain-invariant and domain-specific components and enforces domain adversarial invariance together with orthogonality, restricting cross-domain interaction to the invariant subspace and suppressing harmful transfer paths. To strengthen cross-domain semantic coupling, CAMAR derives trainable semantic-ID embeddings from pre-trained text, vision, and audio features through residual quantization, yielding an end-to-end multi-modal adaptation tailored to recommendation. A transfer network imputes user representations for inactive domains, mitigating cross-domain cold start. Experiments on both public and industrial datasets demonstrate consistent gains over strong baselines. In online A/B tests on NetEase Cloud Music, one of China's largest music streaming platforms, CAMAR delivers consistent gains across all three domains in their main traffic scenarios, validating its effectiveness in multi-domain audio recommendation at scale.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.33628v1",
+        "source_version": "v1",
+        "source_title": "Multi-Modal Causal Disentanglement for Multi-Domain Sequential Audio Recommendation",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T01:57:30Z",
+        "updated_at": "2026-11-25T01:57:30Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.33628v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "CAMAR separates domain-invariant and domain-specific preferences using adversarial invariance and orthogonality constraints, combines multimodal residual-quantized semantic IDs, and imputes representations for inactive domains. Public and industrial tests include online gains in three NetEase Cloud Music domains, without numerical gains in the abstract. It directly informs multi-scenario sequence models; the causal framing does not alone establish identified causal effects.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33628v1"
+          ]
+        },
+        "zh": {
+          "text": "CAMAR 用对抗约束和正交约束区分跨域共享与域内偏好，将文本、视觉和音频特征量化为可训练语义 ID，并补全用户在不活跃域的表示。证据包括公开与工业数据，以及网易云音乐三个域的线上收益，摘要未给出收益数值。可借鉴于多场景序列模型；采用因果建模表述本身不等于已识别因果效应。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33628v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.33628"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.33542",
+      "title": "RankCast: Phase-Aware Rank Balancing in MoE Serving",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of Illinois Urbana-Champaign; Meituan",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.33542"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Modern large language model (LLM) inference increasingly adopts disaggregated architectures that separate Prefill (P) and Decode (D) phases. Meanwhile, Expert Parallelism (EP) has been widely adopted in large Mixture-of-Experts (MoE) model serving. However, load imbalance still slows down MoE inference because each layer must wait for the busiest EP rank. The main source of latency differs between prefill and decode. Prefill is compute-bound, and its MoE layers' latency is determined by the maximum token count of the busiest rank. At the same time, under moderate batch sizes, Decode is memory-bound, so the latency is dominated by the maximum active-expert count across ranks. To solve both problems under a unified framework, we present RankCast, a system that reduces rank-level maximum token counts during prefill and active-expert counts during decode. For every token, RankCast preserves the predicted Top-p experts and chooses the remaining k-p from its Top-L candidates (L > k). In prefill, RankCast yields a price per rank that steers flexible assignments to less loaded ranks. In decode, RankCast closes experts on the busiest ranks while preserving the constraints for each token. Both paths are implemented and tested in the state-of-the-art inference frameworks SGLang and DeepEP. We overlap RankCast's kernels with model execution and reuse the existing DeepEP communication channel for metadata transmission. On Qwen3-235B-A22B with EP=8 and Qwen3.5-397B-A17B with EP=16, RankCast removes over 75% of the busiest rank's excess prefill load, improves prefill input throughput by up to 19%, and reduces decode time per output token by up to 10%. The quality cost is below one percentage point.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.33542v1",
+        "source_version": "v1",
+        "source_title": "RankCast: Phase-Aware Rank Balancing in MoE Serving",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T23:37:38Z",
+        "updated_at": "2026-11-24T23:37:38Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.33542v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "RankCast retains top-priority experts while balancing remaining routes according to phase: token load in prefill and active expert count in decoding. On Qwen3-235B-A22B at EP8 and Qwen3.5-397B-A17B at EP16, it removes over 75% of excess prefill load, raises input throughput by up to 19%, and reduces decode time per output token by 10%, with under one percentage point quality loss. Phase-specific balancing may inform sparse ranking serving, but recommendation transfer is untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33542v1"
+          ]
+        },
+        "zh": {
+          "text": "RankCast 保留最高优先级专家，对其余路由按阶段做负载均衡：预填充关注各设备的 token 量，解码关注活跃专家数。在 Qwen3-235B-A22B 的 EP8 与 Qwen3.5-397B-A17B 的 EP16 配置中，消除超过75%的额外预填充负载，输入吞吐最高提高19%，解码每 token 时间降低10%，质量损失小于1个百分点。可借鉴稀疏排序服务的分阶段调度，但尚无推荐实验。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33542v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.33542"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.34615",
+      "title": "PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Zhejiang University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.34615"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Pipeline parallelism can serve long-context language models on PCIe servers and across heterogeneous GPU clusters. Existing engines split prefill into token chunks to limit decode stalls. The chunk size also sets the GPU batch width and the size of activation transfers between stages. Small chunks reload model weights more often. Large chunks can keep the GPU and the link busy long enough to delay interactive requests. PipeAxes runs wide prefill batches a few layers at a time so decodes can run between slices. A fused Triton Hadamard-INT4 codec compresses activations, which travel in independently sized row groups over parallel TCP sockets. The scheduler uses latency slack to choose batch width, slice depth, and row-group size. We evaluated PipeAxes in 97 replays covering 5,016 requests on A800, RTX 4090, and RTX 3090 GPUs. All 74 requests met their latency targets during a tenfold bandwidth swing. In a four-stage mixture-of-experts pipeline, PipeAxes served requests within their latency targets at 23.3x the rate of calibrated Revisit-PP and 4.44x the rate of Fixed-4096 with Express. In a mixed 64K-context workload, p95 time to first token for short requests fell from 129.8 s with native vLLM to 512 ms. With INT4 transport, MMLU accuracy rose by 0.06 percentage points and GSM8K accuracy fell by 0.46 percentage points relative to BF16.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.34615v1",
+        "source_version": "v1",
+        "source_title": "PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T16:03:12Z",
+        "updated_at": "2026-11-25T16:03:12Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.34615v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "PipeAxes independently controls pipeline compute slices and communication row groups, combining interleaved prefill/decode with a Hadamard INT4 codec. Evaluation covers 97 replays and 5,016 requests on A800, RTX 4090 and RTX 3090; a mixed 64K workload reduces short-request p95 time to first token from 129.8 seconds to 512 ms. This suggests separating batching and transfer granularity in ranking pipelines; gains depend on the tested workload and hardware, not a universal throughput multiplier.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34615v1"
+          ]
+        },
+        "zh": {
+          "text": "PipeAxes 分别调整流水线计算切片和通信行组，将预填充与解码交错执行，并使用 Hadamard INT4 编码。在 A800、RTX 4090 和 RTX 3090 上评估97次回放、5,016个请求；混合64K工作负载中，短请求首 token 延迟的 p95 从129.8秒降至512毫秒。可借鉴排序流水线中批处理与传输粒度的独立调节；收益受测试负载与硬件条件限制。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34615v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.34615"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.34051",
+      "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "MemTensor; USTC; HKUST(GZ); SUSTech; SJTU; HKUST; kexue.fm",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.34051"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators whose directional gains accumulate across tokens, triggering exponential state growth even without new writes. To resolve this, we propose \\model{}, employing symmetric erasure to ensure non-expansive state propagation and decay-regulated residual writing to preserve writing flexibility. Theoretically, we establish an $O(\\sqrt{T})$ upper bound on recurrent state growth while retaining chunkwise parallel computation. Experiments on ~1.6B parameter models show that \\model{} achieves stable training alongside improved long-context retrieval. Compared to GDN-2, it boosts the 128K average RULER score by 6.80 points in the recurrent setting and average accuracy across nine downstream tasks by 0.62 points in the hybrid setting.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.34051v1",
+        "source_version": "v1",
+        "source_title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T09:30:49Z",
+        "updated_at": "2026-11-25T09:30:49Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.34051v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Stable GDN-2 traces recurrent instability to asymmetric erasure and combines symmetric non-expansive erasure with decay-regulated residual writing. It bounds recurrent state growth by O(sqrt(T)), where T is sequence length, while retaining chunkwise parallelism. At about 1.6B parameters, it improves 128K RULER by 6.80 points in recurrent models and nine-task average accuracy by 0.62 points in hybrid models over GDN-2. The state-control mechanism is relevant to long-history ranking, which remains untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34051v1"
+          ]
+        },
+        "zh": {
+          "text": "Stable GDN-2 将递归状态失稳追溯到非对称擦除，改用不扩张状态的对称擦除和受衰减约束的残差写入。保留分块并行，同时将状态增长上界限制为 O(√T)，T 为序列长度。约16亿参数实验中，相比 GDN-2，递归模型的128K RULER提高6.80分，混合模型九项任务平均准确率提高0.62个百分点。状态控制机制可供长历史排序参考，推荐效果仍需验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34051v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.34051"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.33625",
+      "title": "State Space Attention: Learning Context-Dependent Memory Retention",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Harvard University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.33625"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Standard attention's key-value cache grows linearly with context length. Bounding it raises the question of what a sequence model should retain for long-context reasoning. We argue this choice should be learned, and introduce State Space Attention (SSA), which learns to keep a bounded set of past representations and reads them with standard attention. A learned scorer rescores every chunk against newly arriving context and the rest of memory. A fixed-context Transformer is then the special case that always keeps the most recent tokens. We train the scorer and reader jointly, either moving gradually from a differentiable soft weighting of memories to hard retention, or with hard retention from the start. To produce signal for the scorer, we generate supervised samples during training, a technique we call recovery. We compare SSA with recurrent models, bounded-memory attention methods, and full-attention Transformers across retrieval, variable tracking, multi-hop reasoning, and language modeling. On our retrieval and reasoning benchmarks, SSA matches or comes within a few points of full attention on most tasks, far outperforms a Transformer with the same readable budget on every long-context retrieval task we evaluate, and matches or outperforms one with about 4 times that budget, while using constant inference memory. The largest remaining gap to full attention at small language model scale is on RULER. SSA makes a fixed number of tokens useful over a longer context, and since it reads memory with standard attention, we propose that it can be stacked with KV cache eviction methods. We also pretrain and post-train 400M-parameter models and measure how SSA's training and inference costs scale with context length and model size. Together, these experiments examine the capabilities and limitations of learned memory retention for long-context sequence modeling.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.33625v1",
+        "source_version": "v1",
+        "source_title": "State Space Attention: Learning Context-Dependent Memory Retention",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T01:56:07Z",
+        "updated_at": "2026-11-25T01:56:07Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.33625v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "State Space Attention learns a bounded memory of past representations and rescales retention scores using each new context chunk, with soft-to-hard or hard selection training. Retrieval and reasoning results are usually within a few points of full attention, beating equal-budget recent windows and matching or exceeding windows with roughly four times the budget; small-model RULER remains a notable gap. Context-dependent retention may help bounded-memory user histories, but recommendation transfer is untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33625v1"
+          ]
+        },
+        "zh": {
+          "text": "State Space Attention 学习保留有限数量的历史表示，每个新上下文块到来时重新评分，并通过软到硬选择或直接硬选择训练记忆策略。检索与推理实验通常与全注意力相差数分，优于同预算近邻窗口，并可匹配或超过约四倍预算的窗口；小模型的 RULER 仍有明显差距。可借鉴有限内存下的用户历史保留，尚未验证推荐迁移。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33625v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.33625"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.33257",
+      "title": "One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Xi’an Jiaotong-Liverpool University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.33257"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory costs of long-sequence modeling. From the perspective of test-time regression (TTR), the state matrix can be viewed as an online-learned regression model, where keys and values serve as inputs and targets respectively, and queries are used to read from the model. From this perspective, the effectiveness of state learning depends not only on the update rule but also on how the key-value learning pairs used for state updates are constructed. While existing work has largely focused on how the state is updated and organized, we investigate how the learning pairs used for state updates are constructed. To this end, we propose Sliding-Window Gated DeltaNet (SWGDN), which replaces short convolutions in Delta-Rule linear attention with sliding-window attention to perform content-dependent local aggregation of projected queries, keys, and values. Our experiments show that SWGDN makes the key-value pairs used in consecutive updates more similar in both GDN2 and KDA. In SWGDN, carrying information from the same token across updates can help the recurrent state reinforce a previously learned association. The local mixing strategy can be incorporated into any Delta-Rule-based linear attention architecture without changing its state update equations or chunkwise parallel algorithms. We apply this strategy to two Delta-Rule variants, GDN2 and KDA, and experimental results demonstrate that SWGDN outperforms the original Delta-Rule baseline across multiple benchmarks.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.33257v1",
+        "source_version": "v1",
+        "source_title": "One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T17:34:05Z",
+        "updated_at": "2026-11-24T17:34:05Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.33257v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "SWGDN replaces short convolutions with sliding-window attention to construct content-dependent local query/key/value mixtures, without changing delta-state updates or chunkwise parallel algorithms. On GDN2 and KDA, consecutive learning pairs become more similar and multiple benchmark results improve over the original baselines. Repeated local evidence may strengthen memory associations in long-history models, but no CTR experiment is established.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33257v1"
+          ]
+        },
+        "zh": {
+          "text": "SWGDN 用滑动窗口注意力替换短卷积，按内容聚合局部查询、键和值，不改变 delta 状态更新或分块并行算法。在 GDN2 和 KDA 上，相邻更新使用的键值对更加相似，多项基准优于原始模型。可借鉴通过重复局部证据强化长期记忆关联的思路，但尚无 CTR 实验证据。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33257v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.33257"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.34923",
+      "title": "Mixture-of-Loops Transformer",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Huazhong University of Science & Technology; ByteDance Seed; University of Toronto",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.34923"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse across depths and loops. Under loop residual, MoLT-R retains the residual stream and reads local KV across loops for expressivity. Under loop KV, MoLT-KV instead restarts from embeddings and reads current-loop local KV with preceding-loop memory KV at earlier positions for efficiency. MoLT-KV eliminates same-position cross-loop dependence and, paired with loop forcing for parallel training, unlocks single-traversal Mixture-of-Loops (MoL) decoding beyond the training loop horizon. To balance efficiency and quality, we introduce U-shaped MoLT (U-MoLT), which separates memory construction from prediction readout and skips unused decoder traversals without changing predictions. In 400B-token pretraining, U-MoLT outperforms OLMo3 across 700M/1.5B dense and 3B MoE models, achieving 1.7x validation cross-entropy (CE) token efficiency at 700M while improving 3B MoE 10-domain perplexity by 0.75 and 10-task accuracy by 2.1 percentage points. In 100B-token continued pretraining of Qwen3.5-0.8B-Base, our U-MoLT adaptation lowers CE on all 11 domains over the matched baseline with 1.4x mean token efficiency. At inference, U-MoLT with MoL-Hybrid-2 matches non-looped OLMo3 latency at 996.6 vs. 1,000.6 ms on S-size (~113M) models. Code is available at this https URL",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.34923v1",
+        "source_version": "v1",
+        "source_title": "Mixture-of-Loops Transformer",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T18:58:53Z",
+        "updated_at": "2026-11-25T18:58:53Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.34923v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "MoLT uses key/value memory to connect loops; its KV variant removes same-position cross-loop dependence, while U-MoLT separates memory construction from prediction readout. In 400B-token pretraining, the 700M variant achieves 1.7x validation cross-entropy token efficiency, and the 3B MoE improves ten-task accuracy by 2.1 percentage points over OLMo3. The near-equal inference latency result applies to about 113M models. It offers reusable-depth design ideas, with ranking transfer untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34923v1"
+          ]
+        },
+        "zh": {
+          "text": "MoLT 用键值记忆连接循环；KV 版本去掉同位置的跨循环依赖，U-MoLT 再将记忆构建与预测读取分开。4000亿 token 预训练中，7亿参数版本的验证交叉熵 token 效率为 OLMo3 的1.7倍，30亿参数 MoE 的十项任务准确率提高2.1个百分点。接近非循环模型的推理延迟结果只在约1.13亿参数模型上验证。可借鉴共享深度设计，排序迁移仍待检验。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34923v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.34923"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.33896",
+      "title": "Looped Models are Fast Multi-Token Predictors",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "EPFL; University of Maryland; KAIST",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.33896"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops. This property has been used for self-speculative decoding, taking shallow loops as fast drafters and deep loops as verifiers, which is effective since drafting still uses full parameters. In this paper, we show that shallow loops can be also predictive of several future tokens and leverage this to drastically accelerate the inference of looped language models. To that end, we present Floodgates, a simple self-speculative decoding method that appends a block of mask tokens as a suffix and learns via low-rank adaptation to draft these tokens in parallel. Across seven models, five benchmarks, a range of batch sizes, and both greedy and sampled decoding, Floodgates is the fastest lossless decoding method in most cases, attaining up to 7.5x acceleration. Through analysis, we show that this speedup is enabled by all-depth training of looped models, with the shallow drafter's ability to leverage full-depth computation by conditioning on deep prefix cache evaluated during verification.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.33896v1",
+        "source_version": "v1",
+        "source_title": "Looped Models are Fast Multi-Token Predictors",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T07:16:56Z",
+        "updated_at": "2026-11-25T07:16:56Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.33896v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Floodgates trains shallow loops with low-rank adaptation to draft several masked future tokens in parallel, then verifies with deeper loops while reusing deep prefix caches. Across seven models, five benchmarks, batch sizes and greedy/sampled decoding, it is the fastest lossless method in most tested cases, with a maximum 7.5x acceleration. It suggests multi-token drafting for looped generative rankers, contingent on suitable all-depth training; recommendation transfer is untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33896v1"
+          ]
+        },
+        "zh": {
+          "text": "Floodgates 用低秩适配训练浅层循环，并行起草多个被遮盖的后续 token，再用深层循环验证并复用深层前缀缓存。实验覆盖七个模型、五项基准、多种批量及贪心和采样解码，多数测试条件下是最快的无损方法，最高加速7.5倍。可供循环生成式排序借鉴多 token 起草；效果依赖合适的全深度训练，推荐迁移尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33896v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.33896"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.34276",
+      "title": "Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Meituan",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.34276"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Looped Transformers decouple computational depth from parameter count, and prior studies have demonstrated promising performance gains with increased computation. However, systematic design principles for configuring these models under strict iso-parameter and iso-FLOP constraints remain scarce. We contribute to this direction by improving information flow in looped models and systematically studying loop parameter configurations. Specifically, we refine this information flow via gated inner-loop state updates and a cross-stage residual connection. Building on this design, controlled studies identify a configuration combining a single-pass Core depth of 25%-35% of the total unrolled depth with reallocating saved parameters into extra routed experts per layer, improving performance at zero extra compute while preserving compatibility with existing training infrastructure. Evaluated after 1T pre-training tokens, our 69B MLA and 51B KDA Mixture-of-Experts models outperform budget-matched non-recurrent baselines by an average of 1.16 and 2.29 percentage points across four benchmarks, respectively. Further reproduction experiments on a common backbone with a 200B-token training budget show that our method achieves lower perplexity than other looped methods. Code for these reproduction experiments is available at this https URL.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.34276v1",
+        "source_version": "v1",
+        "source_title": "Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T12:35:09Z",
+        "updated_at": "2026-11-25T12:35:09Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.34276v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "This study combines gated inner-loop updates and cross-stage residuals with allocating saved parameters to more routed experts. Matched-budget studies favor a single-pass core at 25–35% of unrolled depth. After 1T tokens, 69B MLA and 51B KDA MoE models improve four-benchmark averages by 1.16 and 2.29 percentage points over parameter/FLOP-matched non-recurrent baselines. It informs compute-controlled sparse ranking experiments, but does not isolate loop reuse from every coupled design choice.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34276v1"
+          ]
+        },
+        "zh": {
+          "text": "该研究将门控循环状态更新、跨阶段残差与更多路由专家结合。在参数和计算量匹配的实验中，单次核心深度占展开深度25%–35%的配置较优。预训练1万亿 token 后，690亿参数 MLA 与510亿参数 KDA MoE 相比匹配的非循环基线，四项基准均值分别提高1.16和2.29个百分点。可借鉴稀疏排序的预算控制实验，但不能将组合设计的全部收益归于参数复用。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34276v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.34276"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.34821",
+      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Shanghai Artificial Intelligence Laboratory; Singapore Management University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.34821"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find that parameter revisit itself buys almost nothing. We argue that revisit only offers a freedom an MoE already has, i.e., trading experts for depth (more layers, fewer experts each) at fixed parameters. First, at matched budgets, we decompose the state-of-the-art looped recipe, with revisit last. A non-revisit control retains all the gain. Most comes from network shape, and the rest from residual scale. We prove this scale acts as a lower learning rate on revisited layers. This helps under AdamW's uneven layer step sizes, but disappears under Muon, which keeps them nearly equal. Second, beyond matched budgets, we evaluate revisit by adding compute at fixed parameters. One extra visit gains more than doubling the experts. Yet without revisit, a deeper standard MoE at equal parameters and compute obtains 90.2% of that gain under Muon. Overall, gains come from network shape, the optimizer and added compute, which a standard MoE can adopt. Accordingly, we propose LoopTitan-Base as a stronger MoE baseline. Under Muon, it matches the strongest looped recipe without revisit or residual scale. We open-source LoopTitan and release 17 pretrained models (including LoopTitan-Base and the control). Our experiment record is public as GitHub issues, with predictions pre-registered and the full exploration history kept. This is our Phase 1 technical report, laying the foundation for follow-up studies.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.34821v1",
+        "source_version": "v1",
+        "source_title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T18:04:31Z",
+        "updated_at": "2026-11-25T18:04:31Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.34821v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "LoopTitan controls network shape, residual scale and optimizer when evaluating parameter revisit in MoE. In its matched-budget recipe a non-revisit control retains all gains; with added compute, a deeper non-revisit model obtains 90.2% of the revisit gain under Muon. The Phase 1 study motivates stronger depth/expert/optimizer controls for ranking scaling experiments rather than a universal conclusion that looping cannot help.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34821v1"
+          ]
+        },
+        "zh": {
+          "text": "LoopTitan 在评估 MoE 参数复用时控制网络形状、残差缩放与优化器。在所研究的匹配预算配方中，不复用参数的对照保留了全部收益；增加计算时，Muon 下更深的非复用模型获得了复用方案90.2%的收益。这份第一阶段研究提醒排序 scaling 实验同时控制深度、专家划分和优化器，不能据此断言循环在所有条件下都无效。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34821v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.34821"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.34492",
+      "title": "FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of Illinois Urbana-Champaign; University of Tübingen; Xi’an Jiaotong University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.34492"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Recurrent-depth language models generate each token by iterating a shared block of layers until its hidden state converges. Inference methods for these models decide when to stop the iteration, yet every token still starts from random noise and pays the full cost of converging. We show that where the iteration starts is a second, independent lever. A token's fixed point is predictable from the state at which the previous token stopped, after a learned change of coordinates, and we introduce FlyingStart, a linear warm start that is fitted in closed form on the frozen model and costs under 5% of one loop. The iteration and its stopping rule are unchanged, so the exit criterion certifies the same distance to the fixed point from any start: a better start removes loops at unchanged accuracy. On Huginn-0125, FlyingStart matches the accuracy of the strongest training-free baseline with 14--19% fewer decoding layers, raises batched throughput by 16--18% in two serving engines, and adds a further 10--14% on top of self-speculative decoding. A contraction analysis predicts the number of loops saved on all four models we study, including one where the prediction was recorded before any evaluation, and token by token on Huginn, and it identifies when a warm start pays off: the saving grows with the number of loops a model needs to converge.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.34492v1",
+        "source_version": "v1",
+        "source_title": "FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T14:51:50Z",
+        "updated_at": "2026-11-25T14:51:50Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.34492v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "FlyingStart fits a closed-form linear map on a frozen recurrent-depth model to initialize each token from the previous token’s converged state, costing under 5% of one loop. With unchanged iteration and stopping rules, Huginn-0125 uses 14–19% fewer decoding layers at matched accuracy and gains 16–18% batched throughput in two engines. Fixed-point guarantees rely on the analyzed contraction conditions; reuse may inform iterative ranking, but recommendation transfer is untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34492v1"
+          ]
+        },
+        "zh": {
+          "text": "FlyingStart 在冻结的循环深度模型上拟合闭式线性映射，用前一 token 的收敛状态初始化下一 token，开销小于一轮循环的5%。迭代和停止规则不变时，Huginn-0125 在匹配准确率下减少14%–19%的解码层数，两种服务引擎的批量吞吐提高16%–18%。固定点保证依赖论文分析的收缩条件；可借鉴迭代排序的状态复用，推荐迁移尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34492v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.34492"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.34667",
+      "title": "Learning to Be Truncated: Preparing LLM Checkpoints for SVD Compression",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "EcoCloud, EPFL",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.34667"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Compression based on singular value decomposition (SVD) often requires subsequent fine-tuning or weight correction to mitigate performance degradation. Budget-specific optimization must be repeated for different compression ratios. We introduce LLift, which prepares a pretrained model for SVD compression across ratios without further fine-tuning. LLift fine-tunes a low-rank approximation at a single ratio using the original model as a teacher. We merge the learned updates into the original weights while preserving the complementary components excluded from the training forward pass. We apply SVD to the prepared model's target matrices and reuse the decompositions at different truncation ranks. On LLaMA-7B, we demonstrate accuracy gains across three compression ratios using a single prepared model. The gains extend across model families, model sizes, and SVD compression operators. We analyze gradients and an early training update to provide local evidence that updates learned at one ratio can benefit compression at other ratios. These results show that LLift can improve compression across deployment budgets without fine-tuning each compressed model separately.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.34667v1",
+        "source_version": "v1",
+        "source_title": "Learning to Be Truncated: Preparing LLM Checkpoints for SVD Compression",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T16:35:40Z",
+        "updated_at": "2026-11-25T16:35:40Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.34667v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "LLift prepares checkpoints for multiple SVD compression ratios by teacher-guided fine-tuning at one rank, merging updates while preserving excluded weight components, then reusing SVD decompositions at different ranks. LLaMA-7B improves across three ratios, with extensions to other model families, sizes and operators. It suggests amortizing preparation across ranking deployment budgets; preparation still requires training, and CTR transfer is untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34667v1"
+          ]
+        },
+        "zh": {
+          "text": "LLift 先在一个低秩配置上用原模型作教师微调，再将更新合回原权重并保留训练时未使用的补空间，最后复用同一组奇异值分解以适配不同压缩率。LLaMA-7B 在三个压缩率下改善，实验也扩展到其他模型家族、规模和算子。可借鉴一次准备、多种部署预算的思路；准备阶段仍需训练，尚未验证 CTR 迁移。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34667v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.34667"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.33268",
+      "title": "JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of California, San Diego; Carnegie Mellon University; University of Wisconsin–Madison; National University of Singapore",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.33268"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Attention over long sequences is a major computational bottleneck in video generation, which can be alleviated through sparsity and low-bit quantization. We propose JetDiffusion, a video generation system built on trainable Video Sparse Quantized Attention (VSQA), with custom inference kernels that combine native NVFP4 computation and kernel fusion. At 90% sparsity, VSQA accelerates attention by 8-29x compared with FlashAttention on different hardwares. To further accelerate video generation, we combine VSQA with NVFP4 linear quantization and step distillation. Although each technique can individually preserve generation quality, jointly adapting to all three remains challenging, particularly under aggressive NVFP4 quantization. Through empirical studies, we develop an effective staged training recipe that enables stable adaptation to quantization, sparsity, and few-step denoising. On Wan2.1-14B, the resulting model achieves 273x end-to-end video generation speedup on the RTX 5090 while maintaining comparable video quality.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.33268v1",
+        "source_version": "v1",
+        "source_title": "JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention",
+        "retrieved_at": "2026-11-26T23:10:28Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T18:59:48Z",
+        "updated_at": "2026-11-24T18:59:48Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.33268v1",
+        "verified_at": "2026-11-26T23:10:28Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "JetDiffusion combines trainable sparse NVFP4 attention with fused kernels; at 90% sparsity the attention operator is 8–29x faster than FlashAttention across tested hardware. Its 273x end-to-end result on Wan2.1-14B/RTX 5090 additionally combines linear quantization and step distillation through staged adaptation. Sparse low-bit kernels may inform long-history serving, but the combined video-system speedup is not an isolated attention gain or demonstrated ranking result.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33268v1"
+          ]
+        },
+        "zh": {
+          "text": "该视频生成系统将可训练的 NVFP4 稀疏注意力与融合内核结合；90%稀疏度下，注意力算子在测试硬件上比 FlashAttention 快8–29倍。Wan2.1-14B 在 RTX 5090 上的273倍端到端加速还叠加了线性层量化和步数蒸馏，并采用分阶段适配。可借鉴长历史服务中的低比特稀疏内核；整体视频系统加速不能归因于单一注意力算子，也不代表排序收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-27",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33268v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-26T23:10:28Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.33268"
       },
       "change_history": [],
       "reading_tier": null

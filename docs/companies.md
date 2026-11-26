@@ -7,13 +7,13 @@
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
 - [Meta](#company-meta) (72)
-- [ByteDance / TikTok](#company-bytedance-tiktok) (31)
+- [ByteDance / TikTok](#company-bytedance-tiktok) (32)
 - [Alibaba](#company-alibaba) (71)
-- [Meituan](#company-meituan) (13)
+- [Meituan](#company-meituan) (15)
 - [Tencent](#company-tencent) (38)
 - [Google](#company-google) (29)
 - [LinkedIn](#company-linkedin) (8)
-- [NetEase](#company-netease) (2)
+- [NetEase](#company-netease) (3)
 - [Kuaishou](#company-kuaishou) (45)
 - [Huawei](#company-huawei) (19)
 - [Baidu](#company-baidu) (11)
@@ -123,6 +123,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [KRAFTON AI](#company-krafton-ai) (1)
 - [PayPal](#company-paypal) (1)
 - [actAVA AI](#company-actava-ai) (1)
+- [MemTensor](#company-memtensor) (1)
 
 <a id="company-meta"></a>
 
@@ -236,6 +237,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [SepLRM: A Foundation Model Paradigm for Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-10356) · 2026 · Core
 - [Twindex: Index Cache Offloading with Coarse-to-Fine Selection for Long-Context Sparse-Attention Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-25078) · 2026 · Related
 - [On-Policy Morphing into Hybrid Attention Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-24809) · 2026 · Related
+- [Mixture-of-Loops Transformer](related/architecture-innovations-beyond-recommendation.md#paper-2611-34923) · 2026 · Related
 
 <a id="company-alibaba"></a>
 
@@ -330,6 +332,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Latent Residual Reasoning for Ranking in Generative Recommendation](topics/efficiency-deployment.md#paper-2610-36890) · 2026 · Core
 - [SDG: State-Dependent Gating at Chunk Boundaries for Linear Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-26637) · 2026 · Related
 - [LongCat Recall Sparse Attention: Co-Designing Key Organization and Retrieval for Long-Context Inference](related/architecture-innovations-beyond-recommendation.md#paper-2611-27233) · 2026 · Related
+- [RankCast: Phase-Aware Rank Balancing in MoE Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-33542) · 2026 · Related
+- [Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation](related/architecture-innovations-beyond-recommendation.md#paper-2611-34276) · 2026 · Related
 
 <a id="company-tencent"></a>
 
@@ -427,6 +431,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [Climber: Toward Efficient Scaling Laws for Large Recommendation Models](topics/scaling-law-theory.md#paper-2502-09888) · 2025 · Core
 - [Climber-Pilot](related/generative-recommendation.md#paper-2602-13581) · 2026 · Related
+- [Multi-Modal Causal Disentanglement for Multi-Domain Sequential Audio Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-33628) · 2026 · Core
 
 <a id="company-kuaishou"></a>
 
@@ -1270,3 +1275,9 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## actAVA AI
 
 - [ET: Efficient Transfer from Softmax to Hybrid Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-31770) · 2026 · Related
+
+<a id="company-memtensor"></a>
+
+## MemTensor
+
+- [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](related/architecture-innovations-beyond-recommendation.md#paper-2611-34051) · 2026 · Related

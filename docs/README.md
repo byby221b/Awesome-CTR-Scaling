@@ -9,7 +9,7 @@
 - [Scaling Law & Theory](topics/scaling-law-theory.md) (20) — Empirical laws, scaling recipes and theoretical limits for recommendation models.
 - [Scalable Architecture](topics/scalable-architecture.md) (42) — Transformer, mixer and sparse architectures built to scale industrial ranking.
 - [Unified Feature & Sequence Modeling](topics/unified-feature-sequence-modeling.md) (21) — Joint modeling of feature interactions, user histories and behavioral sequences.
-- [Foundation Models & Multi-Scenario](topics/foundation-models-multi-scenario.md) (24) — Shared foundations, multi-task learning and transfer across scenarios.
+- [Foundation Models & Multi-Scenario](topics/foundation-models-multi-scenario.md) (25) — Shared foundations, multi-task learning and transfer across scenarios.
 - [Efficiency & Deployment](topics/efficiency-deployment.md) (42) — Training, inference and deployment techniques that make model scaling practical.
 
 ## Related work
@@ -21,7 +21,7 @@
 - [Knowledge Distillation & Compression](related/knowledge-distillation-compression.md) (18) — Transferring, compressing and deploying larger recommendation models.
 - [Engineering & Serving](related/engineering-serving.md) (53) — Systems, serving infrastructure and hardware-aware optimization.
 - [Retrieval & Reranking Scaling](related/retrieval-reranking-scaling.md) (68) — Scaling retrieval and reranking stages of recommendation pipelines.
-- [Architecture Innovations Beyond Recommendation](related/architecture-innovations-beyond-recommendation.md) (392) — Transferable ideas from general-purpose model architecture research.
+- [Architecture Innovations Beyond Recommendation](related/architecture-innovations-beyond-recommendation.md) (404) — Transferable ideas from general-purpose model architecture research.
 - [Other](related/other.md) (24) — Adjacent research, diagnostics and other relevant recommendation methods.
 
 ## Tag vocabulary
