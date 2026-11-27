@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-24 papers · Updated 2026-11-27
+25 papers · Updated 2026-11-28
 
 <a id="paper-2411-13700"></a>
 
@@ -103,3 +103,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2611-31951"></a>
 
 - **User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems**: UF2O maintains separate recommendation views for multiple foundation models and combines their scores adaptively for each user, avoiding direct alignment of heterogeneous embedding spaces. Combining four foundation models on four datasets improves static and sequential recommendation, with gains up to 7% over the strongest fusion baseline. Its contribution is user-specific score fusion of complementary representations; the evidence does not establish industrial serving or scaling-law gains. — [Paper](https://arxiv.org/abs/2611.31951) (KAIST · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-34436"></a>
+
+- **Grounding User Preferences in Shared Multimodal Concepts for Recommendation**: MKGE assigns canonical identities to recurring visual-textual concepts, grounds user histories in those concepts, and combines direct user-item evidence with concept-mediated preferences. On three public benchmarks it outperforms the compared collaborative, knowledge-graph, multimodal and LLM/MLLM recommenders across six metrics; removing or rewiring user-concept links particularly harms low-activity users. Shared semantic coordinates offer a reusable user-modeling component for ranking, but the evidence does not establish a CTR scaling law or production-scale gain. — [Paper](https://arxiv.org/abs/2611.34436) (Fudan University · arXiv 2026). Reading priority: Unrated.

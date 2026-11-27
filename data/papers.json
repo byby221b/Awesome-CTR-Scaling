@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-11-27",
+    "updated": "2026-11-28",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -63710,6 +63710,189 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.33268"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.34436",
+      "title": "Grounding User Preferences in Shared Multimodal Concepts for Recommendation",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Fudan University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.34436"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Multimodal recommendation has substantially advanced item understanding by incorporating rich visual and textual content. Yet user preferences are still commonly encoded as implicit signals tied to individual items, leaving recurring semantic factors without persistent identities that can be shared across items. We introduce MKGE, a multimodal knowledge graph framework that represents these factors as canonical, addressable concepts. MKGE induces a domain-adaptive concept vocabulary from item images and titles, grounds each user's interaction history in supported concepts, and jointly models direct user-item evidence and concept-mediated preference signals. By turning recurring semantics into shared coordinates, MKGE enables evidence from different items to accumulate around the same preference factors. Extensive experiments on three public benchmarks demonstrate that MKGE consistently outperforms collaborative, knowledge-graph, multimodal, and recent LLM/MLLM-based recommenders across all six reported metrics. Controlled studies further demonstrate the importance of canonical concept identities and personalized user-concept correspondence, with especially pronounced gains over removing or rewiring the user graph for low-activity users. These results establish canonical multimodal concepts as effective units for preference modeling and transfer. Code, constructed knowledge graphs, and prompts are available at this https URL.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.34436v1",
+        "source_version": "v1",
+        "source_title": "Grounding User Preferences in Shared Multimodal Concepts for Recommendation",
+        "retrieved_at": "2026-11-27T23:08:59Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T14:20:51Z",
+        "updated_at": "2026-11-25T14:20:51Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.34436v1",
+        "verified_at": "2026-11-27T23:08:59Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "MKGE assigns canonical identities to recurring visual-textual concepts, grounds user histories in those concepts, and combines direct user-item evidence with concept-mediated preferences. On three public benchmarks it outperforms the compared collaborative, knowledge-graph, multimodal and LLM/MLLM recommenders across six metrics; removing or rewiring user-concept links particularly harms low-activity users. Shared semantic coordinates offer a reusable user-modeling component for ranking, but the evidence does not establish a CTR scaling law or production-scale gain.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34436v1"
+          ]
+        },
+        "zh": {
+          "text": "MKGE 为反复出现的图文概念建立统一身份，把用户历史映射到这些概念，再结合直接用户—物品证据与概念路径预测偏好。三项公开基准的六个指标均优于论文比较的协同、知识图谱、多模态和大模型推荐方法；移除或重连用户—概念关系时，低活跃用户受影响尤其明显。可借鉴的是让不同物品上的偏好证据在共享语义坐标上累积，尚不能据此推断 CTR 规模定律或生产规模收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.34436v1"
+          ]
+        }
+      },
+      "aliases": [
+        "MKGE"
+      ],
+      "added_at": "2026-11-27T23:08:59Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.34436"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.33468",
+      "title": "Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of Wisconsin-Madison; Microsoft",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.33468"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "A looped language model repeatedly applies the same block to its hidden state before predicting each token. The number of passes is its recurrent depth. Increasing this depth gives the model more computation per token with the same parameters. Can the shared block learn from the predictions it makes at greater depth? Following prior work, we retrofit pretrained OLMo-2-1B with a shared recurrent block and continue mid-training over varying recurrent depths. In the four-pass model, additional passes mainly redistribute probability among tokens that already rank highly after one pass. We use the continuations generated at greater depth to train only the shared block through a single pass, without reference answers or correctness filtering. We call this transfer preference write-back. Write-back further improves one-pass and multi-pass accuracy on most tasks. At their target depths, the updated models outperform a non-recurrent control matched for mid-training data and token budget on all six mathematical reasoning benchmarks, with a mean relative gain in accuracy of up to 46.2% across tasks. At four-pass inference, one-pass training outperforms full-depth training on the same targets in the model with input injection. This advantage disappears in the matched model without injection. On GSM8K, using the updated block only on passes two through four recovers nearly the entire four-pass gain, showing that an update learned in one pass can improve later applications of the same block.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.33468v1",
+        "source_version": "v1",
+        "source_title": "Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models",
+        "retrieved_at": "2026-11-27T23:08:59Z",
+        "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-24T21:45:09Z",
+        "updated_at": "2026-11-24T21:45:09Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.33468v1",
+        "verified_at": "2026-11-27T23:08:59Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Preference write-back uses continuations from deeper loops to train a shared recurrent block in one pass, without reference answers or correctness filtering. Retrofitted OLMo-2-1B models outperform a non-recurrent control matched for mid-training data and token budget on six mathematical reasoning benchmarks, with up to 46.2% mean relative accuracy gain. The one-pass-training advantage over full-depth training at four-pass inference depends on input injection and disappears without it. This suggests reusing deeper computation as a training signal for shared-depth rankers, but CTR transfer and compute-matched gains remain unestablished.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33468v1"
+          ]
+        },
+        "zh": {
+          "text": "偏好回写用深层循环生成的续写，训练共享模块的一次执行，不需要参考答案或正确性筛选。改造后的 OLMo-2-1B 在六项数学推理基准上优于中期训练数据和 token 预算匹配的非循环对照，跨任务平均相对准确率增益最高46.2%。四轮推理时，单轮训练优于全深度训练的现象依赖输入注入，去掉注入后优势消失。可借鉴用较深计算产生训练信号、供共享深度排序模块复用；论文并未建立 CTR 迁移效果或等计算预算下的收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33468v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-27T23:08:59Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.33468"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.33844",
+      "title": "When Rerankers Work Together: Better and Faster Reranking without Joint Training",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Southern University of Science and Technology",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.33844"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Standalone reranker quality does not determine its value in a multistage RAG pipeline. We systematically study heterogeneous rerankers composed without joint training, spanning lexical, single-vector, late-interaction, and joint query-context scoring. Two lightweight semantic coarse scorers, Cache-Pointwise and Cache-Shapley, learn from passage relevance labels and share cacheable representations and linear-time singleton inference. Under matched candidates and budgets, we compare cascades with stage-removal references to measure evidence retention, repair and breakage, reader accuracy, and online pruning cost. On NoLiMa 32K with Gemma, inserting these scorers before CrossEncoder or Provence improves answer accuracy by 4.02-9.43 percentage points while accelerating online pruning by 1.57-1.88x relative to the corresponding reranker alone. Cache-Pointwise composed with ColBERTv2 through reciprocal rank fusion improves accuracy by 4.60 points at 1.36x speedup over direct ColBERTv2. The stage-removal comparisons reveal an asymmetry: a cascade can outperform its final reranker alone while underperforming its coarse selector alone. Two readers, a second multi-hop dataset, and three-stage extensions show that the gains depend on the reader, reranker pairing, and stage configuration. These findings demonstrate a practical route to better and faster reranking without joint training and motivate studying stage order, candidate budgets, and rank fusion as determinants of composition quality.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.33844v1",
+        "source_version": "v1",
+        "source_title": "When Rerankers Work Together: Better and Faster Reranking without Joint Training",
+        "retrieved_at": "2026-11-27T23:08:59Z",
+        "license": "http://creativecommons.org/licenses/by/4.0/"
+      },
+      "source_dates": {
+        "published_at": "2026-11-25T06:15:15Z",
+        "updated_at": "2026-11-25T06:15:15Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.33844v1",
+        "verified_at": "2026-11-27T23:08:59Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "This study composes independently trained rerankers using cacheable lightweight semantic coarse scorers, cascades and rank fusion. With matched candidates and budgets on NoLiMa 32K/Gemma, coarse scoring before CrossEncoder or Provence raises answer accuracy by 4.02–9.43 percentage points and accelerates online pruning by 1.57–1.88x versus the corresponding reranker alone. A cascade can still underperform its coarse selector alone, and gains vary with reader, pairing and stage configuration. The transferable lesson for ranking is to evaluate stage-removal controls and end-to-end quality/cost; the reported metrics are RAG answer accuracy and pruning speed, not CTR.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33844v1"
+          ]
+        },
+        "zh": {
+          "text": "该研究用可缓存的轻量语义粗排器，将独立训练的重排器通过级联或排名融合组合。NoLiMa 32K/Gemma 上，在候选与预算匹配时，给 CrossEncoder 或 Provence 加粗排使回答准确率提高4.02–9.43个百分点，在线剪枝加速1.57–1.88倍，比较对象是对应精排器单独运行。级联仍可能不如粗排器单独运行，收益随答案生成模型、模型配对和阶段配置变化。可借鉴在排序链路中加入移除阶段的对照并评估整体质量与成本；这些数值是检索增强问答的准确率和剪枝速度，不是 CTR 收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.33844v1"
+          ]
+        }
+      },
+      "added_at": "2026-11-27T23:08:59Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.33844"
       },
       "change_history": [],
       "reading_tier": null

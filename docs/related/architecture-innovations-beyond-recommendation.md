@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-404 papers · Updated 2026-11-27
+405 papers · Updated 2026-11-28
 
 <a id="paper-2606-16825"></a>
 
@@ -1623,3 +1623,7 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-33268"></a>
 
 - **JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention**: JetDiffusion combines trainable sparse NVFP4 attention with fused kernels; at 90% sparsity the attention operator is 8–29x faster than FlashAttention across tested hardware. Its 273x end-to-end result on Wan2.1-14B/RTX 5090 additionally combines linear quantization and step distillation through staged adaptation. Sparse low-bit kernels may inform long-history serving, but the combined video-system speedup is not an isolated attention gain or demonstrated ranking result. — [Paper](https://arxiv.org/abs/2611.33268) (University of California, San Diego; Carnegie Mellon University; University of Wisconsin–Madison; National University of Singapore · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-33468"></a>
+
+- **Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models**: Preference write-back uses continuations from deeper loops to train a shared recurrent block in one pass, without reference answers or correctness filtering. Retrofitted OLMo-2-1B models outperform a non-recurrent control matched for mid-training data and token budget on six mathematical reasoning benchmarks, with up to 46.2% mean relative accuracy gain. The one-pass-training advantage over full-depth training at four-pass inference depends on input injection and disappears without it. This suggests reusing deeper computation as a training signal for shared-depth rankers, but CTR transfer and compute-matched gains remain unestablished. — [Paper](https://arxiv.org/abs/2611.33468) (University of Wisconsin-Madison; Microsoft · arXiv 2026). Reading priority: Unrated.

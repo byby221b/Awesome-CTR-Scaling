@@ -20,9 +20,9 @@
 - [Generative Pre-training for CTR](related/generative-pre-training-for-ctr.md) (5) — Generative objectives and pre-training for discriminative CTR tasks.
 - [Knowledge Distillation & Compression](related/knowledge-distillation-compression.md) (18) — Transferring, compressing and deploying larger recommendation models.
 - [Engineering & Serving](related/engineering-serving.md) (53) — Systems, serving infrastructure and hardware-aware optimization.
-- [Retrieval & Reranking Scaling](related/retrieval-reranking-scaling.md) (68) — Scaling retrieval and reranking stages of recommendation pipelines.
-- [Architecture Innovations Beyond Recommendation](related/architecture-innovations-beyond-recommendation.md) (404) — Transferable ideas from general-purpose model architecture research.
-- [Other](related/other.md) (24) — Adjacent research, diagnostics and other relevant recommendation methods.
+- [Retrieval & Reranking Scaling](related/retrieval-reranking-scaling.md) (69) — Scaling retrieval and reranking stages of recommendation pipelines.
+- [Architecture Innovations Beyond Recommendation](related/architecture-innovations-beyond-recommendation.md) (405) — Transferable ideas from general-purpose model architecture research.
+- [Other](related/other.md) (25) — Adjacent research, diagnostics and other relevant recommendation methods.
 
 ## Tag vocabulary
 

@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-68 papers · Updated 2026-11-27
+69 papers · Updated 2026-11-28
 
 <a id="paper-2603-04816"></a>
 
@@ -279,3 +279,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2611-28645"></a>
 
 - **PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search**: PROSPER uses LLMs for sparse first-stage product retrieval while preserving literal matches such as brands and model identifiers. A residual component reinforces underweighted literal terms, and a top-k lexical window encourages early sparsification. Offline evaluations and online A/B tests report retrieval improvements and revenue gains in industrial hybrid retrieval, without numerical magnitudes in the abstract. Its relevance to scaling is combining semantic expansion with deployable sparse recall while protecting exact product intent. — [Paper](https://arxiv.org/abs/2611.28645) (Alibaba; Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences; University of Amsterdam · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-33844"></a>
+
+- **When Rerankers Work Together: Better and Faster Reranking without Joint Training**: This study composes independently trained rerankers using cacheable lightweight semantic coarse scorers, cascades and rank fusion. With matched candidates and budgets on NoLiMa 32K/Gemma, coarse scoring before CrossEncoder or Provence raises answer accuracy by 4.02–9.43 percentage points and accelerates online pruning by 1.57–1.88x versus the corresponding reranker alone. A cascade can still underperform its coarse selector alone, and gains vary with reader, pairing and stage configuration. The transferable lesson for ranking is to evaluate stage-removal controls and end-to-end quality/cost; the reported metrics are RAG answer accuracy and pruning speed, not CTR. — [Paper](https://arxiv.org/abs/2611.33844) (Southern University of Science and Technology · arXiv 2026). Reading priority: Unrated.

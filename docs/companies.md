@@ -25,7 +25,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Yandex](#company-yandex) (6)
 - [JD](#company-jd) (7)
 - [VK](#company-vk) (2)
-- [Microsoft](#company-microsoft) (11)
+- [Microsoft](#company-microsoft) (12)
 - [Walmart](#company-walmart) (2)
 - [Snap](#company-snap) (4)
 - [Xiaohongshu](#company-xiaohongshu) (10)
@@ -612,6 +612,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [ELDR: Expert-Locality-Aware Decode Routing for PD-Disaggregated MoE Serving](related/architecture-innovations-beyond-recommendation.md#paper-2607-00466) · 2026 · Related
 - [Multi-GPU MoE Inference with Adaptive Expert Offloading](related/architecture-innovations-beyond-recommendation.md#paper-2611-10219) · 2026 · Related
 - [BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation](related/architecture-innovations-beyond-recommendation.md#paper-2611-11761) · 2026 · Related
+- [Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-33468) · 2026 · Related
 
 <a id="company-walmart"></a>
 
