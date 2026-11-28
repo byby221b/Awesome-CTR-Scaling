@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-405 papers · Updated 2026-11-28
+409 papers · Updated 2026-11-29
 
 <a id="paper-2606-16825"></a>
 
@@ -1627,3 +1627,19 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-33468"></a>
 
 - **Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models**: Preference write-back uses continuations from deeper loops to train a shared recurrent block in one pass, without reference answers or correctness filtering. Retrofitted OLMo-2-1B models outperform a non-recurrent control matched for mid-training data and token budget on six mathematical reasoning benchmarks, with up to 46.2% mean relative accuracy gain. The one-pass-training advantage over full-depth training at four-pass inference depends on input injection and disappears without it. This suggests reusing deeper computation as a training signal for shared-depth rankers, but CTR transfer and compute-matched gains remain unestablished. — [Paper](https://arxiv.org/abs/2611.33468) (University of Wisconsin-Madison; Microsoft · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-33952"></a>
+
+- **DuoMI: Dual Mutual Information Regularization for Expert Reuse in Looped Transformers**: DuoMI regularizes two kinds of expert reuse in looped MoE Transformers: overall expert usage should not strongly change across rounds, while an individual token should retain some experts and switch others within a target range. Training uses soft routing distributions; inference uses unchanged sparse top-k and no added parameters. On a looped OLMoE backbone with experts shared by adjacent layers, the mean on 15 tasks rose from 50.08% to 51.82%. This suggests a routing diagnostic and constraint for repeated-depth sparse rankers; the experiment does not measure CTR. — [Paper](https://arxiv.org/abs/2611.33952) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-32877"></a>
+
+- **Simultaneously Boosting Efficiency and Capability for Linear Attention via Adaptive Channel Compression and Activation Purification**: ACCAP-LA compresses channels inside query, key and value projection while preserving feature information via adaptive compression and activation purification; a focused kernel and self-gating form the lightweight linear-attention module. The study estimates 79.17% fewer attention-module parameters and 77.5% fewer FLOPs than standard linear attention; a ViT with 5.8 million total parameters reached 79.4% ImageNet-1K top-1 accuracy. Channel budgeting may transfer to long-history encoders, but the evidence is in vision. — [Paper](https://arxiv.org/abs/2611.32877) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-32954"></a>
+
+- **LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving**: LoomKV uses calibrated lossless coding for BF16 key/value data in CPU/SSD caches and the GPU pool. The former decompresses directly into GPU pages; the latter packs variable-length records for a fused attention kernel. Across nine models, BF16 KV used 0.71 times raw size. When external tiers already held the working set, pool mode fit 1.31–1.34 times as many GPU tokens. Prefix reuse and concurrency gains depend on which cache tier is constrained, a useful consideration for ranking services with reusable long histories. — [Paper](https://arxiv.org/abs/2611.32954) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-30205"></a>
+
+- **PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency**: PackLoop groups speculative positions into a GPU row that already reads a loop’s key/value cache, instead of allocating new rows for speculative work. This targets concurrent serving where cache reads, not positions within a row, dominate. Across 164 tested load points on three GPUs and four Ouro models, it beat the best alternative schedule at 161 points (median 1.25 times, up to 1.76 times). Output was token-identical in FP32, including sampling and early exit. This gives a batching idea for shared-depth generative ranking, subject to its workload and numerical conditions. — [Paper](https://arxiv.org/abs/2611.30205) (arXiv 2026). Reading priority: Unrated.
