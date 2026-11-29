@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-141 papers · Updated 2026-11-29
+141 papers · Updated 2026-11-30
 
 <a id="paper-2605-12617"></a>
 
@@ -570,4 +570,4 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2611-25738"></a>
 
-- **CACO: Coverage-Aware Coordinated Optimization for Continuous Generative Retrieval**: CACO coordinates the queries produced by frozen flow-matching or diffusion retrievers so that a fixed retrieval budget covers complementary items. A lightweight adjustment network learns from label-free coverage estimates and counterfactual query replacement through non-differentiable ANN search. On eight public benchmarks and a 24-partition industrial dataset, it reports up to 23.7% Recall@100 improvement and 0.5–3.0% extra inference latency. It offers a way to improve generative recommendation coverage without simply issuing more queries. — [Paper](https://arxiv.org/abs/2611.25738) (Hunan University; Huazhong Agricultural University · arXiv 2026). Reading priority: Unrated.
+- **CACO: Coverage-Aware Coordinated Optimization for Continuous Generative Retrieval**: CACO coordinates queries from frozen flow-matching or diffusion retrievers to cover complementary items under a fixed budget. In v3, the problem statement distinguishes overlap from uncoordinated sampling and relevance drift from diversity-only guidance. The method uses retrieval frequencies from reference queries as a relevance proxy and counterfactual single-query replacement to estimate marginal coverage. It reports recall improvements in all 30 offline backbone–dataset combinations, and up to 23.7% and 23.9% gains in Recall@100 and Recall@400 over the strongest baseline with 0.5–3.0% more inference latency on the evaluated public and industrial benchmarks. It motivates reducing redundant retrieval before increasing the query budget. — [Paper](https://arxiv.org/abs/2611.25738) (Hunan University; Huazhong Agricultural University · arXiv 2026). Reading priority: Unrated.

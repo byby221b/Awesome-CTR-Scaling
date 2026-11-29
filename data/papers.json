@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -59793,38 +59793,38 @@
       ],
       "original_abstract": {
         "status": "verified",
-        "text": "Continuous generative retrievers powered by flow matching and diffusion sample multiple queries in item embedding space for parallel approximate nearest-neighbor (ANN) search under fixed retrieval budgets. However, optimizing distribution diversity or target-level interest separation ignores set-level retrieval geometry: sampled queries collapse onto overlapping ANN neighborhoods, while discrete top-K lookup and single-target supervision block end-to-end coverage optimization. We introduce CACO (Coverage-Aware Coordinated Optimization), a lightweight self-supervised post-training framework that coordinates queries from frozen flow-matching and diffusion retrievers toward complementary item coverage with negligible additional inference latency. CACO uses empirical retrieval frequencies across sampled reference queries as a relevance proxy, formulating a label-free coverage objective that improves recall across all 30 backbone-dataset settings in offline greedy selection experiments. To avoid the inference overhead of generating a large query pool, CACO employs a coordinated query adjustment network that combines inter-query bidirectional attention with gated relative directions, finally updating queries by bounded tangent-space projection and spherical retraction. During training, CACO applies tangential antithetic perturbations and measures each query's marginal gain via counterfactual single-query replacement, yielding an unbiased gradient estimator of smoothed set coverage across non-differentiable ANN search. On eight public benchmarks and an in-house 24-partition streaming industrial dataset, CACO improves Recall@100 by up to 23.7% and Recall@400 by up to 23.9% over the strongest baseline, cuts inter-query overlap by 53.3%-64.9%, and adds only 0.5%-3.0% inference latency.",
+        "text": "Continuous generative retrievers powered by flow matching and diffusion sample multiple queries in item embedding space for approximate nearest-neighbor (ANN) search under fixed budgets. However, existing generative retrievers can suffer from retrieval overlap under uncoordinated sampling, whereas explicit diversity guidance to broaden the candidate set may induce relevance drift as it lacks direct feedback on the value of additional items. We introduce CACO (Coverage-Aware Coordinated Optimization), a self-supervised post-training framework coordinating queries from frozen flow-matching and diffusion retrievers toward complementary item coverage with negligible latency overhead. Using empirical retrieval frequencies across sampled reference queries as a relevance proxy, CACO formulates a label-free coverage objective that improves recall across all 30 backbone-dataset settings in offline experiments. To avoid the overhead of sampling reference queries at inference, CACO employs a coordinated query adjustment network combining inter-query bidirectional attention with gated relative directions, updating queries via bounded tangent-space projection and spherical retraction. During training, CACO applies tangential antithetic perturbations and counterfactual single-query replacement to measure each query's marginal gain, yielding an unbiased gradient estimator of smoothed set coverage across non-differentiable ANN search. On eight public benchmarks and an in-house 24-partition streaming industrial dataset, CACO improves Recall@100 and Recall@400 by up to 23.7% and 23.9% over the strongest baseline, cuts inter-query overlap by 53.3%-64.9%, and adds only 0.5%-3.0% inference latency.",
         "language": "en",
-        "source_url": "https://arxiv.org/abs/2611.25738v1",
+        "source_url": "https://arxiv.org/abs/2611.25738v3",
+        "source_version": "v3",
         "source_title": "CACO: Coverage-Aware Coordinated Optimization for Continuous Generative Retrieval",
-        "source_version": "v1",
-        "retrieved_at": "2026-11-21T23:11:03Z",
+        "retrieved_at": "2026-11-29T23:05:52Z",
         "license": null
       },
       "source_dates": {
         "published_at": "2026-11-19T08:48:29Z",
-        "updated_at": "2026-11-19T08:48:29Z",
-        "source_version": "v1",
-        "source_url": "https://arxiv.org/abs/2611.25738v1",
-        "verified_at": "2026-11-21T23:11:03Z"
+        "updated_at": "2026-11-24T15:51:10Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2611.25738v3",
+        "verified_at": "2026-11-29T23:05:52Z"
       },
       "summaries": {
         "en": {
-          "text": "CACO coordinates the queries produced by frozen flow-matching or diffusion retrievers so that a fixed retrieval budget covers complementary items. A lightweight adjustment network learns from label-free coverage estimates and counterfactual query replacement through non-differentiable ANN search. On eight public benchmarks and a 24-partition industrial dataset, it reports up to 23.7% Recall@100 improvement and 0.5–3.0% extra inference latency. It offers a way to improve generative recommendation coverage without simply issuing more queries.",
+          "text": "CACO coordinates queries from frozen flow-matching or diffusion retrievers to cover complementary items under a fixed budget. In v3, the problem statement distinguishes overlap from uncoordinated sampling and relevance drift from diversity-only guidance. The method uses retrieval frequencies from reference queries as a relevance proxy and counterfactual single-query replacement to estimate marginal coverage. It reports recall improvements in all 30 offline backbone–dataset combinations, and up to 23.7% and 23.9% gains in Recall@100 and Recall@400 over the strongest baseline with 0.5–3.0% more inference latency on the evaluated public and industrial benchmarks. It motivates reducing redundant retrieval before increasing the query budget.",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-22",
+          "updated_at": "2026-11-30",
           "source_urls": [
-            "https://arxiv.org/abs/2611.25738v1"
+            "https://arxiv.org/abs/2611.25738v3"
           ]
         },
         "zh": {
-          "text": "CACO 调整冻结的流匹配或扩散召回器生成的多条查询，让固定召回预算覆盖更多互补商品。轻量网络用无标签覆盖估计和单查询替换来学习，跨过近似最近邻检索不可微的环节。在八个公开基准和一个含 24 个分区的工业数据集上，论文报告 Recall@100 最高提高 23.7%，推理延迟增加 0.5%–3.0%。可借鉴的是先减少查询间的重复召回，再考虑增加查询数量。",
+          "text": "CACO 调整冻结的流匹配或扩散召回器生成的多条查询，用固定预算召回更多互补商品。v3 强调了两类问题：不协调采样会重复召回；只追求多样性可能稀释相关性。方法用参考查询的召回频次估计相关性，再通过替换单条查询衡量它带来的新增覆盖。论文报告在 30 个骨干模型与数据集组合上召回率均有提升；在八个公开基准和一个含 24 个分区的工业数据集上，相比最强基线，Recall@100 和 Recall@400 最高分别提高 23.7% 和 23.9%，推理延迟增加 0.5%–3.0%。规模化召回可先减少查询间的重复，再判断是否需要扩大查询预算。",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-22",
+          "updated_at": "2026-11-30",
           "source_urls": [
-            "https://arxiv.org/abs/2611.25738v1"
+            "https://arxiv.org/abs/2611.25738v3"
           ]
         }
       },
@@ -59833,7 +59833,19 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.25738"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-11-29T23:08:05Z",
+          "kind": "paper_revision",
+          "fields": [
+            "original_abstract",
+            "source_dates",
+            "summaries"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.25738v3",
+          "source_version": "v3"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -64133,6 +64145,126 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.30205"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2606.04511",
+      "title": "SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.04511"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sparse attention reduces compute and memory bandwidth for long-context LLM inference. However, two key challenges remain: (1) KV cache capacity still grows with sequence length, and offloading to CPU memory introduces a PCIe transfer bottleneck; (2) sparse selection during prefill retains $O(T^2)$ complexity and can dominate attention cost at long contexts. We propose SparDA, a decoupled sparse attention architecture that introduces a fourth per-layer projection, the Forecast, alongside Query, Key, and Value. The Forecast predicts the KV blocks needed by the next layer, enabling lookahead selection that overlaps CPU-to-GPU prefetch with current-layer execution. Because Forecast is decoupled from the attention query, our GQA implementation uses one Forecast head per GQA group, reducing selection overhead versus the original multi-head selector. On the evaluated 8B models, SparDA adds <0.5% parameters and trains only the Forecast projections using attention-derived supervision from the frozen backbone. On two sparse-pretrained 8B models, SparDA maintains accuracy comparable to the full-query sparse-attention baseline while delivering up to 1.25$\\times$ prefill speedup and 1.7$\\times$ decode speedup over the sparse-attention offload baseline. By enabling larger feasible batch sizes on a single GPU, SparDA further reaches up to 5.3$\\times$ higher decode throughput than the non-offload sparse baseline on MiniCPM4.1-8B. Our adaptation to GLM-5.1 (754B MoE) also achieves accuracy comparable to native token-level DSA, extending the accuracy evaluation beyond block-sparse 8B models. Our source code is available at this https URL.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2606.04511",
+        "source_version": "v2",
+        "source_title": "SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference",
+        "retrieved_at": "2026-11-29T23:03:39Z",
+        "license": null
+      },
+      "source_dates": {
+        "published_at": "2026-06-03T06:42:05Z",
+        "updated_at": "2026-11-24T19:37:10Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2606.04511",
+        "verified_at": "2026-11-29T23:03:39Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "SparDA adds a Forecast projection that predicts which key/value blocks the next layer needs, so transfers from CPU memory can overlap the current layer’s computation. Grouped query attention shares one Forecast head per group to reduce selection cost. On two sparse-pretrained 8B models, prefill and decoding sped up by up to 1.25× and 1.7× versus sparse offload; the 754B GLM-5.1 adaptation in v2 extended the accuracy comparison to native token-level sparse attention, not the speedup claim. The separation of selection from attention may transfer to long-history ranking services; no CTR evidence is reported.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2606.04511"
+          ]
+        },
+        "zh": {
+          "text": "SparDA 增加一个独立投影，提前判断下一层需要哪些历史键值块，使 CPU 到 GPU 的搬运与当前层计算重叠。每组查询头共用一个预测头，进一步减少选块成本。两个已做稀疏预训练的 80 亿参数模型上，相比同样卸载缓存的稀疏基线，预填充和解码最高分别加速 1.25 倍和 1.7 倍。11 月修订版补充了 7540 亿参数 GLM-5.1 上的准确率对照，未把上述加速数字外推到该模型。长历史排序可借鉴跨层预取。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2606.04511"
+          ]
+        }
+      },
+      "added_at": "2026-11-29T23:08:05Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2606.04511"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.28550",
+      "title": "CCAMoE: Cache-Conditioned Adaptive Inference for Offloaded MoE",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.28550"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Expert offloading enables Mixture-of-Experts (MoE) inference on memory-constrained GPUs, but expert transfers and CPU execution limit decoding performance. Speculative decoding can mitigate these costs, yet separate draft weights consume scarce GPU memory and longer drafts increase verification demand. In this paper, we present CCAMoE, a unified runtime that coordinates adaptive speculative decoding with concurrent expert-cache updates. Its design has three key features: 1) Cache-only drafting, which reuses resident target experts to generate proposals and routing hints without separate draft weights; 2) Draft-guided cache updates, which anticipate expert demand and overlap transfers with computation to support subsequent drafting and verification; and 3) Cost-aware draft-length control, which balances expected acceptance against execution cost. Together, these mechanisms coordinate proposal generation and cache preparation through a shared evolving cache, improving proposal quality while reducing verification cost. Across various MoE models, GPU platforms, and workloads, CCAMoE consistently achieves the lowest decoding latency, with up to 2.33$\\times$ speedup over state-of-the-art baselines.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.28550",
+        "source_version": "v1",
+        "source_title": "CCAMoE: Cache-Conditioned Adaptive Inference for Offloaded MoE",
+        "retrieved_at": "2026-11-29T23:03:39Z",
+        "license": null
+      },
+      "source_dates": {
+        "published_at": "2026-11-21T04:15:13Z",
+        "updated_at": "2026-11-21T04:15:13Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.28550",
+        "verified_at": "2026-11-29T23:03:39Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "CCAMoE drafts speculative tokens using only experts already resident in GPU memory. Draft routing then predicts upcoming expert demand so transfers can overlap computation; draft length adapts to expected acceptance versus execution cost. The authors report up to a 2.33× decoding speedup over the compared baselines across MoE models, GPUs and workloads. This suggests coordinating expert caching and speculative compute when memory limits sparse generative ranking, without demonstrating recommendation gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28550"
+          ]
+        },
+        "zh": {
+          "text": "CCAMoE 只用显存里已有的专家起草候选 token，不另驻留草稿模型。草稿阶段的路由还能预估后续需要哪些专家，让搬运与计算重叠；系统再按候选接受率与验证成本调节起草长度。论文在多种 MoE 模型、GPU 和负载下报告解码最高加速 2.33 倍。显存受限的稀疏生成式排序可借鉴这种按路由提前搬运专家的做法，推荐收益仍需验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-11-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.28550"
+          ]
+        }
+      },
+      "added_at": "2026-11-29T23:08:05Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.28550"
       },
       "change_history": [],
       "reading_tier": null

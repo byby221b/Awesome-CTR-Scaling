@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-409 papers · Updated 2026-11-29
+411 papers · Updated 2026-11-30
 
 <a id="paper-2606-16825"></a>
 
@@ -1643,3 +1643,11 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-30205"></a>
 
 - **PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency**: PackLoop groups speculative positions into a GPU row that already reads a loop’s key/value cache, instead of allocating new rows for speculative work. This targets concurrent serving where cache reads, not positions within a row, dominate. Across 164 tested load points on three GPUs and four Ouro models, it beat the best alternative schedule at 161 points (median 1.25 times, up to 1.76 times). Output was token-identical in FP32, including sampling and early exit. This gives a batching idea for shared-depth generative ranking, subject to its workload and numerical conditions. — [Paper](https://arxiv.org/abs/2611.30205) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2606-04511"></a>
+
+- **SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference**: SparDA adds a Forecast projection that predicts which key/value blocks the next layer needs, so transfers from CPU memory can overlap the current layer’s computation. Grouped query attention shares one Forecast head per group to reduce selection cost. On two sparse-pretrained 8B models, prefill and decoding sped up by up to 1.25× and 1.7× versus sparse offload; the 754B GLM-5.1 adaptation in v2 extended the accuracy comparison to native token-level sparse attention, not the speedup claim. The separation of selection from attention may transfer to long-history ranking services; no CTR evidence is reported. — [Paper](https://arxiv.org/abs/2606.04511) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-28550"></a>
+
+- **CCAMoE: Cache-Conditioned Adaptive Inference for Offloaded MoE**: CCAMoE drafts speculative tokens using only experts already resident in GPU memory. Draft routing then predicts upcoming expert demand so transfers can overlap computation; draft length adapts to expected acceptance versus execution cost. The authors report up to a 2.33× decoding speedup over the compared baselines across MoE models, GPUs and workloads. This suggests coordinating expert caching and speculative compute when memory limits sparse generative ranking, without demonstrating recommendation gains. — [Paper](https://arxiv.org/abs/2611.28550) (arXiv 2026). Reading priority: Unrated.
