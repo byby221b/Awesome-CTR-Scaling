@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-411 papers · Updated 2026-11-30
+415 papers · Updated 2026-12-01
 
 <a id="paper-2606-16825"></a>
 
@@ -1646,8 +1646,24 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2606-04511"></a>
 
-- **SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference**: SparDA adds a Forecast projection that predicts which key/value blocks the next layer needs, so transfers from CPU memory can overlap the current layer’s computation. Grouped query attention shares one Forecast head per group to reduce selection cost. On two sparse-pretrained 8B models, prefill and decoding sped up by up to 1.25× and 1.7× versus sparse offload; the 754B GLM-5.1 adaptation in v2 extended the accuracy comparison to native token-level sparse attention, not the speedup claim. The separation of selection from attention may transfer to long-history ranking services; no CTR evidence is reported. — [Paper](https://arxiv.org/abs/2606.04511) (arXiv 2026). Reading priority: Unrated.
+- **SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference**: SparDA adds a Forecast projection that predicts which key/value blocks the next layer needs, so transfers from CPU memory can overlap the current layer’s computation. Grouped query attention shares one Forecast head per group to reduce selection cost. On two sparse-pretrained 8B models, prefill and decoding sped up by up to 1.25× and 1.7× versus sparse offload; the 754B GLM-5.1 adaptation in v2 extended the accuracy comparison to native token-level sparse attention, not the speedup claim. The separation of selection from attention may transfer to long-history ranking services; no CTR evidence is reported. — [Paper](https://arxiv.org/abs/2606.04511) (NeurIPS 2026). Reading priority: Unrated.
 
 <a id="paper-2611-28550"></a>
 
 - **CCAMoE: Cache-Conditioned Adaptive Inference for Offloaded MoE**: CCAMoE drafts speculative tokens using only experts already resident in GPU memory. Draft routing then predicts upcoming expert demand so transfers can overlap computation; draft length adapts to expected acceptance versus execution cost. The authors report up to a 2.33× decoding speedup over the compared baselines across MoE models, GPUs and workloads. This suggests coordinating expert caching and speculative compute when memory limits sparse generative ranking, without demonstrating recommendation gains. — [Paper](https://arxiv.org/abs/2611.28550) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-37471"></a>
+
+- **Scaling Laws for LLM Memory Sparsity**: This work fits loss against memory capacity, active parameters and training tokens using 421 endpoints from 44 configurations, including dense Transformers, token-indexed memory, product-key memory (PKM) and MoE. Its fits prefer PKM when capacity is abundant relative to computation, MoE in the middle, and dense models when compute is abundant relative to capacity. The mobile throughput advantage is a roofline estimate, not a deployed benchmark. The explicit capacity-versus-compute comparison can inform sparse ranking scaling experiments. — [Paper](https://arxiv.org/abs/2611.37471) (IDEAS Research Institute; University of Warsaw; Qualcomm AI Research; NVIDIA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-36205"></a>
+
+- **Grouped Mixture-of-Experts**: GMoE projects the hidden state into groups with independent routers and expert pools, then merges outputs. A training-aligned parameterization reuses existing fine-grained MoE recipes. At matched active compute, power-law fits estimate the fine-grained baseline needs about 1.79 times GMoE’s sparsity ratio to match validation loss. At 69B parameters after 5T tokens, it beat the fine-grained baseline on all 13 benchmarks. Per-group placement keeps dispatch local and removes routing-dependent imbalance across ranks in the tested design. — [Paper](https://arxiv.org/abs/2611.36205) (Meituan LongCat Team · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-36424"></a>
+
+- **cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs**: cuDNN implements fused persistent forward and backward kernels for five linear-attention variants on Blackwell. In small batch-times-head regimes, intra-device context partitioning or splitting the value width improves multiprocessor occupancy; surrounding normalization and gate transforms are fused. On GB200, the four delta-rule variants reach up to 7.1× forward and 8.1× backward speedup over reference Triton implementations. This is relevant to long-history training, but the ratios are kernel-level and baseline-specific. — [Paper](https://arxiv.org/abs/2611.36424) (NVIDIA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-36567"></a>
+
+- **Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals**: Loo-P scales recurrent visits and unique depths through structured residual weights and coordinated optimizer scaling. The weights are chosen on small proxies and add no learned parameters. On the studied language pretraining, it narrows but does not close the matched-compute gap to independent layers; in 3D reconstruction it improves pose and rendering quality with 34.6% fewer parameters at matched encoder compute. For repeated-depth ranking, a useful experimental design is to test whether repeated stages refine a common representation or need different transforms. — [Paper](https://arxiv.org/abs/2611.36567) (Adobe Research; Chinese University of Hong Kong; University of Wisconsin–Madison · arXiv 2026). Reading priority: Unrated.

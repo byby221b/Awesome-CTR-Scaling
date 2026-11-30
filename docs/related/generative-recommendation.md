@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-141 papers · Updated 2026-11-30
+143 papers · Updated 2026-12-01
 
 <a id="paper-2605-12617"></a>
 
@@ -571,3 +571,11 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2611-25738"></a>
 
 - **CACO: Coverage-Aware Coordinated Optimization for Continuous Generative Retrieval**: CACO coordinates queries from frozen flow-matching or diffusion retrievers to cover complementary items under a fixed budget. In v3, the problem statement distinguishes overlap from uncoordinated sampling and relevance drift from diversity-only guidance. The method uses retrieval frequencies from reference queries as a relevance proxy and counterfactual single-query replacement to estimate marginal coverage. It reports recall improvements in all 30 offline backbone–dataset combinations, and up to 23.7% and 23.9% gains in Recall@100 and Recall@400 over the strongest baseline with 0.5–3.0% more inference latency on the evaluated public and industrial benchmarks. It motivates reducing redundant retrieval before increasing the query budget. — [Paper](https://arxiv.org/abs/2611.25738) (Hunan University; Huazhong Agricultural University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-36946"></a>
+
+- **MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services**: MT-STAR builds semantic identifiers with both behavioral co-interest and geographic proximity, aligns context tokens through progressive training, and uses beam-guided preference optimization to incorporate request-specific accessibility. Relative to conventional dense retrieval, offline Order-Recall@30 increased by 35.79%; adding the geographic penalty reduced out-of-range top-30 candidates from 6.43% to 2.57%. The online control comparison showed a 0.26% relative UV_CTCVR lift. The reported deployment is Meituan hotels. — [Paper](https://arxiv.org/abs/2611.36946) (Meituan · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-37093"></a>
+
+- **Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation**: HPD allows bidirectional interactions across item semantic IDs while preserving coarse-to-fine dependency within an item: each masked ID contains an observed prefix and masked suffix. A staged recipe first learns new token parameters, then updates the entire network. In the evaluated three domains, final checkpoints improved Hit Rate and NDCG over corresponding autoregressive models at all reported cutoffs; the 8B LLaDA version was best or tied-best across 18 metric–domain pairs. The factorization is promising for generative retrieval; no online or serving result is stated. — [Paper](https://arxiv.org/abs/2611.37093) (Meta; University of Illinois Urbana-Champaign · arXiv 2026). Reading priority: Unrated.

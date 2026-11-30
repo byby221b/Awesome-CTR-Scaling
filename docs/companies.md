@@ -6,10 +6,10 @@
 
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
-- [Meta](#company-meta) (72)
+- [Meta](#company-meta) (73)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (32)
-- [Alibaba](#company-alibaba) (71)
-- [Meituan](#company-meituan) (15)
+- [Alibaba](#company-alibaba) (73)
+- [Meituan](#company-meituan) (17)
 - [Tencent](#company-tencent) (38)
 - [Google](#company-google) (29)
 - [LinkedIn](#company-linkedin) (8)
@@ -35,12 +35,12 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Liquid AI](#company-liquid-ai) (5)
 - [IBM (MIT-IBM Computing Research Lab)](#company-ibm-mit-ibm-computing-research-lab) (5)
 - [Perplexity AI](#company-perplexity-ai) (1)
-- [NVIDIA](#company-nvidia) (21)
+- [NVIDIA](#company-nvidia) (23)
 - [StepFun](#company-stepfun) (1)
-- [Adobe Research](#company-adobe-research) (2)
+- [Adobe Research](#company-adobe-research) (3)
 - [Unbox AI](#company-unbox-ai) (2)
 - [Kimi](#company-kimi) (1)
-- [Qualcomm AI Research](#company-qualcomm-ai-research) (3)
+- [Qualcomm AI Research](#company-qualcomm-ai-research) (4)
 - [Apple](#company-apple) (2)
 - [Infinigence AI](#company-infinigence-ai) (2)
 - [Orbital Industries](#company-orbital-industries) (1)
@@ -201,6 +201,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Learning Generative Ranking Policies for Whole-Page Optimization](related/retrieval-reranking-scaling.md#paper-2611-25527) · 2026 · Related
 - [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](related/engineering-serving.md#paper-2611-23910) · 2026 · Related
 - [HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation](related/knowledge-distillation-compression.md#paper-2611-29094) · 2026 · Related
+- [Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation](related/generative-recommendation.md#paper-2611-37093) · 2026 · Related
 
 <a id="company-bytedance-tiktok"></a>
 
@@ -314,6 +315,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [DNA: Unlocking Depth Scaling in CTR Models](topics/scalable-architecture.md#paper-2611-25659) · 2026 · Core
 - [PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search](related/retrieval-reranking-scaling.md#paper-2611-28645) · 2026 · Related
 - [LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-32590) · 2026 · Core
+- [DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-35395) · 2026 · Core
+- [From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search](related/retrieval-reranking-scaling.md#paper-2611-35508) · 2026 · Related
 
 <a id="company-meituan"></a>
 
@@ -334,6 +337,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [LongCat Recall Sparse Attention: Co-Designing Key Organization and Retrieval for Long-Context Inference](related/architecture-innovations-beyond-recommendation.md#paper-2611-27233) · 2026 · Related
 - [RankCast: Phase-Aware Rank Balancing in MoE Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-33542) · 2026 · Related
 - [Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation](related/architecture-innovations-beyond-recommendation.md#paper-2611-34276) · 2026 · Related
+- [MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services](related/generative-recommendation.md#paper-2611-36946) · 2026 · Related
+- [Grouped Mixture-of-Experts](related/architecture-innovations-beyond-recommendation.md#paper-2611-36205) · 2026 · Related
 
 <a id="company-tencent"></a>
 
@@ -725,6 +730,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [NVFP4-MLA: Unified FP4 KV-Cache Storage and Attention Computation for Multi-Head Latent Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-18972) · 2026 · Related
 - [Token2Tile: Token-Wise Sparse Attention with Tile Execution through a Low-Rank Space for Video DiTs](related/architecture-innovations-beyond-recommendation.md#paper-2611-17930) · 2026 · Related
 - [DeCo-Attention: Decompose to Compensate for Low-Precision Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-32035) · 2026 · Related
+- [Scaling Laws for LLM Memory Sparsity](related/architecture-innovations-beyond-recommendation.md#paper-2611-37471) · 2026 · Related
+- [cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs](related/architecture-innovations-beyond-recommendation.md#paper-2611-36424) · 2026 · Related
 
 <a id="company-stepfun"></a>
 
@@ -738,6 +745,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [Complete-muE: Optimal Hyperparameter Transfer and Scaling for MoE Models](related/architecture-innovations-beyond-recommendation.md#paper-2605-23893) · 2026 · Related
 - [ShellElastic: Scalable Elastic Pretraining with Simultaneous Maximal Updates and Hyperparameter Transfer](related/architecture-innovations-beyond-recommendation.md#paper-2610-15124) · 2026 · Related
+- [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](related/architecture-innovations-beyond-recommendation.md#paper-2611-36567) · 2026 · Related
 
 <a id="company-unbox-ai"></a>
 
@@ -759,6 +767,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [The Key to Going Linear](related/architecture-innovations-beyond-recommendation.md#paper-2607-07706) · 2026 · Related
 - [RankLane: Efficient MoE Prefill on Accelerators with Ranked Expert Capacities](related/architecture-innovations-beyond-recommendation.md#paper-2611-00421) · 2026 · Related
 - [AVQ-Attention-2: Adaptive Vector-Quantized Attention with Exact Local Blocks and Linear-Cost Training](related/architecture-innovations-beyond-recommendation.md#paper-2611-32989) · 2026 · Related
+- [Scaling Laws for LLM Memory Sparsity](related/architecture-innovations-beyond-recommendation.md#paper-2611-37471) · 2026 · Related
 
 <a id="company-apple"></a>
 
