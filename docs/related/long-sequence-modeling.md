@@ -6,7 +6,7 @@
 
 Long-history modeling, memory and compression for user behavior sequences.
 
-36 papers · Updated 2026-12-01
+37 papers · Updated 2026-12-02
 
 <a id="paper-2504-06780"></a>
 
@@ -151,3 +151,7 @@ Long-history modeling, memory and compression for user behavior sequences.
 <a id="paper-2609-37311"></a>
 
 - **ReMem: Rethinking Perception and Memory in Long-Context Recommendation Agents**: ReMem combines screenshot/OCR-based item perception with a bounded textual memory that updates sequentially over chunks of long recommendation histories. With fixed chunk and memory budgets, update calls grow linearly with history length. A multi-memory group-relative policy optimization variant trains the updater using recommendation-specific and end-task rewards. On three Amazon-derived datasets under a controlled post-retrieval protocol, the authors report an average relative 7.58% gain over the strongest reported baseline across search, ranking and judging. It offers a bounded-memory history-processing idea, with results limited to that experimental protocol. — [Paper](https://arxiv.org/abs/2609.37311) (The Hong Kong Polytechnic University; Nanyang Technological University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-40045"></a>
+
+- **Explainability-Guided History Distillation for Efficient Sequential Recommendation**: This retraining-free method scores historical interactions with post-hoc attribution and retains the most predictive positions offline, allowing the unchanged recommender to serve shorter histories. Across four dataset configurations and four backbone paradigms, Integrated Gradient-based selection outperformed recency truncation by an average of 11.5% while reducing inference GFLOPs. It suggests compressing ranking inputs using model-specific contribution estimates; the evidence does not include a production online test. — [Paper](https://arxiv.org/abs/2611.40045) (Capital One, AI Foundations · arXiv 2026). Reading priority: Unrated.

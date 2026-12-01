@@ -7,10 +7,10 @@
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
 - [Meta](#company-meta) (73)
-- [ByteDance / TikTok](#company-bytedance-tiktok) (32)
-- [Alibaba](#company-alibaba) (73)
+- [ByteDance / TikTok](#company-bytedance-tiktok) (33)
+- [Alibaba](#company-alibaba) (74)
 - [Meituan](#company-meituan) (17)
-- [Tencent](#company-tencent) (38)
+- [Tencent](#company-tencent) (39)
 - [Google](#company-google) (29)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (3)
@@ -29,8 +29,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Walmart](#company-walmart) (2)
 - [Snap](#company-snap) (4)
 - [Xiaohongshu](#company-xiaohongshu) (10)
-- [Amazon](#company-amazon) (9)
-- [Capital One](#company-capital-one) (2)
+- [Amazon](#company-amazon) (10)
+- [Capital One](#company-capital-one) (3)
 - [Shopify](#company-shopify) (3)
 - [Liquid AI](#company-liquid-ai) (5)
 - [IBM (MIT-IBM Computing Research Lab)](#company-ibm-mit-ibm-computing-research-lab) (5)
@@ -108,7 +108,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [NAVER](#company-naver) (1)
 - [OpenAI](#company-openai) (1)
 - [Mixedbread](#company-mixedbread) (1)
-- [Trip.com Group](#company-trip-com) (1)
+- [Trip.com Group](#company-trip-com) (2)
 - [Graphcore](#company-graphcore) (1)
 - [Netpreme](#company-netpreme) (1)
 - [Periodic Labs](#company-periodic-labs) (1)
@@ -239,6 +239,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Twindex: Index Cache Offloading with Coarse-to-Fine Selection for Long-Context Sparse-Attention Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-25078) · 2026 · Related
 - [On-Policy Morphing into Hybrid Attention Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-24809) · 2026 · Related
 - [Mixture-of-Loops Transformer](related/architecture-innovations-beyond-recommendation.md#paper-2611-34923) · 2026 · Related
+- [Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](related/generative-recommendation.md#paper-2611-40810) · 2026 · Related
 
 <a id="company-alibaba"></a>
 
@@ -317,6 +318,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-32590) · 2026 · Core
 - [DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-35395) · 2026 · Core
 - [From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search](related/retrieval-reranking-scaling.md#paper-2611-35508) · 2026 · Related
+- [OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking](topics/efficiency-deployment.md#paper-2611-40289) · 2026 · Core
 
 <a id="company-meituan"></a>
 
@@ -382,6 +384,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [CARE: Contrastive-Anchored Residual Encoding with Listwise Reconstruction for Retrieval-Oriented Semantic IDs](related/retrieval-reranking-scaling.md#paper-2611-20721) · 2026 · Related
 - [IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-28625) · 2026 · Related
 - [A Pipeline-Parallel System for Depth-Recurrent Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-30581) · 2026 · Related
+- [Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](related/generative-recommendation.md#paper-2611-40810) · 2026 · Related
 
 <a id="company-google"></a>
 
@@ -663,6 +666,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [User Embeddings are Superpositions of Interpretable Behavioral Modes](related/other.md#paper-2611-08487) · 2026 · Related
 - [Cluster-Guided Decoding with Trust-Region Constraints for Personalized Recommendation](related/retrieval-reranking-scaling.md#paper-2611-22163) · 2026 · Related
 - [MELODI: Similarity-Identity Decoupling for Lightweight Ranking](topics/efficiency-deployment.md#paper-2611-31940) · 2026 · Core
+- [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](related/generative-recommendation.md#paper-2611-40349) · 2026 · Related
 
 <a id="company-capital-one"></a>
 
@@ -670,6 +674,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [DP-Rec: Towards Dynamic Patching for Efficient Long-Sequence Recommendation](related/long-sequence-modeling.md#paper-2609-32215) · 2026 · Related
 - [From Clicks to Intent: Cross-Platform Session Embeddings with LLM-Distilled Taxonomy for Financial Services Recommendations](related/knowledge-distillation-compression.md#paper-2606-26277) · 2026 · Related
+- [Explainability-Guided History Distillation for Efficient Sequential Recommendation](related/long-sequence-modeling.md#paper-2611-40045) · 2026 · Related
 
 <a id="company-shopify"></a>
 
@@ -1200,6 +1205,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## Trip.com Group
 
 - [Better Rankers, Worse Retrievers: The Hidden Cost of RL Post-Training in Generative Recommendation](related/generative-recommendation.md#paper-2611-22838) · 2026 · Related
+- [LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation](related/generative-recommendation.md#paper-2611-41409) · 2026 · Related
 
 <a id="company-graphcore"></a>
 
@@ -1290,4 +1296,4 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 ## MemTensor
 
-- [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](related/architecture-innovations-beyond-recommendation.md#paper-2611-34051) · 2026 · Related
+- [KDA+: Understanding and Mitigating Recurrent State Instability](related/architecture-innovations-beyond-recommendation.md#paper-2611-34051) · 2026 · Related

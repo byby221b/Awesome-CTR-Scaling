@@ -6,7 +6,7 @@
 
 Transferring, compressing and deploying larger recommendation models.
 
-18 papers · Updated 2026-12-01
+18 papers · Updated 2026-12-02
 
 <a id="paper-2411-16122"></a>
 
@@ -62,7 +62,7 @@ Transferring, compressing and deploying larger recommendation models.
 
 <a id="paper-2611-01568"></a>
 
-- **Search-Aware On-Policy Self-Distillation with Sibling Alignment for Generative Recommendation**: SA-OPSD targets the beam-search states most vulnerable to pruning under a fixed distillation budget. It combines evolving-boundary sampling with confidence-decoupled branch distillation to preserve sibling preferences from a privileged self-teacher, reporting gains on an industrial dataset and two public domains. — [Paper](https://arxiv.org/abs/2611.01568) (Kuaishou Technology; University of Amsterdam; Huazhong University of Science and Technology · arXiv 2026). Reading priority: Unrated.
+- **Search-Aware On-Policy Self-Distillation with Sibling Alignment for Generative Recommendation**: SA-OPSD distills the preferences of a privileged self-teacher at the student's own beam-search states. Within a fixed budget, it prioritizes states near pruning and separates target-token calibration from preferences among competing sibling branches. The experiments use three public Amazon Reviews 2018 categories: Industrial and Scientific, Office Products, and Musical Instruments. SA-OPSD leads the reported metrics on Industrial and Scientific and Musical Instruments. On Office Products it leads three of four metrics, but V-STAR scores slightly higher on NDCG@10 (0.1340 vs 0.1334). — [Paper](https://arxiv.org/abs/2611.01568) (Kuaishou Technology; University of Amsterdam; Huazhong University of Science and Technology · arXiv 2026). Reading priority: Unrated.
 
 <a id="paper-2611-01129"></a>
 

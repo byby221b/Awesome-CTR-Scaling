@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-143 papers · Updated 2026-12-01
+146 papers · Updated 2026-12-02
 
 <a id="paper-2605-12617"></a>
 
@@ -579,3 +579,15 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2611-37093"></a>
 
 - **Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation**: HPD allows bidirectional interactions across item semantic IDs while preserving coarse-to-fine dependency within an item: each masked ID contains an observed prefix and masked suffix. A staged recipe first learns new token parameters, then updates the entire network. In the evaluated three domains, final checkpoints improved Hit Rate and NDCG over corresponding autoregressive models at all reported cutoffs; the 8B LLaDA version was best or tied-best across 18 metric–domain pairs. The factorization is promising for generative retrieval; no online or serving result is stated. — [Paper](https://arxiv.org/abs/2611.37093) (Meta; University of Illinois Urbana-Champaign · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-41409"></a>
+
+- **LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation**: LAMP scores each candidate’s complete semantic ID under multiple learned intent slots in one forward pass, then pools the scores, preserving dependence among the codes within an item. Training-only language alignment helps the slots specialize. Across three Amazon domains and three seeds, NDCG@10 improved 25.0–29.9% over RPG. With the same Qwen3-0.6B backbone, single-request p95 latency was 4.7–11.9× faster than MiniOneRec-SFT-AR. The transferable idea is parallel whole-ID scoring; these are benchmark results, not production ranking gains. — [Paper](https://arxiv.org/abs/2611.41409) (The Hong Kong University of Science and Technology; Trip.com Group · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-40810"></a>
+
+- **Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation**: Omni-SID learns discrete codes over frozen multimodal embeddings by combining reconstruction, preservation of query margins near retrieval boundaries, and coarse-prefix agreement gated by shared evidence. A deterministic pairwise margin condition characterizes when top-k order survives quantization. One code assignment supports several downstream retrieval and ranking consumers. Evaluation uses matched code budgets to separate tokenizer retention from upstream representation gains; production benefits are not established. — [Paper](https://arxiv.org/abs/2611.40810) (ByteDance; Tencent; University of Chinese Academy of Sciences; Beijing University of Posts and Telecommunications · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-40349"></a>
+
+- **Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?**: SimPos separates two structures flattened by semantic-ID generation: the chronological order of interactions and the residual-quantization hierarchy within each item. Separate attention biases model these axes without adding trainable parameters. Across four recommendation datasets with multiple backbones and residual tokenizers, Recall@5 improved by up to 24.88% relative to the tested positional encodings. This motivates preserving item-level code structure when adapting Transformer position schemes to recommendation. — [Paper](https://arxiv.org/abs/2611.40349) (University of Illinois Chicago; Amazon; Stanford University · arXiv 2026). Reading priority: Unrated.

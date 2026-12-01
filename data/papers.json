@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -46257,21 +46257,23 @@
       },
       "summaries": {
         "en": {
-          "text": "SA-OPSD targets the beam-search states most vulnerable to pruning under a fixed distillation budget. It combines evolving-boundary sampling with confidence-decoupled branch distillation to preserve sibling preferences from a privileged self-teacher, reporting gains on an industrial dataset and two public domains.",
+          "text": "SA-OPSD distills the preferences of a privileged self-teacher at the student's own beam-search states. Within a fixed budget, it prioritizes states near pruning and separates target-token calibration from preferences among competing sibling branches. The experiments use three public Amazon Reviews 2018 categories: Industrial and Scientific, Office Products, and Musical Instruments. SA-OPSD leads the reported metrics on Industrial and Scientific and Musical Instruments. On Office Products it leads three of four metrics, but V-STAR scores slightly higher on NDCG@10 (0.1340 vs 0.1334).",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-04",
+          "updated_at": "2026-12-02",
           "source_urls": [
-            "https://arxiv.org/abs/2611.01568v1"
+            "https://arxiv.org/html/2611.01568v1#S4.SS1",
+            "https://arxiv.org/html/2611.01568v1#S4.SS2"
           ]
         },
         "zh": {
-          "text": "SA-OPSD在固定蒸馏预算下，优先监督学生束搜索中最容易被裁剪的状态。方法结合演化边界采样和置信度解耦的分支蒸馏，保留特权自教师对兄弟分支的偏好，并在工业数据集及两个公开领域报告提升。",
+          "text": "SA-OPSD 在学生自己的束搜索状态上做自蒸馏。它把有限的蒸馏预算优先用在接近剪枝边界的状态，并分别学习目标词元的概率和同一前缀下其他分支的相对顺序。实验使用 Amazon Reviews 2018 的三个公开品类：工业与科学用品、办公用品、乐器。方法在工业与科学用品和乐器上领先；在办公用品上四项指标领先三项，NDCG@10 略低于 V-STAR（0.1334 对 0.1340）。",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-04",
+          "updated_at": "2026-12-02",
           "source_urls": [
-            "https://arxiv.org/abs/2611.01568v1"
+            "https://arxiv.org/html/2611.01568v1#S4.SS1",
+            "https://arxiv.org/html/2611.01568v1#S4.SS2"
           ]
         }
       },
@@ -46280,7 +46282,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.01568v1"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-01T23:09:34Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "summaries"
+          ],
+          "source_url": "https://arxiv.org/html/2611.01568v1#S4.SS1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -63128,7 +63139,7 @@
     },
     {
       "id": "2611.34051",
-      "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+      "title": "KDA+: Understanding and Mitigating Recurrent State Instability",
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "MemTensor; USTC; HKUST(GZ); SUSTech; SJTU; HKUST; kexue.fm",
@@ -63143,38 +63154,38 @@
       ],
       "original_abstract": {
         "status": "verified",
-        "text": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators whose directional gains accumulate across tokens, triggering exponential state growth even without new writes. To resolve this, we propose \\model{}, employing symmetric erasure to ensure non-expansive state propagation and decay-regulated residual writing to preserve writing flexibility. Theoretically, we establish an $O(\\sqrt{T})$ upper bound on recurrent state growth while retaining chunkwise parallel computation. Experiments on ~1.6B parameter models show that \\model{} achieves stable training alongside improved long-context retrieval. Compared to GDN-2, it boosts the 128K average RULER score by 6.80 points in the recurrent setting and average accuracy across nine downstream tasks by 0.62 points in the hybrid setting.",
+        "text": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators whose directional gains accumulate across tokens, triggering exponential state growth even without new writes. To resolve this, we draw on the symmetric delta update of Kimi Delta Attention (KDA) to develop KDA+, which introduces independent channel-wise erase and write gates while preserving non-expansive state propagation and uses decay-regulated residual writing to preserve flexibility. Theoretically, we establish an $O(\\sqrt{T})$ upper bound on recurrent state growth while retaining chunkwise parallel computation. Experiments on 1.6B parameter models show that KDA+ achieves stable training alongside improved long-context retrieval. Compared to GDN-2, it boosts the 128K average RULER score by 6.80 points in the recurrent setting and average accuracy across nine downstream tasks by 0.62 points in the hybrid setting.",
         "language": "en",
-        "source_url": "https://arxiv.org/abs/2611.34051v1",
-        "source_version": "v1",
-        "source_title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
-        "retrieved_at": "2026-11-26T23:10:28Z",
+        "source_url": "https://arxiv.org/abs/2611.34051v3",
+        "source_version": "v3",
+        "source_title": "KDA+: Understanding and Mitigating Recurrent State Instability",
+        "retrieved_at": "2026-12-01T23:09:12Z",
         "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
       },
       "source_dates": {
         "published_at": "2026-11-25T09:30:49Z",
-        "updated_at": "2026-11-25T09:30:49Z",
-        "source_version": "v1",
-        "source_url": "https://arxiv.org/abs/2611.34051v1",
-        "verified_at": "2026-11-26T23:10:28Z"
+        "updated_at": "2026-11-30T06:29:12Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2611.34051v3",
+        "verified_at": "2026-12-01T23:09:12Z"
       },
       "summaries": {
         "en": {
-          "text": "Stable GDN-2 traces recurrent instability to asymmetric erasure and combines symmetric non-expansive erasure with decay-regulated residual writing. It bounds recurrent state growth by O(sqrt(T)), where T is sequence length, while retaining chunkwise parallelism. At about 1.6B parameters, it improves 128K RULER by 6.80 points in recurrent models and nine-task average accuracy by 0.62 points in hybrid models over GDN-2. The state-control mechanism is relevant to long-history ranking, which remains untested.",
+          "text": "KDA+ builds on KDA’s symmetric delta update with separate channel-wise erase and write gates and decay-regulated residual writing. It preserves non-expansive state propagation and establishes an O(sqrt(T)) state-norm growth bound while retaining chunkwise parallelism. The reported 1.6B-model comparisons with GDN-2 give +6.80 points on 128K RULER for recurrent models and +0.62 points averaged over nine tasks for hybrid models. These numerical results were already reported; the revision clarifies the formulation and model identity. Stable recurrent-state design may inform long-history ranking, without demonstrated recommendation gains.",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-27",
+          "updated_at": "2026-12-02",
           "source_urls": [
-            "https://arxiv.org/abs/2611.34051v1"
+            "https://arxiv.org/abs/2611.34051v3"
           ]
         },
         "zh": {
-          "text": "Stable GDN-2 将递归状态失稳追溯到非对称擦除，改用不扩张状态的对称擦除和受衰减约束的残差写入。保留分块并行，同时将状态增长上界限制为 O(√T)，T 为序列长度。约16亿参数实验中，相比 GDN-2，递归模型的128K RULER提高6.80分，混合模型九项任务平均准确率提高0.62个百分点。状态控制机制可供长历史排序参考，推荐效果仍需验证。",
+          "text": "KDA+ 基于 KDA 的对称 Delta 更新，分别设置逐通道擦除门和写入门，并用衰减调节残差写入。状态传播保持非扩张，状态范数增长上界为 O(sqrt(T))，同时保留分块并行。原报告的 16 亿参数模型相对 GDN-2，循环模型在 128K RULER 上高 6.80 点，混合模型在九项任务平均高 0.62 点；这些数值不是本次新增结果。修订明确了模型名称和更新形式，可为长历史排序的状态稳定性设计提供参考，尚无推荐收益验证。",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-27",
+          "updated_at": "2026-12-02",
           "source_urls": [
-            "https://arxiv.org/abs/2611.34051v1"
+            "https://arxiv.org/abs/2611.34051v3"
           ]
         }
       },
@@ -63183,8 +63194,32 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.34051"
       },
-      "change_history": [],
-      "reading_tier": null
+      "change_history": [
+        {
+          "at": "2026-12-01T23:09:34Z",
+          "kind": "paper_revision",
+          "fields": [
+            "original_abstract",
+            "source_dates",
+            "summaries"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.34051v3",
+          "source_version": "v3"
+        },
+        {
+          "at": "2026-12-01T23:09:34Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "aliases",
+            "title"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.34051v3"
+        }
+      ],
+      "reading_tier": null,
+      "aliases": [
+        "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability"
+      ]
     },
     {
       "id": "2611.33625",
@@ -63248,7 +63283,7 @@
     },
     {
       "id": "2611.33257",
-      "title": "One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks",
+      "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "Xi’an Jiaotong-Liverpool University",
@@ -63263,38 +63298,38 @@
       ],
       "original_abstract": {
         "status": "verified",
-        "text": "Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory costs of long-sequence modeling. From the perspective of test-time regression (TTR), the state matrix can be viewed as an online-learned regression model, where keys and values serve as inputs and targets respectively, and queries are used to read from the model. From this perspective, the effectiveness of state learning depends not only on the update rule but also on how the key-value learning pairs used for state updates are constructed. While existing work has largely focused on how the state is updated and organized, we investigate how the learning pairs used for state updates are constructed. To this end, we propose Sliding-Window Gated DeltaNet (SWGDN), which replaces short convolutions in Delta-Rule linear attention with sliding-window attention to perform content-dependent local aggregation of projected queries, keys, and values. Our experiments show that SWGDN makes the key-value pairs used in consecutive updates more similar in both GDN2 and KDA. In SWGDN, carrying information from the same token across updates can help the recurrent state reinforce a previously learned association. The local mixing strategy can be incorporated into any Delta-Rule-based linear attention architecture without changing its state update equations or chunkwise parallel algorithms. We apply this strategy to two Delta-Rule variants, GDN2 and KDA, and experimental results demonstrate that SWGDN outperforms the original Delta-Rule baseline across multiple benchmarks.",
+        "text": "Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory costs of long-sequence modeling. From the perspective of test-time regression (TTR), the state matrix can be viewed as an online-learned regression model, where keys and values serve as inputs and targets respectively, and queries are used to read from the model. From this perspective, the effectiveness of state learning depends not only on the update rule but also on how the key-value learning pairs used for state updates are constructed. While existing work has largely focused on how the state is updated and organized, we investigate how the learning pairs used for state updates are constructed. To this end, we propose Sliding-Window Gated DeltaNet (SWGDN), which replaces short convolutions in Delta-Rule linear attention with sliding-window attention to perform content-dependent local aggregation of projected queries, keys, and values. Our experiments show that SWGDN makes the key-value pairs used in consecutive updates more similar than the baseline. The local mixing strategy can be incorporated into any Delta-Rule-based linear attention architecture without changing its state update equations or chunkwise parallel algorithms. We apply this strategy to two Delta-Rule variants, GDN2 and KDA, at the 340M-parameter scale. Experimental results demonstrate that SWGDN outperforms the original Delta-Rule baselines across multiple benchmarks.",
         "language": "en",
-        "source_url": "https://arxiv.org/abs/2611.33257v1",
-        "source_version": "v1",
-        "source_title": "One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks",
-        "retrieved_at": "2026-11-26T23:10:28Z",
+        "source_url": "https://arxiv.org/abs/2611.33257v2",
+        "source_version": "v2",
+        "source_title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
+        "retrieved_at": "2026-12-01T23:09:12Z",
         "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
       },
       "source_dates": {
         "published_at": "2026-11-24T17:34:05Z",
-        "updated_at": "2026-11-24T17:34:05Z",
-        "source_version": "v1",
-        "source_url": "https://arxiv.org/abs/2611.33257v1",
-        "verified_at": "2026-11-26T23:10:28Z"
+        "updated_at": "2026-11-30T08:13:57Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2611.33257v2",
+        "verified_at": "2026-12-01T23:09:12Z"
       },
       "summaries": {
         "en": {
-          "text": "SWGDN replaces short convolutions with sliding-window attention to construct content-dependent local query/key/value mixtures, without changing delta-state updates or chunkwise parallel algorithms. On GDN2 and KDA, consecutive learning pairs become more similar and multiple benchmark results improve over the original baselines. Repeated local evidence may strengthen memory associations in long-history models, but no CTR experiment is established.",
+          "text": "SWGDN replaces short convolutions with sliding-window attention to aggregate local projected queries, keys and values without changing Delta state updates or chunkwise parallel algorithms. At 340M parameters, GDN2 and KDA variants improve over their original baselines on multiple benchmarks. Consecutive key-value pairs are observed to be more similar than the baseline; this observation is not a causal explanation of the gains. The local mixing choice may inform efficient long-history ranking models, which are not evaluated here.",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-27",
+          "updated_at": "2026-12-02",
           "source_urls": [
-            "https://arxiv.org/abs/2611.33257v1"
+            "https://arxiv.org/abs/2611.33257v2"
           ]
         },
         "zh": {
-          "text": "SWGDN 用滑动窗口注意力替换短卷积，按内容聚合局部查询、键和值，不改变 delta 状态更新或分块并行算法。在 GDN2 和 KDA 上，相邻更新使用的键值对更加相似，多项基准优于原始模型。可借鉴通过重复局部证据强化长期记忆关联的思路，但尚无 CTR 实验证据。",
+          "text": "SWGDN 用滑窗注意力取代短卷积，按内容聚合局部的查询、键和值，不改变 Delta 状态更新或分块并行算法。3.4 亿参数的 GDN2 和 KDA 版本在多项基准上优于各自原基线。实验观察到相邻更新的键值对更相似，但这不构成收益的因果解释。长历史排序可借鉴其局部混合方式，论文未验证推荐效果。",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-27",
+          "updated_at": "2026-12-02",
           "source_urls": [
-            "https://arxiv.org/abs/2611.33257v1"
+            "https://arxiv.org/abs/2611.33257v2"
           ]
         }
       },
@@ -63303,8 +63338,32 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.33257"
       },
-      "change_history": [],
-      "reading_tier": null
+      "change_history": [
+        {
+          "at": "2026-12-01T23:09:34Z",
+          "kind": "paper_revision",
+          "fields": [
+            "original_abstract",
+            "source_dates",
+            "summaries"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.33257v2",
+          "source_version": "v2"
+        },
+        {
+          "at": "2026-12-01T23:09:34Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "aliases",
+            "title"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.33257v2"
+        }
+      ],
+      "reading_tier": null,
+      "aliases": [
+        "One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks"
+      ]
     },
     {
       "id": "2611.34923",
@@ -64758,6 +64817,435 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.36567"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.40289",
+      "title": "OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Taobao & Tmall Group of Alibaba",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Architecture",
+        "Serving",
+        "Multi-task",
+        "Ads"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.40289"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-11-30T02:32:44Z",
+        "updated_at": "2026-11-30T02:32:44Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.40289v1",
+        "verified_at": "2026-12-01T23:09:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Unified ranking, which replaces the retrieval-and-ranking cascade with one model, is gaining attention in recommendation, but industrial advertising systems tightly couple each stage with bidding, candidate filtering, and business rules, making wholesale replacement costly. We pursue an incremental path: stages retain their decision roles while their models and computation are progressively merged, so later stages continue earlier computation rather than restarting. We instantiate this design as OmniPreRank, a multitask Transformer that merges computation across a filter within pre-ranking. Shallow and Deep heads at two depths of a shared backbone each predict a ranking signal and the transaction value used for bidding. The shallow round scores all candidates; after bidding and engine-side filtering, the deep round resumes from retained candidates' intermediate states. GPU state caching and request routing enable continuation across requests, while lowlatency data exchange between the prediction and GPU bidding services keeps the second bidding call within the latency budget. Deployed with a 16,000 $\\to$ 2,000 $\\to$ 400 funnel, OmniPreRank improves consistency with fine-ranking at both depths and increases RPM by 2.14%, retaining 91.1% of the RPM gain of full-candidate deep scoring, with 36.7% fewer prediction machines than the complete production fleet serving separate LTR and GMV models under equal request load. Fully deployed in production, OmniPreRank represents a practical step toward unified ranking, enabling successive decisions to share one model and progressively reuse computation.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.40289v1",
+        "source_version": "v1",
+        "source_title": "OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking",
+        "retrieved_at": "2026-12-01T23:09:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "OmniPreRank shares a multitask Transformer across two pre-ranking depths: a shallow pass scores all candidates, then a deep pass resumes retained candidates from GPU-cached intermediate states after bidding and filtering. In a deployed 16,000→2,000→400 funnel, RPM rose 2.14%, retaining 91.1% of the gain from deep scoring all candidates. Under equal request load, prediction machines fell 36.7% relative to the complete production prediction fleet serving separate LTR and GMV models. This supports progressive computation reuse in ranking cascades; the machine reduction is not a claim about total infrastructure.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40289v1"
+          ]
+        },
+        "zh": {
+          "text": "OmniPreRank 用同一个多任务 Transformer 做两轮预排序：浅层先给全部候选打分，竞价筛选后，深层从 GPU 缓存的中间状态接着算。在 16,000→2,000→400 的生产漏斗中，RPM 提高 2.14%，保留了全候选深层打分收益的 91.1%。同请求负载下，相比原先分别运行 LTR 和 GMV 模型的完整生产预测集群，预测机减少 36.7%；这不是总体基础设施降幅。可借鉴的是保留各阶段决策，同时复用模型和中间计算。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40289v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-01T23:09:34Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.40289"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.40710",
+      "title": "CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking",
+      "collection": "core",
+      "category": "scalable-architecture",
+      "affiliation": "China Mobile / Migu Music Co., Ltd.; Nankai University; Computer Network Information Center, Chinese Academy of Sciences",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Architecture",
+        "Feature Interaction",
+        "Token Mixing"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.40710"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-11-30T08:58:06Z",
+        "updated_at": "2026-11-30T08:58:06Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.40710v1",
+        "verified_at": "2026-12-01T23:09:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Industrial ranking models need expressive feature interactions without increasing serving cost. RankMixer uses parameter-free token mixing and independent per-token feed-forward networks (P-FFNs). We propose CC-RankMixer, a view-centered training parameterization that couples P-FFNs through a shared weight center while preserving view-specific transformations through multiplicative offsets. The learned effective weights fold exactly into ordinary independent P-FFNs before deployment, preserving the deployed P-FFN graph and its theoretical inference computation. We derive cross-view gradient coupling and effective-weight updates to characterize how shared and specialized learning signals interact. Using the original ranking loss with Adagrad, CC-RankMixer improves both AUC and LogLoss over RankMixer on KuaiRand-27K, MovieLens-1M, and industrial music. On industrial music, AUC increases from 0.7119 to 0.7245 and LogLoss decreases from 0.6190 to 0.6103. A five-day online A/B test observes gains of 3.83% in duration per play and 7.41% in duration per user. Measured view CKA and cross-view gradient-cosine statistics show greater representation similarity and alignment, providing empirical support for coordinated learning across views.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.40710v1",
+        "source_version": "v1",
+        "source_title": "CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking",
+        "retrieved_at": "2026-12-01T23:09:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "CC-RankMixer trains per-token feed-forward networks around a shared weight center while multiplicative offsets preserve feature-view-specific transformations. The effective weights fold exactly into independent FFNs before deployment, preserving the inference graph and theoretical computation. Industrial-music AUC rose from 0.7119 to 0.7245; a five-day online A/B test reported duration-per-play and duration-per-user gains of 3.83% and 7.41%. It offers a training-side way to coordinate ranking features without adding inference operators.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40710v1"
+          ]
+        },
+        "zh": {
+          "text": "CC-RankMixer 让不同特征视角的逐 token 前馈网络共享权重中心，再用乘性偏移保留各自变换。训练结束后，权重可精确折叠成原来的独立前馈层，推理图和理论计算量不变。工业音乐数据的 AUC 从 0.7119 提高到 0.7245；五天线上 A/B 中，单次播放时长和人均时长分别提高 3.83% 和 7.41%。可借鉴的是在训练阶段协调特征学习，不额外增加推理算子。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40710v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-01T23:09:34Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.40710"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.41409",
+      "title": "LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "The Hong Kong University of Science and Technology; Trip.com Group",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.41409"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-11-30T15:32:56Z",
+        "updated_at": "2026-11-30T15:32:56Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.41409v1",
+        "verified_at": "2026-12-01T23:09:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommenders retrieve next items by predicting discrete semantic IDs (SIDs), yet existing decoders face an acute tension among index resolution, decoding efficiency, and multi-intent expressiveness. Autoregressive decoders serialize long codes across multiple backbone passes and risk pruning valid targets via beam search. Parallel decoders score flat codes in one pass, but predicting a single set of position-wise marginals breaks intra-item codeword coupling and can tie unsupported \"ghost\" tuples with plausible purchases. We introduce LAMP (Language-Aligned Multi-Intent Parallel Decoding), a single-pass generative recommender that preserves codeword coupling by scoring each candidate's complete ID under multiple learned intent slots before pooling via LogSumExp. During training, a soft winner-take-all mixture loss concentrates gradients on slots that better explain the observed target, while two training-only bidirectional language objectives -- next-title prediction and item-text-to-SID alignment through the shared code head -- anchor slot specialization in discrete code space at zero inference cost. Across three Amazon domains and three seeds, LAMP improves NDCG@10 by 25.0-29.9% over RPG; on the same Qwen3-0.6B backbone, it outperforms MiniOneRec-SFT-AR by 89.2-127.9% while cutting single-request p95 latency by 4.7x-11.9x and raising batched throughput by 13.4x-78.3x. Controlled ablations confirm that bidirectional grounding significantly widens the four-slot advantage over single-readout baselines across all three domains, while item-text alignment yields its largest lifts on low-frequency targets (+37.5-71.8%). LAMP further transfers to training-free SimHash IDs, improves on Toys from 0.6B to 4B parameters, and ranks a resampled one-million-item catalog in 24.0 ms at p95.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.41409v1",
+        "source_version": "v1",
+        "source_title": "LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation",
+        "retrieved_at": "2026-12-01T23:09:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "LAMP scores each candidate’s complete semantic ID under multiple learned intent slots in one forward pass, then pools the scores, preserving dependence among the codes within an item. Training-only language alignment helps the slots specialize. Across three Amazon domains and three seeds, NDCG@10 improved 25.0–29.9% over RPG. With the same Qwen3-0.6B backbone, single-request p95 latency was 4.7–11.9× faster than MiniOneRec-SFT-AR. The transferable idea is parallel whole-ID scoring; these are benchmark results, not production ranking gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.41409v1"
+          ]
+        },
+        "zh": {
+          "text": "LAMP 在一次前向中，按多个意图分别给候选的完整语义 ID 打分，再汇总得分，保留单个物品内部各码的依赖。语言对齐只用于训练，帮助意图分工。三个 Amazon 品类、三个随机种子下，NDCG@10 相对 RPG 提高 25.0%–29.9%；使用相同 Qwen3-0.6B 骨干时，单请求 p95 延迟相较 MiniOneRec-SFT-AR 提速 4.7–11.9 倍。可借鉴的是完整 ID 的并行评分，结果仍限于所测基准。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.41409v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-01T23:09:34Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.41409"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.40810",
+      "title": "Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "ByteDance; Tencent; University of Chinese Academy of Sciences; Beijing University of Posts and Telecommunications",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.40810"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-11-30T09:51:49Z",
+        "updated_at": "2026-11-30T09:51:49Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.40810v1",
+        "verified_at": "2026-12-01T23:09:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Continuous multimodal embeddings and discrete semantic identifiers (SIDs) address complementary objectives: the former aligns heterogeneous observations in a metric space, whereas the latter allocates a finite catalog code budget for generative indexing and decoding. Standard residual vector quantization minimizes global reconstruction distortion, which can invert near-boundary query-candidate comparisons and force spurious fine-grained agreement when discriminative modalities are absent. We introduce Omni-SID, a retrieval-preserving semantic tokenizer learned over a frozen omni-modal embedding provider. Omni-SID jointly optimizes reconstruction commitment, query-margin preservation over near-boundary candidate triples, and partial-view coarse-prefix agreement gated by detached shared-evidence confidence. By coupling near-boundary comparisons with paired observation subsets during training, the tokenizer separates evidence-supported cross-view invariance from semantic shifts caused by missing audio, video, image, or text streams. We derive a deterministic pairwise margin certificate characterizing when continuous top-K rankings survive quantization, and export a versioned catalog manifest that serves dense retrieval, autoregressive decoding, parallel masked generation, discriminative ranking, and slate scoring from a single discrete code assignment. Across cross-modal audio-video retrieval and multimodal recommendation benchmarks, our evaluation framework isolates tokenizer retention and multi-consumer transfer from upstream representation gains under matched code budgets.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.40810v1",
+        "source_version": "v1",
+        "source_title": "Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation",
+        "retrieved_at": "2026-12-01T23:09:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "Omni-SID learns discrete codes over frozen multimodal embeddings by combining reconstruction, preservation of query margins near retrieval boundaries, and coarse-prefix agreement gated by shared evidence. A deterministic pairwise margin condition characterizes when top-k order survives quantization. One code assignment supports several downstream retrieval and ranking consumers. Evaluation uses matched code budgets to separate tokenizer retention from upstream representation gains; production benefits are not established.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40810v1"
+          ]
+        },
+        "zh": {
+          "text": "Omni-SID 在冻结的多模态嵌入上训练离散编码，同时重构嵌入、保留临界候选间的查询距离差，并在共享证据充分时对齐粗码前缀。论文给出量化后保持 top-k 顺序的配对判据，让同一套编码供多种召回和排序方式复用。实验固定码预算，区分分词器保留的信息与上游表示收益；尚未验证生产收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40810v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-01T23:09:34Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.40810"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.40045",
+      "title": "Explainability-Guided History Distillation for Efficient Sequential Recommendation",
+      "collection": "related",
+      "category": "long-sequence-modeling",
+      "affiliation": "Capital One, AI Foundations",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.40045"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-11-29T20:23:16Z",
+        "updated_at": "2026-11-29T20:23:16Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.40045v1",
+        "verified_at": "2026-12-01T23:09:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sequential recommendation models, spanning self-attention based Transformer architectures to state-space models, rely on processing complete interaction histories, incurring inference costs that scale with sequence length. While efficient attention variants and heuristic truncation mitigate this computational footprint, they overlook internal model attribution signals and neglect the efficiency gains achievable by distilling the raw interaction sequence itself. To bridge this gap, we propose explainability-driven sequence distillation, a retraining-free framework that leverages post-hoc attribution methods to score each interaction's predictive contribution. By retaining only the highest-scoring positions, our framework compresses user histories offline, enabling shorter sequences to accelerate online inference without altering underlying model parameters. Across four dataset configurations and four architectural paradigms, including autoregressive, bidirectional, state-space, and long-sequence backbones, Integrated Gradient-based sequence distillation preserves or improves ranking quality while substantially reducing inference GFLOPs, outperforming recency-based truncation by an average of 11.5% across all evaluated settings. Crucially, even on benchmarks with extreme temporal recency bias, our approach matches or exceeds recency truncation in the performance-efficiency trade-off, an advantage that widens under noisy input sequences. These findings demonstrate that post-hoc explainability, traditionally restricted to model interpretation, serves as a general, retraining-free principle for distilling raw input contexts and reducing online serving costs in sequential recommendation.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.40045v1",
+        "source_version": "v1",
+        "source_title": "Explainability-Guided History Distillation for Efficient Sequential Recommendation",
+        "retrieved_at": "2026-12-01T23:09:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "This retraining-free method scores historical interactions with post-hoc attribution and retains the most predictive positions offline, allowing the unchanged recommender to serve shorter histories. Across four dataset configurations and four backbone paradigms, Integrated Gradient-based selection outperformed recency truncation by an average of 11.5% while reducing inference GFLOPs. It suggests compressing ranking inputs using model-specific contribution estimates; the evidence does not include a production online test.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40045v1"
+          ]
+        },
+        "zh": {
+          "text": "该方法离线评估历史交互对预测的贡献，只保留贡献较高的位置，让原有模型在线处理更短序列，无须重训。四种数据配置和四类骨干中，积分梯度筛选相对按时间截断平均提高 11.5%，同时减少推理 GFLOPs。可借鉴的是按模型实际使用信息的方式压缩输入；论文未给出生产线上结论。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40045v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-01T23:09:34Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.40045"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.40349",
+      "title": "Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "University of Illinois Chicago; Amazon; Stanford University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.40349"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-11-30T03:36:57Z",
+        "updated_at": "2026-11-30T03:36:57Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.40349v1",
+        "verified_at": "2026-12-01T23:09:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Semantic IDs have emerged as an effective representation for generative recommendation, where each item is represented by multiple discrete codes. These codes are typically serialized along the user interaction sequence into a flattened token sequence for generative modeling. However, such a formulation couples two structurally different sources of positional variation: the sequential order of user interactions and the hierarchical order induced by residual quantization. We argue that these two structures should be modeled on their respective positional axes. Based on this insight, we propose SimPos, a simple structure-aware positional modeling method that replaces the Transformer backbone's positional encoding with separate interaction-level and residual-level attention biases, requiring no additional learnable parameters. Experiments on four real-world recommendation datasets with different backbones and residual tokenizers show that SimPos consistently outperforms existing positional encoding methods, with relative gains of up to +24.88% in Recall@5. These results indicate that positional encoding matters in semantic ID-based generative recommendation, and that directly inheriting it from the Transformer backbone is suboptimal. Our code and data are available at this https URL.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.40349v1",
+        "source_version": "v1",
+        "source_title": "Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?",
+        "retrieved_at": "2026-12-01T23:09:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "SimPos separates two structures flattened by semantic-ID generation: the chronological order of interactions and the residual-quantization hierarchy within each item. Separate attention biases model these axes without adding trainable parameters. Across four recommendation datasets with multiple backbones and residual tokenizers, Recall@5 improved by up to 24.88% relative to the tested positional encodings. This motivates preserving item-level code structure when adapting Transformer position schemes to recommendation.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40349v1"
+          ]
+        },
+        "zh": {
+          "text": "SimPos 用两种注意力偏置分别表达用户行为的先后顺序和同一商品语义 ID 内的残差层级，不增加可训练参数。四个推荐数据集、多个骨干和残差量化器中，Recall@5 相对受测位置编码最高提高 24.88%。对生成式推荐的借鉴是：展平 token 后，仍应保留行为顺序和商品内部编码层级的区别。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40349v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-01T23:09:34Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.40349"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.39694",
+      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Fudan University; Shanghai AI Laboratory; Shanghai Jiao Tong University; University of Science and Technology of China; The Chinese University of Hong Kong; Nanyang Technological University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.39694"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-11-29T14:18:28Z",
+        "updated_at": "2026-11-29T14:18:28Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.39694v1",
+        "verified_at": "2026-12-01T23:09:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their KV representations may encode shared and recursion-specific information. By learning memory-sharing policies during pretraining, we find that under simulated storage pressure, early KV representations are broadly reused while intermediate representations remain useful. This motivates separating KV representations into a shared base and compact stage-specific latents. Extending base sharing across physical layers improves model quality while reducing KV storage. We propose Token-Anchored Latent Attention (TALA), which derives a single base latent from each token's initial representation, shares it across all layers and recursions, and complements it with compact stage latents. Each physical layer decodes the base and current stage into keys and values and adds them before attention. Compared with vanilla looped Transformers in equal-token pretraining, TALA achieves approximately $12\\times$ KV cache compression and uses 28.4% fewer training FLOPs, while attaining lower validation NLL and higher mean scores on commonsense and RULER-NIAH benchmarks. Our IsoFLOPs scaling experiments demonstrate consistent superiority over all three baselines across budgets, with no predicted crossover in fitted compute-optimal frontiers. Training trajectories show that TALA achieves $1.92\\times$ the training compute efficiency of vanilla looped Transformers at a matched training NLL. Its advantages grow under aggressive KV compression and extend to conventional Transformers. Our mechanistic analyses suggest that shared token latents absorb reusable token-specific matching functions, reducing representational redundancy and freeing stage latent capacity for contextual information.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.39694v1",
+        "source_version": "v1",
+        "source_title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+        "retrieved_at": "2026-12-01T23:09:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "TALA reconstructs attention keys and values from a token-level base shared across physical layers and recursions plus compact stage-specific latents. Against vanilla looped Transformers at equal training-token counts, it achieves approximately 12× KV-cache compression and 28.4% fewer training FLOPs with lower validation NLL. The design separates reusable token information from stage context and may inform repeated-depth ranking models, but transfer to recommendation has not been tested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.39694v1"
+          ]
+        },
+        "zh": {
+          "text": "TALA 用跨层、跨循环共享的词元表示，加上较小的阶段表示，重建注意力的键和值。在训练 token 数相同的条件下，相比普通循环 Transformer，KV 缓存约压缩 12 倍，训练 FLOPs 少 28.4%，验证负对数似然也更低。可借鉴的是把可复用的词元信息和阶段上下文分开存储；排序迁移尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-02",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.39694v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-01T23:09:34Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.39694"
       },
       "change_history": [],
       "reading_tier": null

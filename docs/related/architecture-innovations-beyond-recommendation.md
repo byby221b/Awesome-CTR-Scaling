@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-415 papers · Updated 2026-12-01
+416 papers · Updated 2026-12-02
 
 <a id="paper-2606-16825"></a>
 
@@ -1586,7 +1586,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2611-34051"></a>
 
-- **Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability**: Stable GDN-2 traces recurrent instability to asymmetric erasure and combines symmetric non-expansive erasure with decay-regulated residual writing. It bounds recurrent state growth by O(sqrt(T)), where T is sequence length, while retaining chunkwise parallelism. At about 1.6B parameters, it improves 128K RULER by 6.80 points in recurrent models and nine-task average accuracy by 0.62 points in hybrid models over GDN-2. The state-control mechanism is relevant to long-history ranking, which remains untested. — [Paper](https://arxiv.org/abs/2611.34051) (MemTensor; USTC; HKUST(GZ); SUSTech; SJTU; HKUST; kexue.fm · arXiv 2026). Reading priority: Unrated.
+- **KDA+: Understanding and Mitigating Recurrent State Instability**: KDA+ builds on KDA’s symmetric delta update with separate channel-wise erase and write gates and decay-regulated residual writing. It preserves non-expansive state propagation and establishes an O(sqrt(T)) state-norm growth bound while retaining chunkwise parallelism. The reported 1.6B-model comparisons with GDN-2 give +6.80 points on 128K RULER for recurrent models and +0.62 points averaged over nine tasks for hybrid models. These numerical results were already reported; the revision clarifies the formulation and model identity. Stable recurrent-state design may inform long-history ranking, without demonstrated recommendation gains. — [Paper](https://arxiv.org/abs/2611.34051) (MemTensor; USTC; HKUST(GZ); SUSTech; SJTU; HKUST; kexue.fm · arXiv 2026). Reading priority: Unrated.
 
 <a id="paper-2611-33625"></a>
 
@@ -1594,7 +1594,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2611-33257"></a>
 
-- **One Token, Many Lessons: Sliding-Window Attention within Gated Delta Networks**: SWGDN replaces short convolutions with sliding-window attention to construct content-dependent local query/key/value mixtures, without changing delta-state updates or chunkwise parallel algorithms. On GDN2 and KDA, consecutive learning pairs become more similar and multiple benchmark results improve over the original baselines. Repeated local evidence may strengthen memory associations in long-history models, but no CTR experiment is established. — [Paper](https://arxiv.org/abs/2611.33257) (Xi’an Jiaotong-Liverpool University · arXiv 2026). Reading priority: Unrated.
+- **SWGDN: Improving Gated Delta Networks with Sliding-Window Attention**: SWGDN replaces short convolutions with sliding-window attention to aggregate local projected queries, keys and values without changing Delta state updates or chunkwise parallel algorithms. At 340M parameters, GDN2 and KDA variants improve over their original baselines on multiple benchmarks. Consecutive key-value pairs are observed to be more similar than the baseline; this observation is not a causal explanation of the gains. The local mixing choice may inform efficient long-history ranking models, which are not evaluated here. — [Paper](https://arxiv.org/abs/2611.33257) (Xi’an Jiaotong-Liverpool University · arXiv 2026). Reading priority: Unrated.
 
 <a id="paper-2611-34923"></a>
 
@@ -1667,3 +1667,7 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-36567"></a>
 
 - **Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals**: Loo-P scales recurrent visits and unique depths through structured residual weights and coordinated optimizer scaling. The weights are chosen on small proxies and add no learned parameters. On the studied language pretraining, it narrows but does not close the matched-compute gap to independent layers; in 3D reconstruction it improves pose and rendering quality with 34.6% fewer parameters at matched encoder compute. For repeated-depth ranking, a useful experimental design is to test whether repeated stages refine a common representation or need different transforms. — [Paper](https://arxiv.org/abs/2611.36567) (Adobe Research; Chinese University of Hong Kong; University of Wisconsin–Madison · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-39694"></a>
+
+- **Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents**: TALA reconstructs attention keys and values from a token-level base shared across physical layers and recursions plus compact stage-specific latents. Against vanilla looped Transformers at equal training-token counts, it achieves approximately 12× KV-cache compression and 28.4% fewer training FLOPs with lower validation NLL. The design separates reusable token information from stage context and may inform repeated-depth ranking models, but transfer to recommendation has not been tested. — [Paper](https://arxiv.org/abs/2611.39694) (Fudan University; Shanghai AI Laboratory; Shanghai Jiao Tong University; University of Science and Technology of China; The Chinese University of Hong Kong; Nanyang Technological University · arXiv 2026). Reading priority: Unrated.
