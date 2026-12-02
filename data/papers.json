@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -8412,31 +8412,31 @@
       ],
       "original_abstract": {
         "status": "verified",
-        "text": "Large language models (LLMs) achieve state-of-the-art generative ranking quality, but the ranking they produce must be decoded, and autoregressive decoding spends one sequential forward pass per emitted token. We observe that the only tokens a ranker must emit are the $N$ ordinal values naming the items in ranked order, and that this narrow, permutation-structured output format admits decoding strategies which are much more efficient than left-to-right generation. We introduce SPD (Single Forward Pass), a format-specialized decoding strategy that decodes all $N$ ordinals in $O(1)$ forward passes. SPD reads an $N \\times K$ item-position score matrix off the LLM's prefill hidden states with a lightweight self-attention head, then decodes the ordinals as the optimal bipartite assignment of that matrix via the Hungarian algorithm, yielding a valid permutation by construction rather than by repair. Through a systematic study of training signals and backbone adaptation, we show that LoRA-based fine-tuning combined with auto-regressive LLM ranking distillation reaches 28 ms end-to-end inference, a speed-up of 64x while maintaining ranking quality on par with the teacher. We provide a complete ablation decomposing the contributions of architecture, training signal, and backbone adaptation. Our framework connects generative ranking to combinatorial optimization, opening a path toward other $O(1)$-decode mechanisms for real-time ranking.",
+        "text": "Large language models (LLMs) achieve state-of-the-art generative ranking quality, but the ranking they produce must be decoded, and autoregressive decoding spends one sequential forward pass per emitted token. We observe that the only tokens a ranker must emit are the $N$ ordinal values, corresponding to the number of positions available to rank, naming the items in ranked order, and that this narrow, permutation-structured output format admits decoding strategies which are much more efficient than left-to-right generation. We introduce SPD (Single Pass Decoding), a format-specialized decoding strategy that decodes all $N$ ordinals in $O(1)$ forward passes. SPD reads an $N \\times K$ item-position score matrix off the LLM's prefill hidden states with a lightweight self-attention head, then decodes the ordinals as the optimal bipartite assignment of that matrix via the Hungarian algorithm, yielding a valid permutation by construction rather than by repair, without enumerating candidate prefixes or re-querying the LLM. Through a systematic study of training signals and backbone adaptation, we show that LoRA-based fine-tuning combined with autoregressive LLM ranking distillation reaches 28 ms end-to-end inference, $3.1\\times$ faster than a same-size autoregressive teacher without reasoning ($64\\times$ faster than the teacher with reasoning) while maintaining ranking quality on par. On four public benchmarks, a 0.6B SPD student stays within 4% of its 32B teacher's AUC at $44$-$88\\times$ lower latency. An autoregressive student trained on the same teacher reaches similar quality but is $14$-$41\\times$ slower, so distillation supplies the quality and single-pass decoding supplies the speed. We provide a complete ablation decomposing the contributions of architecture, training signal, and backbone adaptation, and compare against five efficient rerankers.",
         "language": "en",
-        "source_url": "https://arxiv.org/abs/2609.01807v2",
-        "retrieved_at": "2026-10-02T04:50:08Z",
-        "license": "CC0-1.0",
+        "source_url": "https://arxiv.org/abs/2609.01807v3",
+        "source_version": "v3",
         "source_title": "SPD: Single Pass Decoding for Generative Reranking",
-        "source_version": "v2"
+        "retrieved_at": "2026-12-02T23:10:59Z",
+        "license": null
       },
       "summaries": {
         "en": {
-          "text": "SPD exploits the fact that reranking outputs a permutation of known items rather than arbitrary text. A lightweight head reads item–position scores from the language model's prefill states, and an assignment algorithm produces a valid order in a constant number of model passes. This replaces sequential token decoding, though score construction and assignment still depend on the candidate set.",
+          "text": "SPD reads item–position scores from prefill states and uses Hungarian assignment to output a valid permutation in a constant number of model passes; scoring and assignment still depend on candidate count. The v3 report gives 28 ms inference, 3.1× faster than a same-size autoregressive teacher without reasoning and 64× faster with reasoning, at comparable quality. On four public benchmarks, a 0.6B student stays within 4% of a 32B teacher’s AUC at 44–88× lower latency. A same-teacher autoregressive distilled student has similar quality but is 14–41× slower. This separates distillation’s quality contribution from decoding’s latency contribution.",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-10-02",
+          "updated_at": "2026-12-03",
           "source_urls": [
-            "https://arxiv.org/abs/2609.01807v2"
+            "https://arxiv.org/abs/2609.01807v3"
           ]
         },
         "zh": {
-          "text": "SPD 利用重排结果只是已知物品的一种排列这一特点，从语言模型预填充状态中读取物品、位置分数，再用指派算法求出合法顺序。它减少的是模型串行前向次数；分数矩阵构建与排列求解仍随候选规模变化，并非整个过程都是常数成本。",
+          "text": "SPD 从预填充状态读取物品与位置的分数，用匈牙利指派算法产生合法排列，减少模型串行前向次数；打分和指派仍随候选规模变化。v3 报告 28ms 推理，在质量可比时，比同规模自回归教师无推理模式快 3.1 倍、有推理模式快 64 倍。四个公开基准上，0.6B 学生的 AUC 距 32B 教师在 4% 内，延迟低 44–88 倍；同教师蒸馏的自回归学生质量类似，但慢 14–41 倍。这里分别体现了蒸馏对质量、解码方式对延迟的贡献。",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-10-02",
+          "updated_at": "2026-12-03",
           "source_urls": [
-            "https://arxiv.org/abs/2609.01807v2"
+            "https://arxiv.org/abs/2609.01807v3"
           ]
         }
       },
@@ -8456,14 +8456,25 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-12-02T23:11:27Z",
+          "kind": "paper_revision",
+          "fields": [
+            "original_abstract",
+            "source_dates",
+            "summaries"
+          ],
+          "source_url": "https://arxiv.org/abs/2609.01807v3",
+          "source_version": "v3"
         }
       ],
       "source_dates": {
         "published_at": "2026-09-01T19:30:04Z",
-        "updated_at": "2026-09-04T17:18:00Z",
-        "source_version": "v2",
-        "source_url": "https://arxiv.org/abs/2609.01807v2",
-        "verified_at": "2026-10-02T04:50:08Z"
+        "updated_at": "2026-12-01T06:29:41Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2609.01807v3",
+        "verified_at": "2026-12-02T23:10:59Z"
       },
       "reading_tier": "consider"
     },
@@ -65246,6 +65257,515 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.39694"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.00834",
+      "title": "Scenario- and Value-Aware Model Scaling for Ad Ranking on Heterogeneous Traffic",
+      "aliases": [
+        "Moira"
+      ],
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Tencent Inc.",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Architecture",
+        "Multi-scenario",
+        "Serving",
+        "Ads"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.00834"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T03:20:42Z",
+        "updated_at": "2026-12-01T03:20:42Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.00834v1",
+        "verified_at": "2026-12-02T23:10:59Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Scaling up dense parameters has become an effective way to improve industrial ranking models. In advertising, however, a single ranking model often serves highly heterogeneous traffic: in Tencent's advertising system, over ten thousand ad slots span diverse platforms, scenarios, and media, and the top 20% of requests account for over 80% of revenue. Under such traffic, uniform scaling is both costly, because inference cost grows across all requests while incremental revenue concentrates in a few slots, and less effective, because weakly represented scenario signals are diluted as the model grows. We propose Moira, a framework that co-designs model expressiveness and inference-resource allocation. Its Multi-Scenario Mixer (MoMixer) injects scenario information at tokenization and into every block through scenario-aware gating and token prefixes, and sparsifies token mixing to keep sparse scenario features from being dominated. Moira jointly trains a full and a lite branch over a shared embedding table and routes each request by the commercial value of its ad slot, reserving the full branch's capacity for high-value requests while serving low-value traffic at low cost. Offline, MoMixer outperforms RankMixer and RankUp at comparable parameters and floating-point operations (FLOPs) and yields token representations of higher effective rank. Online, Moira scales the ranking model to 16.7 times the parameters of the production baseline while increasing total serving resources by only 11.7%, and a 12-day A/B test shows a 1.96% gain in overall gross merchandise value (GMV). Moira is now fully deployed in production.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.00834v1",
+        "source_version": "v1",
+        "source_title": "Scenario- and Value-Aware Model Scaling for Ad Ranking on Heterogeneous Traffic",
+        "retrieved_at": "2026-12-02T23:10:59Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "Moira combines scenario-aware token construction and mixing with full and lite branches sharing an embedding table. It routes traffic by ad-slot commercial value to allocate larger capacity selectively. In Tencent advertising, model parameters grew to 16.7 times the production baseline while total serving resources increased 11.7%; a 12-day online A/B test reported a 1.96% overall GMV gain. The deployed design offers a way to scale ranking capacity jointly with scenario representation and traffic-specific inference budgets.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.00834v1"
+          ]
+        },
+        "zh": {
+          "text": "Moira 把场景信息加入词元构造和每个混合层，再让共享嵌入的全量、轻量分支按广告位商业价值分流。腾讯广告的生产模型参数扩大到基线的 16.7 倍，总服务资源增加 11.7%；12 天线上 A/B 的整体 GMV 提高 1.96%。这套已部署方案的借鉴点是：扩展排序容量时，同时设计场景表示和不同流量的推理预算。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.00834v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-02T23:11:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.00834"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.00706",
+      "title": "SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval",
+      "aliases": [
+        "SiftMax"
+      ],
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "University of Electronic Science and Technology of China; Nanyang Technological University; Zilliz; LIPADE, Université Paris Cité",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.00706"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T01:49:20Z",
+        "updated_at": "2026-12-01T01:49:20Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.00706v1",
+        "verified_at": "2026-12-02T23:10:59Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Multi-vector retrieval captures fine-grained query-document interactions through MaxSim scoring, but evaluating these interactions remains expensive even after a dense retriever narrows the corpus to a candidate set. We present SiftMax, a progressive MaxSim reranking framework that uses quantization bounds to prune uncompetitive candidates and selectively refine token-level similarities. SiftMax composes RaBitQ inner-product bounds into token-level maximum similarity bounds and document-level MaxSim bounds. It first evaluates inexpensive 1-bit codes to filter candidates, then selectively accesses additional quantization bits for higher-precision scoring. To strengthen pruning, we derive a centroid optimization objective targeting expected squared inner-product error bounds, using the unit-norm property of ColBERT query vectors. We further introduce query bound propagation, which exploits similarities among query vectors to bound unevaluated token interactions and enable earlier document termination. Vector-pair skipping and early termination further reduce higher-precision computation, and final ranking uses quantized score estimates without retaining the original document vectors. On Science, at a MaxSim-ranking recall of 0.90, a pipeline with dense retrieval and SiftMax achieves 9.1x and 10.1x the QPS of PLAID and LEMUR, respectively.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.00706v1",
+        "source_version": "v1",
+        "source_title": "SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval",
+        "retrieved_at": "2026-12-02T23:10:59Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "SiftMax starts MaxSim reranking with inexpensive 1-bit codes and combines quantization bounds into token- and document-level score bounds. It adds precision selectively, skips vector pairs and terminates uncompetitive candidates early, without retaining original document vectors. On Science at 0.90 MaxSim-ranking recall, dense retrieval plus SiftMax achieved 9.1× PLAID’s and 10.1× LEMUR’s QPS. The transferable idea is spending precision on candidates that can affect ranking; these ratios are tied to that recall target, dataset and pipeline.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.00706v1"
+          ]
+        },
+        "zh": {
+          "text": "SiftMax 从廉价的 1 比特码开始，用量化上下界约束词元相似度和文档 MaxSim 得分，再给可能影响排名的候选增加精度，提前跳过无竞争力的交互。Science 上，在 MaxSim 排序召回率为 0.90 时，稠密召回加 SiftMax 的 QPS 分别是 PLAID、LEMUR 的 9.1 倍和 10.1 倍。可借鉴的是按排序不确定性分配精度；倍数限于该数据集、召回目标和流水线。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.00706v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-02T23:11:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.00706"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01219",
+      "title": "Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation",
+      "aliases": [
+        "SDQ"
+      ],
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "East China Normal University; Ant Group",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01219"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T07:58:12Z",
+        "updated_at": "2026-12-01T07:58:12Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01219v1",
+        "verified_at": "2026-12-02T23:10:59Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Residual Quantization (RQ) has been widely adopted for constructing item semantic IDs in generative recommendation. While previous efforts have focused on incorporating collaborative information through elaborate training objectives, the residual quantization strategy itself has rarely been examined. In particular, RQ still suffers from two fundamental limitations. (I) Hierarchy: residual quantization greedily encodes as much information as possible at each stage, yet provides no principled guarantee of the desired coarse-to-fine hierarchy. (II) Stability: RQ-based quantizers are known to be sensitive to codebook initialization and checkpoint cherry-picking, resulting in unstable performance and poor reproducibility.\nIn this paper, we propose Structure Diffusion Quantization (SDQ), which interprets residual quantization stages as discretized graph diffusion at different time steps. SDQ offers three key advantages. First, based on Dirichlet energy, SDQ formally characterizes the common information encoded at each quantization stage, enabling an energy-guided hierarchical organization of semantic IDs. Second, it directly incorporates structural priors into quantization, facilitating collaborative information injection without elaborate loss designs. Third, it improves data utilization by providing broader supervision to code vectors on average, leading to more stable optimization and faster convergence. By enforcing forward--backward consistency in graph diffusion, SDQ-KMeans and SDQ-VAE substantially outperform their RQ-based counterparts in hierarchical structure, training stability, and downstream recommendation performance.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01219v1",
+        "source_version": "v1",
+        "source_title": "Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation",
+        "retrieved_at": "2026-12-02T23:10:59Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "SDQ interprets quantization stages as graph diffusion at different time steps. Dirichlet energy characterizes the shared information at each level, while structural priors and forward–backward consistency guide coarse-to-fine semantic IDs. SDQ-KMeans and SDQ-VAE improve hierarchy, optimization stability and downstream recommendation relative to their respective residual-quantization counterparts. This addresses reproducibility and code structure in generative recommendation; the abstract does not quantify the gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01219v1"
+          ]
+        },
+        "zh": {
+          "text": "SDQ 把量化阶段对应到图扩散的不同时间步，用狄利克雷能量刻画各层共同信息，再用结构先验和前后向一致性组织从粗到细的语义 ID。SDQ-KMeans 和 SDQ-VAE 相比各自的残差量化对照，改善了层级结构、训练稳定性和下游推荐。可借鉴的是把编码层级与稳定性直接纳入量化设计；摘要未给出具体收益数值。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01219v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-02T23:11:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01219"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01572",
+      "title": "Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation",
+      "aliases": [
+        "SCOPE"
+      ],
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "The University of British Columbia; The Hong Kong Polytechnic University; The Hong Kong University of Science and Technology; The University of Hong Kong",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01572"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T11:25:47Z",
+        "updated_at": "2026-12-01T11:25:47Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01572v1",
+        "verified_at": "2026-12-02T23:10:59Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommender models represent items as discrete semantic IDs and generate recommendation lists as token sequences. This design makes item identifiers more than bookkeeping devices: they become the model-facing interface between a dynamic catalog and an autoregressive recommender. In continual environments, refreshing semantic IDs can improve adaptation to newly observed interactions, but it can also migrate the token targets of old and frequent items. Such migration perturbs historical sequences, weakens previously learned token-embedding alignment, and can waste substantial computation without proportional ranking gains. This paper studies \\emph{stability-constrained semantic ID evolution}, a continual recommendation problem that jointly optimizes ranking utility and interface migration cost. We first show that unconstrained semantic-ID evolution can create high support-weighted and head-item code churn, revealing a mismatch between code adaptivity and serving stability. We then propose SCOPE, a deployment-layer method that treats updated codes as candidates and selects only the migrations expected to improve recommendation while satisfying explicit stability constraints. SCOPE supports lightweight drift-based utilities and teacher-rank-aligned utilities, and admits budgeted selection with interpretable migration controls. On continual Amazon recommendation benchmarks, SCOPE improves H@10 and N@10 over full migration across the evaluated dataset-period comparisons, while reducing support-weighted churn by up to 82.7\\%, test-sequence position perturbation by 57.2\\%, and consistently suppressing migrations among high-support head items. These results suggest that continual generative recommendation should evaluate not only how well semantic IDs adapt, but also how reliably their token interface evolves.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01572v1",
+        "source_version": "v1",
+        "source_title": "Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation",
+        "retrieved_at": "2026-12-02T23:10:59Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "SCOPE treats refreshed semantic IDs as migration candidates and selects only a budgeted subset, balancing recommendation utility with changes to the model’s token interface. It supports drift-based and teacher-rank-aligned utilities. On continual Amazon benchmarks, it improved H@10 and N@10 over full migration across evaluated dataset-period comparisons, with up to 82.7% less support-weighted code churn and 57.2% less test-sequence position perturbation. This offers explicit stability controls for evolving generative catalogs; these are benchmark results.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01572v1"
+          ]
+        },
+        "zh": {
+          "text": "SCOPE 把新语义 ID 当作待选迁移方案，在预算和稳定性约束下只更新部分编码，兼顾推荐效果与模型所见 token 接口的变化。选择依据可以是漂移，也可以是教师排序。Amazon 持续更新测试中，相比全量迁移，所测数据集与时段的 H@10、N@10 均有改善；按支持度加权的编码变动最多少 82.7%，测试序列位置扰动少 57.2%。可借鉴的是给目录更新设置明确的迁移成本，结论仍限于基准测试。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01572v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-02T23:11:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01572"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01649",
+      "title": "Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation",
+      "aliases": [
+        "CB-DPO"
+      ],
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Renmin University of China; Tencent",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01649"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T12:07:52Z",
+        "updated_at": "2026-12-01T12:07:52Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01649v1",
+        "verified_at": "2026-12-02T23:10:59Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation increasingly represents items with hierarchical Semantic IDs (SIDs) and formulates next-item prediction as autoregressive token generation. While pretrained large language models (LLMs) have shown strong potential for SID-based recommendation, how they exploit the internal structure of SIDs remains insufficiently understood. In this work, we conduct a fine-grained analysis of hierarchical SIDs in LLM-based generative recommendation. We find that the advantage of pretrained LLMs is highly concentrated at early SID levels, which are both sufficient and necessary for recovering item semantics and are more critical for preserving behavior-relevant information. This observation motivates us to explicitly optimize early SID decisions through preference learning. However, we show that standard Direct Preference Optimization (DPO) is mismatched with autoregressive SID generation: suffix tokens introduce both margin-scale and gradient-direction interference, such that improvement of the critical decision cannot be guaranteed. To address this issue, we propose Critical-Branch Direct Preference Optimization (CB-DPO), which applies preference supervision directly at the first-divergence position of each preference pair, providing a cleaner optimization signal and guaranteeing an increase in the critical margin. Experiments on KuaiRec and KuaiRand-1K demonstrate the effectiveness of CB-DPO across both LLM-based and LLM-free generative recommendation models.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01649v1",
+        "source_version": "v1",
+        "source_title": "Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation",
+        "retrieved_at": "2026-12-02T23:10:59Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "CB-DPO applies preference supervision at the first semantic-ID position where a preferred and rejected item diverge, avoiding interference from suffix-token margins and gradients. Its theoretical guarantee concerns an increase in this critical-branch margin, not ranking metrics. Experiments on KuaiRec and KuaiRand-1K support the approach with both LLM-based and LLM-free generative recommenders. It suggests aligning training supervision with the early code decisions that determine item semantics.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01649v1"
+          ]
+        },
+        "zh": {
+          "text": "CB-DPO 把偏好监督放在正负物品语义 ID 第一次分岔的位置，减少后缀 token 对分数差和梯度方向的干扰。理论保证的是关键分支分数差增大，不是排序指标必然提高。KuaiRec、KuaiRand-1K 上，有 LLM 和无 LLM 的生成式推荐模型均得到实验支持。可借鉴的是让监督集中在决定物品语义的早期编码选择。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01649v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-02T23:11:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01649"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01902",
+      "title": "PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention",
+      "aliases": [
+        "PickPack"
+      ],
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of California, Berkeley; Indian Institute of Technology Bombay",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01902"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T14:25:23Z",
+        "updated_at": "2026-12-01T14:25:23Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01902v1",
+        "verified_at": "2026-12-02T23:10:59Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Due to a growing range of applications, long-context processing and long-form generation with AI are becoming increasingly common, particularly with the transition to agentic workloads. Agents are long-lived, continuously produce and consume streams of tokens, and base their subsequent responses on their entire interaction history; multi-agent systems can further amplify this token volume. Models capable of processing long contexts are therefore increasingly necessary, but training with larger context windows is expensive, so most models are trained with windows of 32K to 256K tokens. Application demands can extend to millions of tokens, which creates a need for training-free context extension. Training-free context extension presents two key challenges: (1) out-of-distribution context embeddings, where unseen context lengths can shift attention distributions away from those seen during training, and (2) computational complexity, since attention's quadratic cost makes processing millions of tokens expensive. We propose PickPack, which addresses both challenges with two composable operators in a single FlashAttention pass: Pack maps every query-key pair to a relative position inside the trained window, and Pick uses the pre-softmax logits to dynamically decide which key blocks to skip. At 50% sparsity, PickPack is more accurate than Pack alone on seven of eight Qwen3 model sizes and context lengths, and up to 1.2x faster. Against the recipes that released Qwen2.5, Qwen3.5, and Qwen3.8 models ship with, it is 1.0-11.0 points more accurate and up to 1.2x faster from 128K to one million tokens, and 11.6 points more accurate at four million tokens, 16x the trained window of Qwen3.5-9B.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01902v1",
+        "source_version": "v1",
+        "source_title": "PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention",
+        "retrieved_at": "2026-12-02T23:10:59Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "PickPack combines two operators in one FlashAttention pass: Pack maps query–key relative positions back inside the training window, and Pick uses pre-softmax scores to skip key blocks. Against the tested models’ shipped extension recipes, it improves accuracy by 1–11 points and is up to 1.2× faster at 128K–1M tokens; the 4M-token result reports a separate 11.6-point accuracy gain. This training-free long-context design may inform long-history ranking, but recommendation transfer and a 4M speedup are not established.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01902v1"
+          ]
+        },
+        "zh": {
+          "text": "PickPack 在一次 FlashAttention 计算中，把查询与键的相对位置映射回训练窗口，再用归一化前的分数筛掉部分键块。相较受测模型原配的上下文扩展方案，在 128K–1M token 范围，准确率高 1–11 点、最高提速 1.2 倍；4M token 单独报告准确率高 11.6 点。长历史排序可借鉴这种免训练扩展方式，但推荐迁移和 4M 下的加速尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01902v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-02T23:11:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01902"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01823",
+      "title": "Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation",
+      "aliases": [
+        "DBA"
+      ],
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Harbin Institute of Technology",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01823"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T13:51:32Z",
+        "updated_at": "2026-12-01T13:51:32Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01823v1",
+        "verified_at": "2026-12-02T23:10:59Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "As large language models (LLMs) scale to longer context windows, the quadratic complexity of self-attention creates a severe latency bottleneck during the inference prefill phase. Existing sparse attention methods often struggle to balance computational efficiency with inference accuracy. To address this, we propose Dual-Band Attention (DBA), a training-free, dynamic sparse attention mechanism. DBA employs a lightweight estimator utilizing dual-band sampling and tensor folding to efficiently identify high-importance attention blocks. Furthermore, it introduces a Compact Block Mask (CBM) that reduces block mask storage and guides a hardware-aligned block sparse kernel to skip computation and memory accesses for unselected blocks. Evaluations using Llama-3.1-8B-Instruct demonstrate that DBA achieves a 2.07x whole-model prefill speedup over FlashAttention 2 on an NVIDIA A100 GPU and a 1.82x speedup over FlashAttention 3 on an NVIDIA H20 GPU, both at a context length of 128K tokens. Compared with dense attention, DBA scores 0.5 points lower on RULER on average across six input lengths and 0.23 points higher on LongBench. Additionally, in HunyuanVideo experiments, DBA achieves frame-level similarity scores comparable to those of XAttention, using dense attention outputs as the reference. Overall, DBA provides a practical solution for accelerating long-context LLM prefill.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01823v1",
+        "source_version": "v1",
+        "source_title": "Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation",
+        "retrieved_at": "2026-12-02T23:10:59Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "Dual-Band Attention uses a training-free sampling estimator to identify important attention blocks, then a compact mask guides a hardware-aligned sparse kernel. With Llama-3.1-8B-Instruct at 128K tokens, whole-model prefill is 2.07× faster than FlashAttention 2 on A100 and 1.82× faster than FlashAttention 3 on H20. Against dense attention, average RULER drops 0.5 points while LongBench rises 0.23 points. It offers a long-history efficiency idea with measured accuracy tradeoffs, not demonstrated recommendation gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01823v1"
+          ]
+        },
+        "zh": {
+          "text": "Dual-Band Attention 无须训练，用轻量采样估计重要注意力块，再让紧凑掩码指导块稀疏内核。Llama-3.1-8B-Instruct 在 128K token 下，整模型预填充在 A100 上相对 FlashAttention 2 提速 2.07 倍，在 H20 上相对 FlashAttention 3 提速 1.82 倍。相比稠密注意力，RULER 平均低 0.5 点，LongBench 高 0.23 点。长历史建模可借鉴其效率设计，但须保留精度取舍，不能视为已验证的推荐收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01823v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-02T23:11:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01823"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01990",
+      "title": "RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding",
+      "aliases": [
+        "RIVET"
+      ],
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of Electronic Science and Technology of China; South China University of Technology",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01990"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T15:06:08Z",
+        "updated_at": "2026-12-01T15:06:08Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01990v1",
+        "verified_at": "2026-12-02T23:10:59Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Self-speculative decoding accelerates large language model inference with a low-cost drafter derived from the target model, avoiding separate training, storage, and deployment. Existing methods mainly target dense models and skip whole layers or modules, underusing the expert-level sparsity of mixture-of-experts models. Moreover, their speedup potential often diminishes as batch size grows. The key challenge is therefore to construct training-free sparse draft paths for MoE LLMs that adapt to both input context and speculative-round dynamics. We present RIVET, a training-free and lossless self-speculative decoding framework for MoE LLMs. RIVET constructs sparse draft paths through a three-level decision hierarchy: historical verifier feedback identifies low-impact FFN layers for later-round skipping, router statistics assign per-layer expert budgets, and router scores select the active experts. The full target model verifies these drafts with the standard speculative acceptance rule, preserving its output distribution. We evaluate RIVET across diverse generation tasks using end-to-end wall-clock measurements. RIVET achieves up to $1.55\\times$ speedup over vanilla MoE autoregressive decoding and retains a larger fraction of its batch-one speedup as batch size increases.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01990v1",
+        "source_version": "v1",
+        "source_title": "RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding",
+        "retrieved_at": "2026-12-02T23:10:59Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "RIVET derives sparse draft paths from an MoE model without training: verifier history selects FFN layers to skip, router statistics allocate expert budgets, and router scores choose experts. The full target model verifies drafts with the standard speculative acceptance rule, preserving its output distribution. End-to-end speedup reaches 1.55× over vanilla MoE autoregressive decoding on the evaluated generation tasks. This suggests adaptive compute allocation for generative serving; recommendation-specific latency and quality are not evaluated.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01990v1"
+          ]
+        },
+        "zh": {
+          "text": "RIVET 无须训练额外草稿模型：先按历史验收反馈选出可跳过的前馈层，再用路由统计分配专家预算，按路由得分选择专家。完整模型通过标准投机验收规则核验草稿，保持目标输出分布。在所测生成任务中，相对普通 MoE 自回归解码，端到端最高提速 1.55 倍。可借鉴到生成服务的动态计算分配，但尚未验证推荐场景的延迟和效果。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-03",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01990v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-02T23:11:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01990"
       },
       "change_history": [],
       "reading_tier": null

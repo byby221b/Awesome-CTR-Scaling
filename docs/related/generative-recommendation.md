@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-146 papers · Updated 2026-12-02
+149 papers · Updated 2026-12-03
 
 <a id="paper-2605-12617"></a>
 
@@ -591,3 +591,15 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2611-40349"></a>
 
 - **Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?**: SimPos separates two structures flattened by semantic-ID generation: the chronological order of interactions and the residual-quantization hierarchy within each item. Separate attention biases model these axes without adding trainable parameters. Across four recommendation datasets with multiple backbones and residual tokenizers, Recall@5 improved by up to 24.88% relative to the tested positional encodings. This motivates preserving item-level code structure when adapting Transformer position schemes to recommendation. — [Paper](https://arxiv.org/abs/2611.40349) (University of Illinois Chicago; Amazon; Stanford University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-01219"></a>
+
+- **Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation**: SDQ interprets quantization stages as graph diffusion at different time steps. Dirichlet energy characterizes the shared information at each level, while structural priors and forward–backward consistency guide coarse-to-fine semantic IDs. SDQ-KMeans and SDQ-VAE improve hierarchy, optimization stability and downstream recommendation relative to their respective residual-quantization counterparts. This addresses reproducibility and code structure in generative recommendation; the abstract does not quantify the gains. — [Paper](https://arxiv.org/abs/2612.01219) (East China Normal University; Ant Group · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-01572"></a>
+
+- **Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation**: SCOPE treats refreshed semantic IDs as migration candidates and selects only a budgeted subset, balancing recommendation utility with changes to the model’s token interface. It supports drift-based and teacher-rank-aligned utilities. On continual Amazon benchmarks, it improved H@10 and N@10 over full migration across evaluated dataset-period comparisons, with up to 82.7% less support-weighted code churn and 57.2% less test-sequence position perturbation. This offers explicit stability controls for evolving generative catalogs; these are benchmark results. — [Paper](https://arxiv.org/abs/2612.01572) (The University of British Columbia; The Hong Kong Polytechnic University; The Hong Kong University of Science and Technology; The University of Hong Kong · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-01649"></a>
+
+- **Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation**: CB-DPO applies preference supervision at the first semantic-ID position where a preferred and rejected item diverge, avoiding interference from suffix-token margins and gradients. Its theoretical guarantee concerns an increase in this critical-branch margin, not ranking metrics. Experiments on KuaiRec and KuaiRand-1K support the approach with both LLM-based and LLM-free generative recommenders. It suggests aligning training supervision with the early code decisions that determine item semantics. — [Paper](https://arxiv.org/abs/2612.01649) (Renmin University of China; Tencent · arXiv 2026). Reading priority: Unrated.

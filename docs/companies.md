@@ -10,7 +10,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
 - [Alibaba](#company-alibaba) (74)
 - [Meituan](#company-meituan) (17)
-- [Tencent](#company-tencent) (39)
+- [Tencent](#company-tencent) (41)
 - [Google](#company-google) (29)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (3)
@@ -66,7 +66,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Artefact Research Center](#company-artefact) (2)
 - [Umans AI](#company-umans-ai) (1)
 - [D. E. Shaw Research](#company-de-shaw-research) (1)
-- [Ant Group](#company-ant-group) (4)
+- [Ant Group](#company-ant-group) (5)
 - [d-Matrix](#company-d-matrix) (1)
 - [Glance](#company-glance) (1)
 - [eBay](#company-ebay) (2)
@@ -385,6 +385,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-28625) · 2026 · Related
 - [A Pipeline-Parallel System for Depth-Recurrent Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-30581) · 2026 · Related
 - [Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](related/generative-recommendation.md#paper-2611-40810) · 2026 · Related
+- [Scenario- and Value-Aware Model Scaling for Ad Ranking on Heterogeneous Traffic](topics/efficiency-deployment.md#paper-2612-00834) · 2026 · Core
+- [Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation](related/generative-recommendation.md#paper-2612-01649) · 2026 · Related
 
 <a id="company-google"></a>
 
@@ -942,6 +944,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [PACERec: Progressive Adaptation of LLM Item Embeddings with Collaborative Evidence for Recommendation](related/long-sequence-modeling.md#paper-2611-03068) · 2026 · Related
 - [Numerical Embeddings for CTR Prediction: A Taxonomy, Unified Benchmark, and Open-Source FuxiCTR Extension](related/other.md#paper-2611-01090) · 2026 · Related
 - [Where Beam Search Loses Top-Ranked Items:First-Step Coverage in Generative Recommendation](related/generative-recommendation.md#paper-2611-01072) · 2026 · Related
+- [Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation](related/generative-recommendation.md#paper-2612-01219) · 2026 · Related
 
 <a id="company-d-matrix"></a>
 

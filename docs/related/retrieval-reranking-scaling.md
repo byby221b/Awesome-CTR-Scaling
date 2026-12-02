@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-70 papers · Updated 2026-12-02
+71 papers · Updated 2026-12-03
 
 <a id="paper-2603-04816"></a>
 
@@ -287,3 +287,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2611-35508"></a>
 
 - **From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search**: This industrial visual reranker distills search and filter behavior into a product encoder that needs only product content at serving time. A retrieval-augmented vision-language model reads query attributes in the same catalog schema; an offline ranking policy weighs attribute agreement by intent. On the disclosed e-commerce platform, human-judged top-1 exact match improved by 5.54 points; online transactions and GMV rose 2.16% and 4.11%. The reusable idea is training from privileged behavior signals without requiring them in serving. — [Paper](https://arxiv.org/abs/2611.35508) (Taobao & Tmall Group of Alibaba · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-00706"></a>
+
+- **SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval**: SiftMax starts MaxSim reranking with inexpensive 1-bit codes and combines quantization bounds into token- and document-level score bounds. It adds precision selectively, skips vector pairs and terminates uncompetitive candidates early, without retaining original document vectors. On Science at 0.90 MaxSim-ranking recall, dense retrieval plus SiftMax achieved 9.1× PLAID’s and 10.1× LEMUR’s QPS. The transferable idea is spending precision on candidates that can affect ranking; these ratios are tied to that recall target, dataset and pipeline. — [Paper](https://arxiv.org/abs/2612.00706) (University of Electronic Science and Technology of China; Nanyang Technological University; Zilliz; LIPADE, Université Paris Cité · arXiv 2026). Reading priority: Unrated.

@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-416 papers · Updated 2026-12-02
+419 papers · Updated 2026-12-03
 
 <a id="paper-2606-16825"></a>
 
@@ -1671,3 +1671,15 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2611-39694"></a>
 
 - **Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents**: TALA reconstructs attention keys and values from a token-level base shared across physical layers and recursions plus compact stage-specific latents. Against vanilla looped Transformers at equal training-token counts, it achieves approximately 12× KV-cache compression and 28.4% fewer training FLOPs with lower validation NLL. The design separates reusable token information from stage context and may inform repeated-depth ranking models, but transfer to recommendation has not been tested. — [Paper](https://arxiv.org/abs/2611.39694) (Fudan University; Shanghai AI Laboratory; Shanghai Jiao Tong University; University of Science and Technology of China; The Chinese University of Hong Kong; Nanyang Technological University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-01902"></a>
+
+- **PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention**: PickPack combines two operators in one FlashAttention pass: Pack maps query–key relative positions back inside the training window, and Pick uses pre-softmax scores to skip key blocks. Against the tested models’ shipped extension recipes, it improves accuracy by 1–11 points and is up to 1.2× faster at 128K–1M tokens; the 4M-token result reports a separate 11.6-point accuracy gain. This training-free long-context design may inform long-history ranking, but recommendation transfer and a 4M speedup are not established. — [Paper](https://arxiv.org/abs/2612.01902) (University of California, Berkeley; Indian Institute of Technology Bombay · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-01823"></a>
+
+- **Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation**: Dual-Band Attention uses a training-free sampling estimator to identify important attention blocks, then a compact mask guides a hardware-aligned sparse kernel. With Llama-3.1-8B-Instruct at 128K tokens, whole-model prefill is 2.07× faster than FlashAttention 2 on A100 and 1.82× faster than FlashAttention 3 on H20. Against dense attention, average RULER drops 0.5 points while LongBench rises 0.23 points. It offers a long-history efficiency idea with measured accuracy tradeoffs, not demonstrated recommendation gains. — [Paper](https://arxiv.org/abs/2612.01823) (Harbin Institute of Technology · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-01990"></a>
+
+- **RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding**: RIVET derives sparse draft paths from an MoE model without training: verifier history selects FFN layers to skip, router statistics allocate expert budgets, and router scores choose experts. The full target model verifies drafts with the standard speculative acceptance rule, preserving its output distribution. End-to-end speedup reaches 1.55× over vanilla MoE autoregressive decoding on the evaluated generation tasks. This suggests adaptive compute allocation for generative serving; recommendation-specific latency and quality are not evaluated. — [Paper](https://arxiv.org/abs/2612.01990) (University of Electronic Science and Technology of China; South China University of Technology · arXiv 2026). Reading priority: Unrated.
