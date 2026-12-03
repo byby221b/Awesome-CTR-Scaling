@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-419 papers · Updated 2026-12-03
+426 papers · Updated 2026-12-04
 
 <a id="paper-2606-16825"></a>
 
@@ -506,7 +506,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2610-14754"></a>
 
-- **GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs**: GateSight learns per-head predictors from recurrent-layer write, decay and magnitude signals to estimate the future usefulness of attention-cache entries before a query arrives. It scores once after prefill, sets layer budgets using native attention gates and physically evicts discarded entries. On two Qwen3.8 models with SCBench and RULER-4096, retaining one tenth of the attention KV cache ranks first among five query-agnostic methods on three of four model–benchmark pairs. It suggests reusing recurrent signals for hybrid long-history memory allocation, but requires learned predictors and is not a model-independent guarantee. Transfer to recommendation is untested. — [Paper](https://arxiv.org/abs/2610.14754) (Shanghai Jiao Tong University · arXiv 2026). Reading priority: Unrated.
+- **GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs**: GateSight learns lightweight position-free MLPs from recurrent write, decay and value-norm signals to estimate future attention-KV usefulness without seeing future queries. In v2, 27B and 125B Qwen3.8 hybrids are evaluated on 262K prefill and 32K reasoning benchmarks: a 10% KV budget retains up to 98.8% of full-cache semantic accuracy, and 260K decoding throughput improves 5.2–12.2× with scoring latency under 1.4%. It suggests reusing recurrent signals for long-history memory allocation, but needs trained predictors and has no recommendation validation. — [Paper](https://arxiv.org/abs/2610.14754) (Shanghai Jiao Tong University · arXiv 2026). Reading priority: Unrated.
 
 <a id="paper-2610-15139"></a>
 
@@ -1518,7 +1518,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2611-31154"></a>
 
-- **Attention Latent Feedback**: Attention Latent Feedback lets each sublayer read deeper-layer outputs from the previous token. Training uses two parallel passes; decoding uses one pass with cached states. On MoE models up to 4B parameters, held-out loss falls by 0.022–0.024 nats with about 1.1% extra decoding FLOPs; the 4B model’s average accuracy across 17 benchmarks rises from 45.1% to 47.0%. This suggests reusing already-computed deep states in sequential architectures, with recommendation transfer still untested. — [Paper](https://arxiv.org/abs/2611.31154) (arXiv 2026). Reading priority: Unrated.
+- **Attention Latent Feedback**: ALF lets each sublayer read deeper states from the previous token. Training uses two parallel passes; decoding reuses cached states in one pass. Up to 4B MoE models lower held-out loss by 0.022–0.024 nats with about 1.1% extra decoding FLOPs; the 4B model rises from 45.1% to 47.0% across 17 benchmarks. The v2 abstract explicitly reports consistent gains in single-pass autoregressive generation. A fixed nearest-window variant retains 89–94% of the gain at linear read cost. Reuse of already-computed deep states may inform sequential ranking, but transfer remains untested. — [Paper](https://arxiv.org/abs/2611.31154) (arXiv 2026). Reading priority: Unrated.
 
 <a id="paper-2611-29664"></a>
 
@@ -1683,3 +1683,31 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2612-01990"></a>
 
 - **RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding**: RIVET derives sparse draft paths from an MoE model without training: verifier history selects FFN layers to skip, router statistics allocate expert budgets, and router scores choose experts. The full target model verifies drafts with the standard speculative acceptance rule, preserving its output distribution. End-to-end speedup reaches 1.55× over vanilla MoE autoregressive decoding on the evaluated generation tasks. This suggests adaptive compute allocation for generative serving; recommendation-specific latency and quality are not evaluated. — [Paper](https://arxiv.org/abs/2612.01990) (University of Electronic Science and Technology of China; South China University of Technology · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-02368"></a>
+
+- **Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference**: A normalization-projection module compresses sequence length before an otherwise unchanged decoder trunk, including generated tokens. A training construction covers each autoregressive state to align training and decoding. Quality experiments cover 79M–537M models, with near parity at 2× compression and 537M; throughput is measured up to 7B. It suggests compressing work across attention and FFNs together, but larger-model throughput measurements are not larger-model quality validation or recommendation evidence. — [Paper](https://arxiv.org/abs/2612.02368) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-01316"></a>
+
+- **Spectral Control for LatentMoE**: Spectron adapts learning rates to control spectral norms of effective LatentMoE weight updates, accounting for factors shared across experts. Relative to Muon, validation perplexity drops 1.4%, 1.5% and 1.3% at the three tested scales; elevated-learning-rate tests show better-controlled updates and activations. The forward computation is unchanged. This offers a sparse-model optimization idea, with evidence limited to the tested scales and stress interval rather than universal stability. — [Paper](https://arxiv.org/abs/2612.01316) (Sorbonne University; Concordia University; Mila – Quebec AI Institute; CNRS · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-02990"></a>
+
+- **DLA: Decomposed Latent Attention for Looped Language Models**: DLA stores a full-dimensional mean across loops and low-dimensional contrast codes, reconstructing each loop’s KV states on demand. DLA-SW keeps recent states exact to preserve training/decoding dependencies when the training block fits the window. Across two backbones and three tasks, DLA averages 23.5% less resident memory than LLA and DLA-SW 15.2% less than HLA; twelve paired comparisons average +2.29 task-score points. This may inform looped ranking caches, but recommendation transfer is untested. — [Paper](https://arxiv.org/abs/2612.02990) (Huawei Technologies; Peking University; Beijing Information Science & Technology University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-03136"></a>
+
+- **Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts**: SPAR trains expert specialization through task-loss-based competition without relying on a learned router for credit assignment. Next-token and downstream evaluations show high collective performance when an ideal hindsight assignment selects the best expert. This motivates separating expert specialization from routing quality in sparse ranking design. The reported hindsight capability is not evidence that a practical deployed router achieves the same performance. — [Paper](https://arxiv.org/abs/2612.03136) (The University of Tokyo · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-01233"></a>
+
+- **AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k**: AttnEx allocates indexer heads per layer according to attention coverage and fuses key scoring with exact streaming top-k selection. About 15 heads per layer preserve comparable quality on eight 128K benchmarks versus the original 64- and 32-head indexers. In vLLM on eight H200 GPUs, TTFT improves up to 1.52× in native windows and 1.76× at 1M tokens under a 512 MB score budget. This targets sparse-indexing overhead; recommendation transfer is untested. — [Paper](https://arxiv.org/abs/2612.01233) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-41127"></a>
+
+- **IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving**: IndexServe separates indexer memory and selection from model serving, pooling weight-free index selection across instances. Direct device communication, paged allocation and length-aware scheduling limit critical-path overhead and allow larger batches. On Ascend A3 with DeepSeek-V3.2 and GLM-5.1, peak output throughput is 2.46–10.35× that of vLLM, SGLang and ECHO. It offers a serving-disaggregation idea for growing sparse indexes, with hardware- and workload-specific gains. — [Paper](https://arxiv.org/abs/2611.41127) (Peking University; Huawei Technologies Ltd.; Beijing Tongming Lake Information Technology Application Innovation Center · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-01222"></a>
+
+- **Preserving Optimizer Updates When Experts Move in MoE Training**: This MoE migration method preserves token order, gradient-write timing and native FP32 accumulation order while moving AdamW updates to new expert owners. Four pretrained models match native Megatron bit for bit at checked gradients and optimizer checkpoints. On 16 A100s, a prefitted Qwen3 layout cuts full-update time 3.84% versus native NCCL at the original placement; partial sums save another 1.30% against full-gradient return at the same layout. It supports numerically faithful expert placement, not unconstrained migration equivalence. — [Paper](https://arxiv.org/abs/2612.01222) (Zhejiang Lab · arXiv 2026). Reading priority: Unrated.

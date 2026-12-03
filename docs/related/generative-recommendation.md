@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-149 papers · Updated 2026-12-03
+150 papers · Updated 2026-12-04
 
 <a id="paper-2605-12617"></a>
 
@@ -603,3 +603,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2612-01649"></a>
 
 - **Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation**: CB-DPO applies preference supervision at the first semantic-ID position where a preferred and rejected item diverge, avoiding interference from suffix-token margins and gradients. Its theoretical guarantee concerns an increase in this critical-branch margin, not ranking metrics. Experiments on KuaiRec and KuaiRand-1K support the approach with both LLM-based and LLM-free generative recommenders. It suggests aligning training supervision with the early code decisions that determine item semantics. — [Paper](https://arxiv.org/abs/2612.01649) (Renmin University of China; Tencent · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-03251"></a>
+
+- **Hierarchical Conditional Transition Memory for Generative Recommendation**: HCTM separates reusable semantic-token transitions from history-dependent preference inference. Encoder-side item-internal memory and decoder-side prefix-conditioned memory are retrieved and fused through contextual residual gates. Experiments on three recommendation benchmarks report stronger results and faster training convergence. This offers an explicit reuse mechanism for generative recommendation; the abstract gives no numerical speedup. — [Paper](https://arxiv.org/abs/2612.03251) (University of Science and Technology of China; Beijing University of Posts and Telecommunications; Shanxi University · arXiv 2026). Reading priority: Unrated.

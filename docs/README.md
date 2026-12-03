@@ -16,12 +16,12 @@
 
 - [Long Sequence Modeling](related/long-sequence-modeling.md) (37) — Long-history modeling, memory and compression for user behavior sequences.
 - [Sample/Instance Compression for Sequence Modeling](related/sample-instance-compression-for-sequence-modeling.md) (4) — Compressing complete interactions and raw samples into sequence tokens.
-- [Generative Recommendation](related/generative-recommendation.md) (149) — Generative retrieval, recommendation and ranking beyond discriminative CTR.
+- [Generative Recommendation](related/generative-recommendation.md) (150) — Generative retrieval, recommendation and ranking beyond discriminative CTR.
 - [Generative Pre-training for CTR](related/generative-pre-training-for-ctr.md) (5) — Generative objectives and pre-training for discriminative CTR tasks.
-- [Knowledge Distillation & Compression](related/knowledge-distillation-compression.md) (18) — Transferring, compressing and deploying larger recommendation models.
+- [Knowledge Distillation & Compression](related/knowledge-distillation-compression.md) (20) — Transferring, compressing and deploying larger recommendation models.
 - [Engineering & Serving](related/engineering-serving.md) (53) — Systems, serving infrastructure and hardware-aware optimization.
-- [Retrieval & Reranking Scaling](related/retrieval-reranking-scaling.md) (71) — Scaling retrieval and reranking stages of recommendation pipelines.
-- [Architecture Innovations Beyond Recommendation](related/architecture-innovations-beyond-recommendation.md) (419) — Transferable ideas from general-purpose model architecture research.
+- [Retrieval & Reranking Scaling](related/retrieval-reranking-scaling.md) (77) — Scaling retrieval and reranking stages of recommendation pipelines.
+- [Architecture Innovations Beyond Recommendation](related/architecture-innovations-beyond-recommendation.md) (426) — Transferable ideas from general-purpose model architecture research.
 - [Other](related/other.md) (25) — Adjacent research, diagnostics and other relevant recommendation methods.
 
 ## Tag vocabulary

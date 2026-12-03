@@ -9,13 +9,13 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Meta](#company-meta) (73)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
 - [Alibaba](#company-alibaba) (74)
-- [Meituan](#company-meituan) (17)
-- [Tencent](#company-tencent) (41)
-- [Google](#company-google) (29)
+- [Meituan](#company-meituan) (18)
+- [Tencent](#company-tencent) (42)
+- [Google](#company-google) (30)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (3)
-- [Kuaishou](#company-kuaishou) (45)
-- [Huawei](#company-huawei) (19)
+- [Kuaishou](#company-kuaishou) (46)
+- [Huawei](#company-huawei) (21)
 - [Baidu](#company-baidu) (11)
 - [Shopee](#company-shopee) (4)
 - [Coupang](#company-coupang) (4)
@@ -35,7 +35,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Liquid AI](#company-liquid-ai) (5)
 - [IBM (MIT-IBM Computing Research Lab)](#company-ibm-mit-ibm-computing-research-lab) (5)
 - [Perplexity AI](#company-perplexity-ai) (1)
-- [NVIDIA](#company-nvidia) (23)
+- [NVIDIA](#company-nvidia) (24)
 - [StepFun](#company-stepfun) (1)
 - [Adobe Research](#company-adobe-research) (3)
 - [Unbox AI](#company-unbox-ai) (2)
@@ -341,6 +341,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation](related/architecture-innovations-beyond-recommendation.md#paper-2611-34276) · 2026 · Related
 - [MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services](related/generative-recommendation.md#paper-2611-36946) · 2026 · Related
 - [Grouped Mixture-of-Experts](related/architecture-innovations-beyond-recommendation.md#paper-2611-36205) · 2026 · Related
+- [Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking](related/retrieval-reranking-scaling.md#paper-2612-02056) · 2026 · Related
 
 <a id="company-tencent"></a>
 
@@ -387,6 +388,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](related/generative-recommendation.md#paper-2611-40810) · 2026 · Related
 - [Scenario- and Value-Aware Model Scaling for Ad Ranking on Heterogeneous Traffic](topics/efficiency-deployment.md#paper-2612-00834) · 2026 · Core
 - [Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation](related/generative-recommendation.md#paper-2612-01649) · 2026 · Related
+- [Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer](related/retrieval-reranking-scaling.md#paper-2612-01429) · 2026 · Related
 
 <a id="company-google"></a>
 
@@ -421,6 +423,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [What Gets Hacked in a Collaborative Reward for LLM Recommenders: The Part That Does Not Depend on the User](related/generative-recommendation.md#paper-2611-07588) · 2026 · Related
 - [MV-IVF: Multi-Vector Retrieval via Multi-Vector Clustering](related/retrieval-reranking-scaling.md#paper-2611-09040) · 2026 · Related
 - [ERA: Embed, Route, Adapt for Cold-Start Cross-Model Latent Retrieval](related/retrieval-reranking-scaling.md#paper-2611-26919) · 2026 · Related
+- [ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval](related/retrieval-reranking-scaling.md#paper-2612-02602) · 2026 · Related
 
 <a id="company-linkedin"></a>
 
@@ -492,6 +495,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [From Tokens to Behaviors: Rethinking Generative Recommendation for User Trajectory Prediction](related/generative-recommendation.md#paper-2611-16159) · 2026 · Related
 - [Exploration of Reinforcement Learning in Generative Recommendation Models](related/generative-recommendation.md#paper-2611-19742) · 2026 · Related
 - [AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling](related/architecture-innovations-beyond-recommendation.md#paper-2611-26106) · 2026 · Related
+- [Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs](related/knowledge-distillation-compression.md#paper-2612-03849) · 2026 · Related
 
 <a id="company-huawei"></a>
 
@@ -516,6 +520,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference](topics/efficiency-deployment.md#paper-2611-23339) · 2026 · Core
 - [Augmenting Pretrained Language Models with N-gram Embeddings through Incremental Training](related/architecture-innovations-beyond-recommendation.md#paper-2611-20415) · 2026 · Related
 - [NOVA: Normalization-Aware Output-Guided Attention Acceleration for Video Diffusion Transformers](related/architecture-innovations-beyond-recommendation.md#paper-2611-28115) · 2026 · Related
+- [DLA: Decomposed Latent Attention for Looped Language Models](related/architecture-innovations-beyond-recommendation.md#paper-2612-02990) · 2026 · Related
+- [IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-41127) · 2026 · Related
 
 <a id="company-baidu"></a>
 
@@ -739,6 +745,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [DeCo-Attention: Decompose to Compensate for Low-Precision Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-32035) · 2026 · Related
 - [Scaling Laws for LLM Memory Sparsity](related/architecture-innovations-beyond-recommendation.md#paper-2611-37471) · 2026 · Related
 - [cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs](related/architecture-innovations-beyond-recommendation.md#paper-2611-36424) · 2026 · Related
+- [Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval](related/retrieval-reranking-scaling.md#paper-2612-02850) · 2026 · Related
 
 <a id="company-stepfun"></a>
 

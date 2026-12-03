@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -33409,40 +33409,38 @@
       ],
       "original_abstract": {
         "status": "verified",
-        "text": "Hybrid language models interleave Gated DeltaNet (GDN) layers, whose recurrent memory has a fixed size, with full-attention layers, whose key-value (KV) cache grows with the context and dominates serving memory. In this paper, we ask whether the recurrent memory already knows what the attention memory will need. We first show that which GDN heads of Qwen3.8-27B keep long memories is fixed by the weights rather than by the document. Next, we define the future utility of a KV entry by how much removing it changes the attention output over the model's own continuations, and find that the write gate, decay and write magnitude that GDN layers emit during prefill anticipate this utility before any query is seen. Because the relation is spread across many GDN heads and layers, and a linear map recovers its trend but less of its high-utility tail than a nonlinear one, we propose GateSight, which learns it with lightweight per-head multilayer perceptrons that read these signals and no attention score. Their predicted utility decides which entries each attention layer keeps, and how much each layer keeps is set by the model's native attention output gate, whose mean differs by more than an order of magnitude across layers. Finally, at serving time, GateSight scores the cache once after prefill and physically releases discarded KV entries. Experimental results on SCBench and RULER-4096 with Qwen3.8-27B and, with the same recipe, the sparse-attention model Qwen3.8-Flash-Next, up to the 262K-token limit of the models, show that with a tenth of the attention KV cache, GateSight is the most accurate of five query-agnostic methods on three of the four model-benchmark pairs and leads KVzip on all four, by 9.5 to 47.2 points. Notably, it scores a full-length context with negligible overhead relative to prefill.",
+        "text": "While hybrid language models improve efficiency by replacing most attention layers with fixed-state Gated DeltaNet (GDN) blocks, their remaining attention key-value (KV) cache still grows linearly, bottlenecking long-context serving. Evicting unimportant KV entries mitigates this bottleneck, yet shared-prefix reuse and long-chain reasoning require estimating importance before future queries or reasoning steps arrive. Designed for full-attention models, existing query-agnostic methods score attention layers in isolation and overlook recurrent GDN signals: training-free heuristics lose semantic salience, while prompt-reconstruction methods incur high overhead and underweight reasoning context. Analyzing leave-one-out continuation utility, we find that recurrent memory anticipates attention needs: native GDN write, decay, and value-norm signals nonlinearly predict future KV utility without positional features. We propose GateSight, which scores KV entries in linear time solely from preceding GDN signals via lightweight, position-free MLPs trained once on generic text. Across 27B and 125B Qwen3.8 hybrids on 262K prefill and 32K reasoning benchmarks, GateSight retains up to 98.8% of full-cache semantic accuracy at a 10% budget, outperforms reconstruction baselines by 6.7-21.8 points on multi-turn QA and math reasoning (reaching 90.6% on AIME24/25), and boosts 260K decoding throughput by 5.2x-12.2x at under 1.4% scoring latency.",
         "language": "en",
-        "source_url": "https://arxiv.org/abs/2610.14754v1",
-        "retrieved_at": "2026-10-15T23:17:00Z",
-        "license": null,
+        "source_url": "https://arxiv.org/abs/2610.14754v2",
+        "source_version": "v2",
         "source_title": "GateSight: Recurrent Memory Anticipates Attention Memory for Query-Agnostic KV Eviction in Hybrid LLMs",
-        "source_version": "v1"
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
       },
       "source_dates": {
         "published_at": "2026-10-10T09:19:05Z",
-        "updated_at": "2026-10-10T09:19:05Z",
-        "source_version": "v1",
-        "source_url": "https://arxiv.org/abs/2610.14754v1",
-        "verified_at": "2026-10-15T23:17:00Z"
+        "updated_at": "2026-12-02T08:57:11Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2610.14754v2",
+        "verified_at": "2026-12-03T23:16:12Z"
       },
       "summaries": {
         "en": {
-          "text": "GateSight learns per-head predictors from recurrent-layer write, decay and magnitude signals to estimate the future usefulness of attention-cache entries before a query arrives. It scores once after prefill, sets layer budgets using native attention gates and physically evicts discarded entries. On two Qwen3.8 models with SCBench and RULER-4096, retaining one tenth of the attention KV cache ranks first among five query-agnostic methods on three of four model–benchmark pairs. It suggests reusing recurrent signals for hybrid long-history memory allocation, but requires learned predictors and is not a model-independent guarantee. Transfer to recommendation is untested.",
+          "text": "GateSight learns lightweight position-free MLPs from recurrent write, decay and value-norm signals to estimate future attention-KV usefulness without seeing future queries. In v2, 27B and 125B Qwen3.8 hybrids are evaluated on 262K prefill and 32K reasoning benchmarks: a 10% KV budget retains up to 98.8% of full-cache semantic accuracy, and 260K decoding throughput improves 5.2–12.2× with scoring latency under 1.4%. It suggests reusing recurrent signals for long-history memory allocation, but needs trained predictors and has no recommendation validation.",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-10-16",
+          "updated_at": "2026-12-04",
           "source_urls": [
-            "https://arxiv.org/abs/2610.14754v1",
-            "https://arxiv.org/html/2610.14754v1"
+            "https://arxiv.org/abs/2610.14754v2"
           ]
         },
         "zh": {
-          "text": "GateSight用循环层的写入、衰减和更新幅度信号训练逐头预测器，在查询到来前估计注意力缓存的未来用途。预填充后只评分一次，以模型原生注意力门控分配各层预算，并实际释放淘汰项。在两种Qwen3.8模型的SCBench和RULER-4096测试中，保留十分之一注意力KV缓存时，四组模型—基准组合中三组在五种查询无关方法中排名第一。其可借鉴点是用循环信号分配混合长历史记忆，但需要训练预测器，并非适用于任意模型的保证。向推荐任务迁移仍未验证。",
+          "text": "GateSight 用循环层的写入、衰减和值范数信号训练轻量、无位置特征的 MLP，在未来查询出现前估计注意力 KV 的用途。v2 在 27B、125B 的 Qwen3.8 混合模型上测试 262K 预填充和 32K 推理：10% KV 预算最高保留完整缓存语义准确率的 98.8%，260K 解码吞吐提高 5.2–12.2 倍，评分耗时低于 1.4%。可借鉴的是复用循环信号分配长历史内存，但需要训练预测器，尚无推荐验证。",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-10-16",
+          "updated_at": "2026-12-04",
           "source_urls": [
-            "https://arxiv.org/abs/2610.14754v1",
-            "https://arxiv.org/html/2610.14754v1"
+            "https://arxiv.org/abs/2610.14754v2"
           ]
         }
       },
@@ -33451,7 +33449,19 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2610.14754"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-03T23:16:42Z",
+          "kind": "paper_revision",
+          "fields": [
+            "original_abstract",
+            "source_dates",
+            "summaries"
+          ],
+          "source_url": "https://arxiv.org/abs/2610.14754v2",
+          "source_version": "v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -61828,38 +61838,38 @@
       ],
       "original_abstract": {
         "status": "verified",
-        "text": "During autoregressive decoding, the deeper representations of the previous token have already been computed, yet shallow layers at the current token cannot read them directly because standard self-attention connects positions only at the same depth. We introduce Attention Latent Feedback (ALF), an architecture that allows every sublayer to attend to the outputs of the deeper layers at the previous position. Training unrolls this cross-position recurrence into two parallel passes, whereas decoding remains single-pass using cached previous-token states. Across mixture-of-experts models with up to 4.0B parameters, ALF lowers held-out loss by 0.022-0.024 nats over the standard residual with about 1.1% decoding FLOP overhead, and consistently outperforms prior final-state feedback across all three scales on both standard and attention residual backbones. On MoE-1.6B, ALF matches a $1.38\\times$ larger baseline token budget, and on MoE-4.0B it lifts average accuracy across seventeen downstream benchmarks from 45.1% to 47.0%. Analysis further reveals that intermediate and nearby deeper layers drive most of this benefit, allowing a fixed nearest-window variant to retain 89%-94% of the gain at linear read cost while learned attention widens its margin with scale.",
+        "text": "During autoregressive decoding, the deeper representations of the previous token have already been computed, yet shallow layers at the current token cannot read them directly because standard self-attention connects positions only at the same depth. We introduce Attention Latent Feedback (ALF), an architecture that allows every sublayer to attend to the outputs of the deeper layers at the previous position. Training unrolls this cross-position recurrence into two parallel passes, whereas decoding remains single-pass using cached previous-token states. Across mixture-of-experts models with up to 4.0B parameters, ALF lowers held-out loss by 0.022-0.024 nats over the standard residual with about 1.1% decoding FLOP overhead, and consistently outperforms prior final-state feedback across all three scales on both standard and attention residual backbones. On MoE-1.6B, ALF matches a $1.38\\times$ larger baseline token budget, and on MoE-4.0B it lifts average accuracy across seventeen downstream benchmarks from 45.1% to 47.0%, with consistent gains under single-pass autoregressive generation. Analysis further reveals that intermediate and nearby deeper layers drive most of this benefit, allowing a fixed nearest-window variant to retain 89%-94% of the gain at linear read cost while learned attention widens its margin with scale.",
         "language": "en",
-        "source_url": "https://arxiv.org/abs/2611.31154v1",
-        "retrieved_at": "2026-11-24T23:11:08Z",
-        "license": "CC-BY-4.0",
+        "source_url": "https://arxiv.org/abs/2611.31154v2",
+        "source_version": "v2",
         "source_title": "Attention Latent Feedback",
-        "source_version": "v1"
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": "CC-BY-4.0"
       },
       "source_dates": {
         "published_at": "2026-11-23T18:21:05Z",
-        "updated_at": "2026-11-23T18:21:05Z",
-        "source_version": "v1",
-        "source_url": "https://arxiv.org/abs/2611.31154v1",
-        "verified_at": "2026-11-24T23:11:08Z"
+        "updated_at": "2026-12-02T15:23:22Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2611.31154v2",
+        "verified_at": "2026-12-03T23:16:12Z"
       },
       "summaries": {
         "en": {
-          "text": "Attention Latent Feedback lets each sublayer read deeper-layer outputs from the previous token. Training uses two parallel passes; decoding uses one pass with cached states. On MoE models up to 4B parameters, held-out loss falls by 0.022–0.024 nats with about 1.1% extra decoding FLOPs; the 4B model’s average accuracy across 17 benchmarks rises from 45.1% to 47.0%. This suggests reusing already-computed deep states in sequential architectures, with recommendation transfer still untested.",
+          "text": "ALF lets each sublayer read deeper states from the previous token. Training uses two parallel passes; decoding reuses cached states in one pass. Up to 4B MoE models lower held-out loss by 0.022–0.024 nats with about 1.1% extra decoding FLOPs; the 4B model rises from 45.1% to 47.0% across 17 benchmarks. The v2 abstract explicitly reports consistent gains in single-pass autoregressive generation. A fixed nearest-window variant retains 89–94% of the gain at linear read cost. Reuse of already-computed deep states may inform sequential ranking, but transfer remains untested.",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-25",
+          "updated_at": "2026-12-04",
           "source_urls": [
-            "https://arxiv.org/abs/2611.31154v1"
+            "https://arxiv.org/abs/2611.31154v2"
           ]
         },
         "zh": {
-          "text": "Attention Latent Feedback 让每个子层读取前一个词元已经算出的更深层表示。训练展开为两次并行计算，解码则缓存旧状态、保持单次计算。在最高40亿参数的稀疏专家模型上，留出损失下降0.022–0.024 nats，解码运算量约增加1.1%；40亿参数模型的17项基准平均准确率从45.1%升至47.0%。可借鉴的是复用序列中已经算出的深层状态，推荐迁移效果仍待验证。",
+          "text": "ALF 让每个子层读取前一词元的更深层状态。训练用两次并行计算，解码复用缓存、保持单次计算。最高 4B 的 MoE 留出损失下降 0.022–0.024 nats，解码 FLOPs 约增加 1.1%；4B 模型在 17 项基准的平均准确率从 45.1% 升至 47.0%。v2 摘要明确补充单次自回归生成也有一致收益；固定最近窗口以线性读取成本保留 89%–94% 的增益。可借鉴深层状态复用，排序迁移仍待验证。",
           "basis": "original_abstract",
           "method": "ai_assisted",
-          "updated_at": "2026-11-25",
+          "updated_at": "2026-12-04",
           "source_urls": [
-            "https://arxiv.org/abs/2611.31154v1"
+            "https://arxiv.org/abs/2611.31154v2"
           ]
         }
       },
@@ -61868,7 +61878,19 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.31154"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-03T23:16:42Z",
+          "kind": "paper_revision",
+          "fields": [
+            "original_abstract",
+            "source_dates",
+            "summaries"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.31154v2",
+          "source_version": "v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -65766,6 +65788,999 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.01990"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.03251",
+      "title": "Hierarchical Conditional Transition Memory for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "University of Science and Technology of China; Beijing University of Posts and Telecommunications; Shanxi University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.03251"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-02T06:27:58Z",
+        "updated_at": "2026-12-02T06:27:58Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.03251v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation (GR) with Semantic-ID (SID) represents each item as a short sequence of semantic tokens. These tokens introduce dual-role dependencies: fine-grained token transitions capture reusable structures shared across instances, whereas next-item selection demands dynamic contextual inference over user history. Standard dense Transformers entangle both roles within uniform computations, lacking an explicit retrieval pathway for recurrent structural patterns. Our empirical investigation reveals that existing GR models fail to fully exploit such reusable transitions, hindering their representational capacity. To address this, we propose Hierarchical Conditional Transition Memory (HCTM), which decouples generation into retrieval-augmented transition lookup and context-dependent preference inference. HCTM integrates an encoder-side Item-Internal Token Memory with a decoder-side Prefix-Conditioned Transition Memory, fusing retrieved memories into hidden states via context-conditioned residual gating. Extensive experiments across three benchmark datasets demonstrate that HCTM consistently outperforms competitive baselines. In-depth analyses further confirm that the performance gains stem directly from selective transition retrieval, while the memory substantially accelerates training convergence.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.03251v1",
+        "source_version": "v1",
+        "source_title": "Hierarchical Conditional Transition Memory for Generative Recommendation",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "HCTM separates reusable semantic-token transitions from history-dependent preference inference. Encoder-side item-internal memory and decoder-side prefix-conditioned memory are retrieved and fused through contextual residual gates. Experiments on three recommendation benchmarks report stronger results and faster training convergence. This offers an explicit reuse mechanism for generative recommendation; the abstract gives no numerical speedup.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.03251v1"
+          ]
+        },
+        "zh": {
+          "text": "HCTM 把可复用的语义词元转移与依赖用户历史的偏好推断分开：编码端读取物品内部转移记忆，解码端读取前缀条件记忆，再用上下文门控融合。三个推荐基准报告了效果提升和更快收敛。可借鉴的是显式复用重复转移结构；摘要未给出加速倍数。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.03251v1"
+          ]
+        }
+      },
+      "aliases": [
+        "HCTM"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.03251"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.03849",
+      "title": "Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs",
+      "collection": "related",
+      "category": "knowledge-distillation-compression",
+      "affiliation": "Shandong University; Kuaishou Technology; University of Amsterdam",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.03849"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-02T13:48:21Z",
+        "updated_at": "2026-12-02T13:48:21Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.03849v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Serendipity recommendation aims to introduce unexpected yet interesting items to broaden user interests, mitigating filter bubbles and improving long-term system profits. While recent studies have explored Large Language Models (LLMs) for serendipitous recommendation, existing methods still fail to: (1) achieve low-latency exploration over a large scale of items due to the high cost of LLMs; and (2) effectively integrate serendipitous exploration with the exploitation of collaborative signals.\nTo address the above limitations, we propose RESELL, a novel framework to improve sequential recommendation via reinforced serendipitous guidance from LLMs. Specifically, RESELL first utilizes a teacher LLM to perform serendipitous intent reasoning from historical interactions. Then, a student LLM is trained upon the reasoning trajectories and reinforcement learning (RL) based on the recall of serendipitous items. The student LLM then serves as the model to infer serendipitous user intents. Finally, a lightweight sequential recommender (e.g., SASRec) is fine-tuned through RL to align with the serendipitous intent guidance from the student LLM, successfully integrating serendipitous exploration with sequential collaborative signals. For serving, only the fine-tuned lightweight sequential recommender is utilized to generate recommendation,without any heavy LLM computation. Experiments on four real-world datasets show that RESELL effectively improves the sequential recommender, significantly boosting recommendation serendipity while maintaining superior overall accuracy. Codes are publicly accessible via this https URL.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.03849v1",
+        "source_version": "v1",
+        "source_title": "Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "RESELL distills an LLM teacher’s serendipitous-intent reasoning into a student, then uses reinforcement learning to align a lightweight sequential recommender with that guidance. Serving uses only the lightweight recommender, with no heavy LLM computation. Four datasets show improved serendipity while retaining strong overall accuracy. The transferable idea is moving exploratory semantic guidance into training; this is not an independently verified conference acceptance.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.03849v1"
+          ]
+        },
+        "zh": {
+          "text": "RESELL 先把教师大模型的意外兴趣推理蒸馏给学生，再通过强化学习把这种引导传给轻量序列推荐器。线上只运行轻量推荐器，无须重型大模型计算。四个数据集显示惊喜推荐能力改善，同时保持较强整体准确率。可借鉴的是把探索性的语义指导移到训练阶段；会议录用未独立核实。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.03849v1"
+          ]
+        }
+      },
+      "aliases": [
+        "RESELL"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.03849"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.03208",
+      "title": "Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation",
+      "collection": "related",
+      "category": "knowledge-distillation-compression",
+      "affiliation": "Sungkyunkwan University; Hankuk University of Foreign Studies",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.03208"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-02T05:44:30Z",
+        "updated_at": "2026-12-02T05:44:30Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.03208v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Large Language Model (LLM)-enhanced Sequential Recommendation (SR) leverages rich item semantics to alleviate the long-tail problem. A prominent paradigm, LLM-as-Extractor, initializes item embeddings in SR models with LLM-generated representations, offering both efficiency and performance gains. However, existing methods have two limitations: (i) LLM semantics gradually deteriorate during behavior-driven training, and (ii) item-level representations fail to capture higher-level user intents shared across items and users, which can provide robust guidance under sparse interactions. To address these limitations, we propose Intent-guided semantic Regularization (IntReg), which leverages natural-language user intents as semantic guidance in training SR models. Specifically, IntReg first constructs a domain-specific intent pool. Each user sequence is then represented as a context-dependent mixture of intents, yielding a semantic distribution over candidate items. This distribution is kept frozen and used to regularize the collaborative prediction with sequence-adaptive strength, thereby preserving LLM semantics throughout behavior-driven SR training. Extensive experiments on four real-world datasets show that IntReg consistently outperforms existing LLM-as-Extractor models, achieving gains of up to 14.5% in N@10 overall and up to 22.4% in H@10 for tail items. The code is available at this https URL.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.03208v1",
+        "source_version": "v1",
+        "source_title": "Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "IntReg builds a domain intent pool and represents each history as a contextual mixture of intents. Its frozen semantic distribution regularizes collaborative predictions with sequence-adaptive strength, limiting semantic drift during behavior-based training. On four datasets, gains reach 14.5% in overall N@10 and 22.4% in tail-item H@10 over existing LLM-as-Extractor models. This suggests preserving semantic supervision beyond embedding initialization; the maxima are benchmark-specific.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.03208v1"
+          ]
+        },
+        "zh": {
+          "text": "IntReg 构建领域意图池，把用户历史表示为意图混合，再用冻结的语义分布约束协同预测，并按序列调整约束强度，减少行为训练中的语义漂移。四个数据集上，相对既有 LLM-as-Extractor 模型，整体 N@10 最高提高 14.5%，尾部物品 H@10 最高提高 22.4%。可借鉴的是让语义监督持续参与训练；最大收益限于所测基准。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.03208v1"
+          ]
+        }
+      },
+      "aliases": [
+        "IntReg"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.03208"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.02602",
+      "title": "ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "University of Maryland; Google Research",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.02602"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T19:00:16Z",
+        "updated_at": "2026-12-01T19:00:16Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.02602v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Multi-vector models such as ColBERT represent queries and documents as sets of token vectors, scored by Chamfer similarity, and achieve excellent retrieval accuracy. Multi-vector retrieval systems like PLAID and WARP rely on token-level inverted indexes (IVF). In single-vector search, by contrast, proximity graphs are the standard because they reach high recall while comparing far fewer candidates than IVF. This matters even more under Chamfer, which scores thousands of token pairs per comparison. However, Vamana-style graph building is very slow here because each insertion searches the partial graph using costly Chamfer scores. At query time, naive graph search remains slow under Chamfer even though it scores far fewer documents than IVF.\nWe present ColPiPNN, a native multi-vector graph index. To avoid document-level search at build, ColPiPNN extends PiPNN by partitioning token embeddings into overlapping leaves, aggregating (lifting) within-leaf matches into per-document shortlists, and pruning each with full-token Chamfer scores. At query time, it navigates on 1-bit codes of token-pooled documents with a coarse summary filter and reranks only the final candidates with high-precision Chamfer.\nWe evaluate ColPiPNN on 12 datasets against 8 baselines. To isolate our algorithmic gains, we re-engineered the baselines, speeding up builds by over 17$\\times$ and queries by 13$\\times$ on average. Against these strengthened baselines, ColPiPNN still builds 2.2$\\times$ faster than the fastest competitor on average and achieves 4.5$\\times$ higher query throughput at 90\\% recall. On MSMARCOv2 (7.95B tokens), which no unmodified baseline can index within our memory or 12hr limit, ColPiPNN builds in 18.6 min on one machine and serves 7500 QPS at 90\\% recall. ColPiPNN shows that native proximity graphs are a scalable foundation for billion-token multi-vector retrieval.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.02602v1",
+        "source_version": "v1",
+        "source_title": "ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "ColPiPNN builds a native multi-vector proximity graph by lifting token-partition matches into document shortlists. Queries navigate 1-bit pooled codes and reserve full-precision Chamfer scoring for final candidates. Against re-engineered baselines across 12 datasets, builds average 2.2× faster and query throughput is 4.5× higher at 90% recall. On the tested 7.95B-token MSMARCOv2 setup, one machine builds in 18.6 minutes and serves 7,500 QPS at 90% recall. This is relevant to scaling multi-vector retrieval.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02602v1"
+          ]
+        },
+        "zh": {
+          "text": "ColPiPNN 将词元分区内的匹配提升为文档候选表，构建多向量邻近图。查询先用池化后的一比特码导航，只对最终候选计算高精度 Chamfer 分数。12 个数据集上，相对重新优化过的基线，平均建图快 2.2 倍，90% 召回率下查询吞吐高 4.5 倍；所测 79.5 亿词元 MSMARCOv2 配置中，单机建图 18.6 分钟，同召回率达到 7,500 QPS。可用于思考多向量召回的索引扩展。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02602v1"
+          ]
+        }
+      },
+      "aliases": [
+        "ColPiPNN"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.02602"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.04332",
+      "title": "FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "University of Glasgow; Bauhaus-Universität Weimar; Seltz; University of Pisa",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04332"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-02T18:52:55Z",
+        "updated_at": "2026-12-02T18:52:55Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.04332v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "We introduce FlashRetrieve, an exact top-k sparse retrieval engine that adapts efficient query processing techniques for use on GPUs. FlashRetrieve combines (1) dynamic block-max pruning, (2) shared-memory score accumulation, and (3) a global top-k threshold shared across parallel workers. Experiments show that it can perform BM25 retrieval over MS MARCO at 39 {\\mu}s/query on a single consumer-grade GPU (14x faster than the strongest exact baseline), achieving a throughput of nearly 150k queries/s when queries are batched. We find that it supports other sparse representations (including SPLADE-v3, at 78 {\\mu}s/query), runs on a variety of GPU architectures and multi-GPU environments, and scales to collections that exceed available GPU memory (64 {\\mu}s/query over 134M MS MARCO v2 passages, with 1.7 GB of postings offloaded to host memory). Altogether, FlashRetrieve provides faster retrieval results to end users, can handle the deluge of queries issued by agents, and may enable new applications that need top-k sparse dot products. The code is available at: this https URL",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.04332v1",
+        "source_version": "v1",
+        "source_title": "FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "FlashRetrieve combines dynamic block-max pruning, shared-memory accumulation and a global top-k threshold for exact sparse retrieval on GPUs. BM25 over MS MARCO takes 39 microseconds per query on one consumer GPU, 14× faster than the strongest exact baseline; batched throughput approaches 150k QPS. The engine also supports SPLADE and host-offloaded postings. It offers exact retrieval efficiency rather than a ranking-quality improvement, under the reported hardware and workload.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04332v1"
+          ]
+        },
+        "zh": {
+          "text": "FlashRetrieve 把动态块上界剪枝、共享内存累加和全局 top-k 阈值结合，用 GPU 做精确稀疏检索。单张消费级 GPU 上，MS MARCO 的 BM25 查询耗时 39 微秒，比最强精确基线快 14 倍；批量吞吐接近每秒 15 万查询，也支持 SPLADE 和主机侧倒排数据。借鉴点是精确召回效率，不能把特定硬件负载下的加速当作排序质量提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04332v1"
+          ]
+        }
+      },
+      "aliases": [
+        "FlashRetrieve"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.04332"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01429",
+      "title": "Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Yuanbao Search, Tencent Inc.",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01429"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T09:52:10Z",
+        "updated_at": "2026-12-01T09:52:10Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01429v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Decoder-based rerankers are accurate but costly per candidate. Yuanbao-Reranker v1.5 combines activation--weight FFN-channel selection, optional grouped-query-attention (GQA) group pruning, and ranking-aware recovery before truncating a decoder suffix. The exported models remain dense and retain the native scoring interface. Two checkpoints are released with 0.410B and 2.370B parameters, reaching five-panel mean nDCG@10 ($\\times100$) of 69.50 and 71.59. A 2.527B intermediate variant reaches 72.14, compared with 73.63 for the published v1 baseline, at 37.15\\% fewer parameters. Across ten joint targets from six source checkpoints spanning Qwen3, Qwen2, and Gemma, parameters decrease by 31.16--41.07\\% and analytical decoder FLOPs at 2,048 tokens by 39.35--49.25\\%, with Avg. decreases no greater than 2.06 points relative to the published baselines. These results assess pruning together with recovery training. Single-accelerator measurements on the released Yuanbao checkpoints show lower inference cost at both scales. The 2.370B target achieves a 1.49$\\times$ median end-to-end speedup on 100-candidate FiQA2018 queries at candidate batch size 1 under eager PyTorch.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01429v1",
+        "source_version": "v1",
+        "source_title": "Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "Yuanbao-Reranker v1.5 jointly prunes FFN width, optional grouped-query attention groups and decoder depth with ranking-aware recovery training, retaining dense inference. Across ten targets, parameter counts fall 31.16–41.07% and analytical 2,048-token decoder FLOPs fall 39.35–49.25%, with mean-score drops no larger than 2.06 points. The 2.370B model gives a 1.49× median end-to-end speedup on 100-candidate FiQA2018 queries at candidate batch size one in eager PyTorch. These results evaluate pruning plus recovery, not pruning alone.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01429v1"
+          ]
+        },
+        "zh": {
+          "text": "Yuanbao-Reranker v1.5 联合裁剪前馈宽度、可选的分组查询注意力组和解码器深度，再做面向排序的恢复训练，部署仍用稠密计算。十个目标配置的参数少 31.16%–41.07%，2,048 token 下分析计算的解码 FLOPs 少 39.35%–49.25%，平均分降幅不超过 2.06 点。2.370B 模型在 eager PyTorch、候选批量为一的 100 候选 FiQA2018 查询上，端到端中位提速 1.49 倍；结果包含恢复训练，不能归于单独剪枝。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01429v1"
+          ]
+        }
+      },
+      "aliases": [
+        "Yuanbao-Reranker"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01429"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.04106",
+      "title": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "51job, Inc.",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04106"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-02T16:24:56Z",
+        "updated_at": "2026-12-02T16:24:56Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.04106v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Job-person matching is a core component of recruitment platforms. Large language models (LLMs) judge semantics better, yet deploying them here is difficult: online pipelines bound latency and concurrency, API and self-hosted inference costs scale with volume, and long chain-of-thought (CoT) tightens both. We study two scenarios and a low-cost path: resume screening must return a verdict in one minute, replacing a per-call external API with a self-hosted model; ad-invitation ranking must consume all JD-resume pairs in about ten minutes, so any slowdown misses the window. They leave one feasible region: a single small model with no-CoT inference.\nWe build on Qwen3-4B and organize JD dimension extraction, dimension-level matching, and overall matching into a capability ladder, with independent samples and one distillation pipeline for two-stage training: an SFT cold start followed by GSPO-based reinforcement learning (RL). On stratified evaluation sets (4,388/3,587/4,093), SFT (E9) raises the exact-match rate of both structured tasks from 23.0/14.2 to 72.4/59.8, and RL4 further to 88.4/64.1; overall matching stays near 0.64. Dimension extraction exceeds Qwen3.7-Max and DeepSeek-V4-Pro, dimension-level matching trails them by 3.6-7.8 pp yet beats Qwen3.7-Plus and DeepSeek-V4-Flash, and overall matching trades wins and losses with all four. RL gains shrink with reward verifiability: largest on extraction; on noisy semantic judgment, SFT must come first, with RL as conditional refinement.\nOnline experiments yield two re-ranking rules: the LLM re-ranking increment concentrates in a pCVR band, where in-band weighting helps, with limited cross-band gain; after rollout by job family, HR positive feedback rises in soft-semantic families and falls in hard-skill families, canceling out globally. LLM intervention in re-ranking should thus be opened by band and job family, not at full volume.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.04106v1",
+        "source_version": "v1",
+        "source_title": "Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "This 51job study post-trains a no-chain-of-thought Qwen3-4B model for extraction, dimension matching and overall job-person matching using supervised learning followed by GSPO. Benefits depend on reward verifiability. Online reranking gains concentrate within a pCVR band; positive HR feedback rises for soft-semantic job families but falls for hard-skill families, canceling globally. It supports selective ranking intervention by score band and job family rather than claiming a global online gain.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04106v1"
+          ]
+        },
+        "zh": {
+          "text": "这项 51job 研究用监督微调再接 GSPO，训练不输出思维链的 Qwen3-4B，分别处理维度抽取、维度匹配和整体人岗匹配；强化学习收益随奖励可验证性变化。线上重排收益集中在特定 pCVR 区间，软语义岗位的 HR 正反馈上升、硬技能岗位下降，整体相互抵消。可借鉴的是按分数区间和岗位类别控制介入，不能宣称全局线上提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04106v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.04106"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.02850",
+      "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "NVIDIA",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.02850"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T22:23:32Z",
+        "updated_at": "2026-12-01T22:23:32Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.02850v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "We present Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of open-weight retrieval models spanning multilingual text retrieval, visual document retrieval, and reranking. The family provides embedding and reranking models at 8B and 1B scales. Nemotron 3 Embed establishes multilingual text representations through backbone adaptation and retrieval training. Nemotron 3.5 Embed extends these models to document images while preserving their text embeddings, allowing existing text indexes to be reused. Retrieval-aware pruning and knowledge distillation produce compact models that retain strong retrieval quality while reducing model size and inference cost. Nemotron 3.5 Rerank complements the embedding models with pointwise relevance scoring over text, image, and the combined modalities. We document the architectures, training data, and training procedures, and evaluate retrieval quality and serving efficiency across the family. The family achieves state-of-the-art results on RTEB, on ViDoRe v3 among single-vector retrieval models, and on the ViDoRe v3.1 reranking evaluation (leaderboard standing as of 11-30-2026). Experiments further show that adding reranking improves retrieval accuracy while reducing agent inference token usage. We release the model weights under licenses permitting commercial use, together with recipes for domain adaptation.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.02850v1",
+        "source_version": "v1",
+        "source_title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "The Nemotron retrieval family supplies 8B and 1B embedding and reranking models. Its multimodal extension preserves text embeddings so existing indexes can be reused, while retrieval-aware pruning and distillation reduce serving cost. Reported leaderboard results are dated November 30, 2026; adding reranking improves retrieval and reduces agent token use in the experiments. The reusable ideas are index-compatible modality expansion and compact retrieval models, not an undated ranking claim.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02850v1"
+          ]
+        },
+        "zh": {
+          "text": "Nemotron 检索系列提供 8B、1B 的嵌入和重排模型，多模态扩展保留原有文本嵌入，便于复用现成索引，再通过面向检索的剪枝与蒸馏降低服务成本。榜单结论限定于 2026 年 11 月 30 日；所测实验中，加入重排改善检索并减少智能体 token 用量。可借鉴的是兼容原索引的模态扩展和紧凑检索模型，榜单名次不能脱离时间。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02850v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.02850"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.02056",
+      "title": "Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Meituan",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.02056"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T15:36:56Z",
+        "updated_at": "2026-12-01T15:36:56Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.02056v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Large language model rerankers predominantly follow pointwise or listwise paradigms. Pointwise rerankers score query-passage pairs independently and therefore support parallel inference, but conventional pointwise training does not directly constrain within-query candidate ordering. Listwise rerankers expose candidates jointly and learn such global ranking preferences, but their candidate windows and sequential ranking generation incur substantially higher latency. Does learning global ranking preferences necessarily require costly listwise inference? We answer this question with GloP, which decouples comparison-aware training from listwise deployment. During training, GloP groups candidates by query, derives all strict ranking preferences implied by each observed candidate ordering, and applies RankNet to token-derived scores alongside token cross-entropy. At inference, query grouping and the ranking loss are removed, and the model scores candidates independently as in pointwise reranking. Across three backbones on BEIR, BRIGHT, and TREC-DL, GloP consistently outperforms its pointwise and listwise counterparts while maintaining pointwise-level inference efficiency. Against strong baselines, it achieves the highest average NDCG@10 on each benchmark, outperforming representative pointwise and listwise rerankers as well as rerankers enhanced with chain-of-thought reasoning. Applied as a plug-in objective, GloP also improves 11 of 12 aggregate results for existing fine-tuned rerankers. These findings show that global ranking preferences can strengthen ranking effectiveness without importing listwise computation into deployment.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.02056v1",
+        "source_version": "v1",
+        "source_title": "Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "GloP groups candidates by query during training and combines RankNet preferences with token cross-entropy, then deploys independent pointwise scoring. Across three backbones on BEIR, BRIGHT and TREC-DL it improves ranking while preserving pointwise inference efficiency; as an added objective it improves 11 of 12 aggregate results for already fine-tuned rerankers. It shows how cross-candidate supervision can be separated from deployment-time listwise computation.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02056v1"
+          ]
+        },
+        "zh": {
+          "text": "GloP 在训练时按查询组织候选，把 RankNet 排序偏好与词元交叉熵一起优化，部署时仍逐候选独立打分。三个骨干在 BEIR、BRIGHT、TREC-DL 上改善排序并保持逐点推理效率；作为附加目标，也改善了已微调重排器的 12 项汇总结果中的 11 项。可借鉴的是把候选间监督留在训练阶段，避免引入列表式部署计算。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02056v1"
+          ]
+        }
+      },
+      "aliases": [
+        "GloP"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.02056"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.02368",
+      "title": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.02368"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T18:22:21Z",
+        "updated_at": "2026-12-01T18:22:21Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.02368v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "The efficiency of decoder-only LLMs is routinely improved by making attention cheaper per token: reducing KV-cache size, restricting the receptive field, or replacing the attention operator. All of these leave the number of tokens flowing through the network unchanged, so the FFNs and the token-wise projections continue to scale with full sequence length, and in most cases the attention cost does as well. Existing approaches that do shorten the sequence pay for it elsewhere, through restructured generation, separate decoders, or compression applied post hoc to a frozen model. We show that neither is necessary: a single normalization-projection module between the embedding layer and an otherwise unchanged transformer trunk suffices to pretrain a decoder-only LLM that operates natively on a compressed sequence, including the tokens it generates. A training construction that covers every autoregressive decoding state exactly once eliminates train-inference mismatch and requires no hyperparameters beyond the compression factor $X$. In controlled experiments at 79M--537M scale, with throughput measured up to 7B parameters, quality approaches parity with the uncompressed baseline as models grow (near parity at $2\\times$ compression and 537M parameters), while sequence length compression accelerates prefill, decode, and training simultaneously, and stacks multiplicatively with GQA, with prefill speedups approaching $X^2$ at 1M context, all without requiring new inference kernels. Sequence length is therefore a trainable property of the model: compressing it shortens every part of the network and composes with existing efficiency methods.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.02368v1",
+        "source_version": "v1",
+        "source_title": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "A normalization-projection module compresses sequence length before an otherwise unchanged decoder trunk, including generated tokens. A training construction covers each autoregressive state to align training and decoding. Quality experiments cover 79M–537M models, with near parity at 2× compression and 537M; throughput is measured up to 7B. It suggests compressing work across attention and FFNs together, but larger-model throughput measurements are not larger-model quality validation or recommendation evidence.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02368v1"
+          ]
+        },
+        "zh": {
+          "text": "该方法在解码器主干前加入归一化与投影，压缩包含生成词元在内的序列长度，并设计覆盖各自回归状态的训练方式，保持训练与解码一致。质量实验为 79M–537M，537M、两倍压缩时接近未压缩基线；吞吐测量扩展到 7B。可借鉴的是同时减少注意力与前馈层的序列工作量，但大模型吞吐测试不等于质量或推荐迁移验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02368v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.02368"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01316",
+      "title": "Spectral Control for LatentMoE",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Sorbonne University; Concordia University; Mila – Quebec AI Institute; CNRS",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01316"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T09:03:36Z",
+        "updated_at": "2026-12-01T09:03:36Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01316v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Mixture-of-Experts (MoE) architectures increase model capacity while activating only a subset of parameters for each token. LatentMoE revisits this design by moving expert computation and communication to a lower-dimensional latent space, but its factorized expert path can become unstable at large scale. We observe that LatentMoE's effective expert weights are low-rank matrix products with factors shared across experts. This connects LatentMoE to low-rank pretraining of dense Transformers, where Spectron (Janson et al., 2026b) stabilizes training by controlling the spectral norm of updates to the effective weight matrices through learning-rate adaptation. This motivates a natural extension of Spectron to LatentMoE that accounts for the sharing of factors across experts. Across the three model scales, our extension reduces held-out validation perplexity relative to Muon by 1.4%, 1.5%, and 1.3% at 0.4B-A0.1B, 1.4B-A0.3B, and 2.5B-A0.5B, respectively. In elevated-learning-rate stress tests, Muon's loss spikes coincide with growing effective expert-update norms and internal activations, while Spectron better controls both quantities and exhibits no loss spikes of comparable magnitude over the same interval, suggesting greater robustness to learning-rate selection. Compared to Muon with Kimi K3's architectural stabilizers, Spectron achieves competitive perplexity at the scales considered without requiring modifications to the forward computation.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01316v1",
+        "source_version": "v1",
+        "source_title": "Spectral Control for LatentMoE",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "Spectron adapts learning rates to control spectral norms of effective LatentMoE weight updates, accounting for factors shared across experts. Relative to Muon, validation perplexity drops 1.4%, 1.5% and 1.3% at the three tested scales; elevated-learning-rate tests show better-controlled updates and activations. The forward computation is unchanged. This offers a sparse-model optimization idea, with evidence limited to the tested scales and stress interval rather than universal stability.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01316v1"
+          ]
+        },
+        "zh": {
+          "text": "Spectron 按有效权重更新的谱范数调整学习率，并考虑 LatentMoE 中跨专家共享的低秩因子。三个受测规模相对 Muon 的验证困惑度分别下降 1.4%、1.5%、1.3%，提高学习率的压力测试中，更新幅度和激活也更受控，前向计算不变。可借鉴到稀疏模型优化，但结论限于受测规模与区间，不是普遍稳定性保证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01316v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01316"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.02990",
+      "title": "DLA: Decomposed Latent Attention for Looped Language Models",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Huawei Technologies; Peking University; Beijing Information Science & Technology University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.02990"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-02T01:57:49Z",
+        "updated_at": "2026-12-02T01:57:49Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.02990v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Looped language models increase test-time computation by repeatedly applying shared Transformer layers, but storing key-value (KV) states from multiple loops introduces substantial inference memory overhead. We introduce Decomposed Latent Attention (DLA), which stores the full-dimensional mean across loops and compresses the remaining variation into low-dimensional contrast codes. Each loop reconstructs its historical KV states on demand. To address the discrepancy between parallel training and token-sequential inference, we further introduce DLA-SW, a sliding-window variant that retains exact KV states for recent tokens and completed compressed codes for distant history. When the training block fits within the window, block-parallel training preserves the cache dependencies of tokenwise decoding on the same prefix. DLA and DLA-SW are trained with the task loss only, without additional reconstruction supervision. We evaluate DLA and DLA-SW on Ouro-1.4B-Thinking and Huginn-3.5B across MATH-500, MBPP+, and QASPER using fixed cache hyperparameters. Averaged over these six settings, DLA reduces resident memory by 23.5% relative to LLA, while DLA-SW reduces by 15.2% relative to HLA. Across all twelve paired comparisons, the DLA variants improve task scores by 2.29 points on average.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.02990v1",
+        "source_version": "v1",
+        "source_title": "DLA: Decomposed Latent Attention for Looped Language Models",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "DLA stores a full-dimensional mean across loops and low-dimensional contrast codes, reconstructing each loop’s KV states on demand. DLA-SW keeps recent states exact to preserve training/decoding dependencies when the training block fits the window. Across two backbones and three tasks, DLA averages 23.5% less resident memory than LLA and DLA-SW 15.2% less than HLA; twelve paired comparisons average +2.29 task-score points. This may inform looped ranking caches, but recommendation transfer is untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02990v1"
+          ]
+        },
+        "zh": {
+          "text": "DLA 保存跨循环的完整均值，再用低维差异码按需重建每轮 KV 状态；DLA-SW 对近期词元保留精确状态，在训练块落入窗口时保持训练与解码依赖一致。两个骨干、三项任务上，DLA 相对 LLA 平均少 23.5% 常驻内存，DLA-SW 相对 HLA 少 15.2%；十二组成对比较的任务分平均高 2.29 点。循环排序缓存可借鉴这种拆分，推荐迁移尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02990v1"
+          ]
+        }
+      },
+      "aliases": [
+        "DLA"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.02990"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.03136",
+      "title": "Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "The University of Tokyo",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.03136"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-02T04:34:57Z",
+        "updated_at": "2026-12-02T04:34:57Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.03136v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Mixture-of-Experts (MoE) was originally proposed to improve the overall performance of a model through a division of labor in which each expert handles the inputs for which it is best suited. Recent MoE-based large language models, however, have adopted this architecture primarily for its computational efficiency, training the experts jointly with sparse routers. Previous studies have provided evidence that routed MoEs are suboptimal in terms of predictive performance; the routed expert is often not even the best predictor for the inputs assigned to them, influenced more by the inherent geometry of the hidden states. We show that there is in fact substantial room for further improvement in expert specialization. Through SPAR$_{M@K}$, our training procedure, we obtain a set of highly specialized experts with strong predictive ability---a set in which each expert excels over the others in its own area of expertise, and whose collective predictive ability far surpasses that of otherwise-trained expert-set when each expert is assigned optimally. We investigate this phenomenon in both next-token prediction and downstream tasks. Our study suggests that expert specialization can still be key to improving the performance of large language models and that substantial room remains for further research in this direction.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.03136v1",
+        "source_version": "v1",
+        "source_title": "Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "SPAR trains expert specialization through task-loss-based competition without relying on a learned router for credit assignment. Next-token and downstream evaluations show high collective performance when an ideal hindsight assignment selects the best expert. This motivates separating expert specialization from routing quality in sparse ranking design. The reported hindsight capability is not evidence that a practical deployed router achieves the same performance.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.03136v1"
+          ]
+        },
+        "zh": {
+          "text": "SPAR 用任务损失驱动专家竞争，训练分工时不依赖已学习路由器分配更新。下一词元和下游测试显示，在事后理想选择最佳专家时，专家集合具有较强预测能力。对稀疏排序的借鉴是分开评估专家分工与路由质量；事后理想分配的表现不等于实际部署路由器能够达到的效果。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.03136v1"
+          ]
+        }
+      },
+      "aliases": [
+        "SPAR"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.03136"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01233",
+      "title": "AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01233"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T08:06:07Z",
+        "updated_at": "2026-12-01T08:06:07Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01233v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Trainable sparse attention reduces long-context inference cost by using a multi-head indexer to select a fixed number of keys k per query in each layer. The indexer still scores every preceding key with a uniform head count, making long prefill compute-intensive, and its score matrix competes with the key-value (KV) cache for GPU memory. Existing methods reduce scoring through cross-layer reuse or coarse block filtering, but either can miss relevant keys. Attention Express (AttnEx) sizes each layer's indexer by its attention coverage, the share of attention probability mass captured by the selected keys. AttnEx also fuses key scoring with exact top-k selection and writes only surviving candidates. With about 15 heads per layer instead of 64 in DeepSeek-V3.2 and 32 in GLM-5.1, AttnEx keeps quality comparable to the original indexers on eight 128K-token benchmarks. In vLLM on eight H200 GPUs, AttnEx speeds up time to first token (TTFT) by up to 1.52x within the native context windows and 1.76x at 1M tokens under the default 512 MB score-matrix budget.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01233v1",
+        "source_version": "v1",
+        "source_title": "AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "AttnEx allocates indexer heads per layer according to attention coverage and fuses key scoring with exact streaming top-k selection. About 15 heads per layer preserve comparable quality on eight 128K benchmarks versus the original 64- and 32-head indexers. In vLLM on eight H200 GPUs, TTFT improves up to 1.52× in native windows and 1.76× at 1M tokens under a 512 MB score budget. This targets sparse-indexing overhead; recommendation transfer is untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01233v1"
+          ]
+        },
+        "zh": {
+          "text": "AttnEx 按各层注意力覆盖率分配索引头，并融合键评分与精确流式 top-k。每层约 15 个头，在八项 128K 基准上保持与原 64 头、32 头索引器可比的质量。八张 H200、vLLM、512MB 分数预算下，原生窗口首 token 时间最高提速 1.52 倍，1M token 下为 1.76 倍。可借鉴的是减少稀疏索引自身开销，推荐迁移尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01233v1"
+          ]
+        }
+      },
+      "aliases": [
+        "AttnEx"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01233"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.41127",
+      "title": "IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Peking University; Huawei Technologies Ltd.; Beijing Tongming Lake Information Technology Application Innovation Center",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.41127"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-11-30T13:04:56Z",
+        "updated_at": "2026-11-30T13:04:56Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.41127v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sparse attention reduces attention computation by attending to only a small subset of historical tokens. However, the indexer introduced to score all historical tokens still requires HBM storage that grows linearly with sequence length. In long-context serving scenarios, we find that the index state's growing memory demand exhausts HBM at low request concurrency, limiting the batch sizes and leading to low serving throughput. We present IndexServe, an indexer-as-a-service system that disaggregates the indexer's HBM storage and selection computation from its original serving engine. Our key insight is that index selection requires no model weights, allowing a separate index service to pool index memory and computation across multiple inference instances. Disaggregating the indexer is challenging because remote selection lies on the critical path of every sparse-attention layer, while the shared service must handle dynamically growing indexes of varying lengths. To tackle these challenges, IndexServe leverages direct device-to-device communication and builds a graph-compatible runtime to minimize remote selection overhead, while introducing PagedIndex and length-aware dynamic scheduling to enable efficient index allocation and scheduling across the shared service. As a result, IndexServe removes the last context-growing state from the serving engine's HBM, enabling larger batches and higher throughput. Evaluated on Ascend A3 with DeepSeek-V3.2 and GLM-5.1, IndexServe's peak output throughput is 2.46-10.35 times that of vLLM, SGLang, and ECHO.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.41127v1",
+        "source_version": "v1",
+        "source_title": "IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "IndexServe separates indexer memory and selection from model serving, pooling weight-free index selection across instances. Direct device communication, paged allocation and length-aware scheduling limit critical-path overhead and allow larger batches. On Ascend A3 with DeepSeek-V3.2 and GLM-5.1, peak output throughput is 2.46–10.35× that of vLLM, SGLang and ECHO. It offers a serving-disaggregation idea for growing sparse indexes, with hardware- and workload-specific gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.41127v1"
+          ]
+        },
+        "zh": {
+          "text": "IndexServe 把索引器内存与选择计算从模型服务中拆出，跨实例共享不依赖模型权重的索引服务。设备直连、分页分配和按长度调度降低关键路径开销，从而容纳更大批量。在昇腾 A3、DeepSeek-V3.2 和 GLM-5.1 上，峰值输出吞吐是 vLLM、SGLang、ECHO 的 2.46–10.35 倍。可借鉴的是分离持续增长的稀疏索引状态，收益仍依赖硬件和负载。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.41127v1"
+          ]
+        }
+      },
+      "aliases": [
+        "IndexServe"
+      ],
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.41127"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01222",
+      "title": "Preserving Optimizer Updates When Experts Move in MoE Training",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Zhejiang Lab",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01222"
+        }
+      ],
+      "source_dates": {
+        "published_at": "2026-12-01T08:01:36Z",
+        "updated_at": "2026-12-01T08:01:36Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01222v1",
+        "verified_at": "2026-12-03T23:16:12Z"
+      },
+      "original_abstract": {
+        "status": "verified",
+        "text": "Moving an expert between GPUs in mixture-of-experts training can change an optimizer update even with identical gradients. In one Qwen3 update, regrouping the squared gradients for clipping shifted the FP32 norm by one unit in the last place and changed the stored BF16 weights. We preserve token order and the timing of gradient writes relative to scaling. The new owners compute FP32 partial sums and the original ranks accumulate them in native order. With AdamW on the new owners, all four pretrained models matched native Megatron bit for bit at every full-gradient probe and optimizer checkpoint through migration and return. On 16 A100s, a prefitted Qwen3-30B-A3B-Base layout cut complete-update time by 3.84% versus native NCCL at the original placement. At that same layout, partial sums shortened updates by 1.30% relative to returning full gradients in reusable buffers.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01222v1",
+        "source_version": "v1",
+        "source_title": "Preserving Optimizer Updates When Experts Move in MoE Training",
+        "retrieved_at": "2026-12-03T23:16:12Z",
+        "license": null
+      },
+      "summaries": {
+        "en": {
+          "text": "This MoE migration method preserves token order, gradient-write timing and native FP32 accumulation order while moving AdamW updates to new expert owners. Four pretrained models match native Megatron bit for bit at checked gradients and optimizer checkpoints. On 16 A100s, a prefitted Qwen3 layout cuts full-update time 3.84% versus native NCCL at the original placement; partial sums save another 1.30% against full-gradient return at the same layout. It supports numerically faithful expert placement, not unconstrained migration equivalence.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01222v1"
+          ]
+        },
+        "zh": {
+          "text": "该 MoE 迁移方法保留词元顺序、梯度写入时机和原生 FP32 累加顺序，让新专家持有者执行 AdamW。四个预训练模型在检查的梯度与优化器检查点上逐位匹配原生 Megatron。16 张 A100 上，预先拟合的 Qwen3 布局相对原布局原生 NCCL，完整更新时间少 3.84%；同布局下，部分和相对回传完整梯度再少 1.30%。可借鉴的是保持专家迁移的数值一致性，不能推广为任意迁移都等价。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-04",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01222v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-03T23:16:42Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01222"
       },
       "change_history": [],
       "reading_tier": null

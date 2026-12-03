@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-71 papers · Updated 2026-12-03
+77 papers · Updated 2026-12-04
 
 <a id="paper-2603-04816"></a>
 
@@ -291,3 +291,27 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2612-00706"></a>
 
 - **SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval**: SiftMax starts MaxSim reranking with inexpensive 1-bit codes and combines quantization bounds into token- and document-level score bounds. It adds precision selectively, skips vector pairs and terminates uncompetitive candidates early, without retaining original document vectors. On Science at 0.90 MaxSim-ranking recall, dense retrieval plus SiftMax achieved 9.1× PLAID’s and 10.1× LEMUR’s QPS. The transferable idea is spending precision on candidates that can affect ranking; these ratios are tied to that recall target, dataset and pipeline. — [Paper](https://arxiv.org/abs/2612.00706) (University of Electronic Science and Technology of China; Nanyang Technological University; Zilliz; LIPADE, Université Paris Cité · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-02602"></a>
+
+- **ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval**: ColPiPNN builds a native multi-vector proximity graph by lifting token-partition matches into document shortlists. Queries navigate 1-bit pooled codes and reserve full-precision Chamfer scoring for final candidates. Against re-engineered baselines across 12 datasets, builds average 2.2× faster and query throughput is 4.5× higher at 90% recall. On the tested 7.95B-token MSMARCOv2 setup, one machine builds in 18.6 minutes and serves 7,500 QPS at 90% recall. This is relevant to scaling multi-vector retrieval. — [Paper](https://arxiv.org/abs/2612.02602) (University of Maryland; Google Research · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-04332"></a>
+
+- **FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration**: FlashRetrieve combines dynamic block-max pruning, shared-memory accumulation and a global top-k threshold for exact sparse retrieval on GPUs. BM25 over MS MARCO takes 39 microseconds per query on one consumer GPU, 14× faster than the strongest exact baseline; batched throughput approaches 150k QPS. The engine also supports SPLADE and host-offloaded postings. It offers exact retrieval efficiency rather than a ranking-quality improvement, under the reported hardware and workload. — [Paper](https://arxiv.org/abs/2612.04332) (University of Glasgow; Bauhaus-Universität Weimar; Seltz; University of Pisa · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-01429"></a>
+
+- **Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer**: Yuanbao-Reranker v1.5 jointly prunes FFN width, optional grouped-query attention groups and decoder depth with ranking-aware recovery training, retaining dense inference. Across ten targets, parameter counts fall 31.16–41.07% and analytical 2,048-token decoder FLOPs fall 39.35–49.25%, with mean-score drops no larger than 2.06 points. The 2.370B model gives a 1.49× median end-to-end speedup on 100-candidate FiQA2018 queries at candidate batch size one in eager PyTorch. These results evaluate pruning plus recovery, not pruning alone. — [Paper](https://arxiv.org/abs/2612.01429) (Yuanbao Search, Tencent Inc. · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-04106"></a>
+
+- **Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning**: This 51job study post-trains a no-chain-of-thought Qwen3-4B model for extraction, dimension matching and overall job-person matching using supervised learning followed by GSPO. Benefits depend on reward verifiability. Online reranking gains concentrate within a pCVR band; positive HR feedback rises for soft-semantic job families but falls for hard-skill families, canceling globally. It supports selective ranking intervention by score band and job family rather than claiming a global online gain. — [Paper](https://arxiv.org/abs/2612.04106) (51job, Inc. · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-02850"></a>
+
+- **Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval**: The Nemotron retrieval family supplies 8B and 1B embedding and reranking models. Its multimodal extension preserves text embeddings so existing indexes can be reused, while retrieval-aware pruning and distillation reduce serving cost. Reported leaderboard results are dated November 30, 2026; adding reranking improves retrieval and reduces agent token use in the experiments. The reusable ideas are index-compatible modality expansion and compact retrieval models, not an undated ranking claim. — [Paper](https://arxiv.org/abs/2612.02850) (NVIDIA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-02056"></a>
+
+- **Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking**: GloP groups candidates by query during training and combines RankNet preferences with token cross-entropy, then deploys independent pointwise scoring. Across three backbones on BEIR, BRIGHT and TREC-DL it improves ranking while preserving pointwise inference efficiency; as an added objective it improves 11 of 12 aggregate results for already fine-tuned rerankers. It shows how cross-candidate supervision can be separated from deployment-time listwise computation. — [Paper](https://arxiv.org/abs/2612.02056) (Meituan · arXiv 2026). Reading priority: Unrated.
