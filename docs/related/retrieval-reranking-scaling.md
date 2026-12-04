@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-77 papers · Updated 2026-12-04
+78 papers · Updated 2026-12-05
 
 <a id="paper-2603-04816"></a>
 
@@ -315,3 +315,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2612-02056"></a>
 
 - **Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking**: GloP groups candidates by query during training and combines RankNet preferences with token cross-entropy, then deploys independent pointwise scoring. Across three backbones on BEIR, BRIGHT and TREC-DL it improves ranking while preserving pointwise inference efficiency; as an added objective it improves 11 of 12 aggregate results for already fine-tuned rerankers. It shows how cross-candidate supervision can be separated from deployment-time listwise computation. — [Paper](https://arxiv.org/abs/2612.02056) (Meituan · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-05551"></a>
+
+- **Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval**: This study models dense-retrieval scaling under a fixed index-memory budget by jointly accounting for embedding width and numerical precision. Effective capacity and a low-bit distortion floor explain why wider embeddings need not be memory-optimal. Experiments examine budget allocation and transfer across domains and corpus sizes. It informs retrieval-stage capacity planning, rather than establishing a CTR scaling law. — [Paper](https://arxiv.org/abs/2612.05551) (Nanjing University; Nanjing University of Finance & Economics; Baidu Inc. · arXiv 2026). Reading priority: Unrated.

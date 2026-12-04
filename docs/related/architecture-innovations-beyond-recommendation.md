@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-426 papers · Updated 2026-12-04
+431 papers · Updated 2026-12-05
 
 <a id="paper-2606-16825"></a>
 
@@ -1711,3 +1711,23 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2612-01222"></a>
 
 - **Preserving Optimizer Updates When Experts Move in MoE Training**: This MoE migration method preserves token order, gradient-write timing and native FP32 accumulation order while moving AdamW updates to new expert owners. Four pretrained models match native Megatron bit for bit at checked gradients and optimizer checkpoints. On 16 A100s, a prefitted Qwen3 layout cuts full-update time 3.84% versus native NCCL at the original placement; partial sums save another 1.30% against full-gradient return at the same layout. It supports numerically faithful expert placement, not unconstrained migration equivalence. — [Paper](https://arxiv.org/abs/2612.01222) (Zhejiang Lab · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-06276"></a>
+
+- **Not Every Token Deserves Softmax**: Ark routes each token-layer KV group to either an explicit exponential-attention cache or a linear recurrent state, while queries read both memories. At 400M–2B parameters it reports competitive quality, about 90% less memory than Transformers and 25–53% less than hybrids; at 64K context, 2B decoding is 1.8 times faster than a GLA hybrid and 3.8 times faster than FlashAttention 4. Selective memory allocation may inform long-history ranking, but recommendation transfer is untested. — [Paper](https://arxiv.org/abs/2612.06276) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-05921"></a>
+
+- **XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving**: XPool keeps each main KV-cache entry in only one GPU or host tier in steady state, with graph-compatible management and overlapping PCIe recall/writeback. On eight-GPU HY4 and DeepSeek-V3.2 serving, it reports up to 3.44 times the decode batch size and 62.6% higher throughput than the same engine using GPU-only caching. It offers cache-capacity and transfer-scheduling ideas for sparse-attention serving; ranking workloads were not evaluated. — [Paper](https://arxiv.org/abs/2612.05921) (Tencent Inc.; The Hong Kong University of Science and Technology · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-05370"></a>
+
+- **Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix**: This preliminary report loads cached prefixes layer-first rather than token-first, using small AIV transfers and UnifiedBus to overlap early-layer computation with remaining loads. On eight-NPU Huawei CloudMatrix with Qwen3-32B and a 6,912-token prefix, median warm-start time to first token falls by 11.4% versus bulk SDMA loading. The transferable idea is scheduling cache movement by the next computation that needs it; the result is hardware- and workload-specific. — [Paper](https://arxiv.org/abs/2612.05370) (University of Electronic Science and Technology of China; Fudan University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-04275"></a>
+
+- **Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization**: CATR regroups cached-key tokens across quantization blocks using estimated attention-output error after bias correction. It requires neither training nor calibration and keeps the chosen bit width and storage format unchanged. Across five multimodal benchmarks on Qwen3-VL-2B/4B and InternVL3.5-4B, it reports 14–24.9% fewer effective bits at comparable or better average accuracy, and the best average accuracy among tested methods at matched two-bit settings. Correction-aware grouping may help memory-bounded attention, but CTR transfer remains untested. — [Paper](https://arxiv.org/abs/2612.04275) (Nanjing University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-05716"></a>
+
+- **SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization**: SiblingAttention maps prefill and decode attention to tensor and vector units within the same GPU multiprocessor, using asymmetric on-chip storage and adaptive work-tile scheduling. On Hopper GPUs, it reports up to 2.07 times mean attention speedup over POD-Attention; vLLM integration increases end-to-end throughput by up to 15.4% and reduces P95 time to first token by up to 27.7%. Hardware specialization may inform generative-ranking serving, but these are LLM-serving results, not CTR experiments. — [Paper](https://arxiv.org/abs/2612.05716) (University of Science and Technology of China; Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences · arXiv 2026). Reading priority: Unrated.

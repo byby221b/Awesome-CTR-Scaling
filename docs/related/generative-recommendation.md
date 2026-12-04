@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-150 papers · Updated 2026-12-04
+151 papers · Updated 2026-12-05
 
 <a id="paper-2605-12617"></a>
 
@@ -86,7 +86,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2606-17276"></a>
 
-- **On the Memorization Behavior of LLMs in Generative Recommendation**: This study finds that much of the apparent advantage of LLM-based generative recommendation comes from memorizing one-step item transitions. Its IIRG training strategy adds multi-hop co-occurrence and semantic item relations, improving recommendations especially when the desired item cannot be recovered from a transition already seen during training. — [Paper](https://arxiv.org/abs/2606.17276) (KAIST / Snap · 2026). Reading priority: Read first.
+- **Memorization in LLM-Based Generative Recommendation: Observations, Implications, and Improved Training**: This study finds that much of the apparent advantage of LLM-based generative recommendation comes from memorizing one-step item transitions. Its IIRG training strategy adds multi-hop co-occurrence and semantic item relations, improving recommendations especially when the desired item cannot be recovered from a transition already seen during training. — [Paper](https://arxiv.org/abs/2606.17276) (KAIST / Snap · 2026). Reading priority: Read first.
 
 <a id="paper-2606-20554"></a>
 
@@ -607,3 +607,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2612-03251"></a>
 
 - **Hierarchical Conditional Transition Memory for Generative Recommendation**: HCTM separates reusable semantic-token transitions from history-dependent preference inference. Encoder-side item-internal memory and decoder-side prefix-conditioned memory are retrieved and fused through contextual residual gates. Experiments on three recommendation benchmarks report stronger results and faster training convergence. This offers an explicit reuse mechanism for generative recommendation; the abstract gives no numerical speedup. — [Paper](https://arxiv.org/abs/2612.03251) (University of Science and Technology of China; Beijing University of Posts and Telecommunications; Shanxi University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-04884"></a>
+
+- **Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation**: RECAP adds a 6.1M-parameter correction module to compatible frozen multimodal generative recommenders. Reciprocal critique locates a first divergence, abstains when no alternative is supported, or revokes and repairs a suffix; native rescoring keeps candidates within the original fixed beam. Across three backbones and three Amazon categories, relative NDCG@10 improves by 4.4–5.7% while retaining over 98.9% of native top-10 hits. It suggests targeted correction under fixed search budgets, without demonstrating online ranking gains. — [Paper](https://arxiv.org/abs/2612.04884) (Beijing University of Posts and Telecommunications; Kuaishou Technology · arXiv 2026). Reading priority: Unrated.

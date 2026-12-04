@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-04",
+    "updated": "2026-12-05",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -11843,7 +11843,7 @@
     },
     {
       "id": "2606.17276",
-      "title": "On the Memorization Behavior of LLMs in Generative Recommendation",
+      "title": "Memorization in LLM-Based Generative Recommendation: Observations, Implications, and Improved Training",
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "KAIST / Snap",
@@ -11860,11 +11860,11 @@
         "status": "verified",
         "text": "Generative recommendation (GR) has emerged as a promising direction for recommender systems. Recently, large language models (LLMs) have been increasingly adopted for GR, as their rich pretrained knowledge is expected to help them generalize beyond common user behavior patterns that traditional memorization-oriented baselines can capture. However, existing LLM-based GR works largely ignore LLMs' well-known tendency to memorize, which, if present in LLMs fine-tuned for GR, would restrict their utilization of pretrained knowledge. In this work, we investigate this concern by examining one-hop memorization, where a model recommends items that are direct successors of items in the training data. We show that LLMs do this more than non-LLM-based GR models-in fact, the vast majority of their gains over GR baselines are actually on users whose target items can be predicted through one-hop memorization. We intuit that improving performance on the remaining users requires LLMs to learn richer item-item relations beyond one-hop transitions. To achieve this, we propose IIRG, a novel training strategy that teaches LLMs to capture: (1) collaborative relations derived from item co-occurrences across multiple hops in user sequences, and (2) semantic relations among items with similar themes, both of which can serve as useful recommendation signals. We show that IIRG significantly improves over LLMs trained solely with standard next-item prediction, with especially large gains for users whose test items are not covered by train-time one-hop transitions.",
         "language": "en",
-        "source_url": "https://arxiv.org/abs/2606.17276v3",
-        "retrieved_at": "2026-10-02T04:50:32Z",
+        "source_url": "https://arxiv.org/abs/2606.17276v4",
+        "retrieved_at": "2026-12-04T23:16:37Z",
         "license": "CC0-1.0",
-        "source_title": "On the Memorization Behavior of LLMs in Generative Recommendation: Observations, Implications, and Training Strategies",
-        "source_version": "v3"
+        "source_title": "Memorization in LLM-Based Generative Recommendation: Observations, Implications, and Improved Training",
+        "source_version": "v4"
       },
       "summaries": {
         "en": {
@@ -11873,7 +11873,7 @@
           "method": "ai_assisted",
           "updated_at": "2026-10-02",
           "source_urls": [
-            "https://arxiv.org/abs/2606.17276v3"
+            "https://arxiv.org/abs/2606.17276v4"
           ]
         },
         "zh": {
@@ -11882,7 +11882,7 @@
           "method": "ai_assisted",
           "updated_at": "2026-10-02",
           "source_urls": [
-            "https://arxiv.org/abs/2606.17276v3"
+            "https://arxiv.org/abs/2606.17276v4"
           ]
         }
       },
@@ -11902,16 +11902,40 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-12-04T23:16:37Z",
+          "kind": "paper_revision",
+          "fields": [
+            "original_abstract",
+            "source_dates",
+            "summaries"
+          ],
+          "source_url": "https://arxiv.org/abs/2606.17276v4",
+          "source_version": "v4"
+        },
+        {
+          "at": "2026-12-04T23:16:37Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "aliases",
+            "title"
+          ],
+          "source_url": "https://arxiv.org/abs/2606.17276v4"
         }
       ],
       "source_dates": {
         "published_at": "2026-06-15T20:34:49Z",
-        "updated_at": "2026-06-18T21:04:52Z",
-        "source_version": "v3",
-        "source_url": "https://arxiv.org/abs/2606.17276v3",
-        "verified_at": "2026-10-02T04:50:32Z"
+        "updated_at": "2026-12-03T04:39:24Z",
+        "source_version": "v4",
+        "source_url": "https://arxiv.org/abs/2606.17276v4",
+        "verified_at": "2026-12-04T23:16:37Z"
       },
-      "reading_tier": "prioritize"
+      "reading_tier": "prioritize",
+      "aliases": [
+        "On the Memorization Behavior of LLMs in Generative Recommendation",
+        "On the Memorization Behavior of LLMs in Generative Recommendation: Observations, Implications, and Training Strategies"
+      ]
     },
     {
       "id": "2606.20554",
@@ -66781,6 +66805,674 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.01222"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.04447",
+      "title": "Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Shopee Pte. Ltd.",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Architecture",
+        "Serving",
+        "E-commerce"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04447"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative re-ranking conditions each decision on previously selected items, enabling context-aware list modeling. Industrial deployment faces two barriers: business controls require explicit candidate-level scores, and scoring hundreds of candidates at every round makes projection and attention a latency bottleneck.\nWe propose a business-controllable, mask-driven discriminative auto-regressive (AR) re-ranking framework. It preserves explicit scores and represents business coefficients and online controls as model inputs. Dynamic attention and feasibility masks encode AR dependencies and business-compatible candidate selection. Multi-round prediction, rule execution, and selection run in a unified static serving graph, enabling graph-level optimization. Cross-round caching reuses round-invariant projections. For deeper layers, the Off-Diagonal Transformer (ODT) mitigates Self-Loop Dominance by removing candidate-side key-value projections and attention self-loops. It focuses attention on candidate-context interactions while preserving point-wise information through residual pathways, reducing per-round KV-projection and attention complexities from $O(ND^2)$ and $O(N(N+L)D)$ to $O(D^2)$ and $O(NLD)$, where $N$, $L$, and $D$ are candidate count, list length, and hidden size.\nOn Shopee's Product Detail Page, the framework improves CTR/CVR GAUC by 0.53/0.79 percentage points, with TensorFlow graph execution latency below 7.5 ms on an NVIDIA L40S GPU. Online A/B tests across six regions show Order gains of 2.58%-4.66% and GMV gains of 2.38%-5.80%. It is fully deployed across all PDP regions and in Daily Discover in Indonesia, Shopee's largest market, with rollout to other regions planned.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.04447v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-02T13:11:32Z",
+        "updated_at": "2026-12-02T13:11:32Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.04447v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "An autoregressive re-ranker accepts business coefficients and uses dynamic masks in a static serving graph. Its Off-Diagonal Transformer removes candidate key/value projections and self-loops while retaining pointwise information through residual paths. On Shopee product-detail recommendation, it reports CTR/CVR GAUC gains of 0.53/0.79 percentage points, TensorFlow graph latency below 7.5 ms on an L40S, and order gains of 2.58–4.66% across six regions. The useful scaling pattern is to cache invariant work and expose controllable candidate scores; graph latency is not end-to-end service latency.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04447v1"
+          ]
+        },
+        "zh": {
+          "text": "该自回归重排器把业务系数作为输入，在静态服务图中用动态掩码控制逐轮选择。Off-Diagonal Transformer 去掉候选侧键值投影和自环，通过残差保留逐点信息。在 Shopee 商品详情页推荐中，CTR/CVR GAUC 分别提高 0.53/0.79 个百分点，L40S 上 TensorFlow 图延迟低于 7.5 毫秒，六个地区的订单增益为 2.58%–4.66%。可借鉴的是缓存不变量计算并保留可控的候选分数；图延迟不等于端到端服务延迟。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04447v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.04447"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.04890",
+      "title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+      "collection": "core",
+      "category": "scalable-architecture",
+      "affiliation": "The Hong Kong University of Science and Technology (Guangzhou); Tencent Inc.; Renmin University of China; Northwestern Polytechnical University; The Hong Kong Polytechnic University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Architecture",
+        "Embedding Design",
+        "Representation Collapse"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04890"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Modern industrial recommender systems rely on scaling model capacity to improve performance, yet their effectiveness is fundamentally limited by embedding rank collapse, where embedding matrices lose representational capacity as models grow. Existing solutions focus mainly on width-wise scaling via multi-embedding, which parallelizes multiple embedding tables and has shown success in alleviating collapse. However, these methods configure only the initial embedding layer and fail to address depth-wise embedding collapse, which intensifies with increasing model depth and restricts benefits of deeper architectures. We propose RoBlock, a stackable building block that delivers dimensionally-robust embeddings by mitigating collapse across width and depth. RoBlock integrates three key components: (1) spectrum rebalancing through rank-1 update normalization to restore the spectrum distribution of embeddings, (2) an embedding decoupler guided by the Hilbert-Schmidt Independence Criterion (HSIC) to extract independent components while preserving spectrum robustness, and (3) embedding regeneration via a field-wise multi-head router to regenerate non-collapsed embedding sets, achieving benefits of multi-embedding within each block. Theoretical analysis establishes sufficient conditions under which RoBlock mitigates both width- and depth-wise collapse, and extensive experiments confirm that RoBlock consistently alleviates embedding collapse across layers and delivers significant gains with notable efficiency, and that the gains amplify as model width and depth scale.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.04890v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T03:12:25Z",
+        "updated_at": "2026-12-03T03:12:25Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.04890v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "RoBlock targets embedding rank collapse when recommender models grow wider and deeper. It combines rank-one normalization for spectral rebalancing, an HSIC-based independence decoupler, and a field-wise multi-head router that regenerates embeddings. The paper provides a sufficient-condition analysis and experiments across width and depth. It motivates treating embedding diversity as a scaling constraint; the abstract does not establish a universal gain for arbitrary ranking models.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04890v1"
+          ]
+        },
+        "zh": {
+          "text": "RoBlock 针对推荐模型加宽、加深时的嵌入秩塌缩，用秩一归一化重新平衡谱分布，以 HSIC 独立性约束解耦嵌入，再通过逐字段多头路由器重建嵌入。论文给出充分条件分析及不同宽度、深度下的实验。对排序扩展的启示是把嵌入多样性作为约束；摘要没有证明任意排序模型都能获得同样收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04890v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.04890"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.04678",
+      "title": "Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "University of Pennsylvania; Meta; Virginia Polytechnic Institute and State University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04678"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Mature recommendation systems rely on serving-critical rankers that are costly or risky to retrain. We study the reverse of the usual adaptation problem: the downstream ranker stays frozen, while an independently developed upstream is adapted to complement it through a lightweight additive interface. Fine-tuning the upstream on the recommendation objective is the natural solution, but we find that it over-specializes the upstream into a ranker-specific correction, erasing decodable semantics, distorting representation geometry, and yielding unstable gains. Directed Upstream Learning (DUL) instead uses recommendation supervision as the direction of adaptation, while a semantic anchor keeps the upstream's own task solvable and a geometric anchor limits drift from the pretrained geometry. Across four frozen downstream architectures and thirteen datasets spanning 2K to 2M users, DUL improves the downstream-only baseline in all 52 settings and outperforms direct fine-tuning in 45, while better preserving decodability and pretrained structure. It generalizes across image encoders and a behavior-graph upstream, and transfers to unseen content targets, other frozen downstreams, and additive composition.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.04678v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-02T21:59:56Z",
+        "updated_at": "2026-12-02T21:59:56Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.04678v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "DUL improves frozen recommenders by steering upstream auxiliary models through a lightweight additive interface. Semantic and geometric anchors retain upstream capability and limit drift while recommendation supervision sets the update direction. Across four frozen recommenders and thirteen datasets, it improves all 52 baseline settings and beats direct fine-tuning in 45. This offers a way to reuse fixed serving models while improving their inputs; the reported tests do not establish production CTR gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04678v1"
+          ]
+        },
+        "zh": {
+          "text": "DUL 保持推荐器冻结，通过轻量加性接口训练上游辅助模型；语义锚点保留原任务能力，几何锚点限制表示漂移，推荐监督决定更新方向。在四种冻结推荐器和十三个数据集组成的 52 组配置中均优于原基线，其中 45 组优于直接微调。它为复用固定线上模型、改进输入表示提供了路径，但这些测试不等于生产 CTR 收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04678v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.04678"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.04884",
+      "title": "Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Beijing University of Posts and Telecommunications; Kuaishou Technology",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04884"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Several multimodal generative recommenders are trained with cross-conditioned objectives for textual and visual semantic identifier (SID) prediction, yet standard inference generates modality-specific candidates and fuses completed lists without critiquing individual decisions. On SynGR, nearly half of native Top-10 misses lie outside the union of four width-20 direct and reciprocal beams, beyond fixed-set reranking. We introduce RECAP (Reciprocal Evidence Critique with Actionable Prefix Repair), a 6.1M-parameter supervised correction plug-in for frozen backbones with compatible reciprocal interfaces. It localizes the first likely divergence, abstains without a credible legal alternative, and otherwise revokes and repairs the dependent suffix under refreshed evidence. Repaired proposals are rescored by the native model and compete for inclusion in the original fixed-width beam before unchanged fusion. Across MQL4GRec, MACRec, and SynGR on three Amazon categories, reciprocal critique improves localization over self critique in all nine settings. RECAP yields 4.4%-5.7% relative NDCG@10 gains while retaining over 98.9% of native Top-10 hits. On SynGR, measured-cost comparisons favor it over wider native search within its latency budget, process-guided search, and a more expensive train-matched reranker.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.04884v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T03:06:18Z",
+        "updated_at": "2026-12-03T03:06:18Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.04884v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "RECAP adds a 6.1M-parameter correction module to compatible frozen multimodal generative recommenders. Reciprocal critique locates a first divergence, abstains when no alternative is supported, or revokes and repairs a suffix; native rescoring keeps candidates within the original fixed beam. Across three backbones and three Amazon categories, relative NDCG@10 improves by 4.4–5.7% while retaining over 98.9% of native top-10 hits. It suggests targeted correction under fixed search budgets, without demonstrating online ranking gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04884v1"
+          ]
+        },
+        "zh": {
+          "text": "RECAP 为具有兼容接口的冻结多模态生成式推荐器增加 610 万参数纠错模块。双向评议定位首次分歧，没有可靠替代项时放弃修改，否则撤回并修复后缀；原模型重打分后仍在原定束宽内竞争。三个骨干和三个 Amazon 品类中，NDCG@10 相对提高 4.4%–5.7%，保留超过 98.9% 的原生前十命中。可借鉴的是固定搜索预算下的定点纠错，尚无线上排序收益验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04884v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.04884"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.04785",
+      "title": "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "SK Telecom; KAIST",
+      "venue": "NeurIPS 2026 Poster",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04785"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Cross-Domain Recommendation is essential for enabling cross-sell in multi-service platforms; however, limited user overlap and strict cross-service data-sharing constraints often result in little to no ground-truth supervision for cross-domain learning. To bridge this gap, we propose an LLM-based framework for cross-domain recommendation in the non-overlapping user scenario. First, we propose an agentic pipeline that constructs cross-domain pseudo supervision, which is unavailable in the non-overlapping user scenario, by leveraging a user's source-domain history to generate a target-domain item recommendation. Using this dataset, we further propose Coupled User-GRouped REinforcement Learning (CURE), which induces coupling between in- and cross-domain gradient updates via user-level joint normalization, thereby calibrating synthetic cross-domain updates against reliable in-domain signals. We provide a theoretical analysis showing that user-level coupling stabilizes policy updates under imperfect pseudo supervision and improves cross-domain generalization. Experiments on Amazon Reviews and MovieLens show consistent gains over baselines in cross-domain recommendation, while also improving in-domain performance. An online A/B test demonstrates a statistically significant 56% lift in click-through rate over existing ML methods. We released our data and code to support reproducibility: this https URL.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.04785v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T01:08:22Z",
+        "updated_at": "2026-12-03T01:08:22Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.04785v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "CURE uses an agentic pipeline to generate cross-domain recommendation supervision for users without overlap. User-grouped reward normalization couples cross-domain learning with reliable in-domain signals to calibrate noisy pseudo-supervision. The paper reports Amazon Reviews and MovieLens experiments and a statistically significant 56% CTR increase over existing ML methods in its online A/B test. The transferable idea is joint calibration of heterogeneous supervision; the online gain is specific to the reported deployment.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04785v1"
+          ]
+        },
+        "zh": {
+          "text": "CURE 面向用户不重叠的跨域推荐，用智能体流程生成跨域伪监督，再按用户分组联合归一化奖励，以可靠的域内信号校准有噪声的跨域学习。论文报告 Amazon Reviews、MovieLens 实验，以及一次线上 A/B 测试中相对既有机器学习方法显著提高 56% CTR。可借鉴的是异质监督的联合校准；线上数字仅对应论文所述部署。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04785v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.04785"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.05551",
+      "title": "Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Nanjing University; Nanjing University of Finance & Economics; Baidu Inc.",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.05551"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Dense retrieval systems encode files into fixed-dimensional embeddings, making retrieval effective but expensive at web scale. Recent scaling-law work has shown that retrieval quality improves predictably with embedding dimension, yet deployed retrieval systems are constrained not by dimension alone but by the number of bytes used to store and search each vector. This paper develops a bit-aware scaling framework for memory-bounded dense retrieval. We jointly model embedding dimension, quantization precision, model size, corpus size, and index budget, and ask whether a system should spend a fixed memory budget on more dimensions or more precision. Across model families, quantization schemes, and retrieval settings, we find that retrieval loss is best explained by a decomposition into effective representation capacity and an irreducible low-bit distortion floor. This decomposition predicts when high-dimensional low-precision embeddings outperform low-dimensional high-precision embeddings, when aggressive quantization saturates, and how optimal configurations shift under out-of-domain evaluation and larger corpora. Our analysis shows that the native hidden size of an encoder is rarely the memory-optimal representation size and characterizes how memory-optimal choices vary with model size, embedding dimension, precision, corpus scale, and domain shift.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.05551v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T12:04:20Z",
+        "updated_at": "2026-12-03T12:04:20Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.05551v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "This study models dense-retrieval scaling under a fixed index-memory budget by jointly accounting for embedding width and numerical precision. Effective capacity and a low-bit distortion floor explain why wider embeddings need not be memory-optimal. Experiments examine budget allocation and transfer across domains and corpus sizes. It informs retrieval-stage capacity planning, rather than establishing a CTR scaling law.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.05551v1"
+          ]
+        },
+        "zh": {
+          "text": "论文在固定索引内存预算下联合考虑嵌入宽度与数值精度，用有效容量和低比特失真下界解释为何更宽的向量未必最省内存。实验考察预算分配及跨领域、语料规模变化下的迁移。其价值在于召回阶段的容量规划，并非已经建立 CTR 规模定律。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.05551v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.05551"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.06276",
+      "title": "Not Every Token Deserves Softmax",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.06276"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark), an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M--2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25--53% less memory, respectively. Ark's smaller memory thus speeds up long-context decoding: at 64K, the 2B model is $1.8\\times$ faster than a GLA hybrid and $3.8\\times$ faster than FlashAttention-4. Code is available at this https URL.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.06276v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "Not Every Token Deserves Softmax",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T18:52:12Z",
+        "updated_at": "2026-12-03T18:52:12Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.06276v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Ark routes each token-layer KV group to either an explicit exponential-attention cache or a linear recurrent state, while queries read both memories. At 400M–2B parameters it reports competitive quality, about 90% less memory than Transformers and 25–53% less than hybrids; at 64K context, 2B decoding is 1.8 times faster than a GLA hybrid and 3.8 times faster than FlashAttention 4. Selective memory allocation may inform long-history ranking, but recommendation transfer is untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.06276v1"
+          ]
+        },
+        "zh": {
+          "text": "Ark 将每个词元、层的键值组分配到显式指数注意力缓存或线性递归状态之一，查询同时读取两种记忆。在 4 亿至 20 亿参数实验中，质量具有竞争力，内存较 Transformer 约少 90%、较混合模型少 25%–53%；20 亿模型、64K 上下文解码较 GLA 混合模型快 1.8 倍、较 FlashAttention 4 快 3.8 倍。选择性分配记忆可启发长历史排序设计，但尚未验证推荐迁移。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.06276v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.06276"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.05921",
+      "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Tencent Inc.; The Hong Kong University of Science and Technology",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.05921"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Native sparse attention reduces per-step computation and KV reads, yet still retains the full KV history, exhausting GPU HBM before long-context decoding saturates compute. Existing offloaders adopt a host-backed multi-tier KV cache (GPU-as-Cache) in which GPU-cached entries duplicate host DRAM copies. As modern GPU HBM approaches host DRAM capacity, this paradigm cannot convert growing HBM into runtime KV capacity, lacks HBM hardware scalability, and lets offloading overhead erode or degrade throughput.\nWe present XPool, a zero-redundancy, near-zero-overhead multi-tier KV pool (GPU-as-Capacity) for prefill-decode (PD) disaggregated sparse-attention serving. By storing each main KV entry in one tier at steady state, XPool expands distinct main KV capacity from C to C + G with linear HBM scalability. To keep the resulting bidirectional writeback-recall chain off the critical path, XPool pairs an in-graph Token-Level KV Manager (prefill-heat placement, bucket-based eviction, MoE-window exchange on index-sharing layers, and local resolution-attention fusion on index-computing layers) with a PCIe Manager (pause-gated, chunked, dual-stream ingestion isolating urgent writebacks while RDMA continues). On an eight-GPU server node with HY4 and DeepSeek-V3.2, XPool delivers up to 3.44x active decode batch size and 62.6% higher throughput over same-engine GPU-only serving, up to 1.46x concurrency and 2.51x throughput over SGLang + HiSparse, and 14% higher throughput from PCIe Manager.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.05921v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T15:31:39Z",
+        "updated_at": "2026-12-03T15:31:39Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.05921v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "XPool keeps each main KV-cache entry in only one GPU or host tier in steady state, with graph-compatible management and overlapping PCIe recall/writeback. On eight-GPU HY4 and DeepSeek-V3.2 serving, it reports up to 3.44 times the decode batch size and 62.6% higher throughput than the same engine using GPU-only caching. It offers cache-capacity and transfer-scheduling ideas for sparse-attention serving; ranking workloads were not evaluated.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.05921v1"
+          ]
+        },
+        "zh": {
+          "text": "XPool 在稳态下让每份主键值缓存只存在于 GPU 或主机的一层，通过兼容计算图的管理器重叠 PCIe 回调与写回。在八卡 HY4、DeepSeek-V3.2 服务实验中，相对同一引擎仅用 GPU 缓存，解码批量最高达到 3.44 倍，吞吐最高提高 62.6%。可借鉴缓存容量与传输调度方式，但论文没有测试排序工作负载。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.05921v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.05921"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.05370",
+      "title": "Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of Electronic Science and Technology of China; Fudan University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.05370"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "KV cache management is critical for efficient LLM serving, enabling computational reduction and request-level reuse in autoregressive decoding. However, as context lengths and model sizes increase, host-to-device KV cache transfer has emerged as a latency-critical bottleneck. Conventional systems adopt token-first layout optimized for bulk RDMA transfers in scale-out networks, requiring all layers to arrive before inference can begin, substantially increasing time-to-first-token (TTFT). We address this limitation by exploiting the high-bandwidth UnifiedBus (UB) interconnects available in scale-up architectures like Huawei CloudMatrix384. We propose two key methods: redesigning KV cache into a layer-first layout to enable independent fetching of each layer, and replacing bulk SDMA transfers with fine-grained AIV load/store operations, which provide significantly lower latency for small transfers. This design enables efficient prefetching of early-layer KV data while overlapping subsequent layer transfers with computation. Evaluated on an 8-NPU CloudMatrix instance serving Qwen3-32B with a 6,912-token prefix, our approach reduces P50 warm-start TTFT by 11.4\\% compared to conventional bulk SDMA, demonstrating the effectiveness of co-designing cache layouts and transfer mechanisms for scale-up LLM serving architectures.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.05370v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T09:52:22Z",
+        "updated_at": "2026-12-03T09:52:22Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.05370v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "This preliminary report loads cached prefixes layer-first rather than token-first, using small AIV transfers and UnifiedBus to overlap early-layer computation with remaining loads. On eight-NPU Huawei CloudMatrix with Qwen3-32B and a 6,912-token prefix, median warm-start time to first token falls by 11.4% versus bulk SDMA loading. The transferable idea is scheduling cache movement by the next computation that needs it; the result is hardware- and workload-specific.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.05370v1"
+          ]
+        },
+        "zh": {
+          "text": "这份初步报告按层而非按词元装载前缀缓存，使用小粒度 AIV 传输和 UnifiedBus，将早期层计算与后续装载重叠。在八 NPU 华为 CloudMatrix、Qwen3-32B、6,912 词元前缀配置中，热启动首词元延迟中位数较批量 SDMA 装载低 11.4%。可借鉴的是按后续计算需求调度缓存搬运；结果受硬件和工作负载限制。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.05370v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.05370"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.04275",
+      "title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Nanjing University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04275"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the quantization step size of the entire block, and the same key is reconstructed more or less accurately depending on which tokens share its block. This raises a central question: who should share a scale? Grouping by sequence position or key similarity does not account for the attention bias correction applied after quantization. Since regrouping changes the shared scales, it affects both key reconstruction and this correction, so lower key reconstruction error does not necessarily imply lower attention-output error after correction. We therefore propose Correction-Aware Token Regrouping (CATR), which optimizes scale sharing through token exchanges between blocks, guided by their estimated effect on the attention-layer output error after Jensen correction. CATR requires no training or calibration data and leaves the quantization bitwidth and KV cache storage unchanged. On five multimodal benchmarks with Qwen3-VL-2B, Qwen3-VL-4B, and InternVL3.5-4B, CATR attains the lowest effective KV bitwidth among the compared methods, using 14.0-24.9% fewer bits with comparable or higher average accuracy. Under a matched 2-bit configuration, it achieves the highest average accuracy on all three models.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.04275v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-02T18:15:21Z",
+        "updated_at": "2026-12-02T18:15:21Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.04275v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "CATR regroups cached-key tokens across quantization blocks using estimated attention-output error after bias correction. It requires neither training nor calibration and keeps the chosen bit width and storage format unchanged. Across five multimodal benchmarks on Qwen3-VL-2B/4B and InternVL3.5-4B, it reports 14–24.9% fewer effective bits at comparable or better average accuracy, and the best average accuracy among tested methods at matched two-bit settings. Correction-aware grouping may help memory-bounded attention, but CTR transfer remains untested.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04275v1"
+          ]
+        },
+        "zh": {
+          "text": "CATR 根据偏差校正后的注意力输出误差估计，在量化块之间重新分组缓存键词元，无须训练或校准，保持选定比特宽度与存储格式不变。在 Qwen3-VL-2B/4B、InternVL3.5-4B 的五个多模态基准上，相近或更高平均准确率下有效比特少 14%–24.9%；匹配二比特配置时，在受测方法中平均准确率最高。校正感知分组可用于受内存约束的注意力，但 CTR 迁移尚未验证。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04275v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.04275"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.05716",
+      "title": "SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "University of Science and Technology of China; Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.05716"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "To improve GPU utilization, modern large language model (LLM) serving systems leverage hybrid batching and chunked prefill techniques to process prefill and decode requests together. While such batching naturally enables joint processing of prefill and decode tokens in the model's token-wise layers, attention requires dedicated techniques to exploit prefill-decode parallelism. POD-Attention enables concurrent prefill-decode attention execution within the same GPU streaming multiprocessor (SM), but contention between prefill and decode attention for tensor units (Tensor Cores) causes serialization while leaving vector units (CUDA Cores) underutilized. In this paper, we propose SiblingAttention, an attention kernel that enables effective intra-SM prefill-decode parallelism via tensor-vector specialization. SiblingAttention specializes warpgroups within each persistent CTA to execute either prefill or decode attention, mapping their major computations to the tensor and vector units, respectively, thus mitigating compute unit contention. Building on this, we introduce on-chip storage optimizations that reduce the memory footprints of individual warpgroups and asymmetrically allocate the register and shared memory resources, ensuring prefill-decode attention co-residency under hardware constraints. Furthermore, we develop adaptive work-tile scheduling that allows prefill warpgroups to switch roles and atomically acquire remaining decode work tiles, alleviating workload imbalance under decode-heavy scenarios. Evaluations on Hopper GPUs show that SiblingAttention achieves up to 2.07x mean speedup in prefill-decode attention over POD-Attention across diverse hybrid batch configurations, with near-optimal parallelism efficiency. When integrated into vLLM, SiblingAttention further improves end-to-end serving throughput by up to 15.4% and reduces P95 TTFT by up to 27.7% over POD-Attention.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.05716v1",
+        "retrieved_at": "2026-12-04T23:16:37Z",
+        "license": null,
+        "source_title": "SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization",
+        "source_version": "v1"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T13:54:55Z",
+        "updated_at": "2026-12-03T13:54:55Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.05716v1",
+        "verified_at": "2026-12-04T23:16:37Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "SiblingAttention maps prefill and decode attention to tensor and vector units within the same GPU multiprocessor, using asymmetric on-chip storage and adaptive work-tile scheduling. On Hopper GPUs, it reports up to 2.07 times mean attention speedup over POD-Attention; vLLM integration increases end-to-end throughput by up to 15.4% and reduces P95 time to first token by up to 27.7%. Hardware specialization may inform generative-ranking serving, but these are LLM-serving results, not CTR experiments.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.05716v1"
+          ]
+        },
+        "zh": {
+          "text": "SiblingAttention 在同一 GPU 多处理器中，把预填充和解码注意力分别映射到张量与向量单元，配合非对称片上存储和自适应任务块调度。在 Hopper GPU 上，较 POD-Attention 的注意力平均加速最高为 2.07 倍；集成 vLLM 后，端到端吞吐最高提高 15.4%，P95 首词元延迟最高降低 27.7%。硬件专门化可启发生成式排序服务，但这些是大语言模型服务结果，并非 CTR 实验。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-05",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.05716v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-04T23:16:37Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.05716"
       },
       "change_history": [],
       "reading_tier": null

@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-25 papers · Updated 2026-12-04
+27 papers · Updated 2026-12-05
 
 <a id="paper-2411-13700"></a>
 
@@ -107,3 +107,11 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2611-34436"></a>
 
 - **Grounding User Preferences in Shared Multimodal Concepts for Recommendation**: MKGE assigns canonical identities to recurring visual-textual concepts, grounds user histories in those concepts, and combines direct user-item evidence with concept-mediated preferences. On three public benchmarks it outperforms the compared collaborative, knowledge-graph, multimodal and LLM/MLLM recommenders across six metrics; removing or rewiring user-concept links particularly harms low-activity users. Shared semantic coordinates offer a reusable user-modeling component for ranking, but the evidence does not establish a CTR scaling law or production-scale gain. — [Paper](https://arxiv.org/abs/2611.34436) (Fudan University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-04678"></a>
+
+- **Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders**: DUL improves frozen recommenders by steering upstream auxiliary models through a lightweight additive interface. Semantic and geometric anchors retain upstream capability and limit drift while recommendation supervision sets the update direction. Across four frozen recommenders and thirteen datasets, it improves all 52 baseline settings and beats direct fine-tuning in 45. This offers a way to reuse fixed serving models while improving their inputs; the reported tests do not establish production CTR gains. — [Paper](https://arxiv.org/abs/2612.04678) (University of Pennsylvania; Meta; Virginia Polytechnic Institute and State University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-04785"></a>
+
+- **CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users**: CURE uses an agentic pipeline to generate cross-domain recommendation supervision for users without overlap. User-grouped reward normalization couples cross-domain learning with reliable in-domain signals to calibrate noisy pseudo-supervision. The paper reports Amazon Reviews and MovieLens experiments and a statistically significant 56% CTR increase over existing ML methods in its online A/B test. The transferable idea is joint calibration of heterogeneous supervision; the online gain is specific to the reported deployment. — [Paper](https://arxiv.org/abs/2612.04785) (SK Telecom; KAIST · NeurIPS 2026 Poster 2026). Reading priority: Unrated.
