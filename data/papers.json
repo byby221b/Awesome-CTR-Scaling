@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -67473,6 +67473,322 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.05716"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.04936",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.04936"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.04936v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-06T04:20:22Z",
+        "license": null,
+        "source_title": "Copanion: Towards a Trustworthy Autonomous Research Agent"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T00:00:00Z",
+        "updated_at": "2026-12-03T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.04936v1",
+        "verified_at": "2026-12-06T04:20:22Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Autonomous research agents automate hypothesis exploration, machine learning (ML) engineering, and empirical validation from open-ended task specifications. Copanion introduces a trustworthy research agent architecture built on self-improvement, auditability, and human agency, combining experience-driven method evolution, structured evidence contracts, interactive generative user-interface reports, and budget-aware human steering. Across scientific discovery, ML engineering, and large language model (LLM) post-training benchmarks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed state-of-the-art (SOTA) and Codex-built baselines, achieves 25% higher post-training reasoning accuracy than Codex, and reduces file reads per claim by 51.7% during evidence audits.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-06",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04936v1"
+          ]
+        },
+        "zh": {
+          "text": "自动化科研智能体接收开放式研究命题输入，自动执行假设探索、机器学习（ML）工程实现与实验验证闭环。Copanion围绕自我演进、可审计性与人类主导性三项原则，集成经验驱动的方法演化、结构化证据契约、交互式生成用户界面（UI）报告以及预算感知的人机协同引导机制。在开放科学探索、ML工程与大语言模型（LLM）后训练任务中，Copanion相比最强基线将论文评审得分提升7.0%，自动构建出超越人工设计当前最优水平（SOTA）与Codex方案的推荐模型，后训练推理准确率较Codex提升25%，并在证据审计中减少51.7%的单声明文件读取开销。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-06",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.04936v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-06T04:20:22Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.04936v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.02036",
+      "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: Princeton University; Affiliation: Amazon Annapurna Labs",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Serving",
+        "Attention"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.02036"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context reasoning and agentic workloads have made the key-value (KV) cache the dominant cost of LLM serving: it is re-read at every decoding step and grows with every generated token, bounding both decoding speed and concurrency. Compressing it pays off only if it combines high quality, low memory use, and fast serving, yet existing quantization methods sacrifice at least one: they require offline calibration, lose accuracy at low bit widths, or save memory without a measured speedup. We introduce SealKV, the first KV-cache compression method that achieves all three, by bringing trellis-coded quantization to a cache that grows continuously. Our key insight is that quantization can take place in sealed blocks, each coded only once all its tokens have arrived; sealing decouples trellis encoding from the newest token and exposes a subtractable per-channel offset, shared by neighboring tokens, that rotation alone cannot remove; subtracting it also lifts three existing quantizers by up to 32 points on GPT-OSS-120B retrieval. We also observe that a shorter trellis is affordable online at little loss: the code's quality depends far less on its window size than its encoding cost does. Co-designed fused dequantization-attention kernels read the codes directly and reconstruct values in registers without writing them back to memory. Without calibration, SealKV is effectively lossless at three bits and above and state-of-the-art at two, where it shrinks KV cache memory by 6.6x while losing as little as 0.37 points on Qwen3-14B and outscoring all evaluated baselines. Integrated end to end into vLLM, SealKV raises peak decode throughput at 64K context to 2.81x that of BF16 at 4 bits and 3.44x at 2 bits, ahead of all evaluated baselines.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.02036v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-06T04:20:22Z",
+        "license": null,
+        "source_title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference"
+      },
+      "source_dates": {
+        "published_at": "2026-12-01T15:32:00Z",
+        "updated_at": "2026-12-01T15:32:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.02036v1",
+        "verified_at": "2026-12-06T04:20:22Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Key-Value (KV) cache compression reduces the memory footprint and memory-bandwidth bottleneck of cached historical attention tensors during autoregressive large language model (LLM) decoding. SealKV applies calibration-free trellis-coded quantization to fixed-size sealed token blocks once all tokens in a block arrive, exposing a subtractable per-channel offset shared across neighboring tokens that improves three existing quantizers by up to 32 points on GPT-OSS-120B retrieval. Paired with fused dequantization-attention GPU kernels that reconstruct values directly in registers, SealKV achieves 6.6x KV-cache memory compression at 2 bits with a 0.37-point metric drop on Qwen3-14B, and boosts vLLM 64K-context peak decode throughput to 2.81x at 4 bits and 3.44x at 2 bits relative to 16-bit Brain Floating Point (BF16).",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-06",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02036v1"
+          ]
+        },
+        "zh": {
+          "text": "键值缓存（KV-Cache）压缩旨在降低大语言模型（LLM）自回归解码步中存储与读取历史注意力键值张量的显存占用及访存带宽瓶颈。SealKV在固定大小词元块完全到达并封存后执行免校准网格编码量化，显式提取并消去相邻词元共享的通道级偏移量，该偏移消除策略在GPT-OSS-120B检索任务上可将三种现有量化器指标最高提升32个点。结合在寄存器内直接完成数值重构的融合反量化注意力算子，SealKV在2比特下实现6.6倍显存压缩且Qwen3-14B指标仅下降0.37，集成至高吞吐推理引擎vLLM后在64K上下文将4比特与2比特峰值解码吞吐分别提升至16位脑浮点数（BF16）的2.81倍与3.44倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-06",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.02036v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-06T04:20:22Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.02036v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.01761",
+      "title": "BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Tokenization",
+        "Embedding Design",
+        "Generative Rec"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.01761"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Knowledge graphs (KGs) enrich recommender systems with explicit item semantics, but their effectiveness depends on the coverage and distribution of item-side relational evidence. In real-world KGs, some items have rich semantic neighborhoods, whereas others receive few or no informative relations. Existing knowledge-aware recommenders improve the encoding of observed graph structures, but remain constrained by the relations available in the original KG. Content-based Semantic IDs (SIDs) provide catalog-wide discrete representations, yet content-only quantization is not guaranteed to preserve KG-induced item relations. BASIS is a KG-guided hierarchical SID framework that treats the observed KG as a relational teacher and transfers the learned semantics to graph-based recommendation through a frozen--adaptive dual interface. BASIS first learns residual semantic codes from item content, while shared-entity consistency and graph-level alignment organize the discrete space according to KG evidence. It then converts selected hard codes into typed item-to-code edges and initializes the corresponding code entities with pretrained codebook vectors, which remain frozen as stable semantic anchors. In parallel, a differentiable SoftSID pathway adapts a separate codebook copy to recommendation supervision and injects the resulting semantic representation as a residual item feature. Experiments on MIND-F, Alibaba-iFashion-small, and KGRec-Sound with multiple knowledge-aware recommendation backbones show that BASIS consistently improves all three native backbones. The gains are most pronounced on MIND-F, where item-side KG coverage is sparse, and remain significant on Alibaba and KGRec-Sound under denser KG regimes.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.01761v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-06T04:20:22Z",
+        "license": null,
+        "source_title": "BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-01T13:09:56Z",
+        "updated_at": "2026-12-01T13:09:56Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.01761v1",
+        "verified_at": "2026-12-06T04:20:22Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Semantic Identifiers (SIDs) quantize item representations into discrete code sequences, while Knowledge Graphs (KGs) encode explicit relational item semantics via entity-relation triples. BASIS proposes a KG-guided hierarchical SID framework that first learns residual discrete codes from item content regularized by shared-entity consistency and graph-level alignment from observed KG structures. Next, BASIS converts selected hard codes into typed item-to-code graph edges initialized with frozen pretrained codebook vectors, while simultaneously adapting a parallel codebook copy via a differentiable SoftSID pathway to inject residual semantic item features under recommendation supervision. Experiments on MIND-F, Alibaba-iFashion-small, and KGRec-Sound demonstrate consistent accuracy gains across three knowledge-aware recommendation backbones under both sparse and dense KG coverage.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-06",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01761v1"
+          ]
+        },
+        "zh": {
+          "text": "语义标识符（SID）将物品表征量化为全目录离散编码序列，知识图谱（KG）则通过实体与关系边提供显式物品语义关联。BASIS提出知识图谱引导的层次化SID框架：首先基于物品内容学习残差语义编码，并利用共享实体一致性与图级对齐损失将KG关系约束注入离散码空间；随后将筛选出的硬编码转化为带类型物品-编码边并以冻结预训练码本向量初始化，同时通过可微软编码（SoftSID）通路自适应微调独立码本副本以注入残差语义特征。在MIND-F、Alibaba-iFashion-small与KGRec-Sound数据集及三种知识感知推荐骨干上的实验表明，BASIS在稀疏与稠密KG场景下均取得一致增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-06",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.01761v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-06T04:20:22Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.01761v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.41084",
+      "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: College of Computer Science and Technology, Tianjin University, Tianjin 300354, China; Affiliation: College of Computer Software, Tianjin University, Tianjin 300354, China; Affiliation: Key Laboratory of Water Big Data Technology of Ministry of Water Resources, Nanjing 211100, China; Affiliation: The College of Computer Science and Software Engineering, Hohai University, Nanjing 211100, China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Generative Rec",
+        "Tokenization",
+        "Sequence Modeling"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.41084"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Large language models (LLMs) have spurred interest in generative recommenders that use item descriptions alongside interaction histories to predict what a user will choose next. Generative recommenders retrieve items by predicting semantic identifiers (SIDs) one symbol at a time. Users who reach the same SID prefix face the same catalog-valid continuations, yet their histories can favor different subtrees. An observed item's path supplies a ranking signal only at prefixes with competing continuations. We propose Jev-GR, which encodes a user's historical SIDs, their corresponding item descriptions, and the current prefix with a Qwen backbone and an OpenJev-initialized adapter. A depth-specific projection scores the valid next symbols from one shared prefix state. Supervised fine-tuning averages each target's loss over its branching positions, and beam search ranks unseen items by the cumulative log probabilities of their paths. On the Amazon Industrial and Scientific and Tools and Home Improvement (5-core) datasets, Jev-GR achieves Recall@20 of 0.0893 and 0.0453, respectively, compared with 0.0721 and 0.0349 for the strongest baseline on each dataset. Ablation study shows that Recall and NDCG fall on both datasets when the adapter is frozen or the loss is normalized by the full SID length.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.41084v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-06T04:20:22Z",
+        "license": null,
+        "source_title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-11-30T12:48:11Z",
+        "updated_at": "2026-12-01T08:44:53Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2611.41084v2",
+        "verified_at": "2026-12-06T04:20:22Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Generative recommenders map catalog items to discrete Semantic Identifiers (SIDs) and retrieve candidate items by autoregressively predicting symbol sequences from user interaction histories. Jev-GR takes historical SIDs, item text descriptions, and the current SID prefix as inputs into a Qwen large language model (LLM) backbone with an OpenJev-initialized adapter, using a depth-specific projection to score catalog-valid next symbols from a shared prefix state. Supervised fine-tuning averages target loss strictly across prefix positions with competing continuations, and beam search ranks unseen items via cumulative path log probabilities. On Amazon Industrial and Scientific and Tools and Home Improvement 5-core benchmarks, Jev-GR achieves Recall@20 of 0.0893 and 0.0453 versus 0.0721 and 0.0349 for the strongest baselines, with ablations confirming Recall and Normalized Discounted Cumulative Gain (NDCG) drops under adapter freezing or full-length loss normalization.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-06",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.41084v2"
+          ]
+        },
+        "zh": {
+          "text": "生成式推荐将目录物品映射为离散语义标识符（SID），并基于用户历史交互序列逐符号自回归生成目标物品编码。Jev-GR将用户历史SID、对应物品文本描述及当前前缀输入至配备OpenJev初始化适配器的Qwen大语言模型（LLM）骨干，通过深度特定投影层基于共享前缀状态对合法后续符号打分；监督微调阶段仅在存在竞争分支的前缀位置上平均目标损失，推理阶段采用束搜索按路径累积对数概率排序候选物品。在Amazon Industrial and Scientific与Tools and Home Improvement数据集上，Jev-GR的Recall@20分别达到0.0893与0.0453（最强基线分别为0.0721与0.0349），消融实验证实冻结适配器或按完整SID长度归一化损失均会导致Recall与归一化折损累计增益（NDCG）下降。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-06",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.41084v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-06T04:20:22Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.41084v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.40864",
+      "title": "Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: AXXX, AI Center , Moscow , Russian Federation; Affiliation: AXXX, HSE University , Moscow , Russian Federation",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Generative Rec",
+        "Tokenization",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.40864"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Codebook-based semantic IDs (SIDs), short discrete code sequences produced by quantization over item representations, made generative recommendation practical by turning catalog-scale retrieval into low-cardinality generation. Yet the same interface now concentrates the field's hardest questions. We revisit the canonical two-stage pipeline for SID-based recommendation - item tokenization using RQ-VAE, K-means variants, or related methods, followed by training a generator to emit the resulting codes - as a past-present-future story. Our thesis is that these identifiers succeeded as an enabling interface, but not yet as a stable theory of item identity for recommendation: a single SID must simultaneously preserve behaviorally useful similarity, protect identity under head-tail skew, survive catalog drift, align with language-model generators, and remain decodable under production constraints. We organize the present literature around five recurring fractures - objective mismatch, identity-versus-sharing tension, static codes in dynamic settings, LLM alignment tax, and serving feedback into identifier design - and argue that SID utility is regime-dependent: model capacity, catalog scale, and interaction density jointly determine whether semantic structure helps or is redundant. We close with a research agenda centered on recommendation-native tokenization, adaptive identity, explicit alignment protocols, and co-design of tokenization with serving.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.40864v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-06T04:20:22Z",
+        "license": null,
+        "source_title": "Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck"
+      },
+      "source_dates": {
+        "published_at": "2026-11-30T10:21:29Z",
+        "updated_at": "2026-11-30T10:21:29Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2611.40864v1",
+        "verified_at": "2026-12-06T04:20:22Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Codebook-based Semantic Identifiers (SIDs) quantize continuous item embeddings into short discrete code sequences, converting large-catalog recommendation retrieval into low-cardinality sequence generation. This perspective study examines the canonical two-stage pipeline—item tokenization via Residual Quantized Variational AutoEncoders (RQ-VAE) or K-means variants followed by autoregressive generator training—and identifies five structural bottlenecks: stage-wise objective mismatch, similarity-sharing versus item-identity tension under head-tail skew, static code degradation under catalog drift, large language model (LLM) alignment overhead, and production serving constraints. The authors argue that SID utility depends jointly on model capacity, catalog scale, and interaction density, outlining a roadmap around recommendation-native tokenization, adaptive item identity, explicit alignment protocols, and tokenization-serving co-design.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-06",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40864v1"
+          ]
+        },
+        "zh": {
+          "text": "基于码本的语义标识符（SID）通过对连续物品表征进行量化生成短离散编码序列，将大规模目录检索转化为低基数序列生成任务。本文系统审视由残差量化变分自编码器（RQ-VAE）或K-means变体分词与序列生成器训练构成的标准两阶段范式，归纳出五类核心瓶颈：阶段目标不一致、长尾分布下语义共享与物品独立身份的冲突、动态目录漂移下的静态编码退化、大语言模型（LLM）对齐开销以及在线服务约束对编码设计的反向制约。研究表明SID的实际收益由模型容量、目录规模与交互密度共同决定，并提出面向推荐原生分词、自适应身份表征、显式对齐协议及分词与在线服务协同设计的研究路线。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-06",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.40864v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-06T04:20:22Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.40864v1"
       },
       "change_history": [],
       "reading_tier": null

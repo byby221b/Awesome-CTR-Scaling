@@ -29,7 +29,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Walmart](#company-walmart) (2)
 - [Snap](#company-snap) (4)
 - [Xiaohongshu](#company-xiaohongshu) (10)
-- [Amazon](#company-amazon) (10)
+- [Amazon](#company-amazon) (11)
 - [Capital One](#company-capital-one) (3)
 - [Shopify](#company-shopify) (3)
 - [Liquid AI](#company-liquid-ai) (5)
@@ -681,6 +681,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Cluster-Guided Decoding with Trust-Region Constraints for Personalized Recommendation](related/retrieval-reranking-scaling.md#paper-2611-22163) · 2026 · Related
 - [MELODI: Similarity-Identity Decoupling for Lightweight Ranking](topics/efficiency-deployment.md#paper-2611-31940) · 2026 · Core
 - [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](related/generative-recommendation.md#paper-2611-40349) · 2026 · Related
+- [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](topics/efficiency-deployment.md#paper-2612-02036) · 2026 · Core
 
 <a id="company-capital-one"></a>
 

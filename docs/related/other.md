@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-27 papers · Updated 2026-12-05
+28 papers · Updated 2026-12-06
 
 <a id="paper-2411-13700"></a>
 
@@ -115,3 +115,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-04785"></a>
 
 - **CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users**: CURE uses an agentic pipeline to generate cross-domain recommendation supervision for users without overlap. User-grouped reward normalization couples cross-domain learning with reliable in-domain signals to calibrate noisy pseudo-supervision. The paper reports Amazon Reviews and MovieLens experiments and a statistically significant 56% CTR increase over existing ML methods in its online A/B test. The transferable idea is joint calibration of heterogeneous supervision; the online gain is specific to the reported deployment. — [Paper](https://arxiv.org/abs/2612.04785) (SK Telecom; KAIST · NeurIPS 2026 Poster 2026). Reading priority: Unrated.
+
+<a id="paper-2612-04936"></a>
+
+- **Copanion: Towards a Trustworthy Autonomous Research Agent**: Autonomous research agents automate hypothesis exploration, machine learning (ML) engineering, and empirical validation from open-ended task specifications. Copanion introduces a trustworthy research agent architecture built on self-improvement, auditability, and human agency, combining experience-driven method evolution, structured evidence contracts, interactive generative user-interface reports, and budget-aware human steering. Across scientific discovery, ML engineering, and large language model (LLM) post-training benchmarks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed state-of-the-art (SOTA) and Codex-built baselines, achieves 25% higher post-training reasoning accuracy than Codex, and reduces file reads per claim by 51.7% during evidence audits. — [Paper](https://arxiv.org/abs/2612.04936) (arXiv 2026). Reading priority: Unrated.
