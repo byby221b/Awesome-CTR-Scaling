@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-78 papers · Updated 2026-12-06
+78 papers · Updated 2026-12-07
 
 <a id="paper-2603-04816"></a>
 
@@ -14,7 +14,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 
 <a id="paper-2605-27810"></a>
 
-- **LRanker**: LRanker combines K-means aggregation of offline candidate embeddings with graph-based test-time ensembling of partition-conditioned query embeddings. Cached inner-product scoring handles millions of candidates, while extra inference computation improves quality. Across seven RBench tasks, the revised abstract reports task-specific results, including a 27.0% improvement over Tiger on a recommendation task with over 6.8 million candidates; ablations support both aggregation and ensembling. — [Paper](https://arxiv.org/abs/2605.27810) (UIUC · 2026). Reading priority: Worth reading.
+- **LRanker**: LRanker combines K-means aggregation of offline candidate embeddings with graph-based test-time ensembling of partition-conditioned query embeddings. Cached inner-product scoring handles millions of candidates, while extra inference computation improves quality. Across seven RBench tasks, the revised abstract reports task-specific results, including a 27.0% improvement over Tiger on a recommendation task with over 6.8 million candidates; ablations support both aggregation and ensembling. — [Paper](https://arxiv.org/abs/2605.27810) (UIUC · TMLR 2026). Reading priority: Worth reading.
 
 <a id="paper-2604-12965"></a>
 

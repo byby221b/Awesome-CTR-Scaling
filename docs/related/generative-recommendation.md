@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-154 papers · Updated 2026-12-06
+156 papers · Updated 2026-12-07
 
 <a id="paper-2605-12617"></a>
 
@@ -623,3 +623,11 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2611-40864"></a>
 
 - **Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck**: Codebook-based Semantic Identifiers (SIDs) quantize continuous item embeddings into short discrete code sequences, converting large-catalog recommendation retrieval into low-cardinality sequence generation. This perspective study examines the canonical two-stage pipeline—item tokenization via Residual Quantized Variational AutoEncoders (RQ-VAE) or K-means variants followed by autoregressive generator training—and identifies five structural bottlenecks: stage-wise objective mismatch, similarity-sharing versus item-identity tension under head-tail skew, static code degradation under catalog drift, large language model (LLM) alignment overhead, and production serving constraints. The authors argue that SID utility depends jointly on model capacity, catalog scale, and interaction density, outlining a roadmap around recommendation-native tokenization, adaptive item identity, explicit alignment protocols, and tokenization-serving co-design. — [Paper](https://arxiv.org/abs/2611.40864) (Affiliation: AXXX, AI Center , Moscow , Russian Federation; Affiliation: AXXX, HSE University , Moscow , Russian Federation · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-07775"></a>
+
+- **BAD: Backtracking Autoregressive Decoding in Generative Recommendation**: Generative recommendation (GR) autoregressively predicts discrete item tokens, yet strictly forward decoding irreversibly traps generation when errors occur, with over 80% of samples straying at the first token. Backtracking Autoregressive Decoding (BAD) attaches a lightweight reweighted head to a frozen backbone and computes backtracking-aware forward probabilities via a closed-form Markov-chain stationary distribution. Across four datasets and three GR backbones, BAD outperforms baselines by 4.44% on average with marginal overhead. — [Paper](https://arxiv.org/abs/2612.07775) (Affiliation: Zhejiang University , Hangzhou , China; Affiliation: Alibaba Group , Hangzhou , China; Affiliation: Hangzhou City University , Hangzhou , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2602-21677"></a>
+
+- **Trie-Aware Transformers for Generative Recommendation**: Generative recommendation (GR) tokenizes items hierarchically into a prefix tree (trie) for autoregressive next-item generation, yet standard Transformers flatten tokens into a linear stream and lose structural topology. TrieRec injects structural inductive biases via trie-aware absolute positional encodings capturing node depth, ancestors, and descendants, alongside topology-aware relative positional encodings in self-attention. Integrated into three GR backbones across four datasets, this hyperparameter-free method yields an average improvement of 8.83%. — [Paper](https://arxiv.org/abs/2602.21677) (NeurIPS 2026). Reading priority: Unrated.

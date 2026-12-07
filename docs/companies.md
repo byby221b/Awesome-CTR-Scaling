@@ -8,7 +8,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [Meta](#company-meta) (74)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
-- [Alibaba](#company-alibaba) (74)
+- [Alibaba](#company-alibaba) (75)
 - [Meituan](#company-meituan) (18)
 - [Tencent](#company-tencent) (44)
 - [Google](#company-google) (30)
@@ -320,6 +320,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-35395) · 2026 · Core
 - [From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search](related/retrieval-reranking-scaling.md#paper-2611-35508) · 2026 · Related
 - [OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking](topics/efficiency-deployment.md#paper-2611-40289) · 2026 · Core
+- [BAD: Backtracking Autoregressive Decoding in Generative Recommendation](related/generative-recommendation.md#paper-2612-07775) · 2026 · Related
 
 <a id="company-meituan"></a>
 

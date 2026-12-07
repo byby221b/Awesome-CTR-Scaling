@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -15852,7 +15852,7 @@
       "collection": "related",
       "category": "generative-pre-training-for-ctr",
       "affiliation": "Tencent",
-      "venue": "",
+      "venue": "ICML",
       "year": 2025,
       "tags": [],
       "links": [
@@ -15907,6 +15907,14 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-12-07T05:39:41Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://proceedings.mlr.press/v267/yin25c.html"
         }
       ],
       "source_dates": {
@@ -17830,7 +17838,7 @@
       "collection": "related",
       "category": "retrieval-reranking-scaling",
       "affiliation": "UIUC",
-      "venue": "",
+      "venue": "TMLR",
       "year": 2026,
       "tags": [],
       "links": [
@@ -17896,6 +17904,14 @@
           ],
           "source_url": "https://arxiv.org/abs/2605.27810v2",
           "source_version": "v2"
+        },
+        {
+          "at": "2026-12-07T05:39:41Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://openreview.net/forum?id=9VBpOwbXrZ"
         }
       ],
       "source_dates": {
@@ -67609,11 +67625,7 @@
       "affiliation": "",
       "venue": "arXiv",
       "year": 2026,
-      "tags": [
-        "Tokenization",
-        "Embedding Design",
-        "Generative Rec"
-      ],
+      "tags": [],
       "links": [
         {
           "label": "Paper",
@@ -67662,7 +67674,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.01761v1"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-07T05:39:41Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "tags"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.01761v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -67673,11 +67694,7 @@
       "affiliation": "Affiliation: College of Computer Science and Technology, Tianjin University, Tianjin 300354, China; Affiliation: College of Computer Software, Tianjin University, Tianjin 300354, China; Affiliation: Key Laboratory of Water Big Data Technology of Ministry of Water Resources, Nanjing 211100, China; Affiliation: The College of Computer Science and Software Engineering, Hohai University, Nanjing 211100, China",
       "venue": "arXiv",
       "year": 2026,
-      "tags": [
-        "Generative Rec",
-        "Tokenization",
-        "Sequence Modeling"
-      ],
+      "tags": [],
       "links": [
         {
           "label": "Paper",
@@ -67726,7 +67743,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.41084v2"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-07T05:39:41Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "tags"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.41084v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -67737,11 +67763,7 @@
       "affiliation": "Affiliation: AXXX, AI Center , Moscow , Russian Federation; Affiliation: AXXX, HSE University , Moscow , Russian Federation",
       "venue": "arXiv",
       "year": 2026,
-      "tags": [
-        "Generative Rec",
-        "Tokenization",
-        "Serving"
-      ],
+      "tags": [],
       "links": [
         {
           "label": "Paper",
@@ -67789,6 +67811,260 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.40864v1"
+      },
+      "change_history": [
+        {
+          "at": "2026-12-07T05:39:41Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "tags"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.40864v1"
+        }
+      ],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.07395",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "MiniMax",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.07395"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.07395v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-07T05:39:41Z",
+        "license": null,
+        "source_title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale"
+      },
+      "source_dates": {
+        "published_at": "2026-12-04T12:44:38Z",
+        "updated_at": "2026-12-04T12:44:38Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.07395v1",
+        "verified_at": "2026-12-07T05:39:41Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Sparse attention reduces theoretical floating-point operations in long-context sequence modeling, yet hardware throughput remains bottlenecked by arithmetic intensity and memory access. MiniMax Sparse Attention 2 (MSA2) co-designs a shared-key-value multi-query main branch, a low-precision pooled index branch with two-layer lookahead for cache offloading, and custom sparse kernels. Deployed in MiniMax-M4, MSA2 shrinks per-token key-value cache by 4x and achieves 4.48x prefill and 8.00x decoding 8-bit floating-point throughput.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-07",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.07395v1"
+          ]
+        },
+        "zh": {
+          "text": "长序列稀疏注意力受算术强度与访存制约，难获端到端加速。MiniMax稀疏注意力二代（MSA2）融合共享键值多查询、两层前瞻索引与定制算子，使单词元缓存降4倍，8位浮点（FP8）预填充与解码吞吐达4.48与8.00倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-07",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.07395v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-07T05:39:41Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.07395v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.07775",
+      "title": "BAD: Backtracking Autoregressive Decoding in Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Zhejiang University , Hangzhou , China; Affiliation: Alibaba Group , Hangzhou , China; Affiliation: Hangzhou City University , Hangzhou , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.07775"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation (GR) represents each item as a sequence of discrete tokens and autoregressively generates the target item token by token. However, because standard autoregressive decoding is strictly forward-only, once an incorrect token is selected, the generation is irreversibly trapped in an erroneous branch, rendering the target item permanently unreachable. Notably, our empirical analysis reveals that over 80\\% of samples already go astray at the first token. While equipping decoding with a backtracking mechanism to step back from erroneous tokens is an intuitive remedy, realizing it in GR faces two primary challenges: backtracking probabilities are non-trivial to estimate, and explicit trial-and-error simulation incurs prohibitive latency while being incompatible with existing decoding strategies. To overcome these challenges, we propose \\textbf{BAD} (\\underline{\\textbf{B}}acktracking \\underline{\\textbf{A}}utoregressive \\underline{\\textbf{D}}ecoding), a plug-and-play and inference-efficient decoding framework. First, BAD freezes the pretrained backbone and attaches a lightweight backtracking head with $p$-aware reweighting to accurately estimate backtracking probabilities for high-forward-probability erroneous tokens. Second, BAD introduces implicit backtracking by modeling the step-wise backtracking process as a Markov chain and deriving a backtracking-aware forward probability from its closed-form stationary distribution, thereby avoiding sequential simulation while remaining fully compatible with standard decoding strategies such as beam search. Extensive offline evaluations across four datasets and three GR backbones demonstrate that BAD outperforms state-of-the-art baselines by an average of 4.44\\% with marginal overhead, and online A/B tests on a large-scale industrial platform confirm significant gains in key business metrics.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.07775v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-07T05:39:41Z",
+        "license": null,
+        "source_title": "BAD: Backtracking Autoregressive Decoding in Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-04T16:40:27Z",
+        "updated_at": "2026-12-04T16:40:27Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.07775v1",
+        "verified_at": "2026-12-07T05:39:41Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Generative recommendation (GR) autoregressively predicts discrete item tokens, yet strictly forward decoding irreversibly traps generation when errors occur, with over 80% of samples straying at the first token. Backtracking Autoregressive Decoding (BAD) attaches a lightweight reweighted head to a frozen backbone and computes backtracking-aware forward probabilities via a closed-form Markov-chain stationary distribution. Across four datasets and three GR backbones, BAD outperforms baselines by 4.44% on average with marginal overhead.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-07",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.07775v1"
+          ]
+        },
+        "zh": {
+          "text": "生成式推荐逐词元自回归生成物品，但单向解码使超80%样本在首词元误入歧途。回溯自回归解码（BAD）在冻结骨干挂载轻量回溯头，由马尔可夫链平稳分布闭式推导前向概率，在4个数据集上平均提升4.44%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-07",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.07775v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-07T05:39:41Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.07775v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2602.21677",
+      "title": "Trie-Aware Transformers for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2602.21677"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation (GR) aligns with advances in generative AI by casting next-item prediction as token-level generation rather than score-based ranking. Most GR methods adopt a two-stage pipeline: (i) \\textit{item tokenization}, which maps each item to a sequence of discrete, hierarchically-organized tokens; and (ii) \\textit{autoregressive generation}, which predicts the next item's tokens conditioned on the tokens of user's interaction history. Although hierarchical tokenization induces a prefix tree (trie) over items, standard autoregressive modeling with conventional Transformers often flattens item tokens into a linear stream and overlooks the underlying topology. To address this, we propose TrieRec, a trie-aware generative recommendation method that augments Transformers with structural inductive biases via two positional encodings. First, a \\textit{trie-aware absolute positional encoding} aggregates a token's (node's) local structural context (\\eg depth, ancestors, and descendants) into the token representation. Second, a \\textit{topology-aware relative positional encoding} injects pairwise structural relations into self-attention to capture topology-induced semantic relatedness. TrieRec is also model-agnostic, efficient, and hyperparameter-free. In our experiments, we implement TrieRec within three representative GR backbones, achieving notably improvements of 8.83\\% on average across four real-world datasets. Our code is available on https://github.com/cynthia-shengjia/Generative-Recommendation-Benchmark",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2602.21677v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-07T05:39:41Z",
+        "license": null,
+        "source_title": "Trie-Aware Transformers for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-02-25T08:25:16Z",
+        "updated_at": "2026-12-04T08:46:57Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2602.21677v2",
+        "verified_at": "2026-12-07T05:39:41Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Generative recommendation (GR) tokenizes items hierarchically into a prefix tree (trie) for autoregressive next-item generation, yet standard Transformers flatten tokens into a linear stream and lose structural topology. TrieRec injects structural inductive biases via trie-aware absolute positional encodings capturing node depth, ancestors, and descendants, alongside topology-aware relative positional encodings in self-attention. Integrated into three GR backbones across four datasets, this hyperparameter-free method yields an average improvement of 8.83%.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-07",
+          "source_urls": [
+            "https://arxiv.org/abs/2602.21677v2"
+          ]
+        },
+        "zh": {
+          "text": "生成式推荐利用层次词元构建前缀树，但常规Transformer线性展平词元会丢失树拓扑。前缀树感知生成推荐（TrieRec）设计节点上下文绝对位置编码与自注意力拓扑相对位置编码，在3种骨干和4个数据集上平均提升8.83%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-07",
+          "source_urls": [
+            "https://arxiv.org/abs/2602.21677v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-07T05:39:41Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2602.21677v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2602.12041",
+      "title": "Compress, Cross and Scale: Multi-Level Compression Cross Networks for Scalable and Efficient Recommendation",
+      "collection": "core",
+      "category": "scalable-architecture",
+      "affiliation": "Affiliation: Bilibili Inc. , Shanghai , China; Affiliation:",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Feature Interaction",
+        "Architecture",
+        "Scaling Law",
+        "Training Efficiency"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2602.12041"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "High-order feature interaction modeling is central to modern click-through rate and conversion rate prediction, yet remains challenging to scale efficiently. Although deep learning recommendation models (DLRMs) dominate industrial recommender systems, their interaction modules still face a trade-off among expressiveness, computational efficiency, and scalability. As a result, straightforward scaling of existing interaction architectures often leads to substantial system cost but limited gains in production, motivating a new design that can better decouple model capacity from computational cost. In this work, we propose the Multi-Level Compression Cross network, a structured feature interaction architecture that combines hierarchical compression with dynamic cross composition to capture high-order feature dependencies with favorable computational complexity. We further introduce MC-MLCC, a Multi-Channel extension that decomposes interaction learning into parallel subspaces, improving representation capacity while enabling more efficient horizontal scaling with moderated parameter growth. Experiments on three public benchmarks and a large-scale industrial dataset demonstrate the effectiveness of the proposed models. On public benchmarks, MLCC achieves parity with strong recommendation baselines at substantially lower computational cost, while MC-MLCC further improves AUC across all three benchmarks, with gains of up to 0.56 percentage points. On the industrial dataset, MLCC achieves competitive AUC with over 4$\\times$ fewer dense parameters and FLOPs than the strongest baselines, while MC-MLCC maintains comparable AUC to MLCC with over 24$\\times$ fewer dense parameters and FLOPs than baselines.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2602.12041v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-07T05:39:41Z",
+        "license": null,
+        "source_title": "Compress, Cross and Scale: Multi-Level Compression Cross Networks for Scalable and Efficient Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-02-12T15:06:46Z",
+        "updated_at": "2026-12-04T08:53:47Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2602.12041v2",
+        "verified_at": "2026-12-07T05:39:41Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Scaling high-order feature interactions in deep learning recommendation models (DLRMs) for click-through rate prediction often incurs prohibitive computational overhead. Multi-Level Compression Cross network (MLCC) combines hierarchical compression with dynamic cross composition, while its multi-channel extension (MC-MLCC) decomposes interactions into parallel subspaces. MC-MLCC improves benchmark area under the curve (AUC) by up to 0.56 percentage points and maintains comparable industrial AUC using over 24x fewer dense parameters and floating-point operations.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-07",
+          "source_urls": [
+            "https://arxiv.org/abs/2602.12041v2"
+          ]
+        },
+        "zh": {
+          "text": "点击率预估扩展高阶特征交叉常面临算力瓶颈。多级压缩交叉网络（MLCC）及其多通道版（MC-MLCC）融合层次压缩、动态交叉与并行子空间，使公开集曲线下面积（AUC）最高增0.56个百分点，工业集稠密参数与算力缩减超24倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-07",
+          "source_urls": [
+            "https://arxiv.org/abs/2602.12041v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-07T05:39:41Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2602.12041v2"
       },
       "change_history": [],
       "reading_tier": null

@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-431 papers · Updated 2026-12-06
+432 papers · Updated 2026-12-07
 
 <a id="paper-2606-16825"></a>
 
@@ -1731,3 +1731,7 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2612-05716"></a>
 
 - **SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization**: SiblingAttention maps prefill and decode attention to tensor and vector units within the same GPU multiprocessor, using asymmetric on-chip storage and adaptive work-tile scheduling. On Hopper GPUs, it reports up to 2.07 times mean attention speedup over POD-Attention; vLLM integration increases end-to-end throughput by up to 15.4% and reduces P95 time to first token by up to 27.7%. Hardware specialization may inform generative-ranking serving, but these are LLM-serving results, not CTR experiments. — [Paper](https://arxiv.org/abs/2612.05716) (University of Science and Technology of China; Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-07395"></a>
+
+- **MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale**: Sparse attention reduces theoretical floating-point operations in long-context sequence modeling, yet hardware throughput remains bottlenecked by arithmetic intensity and memory access. MiniMax Sparse Attention 2 (MSA2) co-designs a shared-key-value multi-query main branch, a low-precision pooled index branch with two-layer lookahead for cache offloading, and custom sparse kernels. Deployed in MiniMax-M4, MSA2 shrinks per-token key-value cache by 4x and achieves 4.48x prefill and 8.00x decoding 8-bit floating-point throughput. — [Paper](https://arxiv.org/abs/2612.07395) (MiniMax · arXiv 2026). Reading priority: Unrated.
