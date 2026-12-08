@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-156 papers · Updated 2026-12-07
+156 papers · Updated 2026-12-08
 
 <a id="paper-2605-12617"></a>
 
@@ -174,7 +174,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2607-26500"></a>
 
-- **Multi-Decoder OneRec**: Multi-Decoder OneRec preserves explicit retrieval quotas while sharing user representations across objectives. Isolated LoRA experts learn objective-specific policies, and coordinated constrained beam search reduces overlap between routes, combining controllability with complementary candidates; the paper also releases the Kwai26 benchmark and evaluates the framework under a fixed total retrieval budget. — [Paper](https://arxiv.org/abs/2607.26500) (Kuaishou · 2026). Reading priority: Read first.
+- **Multi-Decoder OneRec**: Multi-Decoder OneRec preserves explicit retrieval quotas while sharing user representations across objectives. Isolated LoRA experts learn objective-specific policies, and coordinated constrained beam search reduces overlap between routes, combining controllability with complementary candidates; the paper also releases the Kwai26 benchmark and evaluates the framework under a fixed total retrieval budget. — [Paper](https://arxiv.org/abs/2607.26500) (Kuaishou · KDD (ADS) 2027). Reading priority: Read first.
 
 <a id="paper-2607-26621"></a>
 
@@ -274,7 +274,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2609-03369"></a>
 
-- **HypRQ-VAE**: HypRQ-VAE learns discrete item identifiers in hyperbolic space, whose expanding geometry can represent hierarchical and long-tail catalog structure more naturally. Its residual-quantized autoencoder combines textual semantics with this geometry, aiming to preserve distinctive information about sparsely observed items; experiments show particular benefits for tail-item recommendation. — [Paper](https://arxiv.org/abs/2609.03369) (2026). Reading priority: Worth reading.
+- **HypRQ-VAE**: HypRQ-VAE learns discrete item identifiers in hyperbolic space, whose expanding geometry can represent hierarchical and long-tail catalog structure more naturally. Its residual-quantized autoencoder combines textual semantics with this geometry, aiming to preserve distinctive information about sparsely observed items; experiments show particular benefits for tail-item recommendation. — [Paper](https://arxiv.org/abs/2609.03369) (ICDM 2026). Reading priority: Worth reading.
 
 <a id="paper-2609-03522"></a>
 
@@ -490,7 +490,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2608-24034"></a>
 
-- **TAGR: Temporally Adaptive Generative Recommendation for Industrial Live-Streaming Advertising**: TAGR adapts generative recommendation to rapidly changing live-stream ads at three levels: refreshed semantic-collaborative item IDs, multi-timescale user-intent modeling, and intermittent on-policy preference optimization interleaved with supervised training. A production deployment reports 8.5% higher live-room entry rate, 7.4% higher shopping-cart click rate and 16.1% higher revenue versus its production baseline. The method illustrates how token freshness and optimization cadence can be coordinated in industrial generative recommendation. — [Paper](https://arxiv.org/abs/2608.24034) (Kuaishou; Tsinghua University · arXiv 2026). Reading priority: Unrated.
+- **TAGR: Temporally Adaptive Generative Recommendation for Industrial Live-Streaming Advertising**: TAGR adapts generative recommendation to rapidly changing live-stream ads at three levels: refreshed semantic-collaborative item IDs, multi-timescale user-intent modeling, and intermittent on-policy preference optimization interleaved with supervised training. A production deployment reports 8.5% higher live-room entry rate, 7.4% higher shopping-cart click rate and 16.1% higher revenue versus its production baseline. The method illustrates how token freshness and optimization cadence can be coordinated in industrial generative recommendation. — [Paper](https://arxiv.org/abs/2608.24034) (Kuaishou; Tsinghua University · WSDM 2027). Reading priority: Unrated.
 
 <a id="paper-2611-07588"></a>
 

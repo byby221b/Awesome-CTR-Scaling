@@ -4,13 +4,13 @@
 
 A curated library of **scaling laws and scalable ranking/CTR models** for industrial recommendation systems.
 
-**971 papers** · **158 core** · **813 related** · Updated 2026-12-07
+**974 papers** · **160 core** · **814 related** · Updated 2026-12-08
 
 <a id="table-of-contents"></a>
 
 [**Search the paper library →**](https://byby221b.github.io/Awesome-CTR-Scaling/) · [**中文页面**](https://byby221b.github.io/Awesome-CTR-Scaling/zh.html) · [All topics](docs/README.md) · [Company index](docs/companies.md) · [Contribute](CONTRIBUTING.md)
 
-Reading priority: **339 assigned** · **632 unrated**. Filter or sort by Read first, Worth reading, or Read as needed on the website. These are reading suggestions, not objective quality ratings; unrated papers have not been assigned a tier.
+Reading priority: **339 assigned** · **635 unrated**. Filter or sort by Read first, Worth reading, or Read as needed on the website. These are reading suggestions, not objective quality ratings; unrated papers have not been assigned a tier.
 
 > **Scope:** We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.
 
@@ -46,7 +46,7 @@ Shared foundations, multi-task learning and transfer across scenarios. [Browse 2
 
 ### Efficiency & Deployment
 
-Training, inference and deployment techniques that make model scaling practical. [Browse 46 papers →](docs/topics/efficiency-deployment.md)
+Training, inference and deployment techniques that make model scaling practical. [Browse 48 papers →](docs/topics/efficiency-deployment.md)
 
 ## Related Work
 
@@ -60,7 +60,7 @@ Adjacent research is grouped separately to keep the core CTR scaling signal clea
 - <a id="engineering--serving"></a>[Engineering & Serving](docs/related/engineering-serving.md) · 53 papers
 - <a id="retrieval--reranking-scaling"></a>[Retrieval & Reranking Scaling](docs/related/retrieval-reranking-scaling.md) · 78 papers
 - <a id="architecture-innovations-beyond-recommendation"></a>[Architecture Innovations Beyond Recommendation](docs/related/architecture-innovations-beyond-recommendation.md) · 432 papers
-- <a id="other"></a>[Other](docs/related/other.md) · 28 papers
+- <a id="other"></a>[Other](docs/related/other.md) · 29 papers
 
 ## Company Overview
 

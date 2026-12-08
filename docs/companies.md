@@ -467,7 +467,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [HGenPush](related/generative-recommendation.md#paper-2607-03362) · 2026 · Related
 - [PROMISE](related/generative-recommendation.md#paper-2601-04674) · 2026 · Related
 - [GLASS](related/generative-recommendation.md#paper-2602-05663) · 2026 · Related
-- [Multi-Decoder OneRec](related/generative-recommendation.md#paper-2607-26500) · 2026 · Related
+- [Multi-Decoder OneRec](related/generative-recommendation.md#paper-2607-26500) · 2027 · Related
 - [WhisperRec](related/generative-recommendation.md#paper-2607-26621) · 2026 · Related
 - [UniGD](related/generative-recommendation.md#paper-2608-03150) · 2026 · Related
 - [UniR²](related/generative-recommendation.md#paper-2607-24439) · 2026 · Related
@@ -492,7 +492,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [ZeroGR: Filtering-First Constrained Decoding for Generative Recommendation](topics/efficiency-deployment.md#paper-2611-04715) · 2026 · Core
 - [OneLatent: Latent Reasoning for Efficient Foundation Recommendation Models](topics/efficiency-deployment.md#paper-2610-30675) · 2026 · Core
 - [BRIDGE: Bridging the Semantic Quantization Gap for Generative Recommendation](related/generative-recommendation.md#paper-2611-07425) · 2026 · Related
-- [TAGR: Temporally Adaptive Generative Recommendation for Industrial Live-Streaming Advertising](related/generative-recommendation.md#paper-2608-24034) · 2026 · Related
+- [TAGR: Temporally Adaptive Generative Recommendation for Industrial Live-Streaming Advertising](related/generative-recommendation.md#paper-2608-24034) · 2027 · Related
 - [MuonRec: Shifting the Optimizer Paradigm Beyond Adam in Scalable Generative Recommendation](topics/efficiency-deployment.md#paper-2603-00416) · 2026 · Core
 - [RecoGEM: A Serving System for Production-Scale Generative Recommendation](topics/efficiency-deployment.md#paper-2611-12296) · 2026 · Core
 - [KuaiRecV2: Benchmarking Large-Scale Continual Learning for Diversified and Multi-task Recommendation](related/other.md#paper-2611-16795) · 2026 · Related

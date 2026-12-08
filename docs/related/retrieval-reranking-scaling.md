@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-78 papers · Updated 2026-12-07
+78 papers · Updated 2026-12-08
 
 <a id="paper-2603-04816"></a>
 
@@ -226,11 +226,11 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 
 <a id="paper-2608-00916"></a>
 
-- **Tevatron Meets Megatron: Expert-Parallel LLM Reranker Training on an Academic Budget**: Tevatron 3.0 adds Megatron-Core as a reranker training backend while retaining existing data/evaluation pipelines and checkpoint format. Expert parallelism enables training of a 30B MoE reranker on two nodes. A controlled BEIR-15 study reports dense-8B-level quality with less than half the activated parameters and higher inference throughput. Dense-8B training trades roughly twice the peak memory for approximately 4% lower epoch time under matched settings, or about 22% in the recommended configuration. The lesson for scalable ranking is to evaluate training and serving trade-offs jointly rather than equate sparsity with automatic efficiency. — [Paper](https://arxiv.org/abs/2608.00916) (University of Utah; University of Waterloo; The University of Queensland; Carnegie Mellon University; University of Virginia · arXiv 2026). Reading priority: Unrated.
+- **Tevatron Meets Megatron: Expert-Parallel LLM Reranker Training on an Academic Budget**: Tevatron 3.0 adds Megatron-Core as a reranker training backend while retaining existing data/evaluation pipelines and checkpoint format. Expert parallelism enables training of a 30B MoE reranker on two nodes. A controlled BEIR-15 study reports dense-8B-level quality with less than half the activated parameters and higher inference throughput. Dense-8B training trades roughly twice the peak memory for approximately 4% lower epoch time under matched settings, or about 22% in the recommended configuration. The lesson for scalable ranking is to evaluate training and serving trade-offs jointly rather than equate sparsity with automatic efficiency. — [Paper](https://arxiv.org/abs/2608.00916) (University of Utah; University of Waterloo; The University of Queensland; Carnegie Mellon University; University of Virginia · SIGIR 2026). Reading priority: Unrated.
 
 <a id="paper-2608-08809"></a>
 
-- **Tevatron-Elastic: A Unified Abstraction for Training Elastic Retrievers and Rerankers**: Tevatron-Elastic trains one retriever or reranker checkpoint to support multiple layer counts, upper-layer token budgets and embedding dimensions. A shared configuration/schedule abstraction covers existing elastic methods and a new Matryoshka token-compression variant across encoder and decoder backbones. Tests of 20 checkpoints on three backbones and two tasks report smooth quality trade-offs, full-size quality close to single-size training and measured wall-clock gains. It provides a practical approach to adapting ranking cost to deployment budgets without maintaining a separate model for every operating point. — [Paper](https://arxiv.org/abs/2608.08809) (University of Utah; The University of Queensland; University of Waterloo; The Pennsylvania State University · arXiv 2026). Reading priority: Unrated.
+- **Tevatron-Elastic: A Unified Abstraction for Training Elastic Retrievers and Rerankers**: Tevatron-Elastic trains one retriever or reranker checkpoint to support multiple layer counts, upper-layer token budgets and embedding dimensions. A shared configuration/schedule abstraction covers existing elastic methods and a new Matryoshka token-compression variant across encoder and decoder backbones. Tests of 20 checkpoints on three backbones and two tasks report smooth quality trade-offs, full-size quality close to single-size training and measured wall-clock gains. It provides a practical approach to adapting ranking cost to deployment budgets without maintaining a separate model for every operating point. — [Paper](https://arxiv.org/abs/2608.08809) (University of Utah; The University of Queensland; University of Waterloo; The Pennsylvania State University · SIGIR 2026). Reading priority: Unrated.
 
 <a id="paper-2611-02556"></a>
 

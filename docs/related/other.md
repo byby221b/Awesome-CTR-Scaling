@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-28 papers · Updated 2026-12-07
+29 papers · Updated 2026-12-08
 
 <a id="paper-2411-13700"></a>
 
@@ -119,3 +119,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-04936"></a>
 
 - **Copanion: Towards a Trustworthy Autonomous Research Agent**: Autonomous research agents automate hypothesis exploration, machine learning (ML) engineering, and empirical validation from open-ended task specifications. Copanion introduces a trustworthy research agent architecture built on self-improvement, auditability, and human agency, combining experience-driven method evolution, structured evidence contracts, interactive generative user-interface reports, and budget-aware human steering. Across scientific discovery, ML engineering, and large language model (LLM) post-training benchmarks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed state-of-the-art (SOTA) and Codex-built baselines, achieves 25% higher post-training reasoning accuracy than Codex, and reduces file reads per claim by 51.7% during evidence audits. — [Paper](https://arxiv.org/abs/2612.04936) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-07549"></a>
+
+- **Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks**: Sequential recommenders often rank familiar and new candidates homogeneously without explicit group calibration. This empirical study evaluates validation-selected familiarity score adjustments and group-specific scorers across five benchmarks including KuaiLive, Twitch, and KuaiRec. Explicit score adjustment yields 0.9% to 30.7% mean relative gains in Normalized Discounted Cumulative Gain (NDCG), while a shared encoder with a history-aware output layer matches dual-scorer performance on KuaiLive using roughly one-quarter of the trainable parameters. — [Paper](https://arxiv.org/abs/2612.07549) (arXiv 2026). Reading priority: Unrated.

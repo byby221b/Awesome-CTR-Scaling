@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -6376,7 +6376,7 @@
       "collection": "core",
       "category": "unified-feature-sequence-modeling",
       "affiliation": "Industry",
-      "venue": "arXiv",
+      "venue": "KDD (Workshop)",
       "year": 2026,
       "tags": [
         "Unified FI+Seq",
@@ -6450,6 +6450,14 @@
             "venue"
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/3f0c2a23e41903327e5044db15968539f882a196"
+        },
+        {
+          "at": "2026-12-08T01:38:04Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2608.16797v1"
         }
       ],
       "source_dates": {
@@ -6572,7 +6580,7 @@
       "collection": "core",
       "category": "unified-feature-sequence-modeling",
       "affiliation": "Shandong University",
-      "venue": "arXiv",
+      "venue": "KDD (Workshop)",
       "year": 2026,
       "tags": [
         "Unified FI+Seq",
@@ -6647,6 +6655,14 @@
             "venue"
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/3f0c2a23e41903327e5044db15968539f882a196"
+        },
+        {
+          "at": "2026-12-08T01:38:04Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2608.27005v1"
         }
       ],
       "source_dates": {
@@ -13537,8 +13553,8 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "Kuaishou",
-      "venue": "",
-      "year": 2026,
+      "venue": "KDD (ADS)",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -13592,6 +13608,22 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-12-08T01:38:04Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2607.26500v2"
+        },
+        {
+          "at": "2026-12-08T01:38:04Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2607.26500v2"
         }
       ],
       "source_dates": {
@@ -15414,7 +15446,7 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "",
-      "venue": "",
+      "venue": "ICDM",
       "year": 2026,
       "tags": [],
       "links": [
@@ -15469,6 +15501,14 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-12-08T01:38:04Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2609.03369v1"
         }
       ],
       "source_dates": {
@@ -50269,8 +50309,8 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "Kuaishou; Tsinghua University",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -50320,7 +50360,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2608.24034"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-08T01:38:04Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2608.24034v2"
+        },
+        {
+          "at": "2026-12-08T01:38:04Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2608.24034v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -52765,7 +52822,7 @@
       "affiliation": "University of Utah; University of Waterloo; The University of Queensland; Carnegie Mellon University; University of Virginia",
       "tags": [],
       "title": "Tevatron Meets Megatron: Expert-Parallel LLM Reranker Training on an Academic Budget",
-      "venue": "arXiv",
+      "venue": "SIGIR",
       "year": 2026,
       "links": [
         {
@@ -52815,7 +52872,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2608.00916"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-08T01:38:04Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2608.00916v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -52825,7 +52891,7 @@
       "affiliation": "University of Utah; The University of Queensland; University of Waterloo; The Pennsylvania State University",
       "tags": [],
       "title": "Tevatron-Elastic: A Unified Abstraction for Training Elastic Retrievers and Rerankers",
-      "venue": "arXiv",
+      "venue": "SIGIR",
       "year": 2026,
       "links": [
         {
@@ -52875,7 +52941,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2608.08809"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-08T01:38:04Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2608.08809v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -68065,6 +68140,194 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2602.12041v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.07549",
+      "title": "Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.07549"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sequential recommenders already learn from interaction histories. We study how much their rankings improve when candidates familiar to a user and candidates new to that user receive an explicit score adjustment, and when each group benefits from its own scorer. We compare the same baseline architecture with and without one validation-selected adjustment on KuaiLive, Twitch, Yambda, VTuber, and KuaiRec. Each KuaiRec scoring rule also selects its training epoch. Across the five tasks, mean relative gains in test normalized discounted cumulative gain (NDCG) range from 0.9% to 30.7%, with gains at all three seeds on every task. The value of separate scorers depends on the task and the model. On KuaiLive, a shared encoder with a history-aware output layer achieves nearly the same NDCG@20 as two separate scorers with about one quarter of their trainable parameters. On Twitch a different scorer for new streamers improves their ranks, while splitting LiveRec into two models lowers overall NDCG. These comparisons identify a low-cost baseline and show where modeling one group separately pays off.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.07549v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-08T01:38:04Z",
+        "license": null,
+        "source_title": "Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks"
+      },
+      "source_dates": {
+        "published_at": "2026-12-04T14:29:23Z",
+        "updated_at": "2026-12-04T14:29:23Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.07549v1",
+        "verified_at": "2026-12-08T01:38:04Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Sequential recommenders often rank familiar and new candidates homogeneously without explicit group calibration. This empirical study evaluates validation-selected familiarity score adjustments and group-specific scorers across five benchmarks including KuaiLive, Twitch, and KuaiRec. Explicit score adjustment yields 0.9% to 30.7% mean relative gains in Normalized Discounted Cumulative Gain (NDCG), while a shared encoder with a history-aware output layer matches dual-scorer performance on KuaiLive using roughly one-quarter of the trainable parameters.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-08",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.07549v1"
+          ]
+        },
+        "zh": {
+          "text": "序列推荐缺乏对熟悉与新颖候选的显式校准。本文在KuaiLive等五任务上评估熟悉度分数调整与分组打分器。该方法使归一化折损累计增益平均相对提升0.9%至30.7%，且历史感知输出层仅用约四分之一参数即追平双打分器。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-08",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.07549v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-08T01:38:04Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.07549v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.06435",
+      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "MoE",
+        "Serving",
+        "Distributed"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.06435"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. Under expert parallelism, GPUs that host popular experts become stragglers, and tokens routed to remote experts must cross the interconnect. Replicating hot experts addresses both problems at the cost of memory, yet when replication pays off is not well understood. We present ExpertScaler, a simple runtime policy that tracks per-layer expert load with an exponentially weighted moving average, replicates persistently hot experts within a memory budget, and dispatches tokens to local replicas, without changing the model or its routing decisions. We study it in two regimes, obtaining routing by applying each layer's router to token embeddings. Within one NVSwitch node, Mixtral-8x7B is mildly skewed, and the full policy removes at most 4.9% of cross-GPU dispatches. Across two 8xH100 nodes, with replicas selected from profiling batches and then held fixed, replication removes 48-72% of DeepSeek-V3's cross-node transfers on real text and speeds up a stack of 10 routed-expert layers by up to 1.16x over GPUDirect-TCPXO and 1.89x over TCP. The replicas cost about 10-11 GB per GPU and repay their copy cost within 85-187 batches.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.06435v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-08T01:38:04Z",
+        "license": null,
+        "source_title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T19:09:00Z",
+        "updated_at": "2026-12-03T19:09:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.06435v1",
+        "verified_at": "2026-12-08T01:38:04Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Mixture-of-Experts (MoE) inference under expert parallelism suffers from straggler GPUs and cross-node communication caused by skewed token routing. ExpertScaler tracks per-layer expert load via an exponentially weighted moving average, replicates persistently hot experts within a memory budget, and dispatches tokens locally without altering routing decisions. Across two 8xH100 nodes, replication eliminates 48% to 72% of DeepSeek-V3 cross-node transfers and accelerates a 10-layer routed stack by up to 1.89x over TCP.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-08",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.06435v1"
+          ]
+        },
+        "zh": {
+          "text": "混合专家模型并行推理常因路由偏斜导致负载失衡与跨机通信。该策略用指数加权移动平均追踪层负载，在显存预算内复制热点专家并本地分发。双机测试减少DeepSeek-V3达48%至72%跨机传输，TCP下最高加速1.89倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-08",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.06435v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-08T01:38:04Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.06435v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.03029",
+      "title": "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Serving",
+        "Attention"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.03029"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Local four-bit KV-cache quantization preserves language-model quality on some models and fails severely on others. Across eight models, we find small value penalties but widely varying key sensitivity. We investigate a source of this variation: persistent channel offsets that consume a shared key range. A fixed offset cancels in exact softmax attention, yet rounding can turn it into position-varying error that changes relative logits. Native-key measurements show that rare rounding-code changes account for substantial temporal-error energy. In two biased architectures, the rotated key-projection bias accounts for nearly all measured first-layer key energy. Subtracting it before quantization and restoring it afterward repairs severe four-bit degradation; StableLM also benefits from tracking its positional trajectory rather than removing only its fixed mean. To locate the prediction effects, we fit complete baseline and centred grids before substituting reconstructed outputs on shifted coordinates or their block neighbours. Shifted-coordinate outputs suffice for almost all four-bit recovery in Qwen2.5. At two bits, neighbouring outputs become consequential, with the attribution depending on the selected coordinates. Local reconstruction error and attention divergence can improve while prediction loss worsens. Whole-model comparisons establish a practical limit: centring repairs a retained channel-grouped layout, while token grouping gives lower loss at two-bit keys across the tested panel. The study connects shared ranges to prediction error and separates fixed-offset removal from reconstruction of a positional component.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.03029v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-08T01:38:04Z",
+        "license": null,
+        "source_title": "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error"
+      },
+      "source_dates": {
+        "published_at": "2026-12-02T02:46:57Z",
+        "updated_at": "2026-12-02T02:46:57Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.03029v1",
+        "verified_at": "2026-12-08T01:38:04Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Four-bit Key-Value (KV) cache quantization degrades severely on certain language models due to persistent channel offsets consuming shared quantization ranges and inducing position-varying rounding errors. By subtracting rotated key-projection biases and tracking positional trajectories prior to quantization before restoring them afterward, this method eliminates severe four-bit degradation. Whole-model evaluations further show that centering repairs channel-grouped layouts at four bits, whereas token grouping achieves lower prediction loss for two-bit keys.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-08",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.03029v1"
+          ]
+        },
+        "zh": {
+          "text": "四比特键值缓存量化易因持续通道偏移占用共享范围并引入位置舍入误差而退化。本文通过量化前减去旋转键投影偏置并在事后恢复，有效修复了四比特精度退化。整网评估表明中心化可修复通道分组布局，二比特键下词元分组预测损失更低。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-08",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.03029v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-08T01:38:04Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.03029v1"
       },
       "change_history": [],
       "reading_tier": null
