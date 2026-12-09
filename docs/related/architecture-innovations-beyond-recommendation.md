@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-432 papers · Updated 2026-12-08
+432 papers · Updated 2026-12-09
 
 <a id="paper-2606-16825"></a>
 
@@ -510,7 +510,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2610-15139"></a>
 
-- **When Dynamic Scaling Fails: A Scale-State Feedback Governs Recurrent-State Quantization in Linear-Attention and SSM LLMs**: This study separates numerical instability from information loss in quantized recurrent states. Scale–state feedback can cause norm growth, but controlling that scale alone recovers only part of lost performance; finer resolution and long decoding horizons still matter. In the tested settings, group-wise INT4 at 32K decode performs no better than discarding the state, and learned layer precision allocation reduces to protecting early layers under article-disjoint evaluation. The useful warning for compressed recommendation histories is to validate error accumulation over the intended horizon, rather than certify a bit width from short recall tests. In the tested per-step quantization setting, outlier-aware schemes underperform persistent scaling; this comparison is specific to those schemes and that setting. — [Paper](https://arxiv.org/abs/2610.15139) (Independent Researcher · arXiv 2026). Reading priority: Unrated.
+- **When Dynamic Scaling Fails: A Scale-State Feedback Governs Recurrent-State Quantization in Linear-Attention and SSM LLMs**: This study separates numerical instability from information loss in quantized recurrent states. Scale–state feedback can cause norm growth, but controlling that scale alone recovers only part of lost performance; finer resolution and long decoding horizons still matter. In the tested settings, group-wise INT4 at 32K decode performs no better than discarding the state, and learned layer precision allocation reduces to protecting early layers under article-disjoint evaluation. The useful warning for compressed recommendation histories is to validate error accumulation over the intended horizon, rather than certify a bit width from short recall tests. In the tested per-step quantization setting, outlier-aware schemes underperform persistent scaling; this comparison is specific to those schemes and that setting. — [Paper](https://arxiv.org/abs/2610.15139) (Independent Researcher · NeurIPS (Workshop) 2026). Reading priority: Unrated.
 
 <a id="paper-2610-22130"></a>
 

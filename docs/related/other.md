@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-29 papers · Updated 2026-12-08
+34 papers · Updated 2026-12-09
 
 <a id="paper-2411-13700"></a>
 
@@ -123,3 +123,23 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-07549"></a>
 
 - **Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks**: Sequential recommenders often rank familiar and new candidates homogeneously without explicit group calibration. This empirical study evaluates validation-selected familiarity score adjustments and group-specific scorers across five benchmarks including KuaiLive, Twitch, and KuaiRec. Explicit score adjustment yields 0.9% to 30.7% mean relative gains in Normalized Discounted Cumulative Gain (NDCG), while a shared encoder with a history-aware output layer matches dual-scorer performance on KuaiLive using roughly one-quarter of the trainable parameters. — [Paper](https://arxiv.org/abs/2612.07549) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-11107"></a>
+
+- **LiveCast: Probabilistic Future-State Forecasting for Survival-Based Watch-Time Prediction**: Live-streaming watch-time prediction suffers from post-entry state uncertainty because room popularity and interaction intensity evolve rapidly after exposure. LiveCast integrates a multi-scale historical encoder and probabilistic future-state forecaster with discrete-time survival analysis, marginalizing watch-time distributions over candidate latent trajectories via stage-specific exit hazards and asynchronous dual-stream training. — [Paper](https://arxiv.org/abs/2612.11107) (Affiliation: Kuaishou Technology , Beijing , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-11029"></a>
+
+- **DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing**: Recursive Self-Improving Recommendation (RSIR) accumulates popularity concentration across synthetic retraining iterations, degrading sequential recommendation accuracy. DRAFT introduces distribution-aware score adjustment to penalize over-generated items relative to training shares, alongside batched fidelity testing via Rademacher-bounded uniform item sampling. Across three datasets and three backbones, DRAFT-exact improves NDCG@20 by up to 4.3%, while DRAFT achieves up to a 7.8x generation speedup. — [Paper](https://arxiv.org/abs/2612.11029) (Affiliation: Kumoh National Institute of Technology, South Korea; Affiliation: University of Minnesota, USA; Affiliation: Kongju National University, South Korea · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-08653"></a>
+
+- **Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation**: Injecting LLM-derived semantic embeddings into sequential recommenders via unrestricted residuals or auxiliary losses often improves tail items while degrading well-calibrated base rankings. Base-Preserving Boundary Calibration (BPBC) learns a detached candidate utility under a bounded score budget, activating adjustments solely through validation-selected frequency and margin gates so large-margin base orders remain strictly intact across sequential backbones. — [Paper](https://arxiv.org/abs/2612.08653) (AAAI 2027). Reading priority: Unrated.
+
+<a id="paper-2612-08441"></a>
+
+- **A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization**: Existing automated research workflows rely on rigid predefined stages and single-lineage exploration. NOVA introduces a self-evolving swarm of AI researchers coordinating via shared experimental state, budget-mediated concurrency selection, and trajectory-distilled Role Evolution. Applied to recommendation and advertising optimization, NOVA placed 1st among 630 preliminary teams in the Tencent Advertising Algorithm Competition and delivered 2.2% and 1.3% online GMV lifts on Weixin Moments. — [Paper](https://arxiv.org/abs/2612.08441) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-06044"></a>
+
+- **Do Search-Augmented Recommenders Use the Latest Search Episode?**: Search-augmented recommendation models incorporate user search histories to rank feed items, yet their sensitivity to the most recent query remains unclear. FocalSwap audits frozen scorers at prediction time by masking or replacing either the latest search episode or full search history with category-matched donor episodes. Across SESRec and UniSAR checkpoints on 66,139 requests, retaining the latest episode yields no consistent ranking gain, while matched full-history replacement alters 44.1% to 44.8% of target ranks. — [Paper](https://arxiv.org/abs/2611.06044) (Affiliation: Huawei Technologies Co., Ltd. , Shanghai , China · WSDM 2027). Reading priority: Unrated.

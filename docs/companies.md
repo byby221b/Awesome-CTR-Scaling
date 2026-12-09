@@ -8,14 +8,14 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [Meta](#company-meta) (74)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
-- [Alibaba](#company-alibaba) (75)
+- [Alibaba](#company-alibaba) (76)
 - [Meituan](#company-meituan) (18)
-- [Tencent](#company-tencent) (44)
+- [Tencent](#company-tencent) (45)
 - [Google](#company-google) (30)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (3)
-- [Kuaishou](#company-kuaishou) (47)
-- [Huawei](#company-huawei) (21)
+- [Kuaishou](#company-kuaishou) (49)
+- [Huawei](#company-huawei) (22)
 - [Baidu](#company-baidu) (12)
 - [Shopee](#company-shopee) (5)
 - [Coupang](#company-coupang) (4)
@@ -89,7 +89,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [X Square Robot](#company-x-square-robot) (1)
 - [Workday](#company-workday) (1)
 - [Roblox](#company-roblox) (1)
-- [Wildberries and Russ](#company-wildberries) (1)
+- [Wildberries and Russ](#company-wildberries) (2)
 - [AMD](#company-amd) (3)
 - [Together AI](#company-together-ai) (1)
 - [Lenovo](#company-lenovo) (2)
@@ -321,6 +321,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search](related/retrieval-reranking-scaling.md#paper-2611-35508) · 2026 · Related
 - [OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking](topics/efficiency-deployment.md#paper-2611-40289) · 2026 · Core
 - [BAD: Backtracking Autoregressive Decoding in Generative Recommendation](related/generative-recommendation.md#paper-2612-07775) · 2026 · Related
+- [LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction](related/generative-recommendation.md#paper-2612-11153) · 2027 · Related
 
 <a id="company-meituan"></a>
 
@@ -393,6 +394,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer](related/retrieval-reranking-scaling.md#paper-2612-01429) · 2026 · Related
 - [RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation](topics/scalable-architecture.md#paper-2612-04890) · 2026 · Core
 - [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2612-05921) · 2026 · Related
+- [More Than a Match: State-Informed Attention for Unified Ranking](topics/unified-feature-sequence-modeling.md#paper-2612-10205) · 2026 · Core
 
 <a id="company-google"></a>
 
@@ -501,6 +503,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling](related/architecture-innovations-beyond-recommendation.md#paper-2611-26106) · 2026 · Related
 - [Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs](related/knowledge-distillation-compression.md#paper-2612-03849) · 2026 · Related
 - [Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation](related/generative-recommendation.md#paper-2612-04884) · 2026 · Related
+- [LiveCast: Probabilistic Future-State Forecasting for Survival-Based Watch-Time Prediction](related/other.md#paper-2612-11107) · 2026 · Related
+- [Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation](related/generative-recommendation.md#paper-2611-36031) · 2027 · Related
 
 <a id="company-huawei"></a>
 
@@ -527,6 +531,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [NOVA: Normalization-Aware Output-Guided Attention Acceleration for Video Diffusion Transformers](related/architecture-innovations-beyond-recommendation.md#paper-2611-28115) · 2026 · Related
 - [DLA: Decomposed Latent Attention for Looped Language Models](related/architecture-innovations-beyond-recommendation.md#paper-2612-02990) · 2026 · Related
 - [IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-41127) · 2026 · Related
+- [Do Search-Augmented Recommenders Use the Latest Search Episode?](related/other.md#paper-2611-06044) · 2027 · Related
 
 <a id="company-baidu"></a>
 
@@ -1104,6 +1109,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## Wildberries and Russ
 
 - [Orthogonal Norm Growth in Two-Tower Retrieval: A Popularity Mechanism for Unified Discovery](related/other.md#paper-2611-09294) · 2026 · Related
+- [Theoretical Grounds for Popularity Bias in Two-Tower Models Trained with Cosine-Based Loss](related/retrieval-reranking-scaling.md#paper-2612-08068) · 2026 · Related
 
 <a id="company-amd"></a>
 

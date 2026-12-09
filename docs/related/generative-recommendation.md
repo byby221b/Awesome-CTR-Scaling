@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-156 papers · Updated 2026-12-08
+162 papers · Updated 2026-12-09
 
 <a id="paper-2605-12617"></a>
 
@@ -350,7 +350,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2610-15864"></a>
 
-- **Personalized LLM Recommendation with Semantic IDs: Autoregressive Beam Search vs. Multi-Token Prediction**: In a multitask streaming-media recommender, this study compares autoregressive semantic-ID beam search with parallel multi-token prediction strengthened by an auxiliary ranking loss. With four-code IDs and Qwen3 backbones, beam search performs better on most ranking and content-QA metrics and costs about 1/2.6 as much to train at 8B scale; parallel prediction retains the inference-throughput advantage. The result motivates measuring quality, training cost, and serving throughput together, without assuming the same trade-off for much longer IDs or different task mixtures. — [Paper](https://arxiv.org/abs/2610.15864) (Netflix · arXiv 2026). Reading priority: Unrated.
+- **Personalized LLM Recommendation with Semantic IDs: Autoregressive Beam Search vs. Multi-Token Prediction**: In a multitask streaming-media recommender, this study compares autoregressive semantic-ID beam search with parallel multi-token prediction strengthened by an auxiliary ranking loss. With four-code IDs and Qwen3 backbones, beam search performs better on most ranking and content-QA metrics and costs about 1/2.6 as much to train at 8B scale; parallel prediction retains the inference-throughput advantage. The result motivates measuring quality, training cost, and serving throughput together, without assuming the same trade-off for much longer IDs or different task mixtures. — [Paper](https://arxiv.org/abs/2610.15864) (Netflix · NeurIPS (Workshop) 2026). Reading priority: Unrated.
 
 <a id="paper-2610-17368"></a>
 
@@ -631,3 +631,27 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2602-21677"></a>
 
 - **Trie-Aware Transformers for Generative Recommendation**: Generative recommendation (GR) tokenizes items hierarchically into a prefix tree (trie) for autoregressive next-item generation, yet standard Transformers flatten tokens into a linear stream and lose structural topology. TrieRec injects structural inductive biases via trie-aware absolute positional encodings capturing node depth, ancestors, and descendants, alongside topology-aware relative positional encodings in self-attention. Integrated into three GR backbones across four datasets, this hyperparameter-free method yields an average improvement of 8.83%. — [Paper](https://arxiv.org/abs/2602.21677) (NeurIPS 2026). Reading priority: Unrated.
+
+<a id="paper-2612-11153"></a>
+
+- **LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction**: Existing Customer Lifetime Value (LTV) predictors compress daily value trajectories into fixed-horizon scalar regressions, causing ordinal loss neglect, zero-inflated exposure bias, and timing-shift penalties under autoregressive modeling. LTV-GPT introduces order-preserving tokenization with ordinal boundary losses and in-bin continuous offsets, paired with distribution-aware reinforcement learning and block-aggregated supervision. Experiments on one public benchmark and two industrial datasets show accurate aggregate LTV calibration alongside superior user-level prediction balance. — [Paper](https://arxiv.org/abs/2612.11153) (Affiliation: MBZUAI , Abu Dhabi , United Arab Emirates; Affiliation: Taobao & Tmall Group of Alibaba , Hangzhou , China · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2612-09884"></a>
+
+- **Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval**: Euclidean quantization in Generative Retrieval (GR) yields discrete Semantic Identifier (SID) prefix trees without geometric parent-child constraints for hierarchical beam decoding. LoreGR constructs SIDs via a Lorentz residual quantizer under hyperbolic distance, parameterizes prefix nodes as transitive hyperbolic entailment cones on radial bands, and aligns decoder hidden states with Lorentz tangent-space geodesic paths to calibrate next-token logits across public and industrial datasets. — [Paper](https://arxiv.org/abs/2612.09884) (AAAI 2027). Reading priority: Unrated.
+
+<a id="paper-2612-08742"></a>
+
+- **PAT: Popularity-Aware Tokenization for Generative Recommendation**: Autoregressive generative recommendation suffers from severe popularity bias because frequency-agnostic quantization maps popular items onto a narrow subset of semantic tokens. Popularity-Aware Tokenization (PAT) maximizes popularity-weighted token entropy during upstream tokenizer training via an exponential-moving-average differentiable surrogate regularizer, balancing token popularity allocation without modifying downstream architectures or adding inference latency. — [Paper](https://arxiv.org/abs/2612.08742) (Affiliation: Zhejiang University , Hangzhou , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2611-36031"></a>
+
+- **Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation**: In Semantic ID (SID) generative recommendation, Supervised Fine-Tuning (SFT) with target-exposed Chain-of-Thought (CoT) rationales suffers from inference mismatch and diluted target supervision. Reasoning-enhanced SFT (R2-SFT) synthesizes target-blind rationales from user history, filters them via warm-up recommender SID perplexity, and applies a target-aware SID loss. On RecIF-Bench, R2-SFT outperforms non-reasoning SFT and improves Pass@32 by 69% on average over OpenOneRec-SFT. — [Paper](https://arxiv.org/abs/2611.36031) (Affiliation: University of Science and Technology of China , Hefei , China; Affiliation: Kuaishou Technology , Beijing , China · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2607-24402"></a>
+
+- **CogRec: Structure-Cognitive Fast-and-Slow Reasoning for Generative Recommendation**: Existing generative recommenders predict Semantic ID (SID) sequences via memorization while underusing hierarchical identifier topology for intermediate reasoning. CogRec introduces structure-cognitive fast-and-slow reasoning by augmenting vertical SID hierarchies with intra-layer semantic graphs and executing layer-wise Match, LateralJump, and Explore routing operations. Multi-stage supervised experiments on Amazon Reviews 2014 show SID Routing improves Hit@10 and NDCG@10 on Beauty and Sports while degrading both metrics on Toys. — [Paper](https://arxiv.org/abs/2607.24402) (Affiliation: \[; Affiliation: School of Cyber Security, University of Chinese Academy of Sciences , Beijing , China; Affiliation: School of Artificial Intelligence, Beijing Normal University , Beijing , China; Affiliation: Institute of Information Engineering, Chinese Academy of Sciences , Beijing , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2606-01670"></a>
+
+- **Time-aware Diffusion based on Preference Disentanglement for Generative Recommendation**: Diffusion-based generative recommenders over Semantic IDs (SIDs) typically apply uniform noise schedules across interacted items, ignoring non-stationary temporal user preferences. Time-aware Diffusion based on Preference Disentanglement (TDPM) separates user histories into stable long-term profiles and event-driven short-term trends over discrete SID tokens. Long-term preferences govern a global noise schedule while short-term intents regulate local schedules, outperforming state-of-the-art generative recommendation baselines across three public datasets. — [Paper](https://arxiv.org/abs/2606.01670) (Affiliation: Central South University , Changsha , China; Affiliation: National Super Computing Center , Tianjin , China; Affiliation: Renmin University of China , Beijing , China; Affiliation: Hong Kong Polytechnic University , Hong Kong , China · arXiv 2026). Reading priority: Unrated.

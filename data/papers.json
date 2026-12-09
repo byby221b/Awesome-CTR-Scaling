@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -31274,7 +31274,7 @@
       "category": "generative-recommendation",
       "id": "2610.15864",
       "title": "Personalized LLM Recommendation with Semantic IDs: Autoregressive Beam Search vs. Multi-Token Prediction",
-      "venue": "arXiv",
+      "venue": "NeurIPS (Workshop)",
       "year": 2026,
       "tags": [],
       "links": [
@@ -31343,6 +31343,14 @@
             "venue"
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/3f0c2a23e41903327e5044db15968539f882a196"
+        },
+        {
+          "at": "2026-12-09T01:38:13Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2610.15864v1"
         }
       ],
       "reading_tier": null
@@ -33550,7 +33558,7 @@
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "Independent Researcher",
-      "venue": "arXiv",
+      "venue": "NeurIPS (Workshop)",
       "year": 2026,
       "tags": [],
       "links": [
@@ -33628,6 +33636,14 @@
           ],
           "source_url": "https://arxiv.org/abs/2610.15139v2",
           "source_version": "v2"
+        },
+        {
+          "at": "2026-12-09T01:38:13Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2610.15139v2"
         }
       ],
       "reading_tier": null
@@ -68328,6 +68344,915 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.03029v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.11153",
+      "title": "LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: MBZUAI , Abu Dhabi , United Arab Emirates; Affiliation: Taobao & Tmall Group of Alibaba , Hangzhou , China",
+      "venue": "WSDM",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.11153"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Customer lifetime value (LTV) is the total value a user generates throughout their relationship with a business. Most existing LTV methods directly regress cumulative value at predefined horizons, compressing the underlying daily value trajectory into endpoint targets. In contrast, the generative paradigm explicitly models the future value trajectory, enabling a single model to derive cumulative LTV at any horizon within the prediction window. However, this formulation introduces three challenges. First, token-based autoregressive generation requires discretizing continuous daily value, but the standard categorical loss ignores numerical distances between value bins. Second, teacher forcing creates exposure bias through a train-inference mismatch, while the zero-inflated and long-tailed value distribution amplifies the resulting error propagation. Third, pointwise daily objectives penalize small shifts in purchase timing even when the predicted and ground-truth trajectories have the same cumulative value. To address these challenges, we propose LTV-GPT. Order-preserving tokenization replaces categorical loss with ordinal boundary losses, so errors spanning more bins are penalized across more thresholds, while an in-bin offset recovers continuous-value precision. Distribution-aware reinforcement learning reduces exposure bias by optimizing model-generated trajectories with a reward that decouples zero occurrence from positive amount. Aggregated value generation supervises consecutive-day block totals, making the generator's supervised target invariant to purchase-timing shifts within each block. Experiments on a public benchmark and two industrial datasets show that LTV-GPT accurately matches aggregate LTV while achieving the best overall balance of user-level prediction accuracy and ranking performance among the evaluated methods.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.11153v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction"
+      },
+      "source_dates": {
+        "published_at": "2026-12-07T14:06:25Z",
+        "updated_at": "2026-12-07T14:06:25Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.11153v1",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing Customer Lifetime Value (LTV) predictors compress daily value trajectories into fixed-horizon scalar regressions, causing ordinal loss neglect, zero-inflated exposure bias, and timing-shift penalties under autoregressive modeling. LTV-GPT introduces order-preserving tokenization with ordinal boundary losses and in-bin continuous offsets, paired with distribution-aware reinforcement learning and block-aggregated supervision. Experiments on one public benchmark and two industrial datasets show accurate aggregate LTV calibration alongside superior user-level prediction balance.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.11153v1"
+          ]
+        },
+        "zh": {
+          "text": "传统用户生命周期价值（LTV）预估仅回归固定窗口累计值，而自回归建模面临离散分桶距离丢失、零膨胀长尾曝光偏差及购买时间微移惩罚问题。LTV-GPT 提出保序分词与桶内连续偏移恢复数值精度，结合解耦零值与正金额的分布感知强化学习及连续多日块级聚合监督，在公开与两个工业数据集上兼顾了总体校准与用户级预估精度。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.11153v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.11153v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.11107",
+      "title": "LiveCast: Probabilistic Future-State Forecasting for Survival-Based Watch-Time Prediction",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Affiliation: Kuaishou Technology , Beijing , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.11107"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Watch-time prediction in live-streaming recommendation is more challenging than prediction for static content. After a user enters a live room, content, popularity, and interaction intensity may change rapidly, affecting user retention and exit behavior. Most existing watch-time models rely primarily on historical or exposure-time observations, and thus fail to explicitly account for the uncertainty of post-entry live-stream state evolution. We propose LiveCast, a unified framework that integrates probabilistic future-state forecasting with discrete-time survival analysis by marginalizing the watch-time distribution over latent future trajectories. A multi-scale historical encoder represents observed live-stream history at two temporal scales: a long-term baseline and short-term evolution, while a probabilistic future-state forecaster generates multiple candidate future trajectories with confidence scores. A survival-based watch-time predictor further takes these candidate trajectories and their confidence scores as inputs to model the stage-wise retention and exit process through stage-specific exit hazards. The predictor employs the intra-trajectory temporal correspondence module to capture the stage-specific effects of future states and the inter-trajectory distributional correspondence module to preserve uncertainty across candidate trajectories in the final watch-time distribution. An asynchronous dual-stream training scheme keeps future-state supervision consistent with the information available",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.11107v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "LiveCast: Probabilistic Future-State Forecasting for Survival-Based Watch-Time Prediction"
+      },
+      "source_dates": {
+        "published_at": "2026-12-07T13:51:38Z",
+        "updated_at": "2026-12-07T13:51:38Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.11107v1",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Live-streaming watch-time prediction suffers from post-entry state uncertainty because room popularity and interaction intensity evolve rapidly after exposure. LiveCast integrates a multi-scale historical encoder and probabilistic future-state forecaster with discrete-time survival analysis, marginalizing watch-time distributions over candidate latent trajectories via stage-specific exit hazards and asynchronous dual-stream training.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.11107v1"
+          ]
+        },
+        "zh": {
+          "text": "直播观看时长预估受进入直播间后热度与互动快速演变影响，仅依赖历史或曝光时刻特征难以刻画进房后的状态不确定性。LiveCast 将多尺度历史编码、概率未来状态轨迹预测与离散时间生存分析相结合，通过轨迹内阶段退出风险与跨轨迹分布对齐联合建模留存分布，并以异步双流训练保持监督信号一致。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.11107v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.11107v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.11029",
+      "title": "DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Affiliation: Kumoh National Institute of Technology, South Korea; Affiliation: University of Minnesota, USA; Affiliation: Kongju National University, South Korea",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.11029"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sequential recommenders can improve recursively by generating synthetic sequences and retraining on them. To prevent errors from accumulating, Recursive Self-Improving Recommendation (RSIR) checks whether each generated sequence still predicts the user's real interactions. Even when individual sequences pass this test, popular items can account for a growing share of the synthetic data over successive iterations, eventually reducing recommendation accuracy. We introduce DRAFT (Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing), which curbs this concentration by penalizing items generated more frequently than their share in the current training data. To reduce generation cost, DRAFT tests sequences in batches and estimates item ranks from a uniform sample of items, using a Rademacher error bound to determine the sample size. We also evaluate DRAFT-exact, which computes ranks over the full item catalog. Neither variant requires an additional model. Across three datasets and three backbone models, DRAFT-exact outperforms RSIR in all 18 comparisons, improving NDCG@20 by up to 4.3%. DRAFT also improves NDCG@20 over RSIR while achieving up to a 7.8x speedup in generation.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.11029v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing"
+      },
+      "source_dates": {
+        "published_at": "2026-12-07T13:16:02Z",
+        "updated_at": "2026-12-07T13:16:02Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.11029v1",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Recursive Self-Improving Recommendation (RSIR) accumulates popularity concentration across synthetic retraining iterations, degrading sequential recommendation accuracy. DRAFT introduces distribution-aware score adjustment to penalize over-generated items relative to training shares, alongside batched fidelity testing via Rademacher-bounded uniform item sampling. Across three datasets and three backbones, DRAFT-exact improves NDCG@20 by up to 4.3%, while DRAFT achieves up to a 7.8x generation speedup.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.11029v1"
+          ]
+        },
+        "zh": {
+          "text": "序列推荐的递归自改进（RSIR）在多轮合成数据重训中会不断放大热门物品占比，最终损害推荐精度。DRAFT（分布感知分数校准与 Rademacher 采样保真度检验）通过惩罚生成频率超标的物品抑制头部集中，并利用基于 Rademacher 误差界的均匀采样批量估计物品排名；在三组数据集与骨干上最高提升 4.3% NDCG@20 并实现 7.8 倍生成加速。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.11029v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.11029v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.10205",
+      "title": "More Than a Match: State-Informed Attention for Unified Ranking",
+      "collection": "core",
+      "category": "unified-feature-sequence-modeling",
+      "affiliation": "Affiliation: The Hong Kong University of Science and Technology (Guangzhou); Affiliation: yhao481@connect.hkust-gz.edu.cn; Affiliation: Tencent Inc.; Affiliation: menglinyang@hkust-gz.edu.cn",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Unified FI+Seq",
+        "Attention",
+        "Architecture"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.10205"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Unified ranking models use heterogeneous features and behavioral histories as evidence for predicting user feedback. Standard attention selects this evidence through contextualized query--key compatibility, expressing content matching and predictive usefulness through the same score. We introduce RISE (Ranking with Input-dependent State Enhancement), a plug-in attention module that provides an explicit score-level channel for contextual importance. RISE combines Amplitude Modulation (AM), which accumulates input-dependent decay controls to regulate auxiliary interaction strength, and Phase Alignment (PA), which accumulates input-dependent phase controls to adjust the relative orientation of low-dimensional auxiliary projections. The transformed projections produce a signed, query-specific correction to the original attention score, while preserving the backbone's native score-to-weight rule and value aggregation. Experiments across multiple backbones and datasets show that RISE improves average AUC over the corresponding baselines. These results support explicit contextual-importance modeling alongside the representations learned by ranking backbones.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.10205v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "More Than a Match: State-Informed Attention for Unified Ranking"
+      },
+      "source_dates": {
+        "published_at": "2026-12-07T02:21:48Z",
+        "updated_at": "2026-12-07T02:21:48Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.10205v1",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Standard attention in unified ranking models conflates content matching and predictive usefulness into a single query-key compatibility score over heterogeneous features and behavioral histories. RISE (Ranking with Input-dependent State Enhancement) introduces a plug-in score-level contextual importance channel combining Amplitude Modulation for decay control and Phase Alignment for low-dimensional auxiliary projection orientation, yielding consistent average AUC gains across multiple ranking backbones.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.10205v1"
+          ]
+        },
+        "zh": {
+          "text": "统一排序模型处理异构特征与行为序列时，标准注意力将内容匹配度与预测有用性混同于单一的查询-键内积分数。RISE（输入依赖状态增强排序模块）在分数层引入显式上下文重要性通道，结合控制辅助交互衰减的幅度调制（AM）与调节低维投影相对方向的相位对齐（PA）生成有符号注意力修正项，在多种排序骨干上稳定提升平均 AUC。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.10205v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.10205v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.10105",
+      "title": "GALA: Global Amortized Latent Attention for KV Cache Compression",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: University of California, Los Angeles, Los Angeles, CA, USA; Affiliation: University of California, Berkeley, Berkeley, CA, USA",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Serving",
+        "Quantization",
+        "MoE",
+        "Loop Scaling"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.10105"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Key-value (KV) cache memory dominates long-context LLM inference, and looped models amplify this cost by caching separate states across recurrent passes. Independent per-layer compression ignores cross-visit redundancy and degrades sharply under tight budgets. We propose Global Amortized Latent Attention (GALA), encoding one shared global base at the first full-attention visit paired with compact, FP8 quantization-conditioned stage residuals across all visits. On a 26.40B looped MoE backbone with all 176 quantized expert tensors frozen, GALA adds 0.060% bottleneck parameters (0.091% total trained) to cut full-attention FP8 KV payload 8.0x to 2.25 KiB/tok with zero re-quantization. In a matched 390M-token pilot, GALA exceeds a 6.0x loop-local variant by +0.81 pp at 25% less KV; after scaled distillation and KL-anchored post-training, it retains 99.1% six-benchmark accuracy (-0.71 pp), recovers 84.38% matched BFCL v3 tool calling, and matches uncompressed generation (80.0% GSM8K, 98.0% SecQA-Gen) when additionally adapting 0.027% unquantized BF16 MoE gates.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.10105v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "GALA: Global Amortized Latent Attention for KV Cache Compression"
+      },
+      "source_dates": {
+        "published_at": "2026-12-06T23:30:25Z",
+        "updated_at": "2026-12-06T23:30:25Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.10105v1",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Looped Mixture-of-Experts (MoE) models multiply KV-cache memory overhead across recurrent passes, where independent per-layer compression degrades under tight budgets. Global Amortized Latent Attention (GALA) encodes one shared global base at the first full-attention visit paired with FP8 quantization-conditioned stage residuals, cutting FP8 KV payload by 8.0x to 2.25 KiB/token on a 26.40B looped MoE while retaining 99.1% benchmark accuracy.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.10105v1"
+          ]
+        },
+        "zh": {
+          "text": "循环专家混合（Looped MoE）模型在多次递归前向中重复缓存状态，单层独立压缩忽略了跨轮次冗余并在低预算下严重退化。全局摊销潜注意力（GALA）在首次全注意力访问时编码共享全局基，并配合 FP8 量化条件下的阶段残差，在 26.40B 循环 MoE 上将 FP8 KV 显存开销压缩 8.0 倍至 2.25 KiB/tok，同时保持 99.1% 的基准准确率。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.10105v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.10105v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.09884",
+      "title": "Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.09884"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative Retrieval (GR) has emerged as a promising paradigm for large-scale search, retrieving items through autoregressively generated Semantic Identifiers (SIDs). While hyperbolic space has shown great potential in dense retrieval for capturing taxonomical hierarchies and power-law distributions, its integration into GR remains largely unexplored. Existing methods typically construct SIDs via Euclidean quantization, reducing the induced prefix tree to a discrete constraint structure where parent-child relations lack geometric constraints. Consequently, standard Trie-based decoding cannot dynamically guide path expansion by hierarchical consistency. To address these, we propose \\textbf{Lore}ntz Prefix Entailment Cones for Hyperbolic \\textbf{G}enerative Product \\textbf{R}etrieval (\\textbf{LoreGR}). LoreGR first constructs SIDs using a Lorentz residual quantizer under hyperbolic distance. To preserve the tree taxonomy, we parameterize prefix nodes using depth-aware radial bands on the Lorentz manifold, modeling them as transitive hyperbolic entailment cones optimized via a pairwise structural loss. During inference, we align the final-layer decoder hidden states with geodesic prefix paths in the Lorentz tangent space to dynamically calibrate next-token logits before beam expansion. Extensive experiments on three public datasets and one proprietary industrial dataset demonstrate the effectiveness of our proposed framework.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.09884v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval"
+      },
+      "source_dates": {
+        "published_at": "2026-12-06T17:07:19Z",
+        "updated_at": "2026-12-06T17:07:19Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.09884v1",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Euclidean quantization in Generative Retrieval (GR) yields discrete Semantic Identifier (SID) prefix trees without geometric parent-child constraints for hierarchical beam decoding. LoreGR constructs SIDs via a Lorentz residual quantizer under hyperbolic distance, parameterizes prefix nodes as transitive hyperbolic entailment cones on radial bands, and aligns decoder hidden states with Lorentz tangent-space geodesic paths to calibrate next-token logits across public and industrial datasets.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.09884v1"
+          ]
+        },
+        "zh": {
+          "text": "生成式检索（GR）通常采用欧氏空间量化构建语义 ID（SID），导致前缀树缺乏父子层级几何约束，限制了 Trie 解码的路径引导。LoreGR 在双曲距离下利用洛伦兹残差量化器构建 SID，将前缀节点参数化为满足传递性的双曲蕴含锥，并在推理时对齐解码器隐状态与切空间测地线路径以动态校准候选词元对数几率，在公开与工业数据集上验证有效。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.09884v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.09884v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.08742",
+      "title": "PAT: Popularity-Aware Tokenization for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Zhejiang University , Hangzhou , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.08742"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Despite the effectiveness of generative recommendation via token-wise autoregressive generation, we find that it suffers from severe popularity bias, concentrating disproportionate exposure on popular items. Through systematic empirical analysis, we identify upstream token-level popularity bias as a key root cause: standard frequency-agnostic quantization maps popular items onto a narrow subset of semantic tokens, and the dominance of these tokens is further amplified during downstream generation. To address this issue at its source, we propose Popularity-Aware Tokenization (PAT), a backbone-agnostic framework that promotes higher popularity-weighted token entropy during tokenizer training. Because global token entropy over discrete assignments is non-differentiable in mini-batch training, PAT introduces a differentiable surrogate regularizer that tracks historical token popularity via an exponential moving average and guides local soft assignments away from over-concentrated tokens. Jointly optimizing this regularizer with the semantic reconstruction loss encourages a more balanced popularity allocation across semantically similar tokens while preserving representation fidelity. Operating strictly during upstream tokenization, PAT integrates seamlessly into existing generative recommendation backbones without altering model architectures or adding inference overhead. Extensive experiments across three public datasets and two representative backbones demonstrate the effectiveness of PAT in mitigating popularity bias while improving recommendation quality.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.08742v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "PAT: Popularity-Aware Tokenization for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-05T10:04:06Z",
+        "updated_at": "2026-12-05T10:04:06Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.08742v1",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Autoregressive generative recommendation suffers from severe popularity bias because frequency-agnostic quantization maps popular items onto a narrow subset of semantic tokens. Popularity-Aware Tokenization (PAT) maximizes popularity-weighted token entropy during upstream tokenizer training via an exponential-moving-average differentiable surrogate regularizer, balancing token popularity allocation without modifying downstream architectures or adding inference latency.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.08742v1"
+          ]
+        },
+        "zh": {
+          "text": "自回归生成式推荐存在严重的流行度偏差，其根源在于频率无关的量化分词将热门物品映射到极少数语义词元，并在下游生成中进一步放大。流行度感知分词（PAT）在上游分词器训练中引入基于指数移动平均的可微代理正则项以提高流行度加权词元熵，在不改动下游骨干结构且零额外推理开销的前提下显著缓解马太效应并提升推荐质量。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.08742v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.08742v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.08653",
+      "title": "Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.08653"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "LLM-derived item embeddings have become an important tool for sequential recommendation by injecting semantic knowledge that interaction logs alone cannot provide. A remaining bottleneck is not only whether language models produce useful item representations, but also how such semantic evidence should be allowed to affect the final top-$K$ decision. We show that direct auxiliary ranking losses and unrestricted semantic residuals often improve one frequency region while damaging another, because they alter a base ranker that is already well calibrated for many users. This paper proposes Base-Preserving Boundary Calibration (BPBC), a backbone-agnostic layer that calibrates only uncertain candidate orders while preserving the original LLM-enhanced recommender. BPBC learns a detached candidate utility under a bounded score budget, activates it through validation-selected frequency and margin gates, and leaves large-margin base orders unchanged by construction. The framework turns semantic adaptation into a controlled decision-boundary problem rather than another representation-learning objective. Across recurrent, bidirectional, and self-attentive sequential backbones, BPBC improves strong LLM-enhanced recommenders under a unified evaluation protocol. Diagnostics show that the gains come from boundary-local calibration and automatic risk control, not from increasing the weight of auxiliary semantic losses. Appendix can be found in code repository.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.08653v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-05T07:30:59Z",
+        "updated_at": "2026-12-05T07:30:59Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.08653v1",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Injecting LLM-derived semantic embeddings into sequential recommenders via unrestricted residuals or auxiliary losses often improves tail items while degrading well-calibrated base rankings. Base-Preserving Boundary Calibration (BPBC) learns a detached candidate utility under a bounded score budget, activating adjustments solely through validation-selected frequency and margin gates so large-margin base orders remain strictly intact across sequential backbones.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.08653v1"
+          ]
+        },
+        "zh": {
+          "text": "在序列推荐中通过无约束残差或辅助损失注入大语言模型（LLM）语义表征时，往往在改善局部频段的同时破坏基线排序器原有的校准序。保基边界校准（BPBC）在有界分数预算下学习解耦的候选效用，并通过验证集选定的频率门控与间隔门控仅校准高不确定性的边界候选对，严格保持大间隔基线排序不变，在多种序列骨干上取得稳定增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.08653v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.08653v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.08441",
+      "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.08441"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "As AI systems evolve into tool-using agents, open-ended optimization can proceed through repeated intervention and reliable evaluation. Yet many existing systems remain workflow-centric, with predefined stages and roles, and follow a single lineage or rely on hand-designed exploration mechanisms. We present NOVA, a self-evolving, agent-centric swarm of AI researchers for tasks with well-defined evaluation metrics. Agents coordinate through shared experimental state, observing one another as part of their evolving environment while maintaining distinct research preferences. Under a fixed budget, agent concurrency governs the breadth-depth trade-off, and budget-mediated selection determines which agents remain active. Role Evolution distills successful and failed trajectories into updated agent policies. The knowledge loop integrates external literature, business knowledge, and experimental evidence through on-demand research and an agent-facing LLM Wiki, while a Reflector maintains an external Wiki for humans. We evaluate NOVA across recommendation model optimization, learning-algorithm optimization, low-level performance engineering, and constrained mathematical optimization, and further validate it through competition against human teams and production deployment. NOVA ranks 1st among 630 teams in the preliminary round and 4th among 20 finalist teams in the Tencent Advertising Algorithm Competition, and delivers GMV lifts of 2.2% and 1.3% in two human-approved online A/B tests on Weixin Moments. These results show that NOVA has shifted optimization from AI-in-the-human-loop to human-in-the-AI-loop, where humans define objectives and boundaries and intervene only when needed.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.08441v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization"
+      },
+      "source_dates": {
+        "published_at": "2026-12-05T00:16:47Z",
+        "updated_at": "2026-12-05T00:16:47Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.08441v1",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing automated research workflows rely on rigid predefined stages and single-lineage exploration. NOVA introduces a self-evolving swarm of AI researchers coordinating via shared experimental state, budget-mediated concurrency selection, and trajectory-distilled Role Evolution. Applied to recommendation and advertising optimization, NOVA placed 1st among 630 preliminary teams in the Tencent Advertising Algorithm Competition and delivered 2.2% and 1.3% online GMV lifts on Weixin Moments.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.08441v1"
+          ]
+        },
+        "zh": {
+          "text": "现有自动化优化系统多受限于预定义流水线与单谱系搜索。NOVA 构建了自演化科研智能体集群，通过共享实验状态、预算介导并发选择与角色演化策略蒸馏协同探索；在推荐与广告排序优化中，NOVA 于腾讯广告算法大赛初赛 630 支队伍中排名第一（决赛第四），并在微信朋友圈两次线上 A/B 实验分别取得 2.2% 与 1.3% 的 GMV 提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.08441v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.08441v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.36031",
+      "title": "Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: University of Science and Technology of China , Hefei , China; Affiliation: Kuaishou Technology , Beijing , China",
+      "venue": "WSDM",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.36031"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Large language models equipped with Semantic IDs have enabled LLM-based generative recommendation by formulating next-item prediction as autoregressive token generation. Recent systems have begun to introduce CoT-style rationales into training, yet at the SFT stage their reasoning mode often lags behind direct prediction. We identify three causes: target-exposed CoT synthesis produces post-hoc rationales that are hard for the student to reproduce at inference; text-level CoT filters poorly reflect recommendation quality; and standard SFT dilutes supervision on the final target SID with long rationale tokens. We propose R$^2$-SFT, a reasoning-enhanced SFT framework for recommendation foundation models. R$^2$-SFT first synthesizes target-blind rationales from user history only, then uses a warm-up recommender as a SID-perplexity scorer to select rationales under a criterion aligned with the recommendation objective, and finally adds a target-aware loss that strengthens supervision on the recommended SID. Extensive experiments on RecIF-Bench demonstrate that R$^2$-SFT consistently enables reasoning-mode recommendation to surpass its non-reasoning counterpart at the SFT stage, and improves Pass@32 by 69\\% on average over the OpenOneRec-SFT reasoning baseline. Code is available at https://github.com/aboluo2003/R-2-SFT.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.36031v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-11-26T12:51:42Z",
+        "updated_at": "2026-12-07T03:48:16Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2611.36031v2",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "In Semantic ID (SID) generative recommendation, Supervised Fine-Tuning (SFT) with target-exposed Chain-of-Thought (CoT) rationales suffers from inference mismatch and diluted target supervision. Reasoning-enhanced SFT (R2-SFT) synthesizes target-blind rationales from user history, filters them via warm-up recommender SID perplexity, and applies a target-aware SID loss. On RecIF-Bench, R2-SFT outperforms non-reasoning SFT and improves Pass@32 by 69% on average over OpenOneRec-SFT.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.36031v2"
+          ]
+        },
+        "zh": {
+          "text": "语义标识符生成式推荐在微调引入思维链时，面临事后推理失配与监督稀释痛点。R2-SFT仅据用户历史生成盲目标推理，经困惑度筛选并结合目标感知损失训练。在RecIF-Bench上其超越直接预测，Pass@32平均提升69%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.36031v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.36031v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.08068",
+      "title": "Theoretical Grounds for Popularity Bias in Two-Tower Models Trained with Cosine-Based Loss",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Affiliation: Wildberries and Russ Moscow, Russia atamanyuk.andrey@rwb.ru",
+      "venue": "ICDM",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.08068"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Two-tower models may exhibit popularity bias: a positive correlation between item frequency and embedding norm inflates dot-product scores for popular items, making magnitude dominate over directional similarity in the retrieval outcomes. This phenomenon is due to specific properties of loss and encoder architecture. We identify sufficient conditions under which embedding updates are provably orthogonal to the current embedding and hence monotonically increase its norm. Our theory yields explicit guarantees for the emergence of popularity bias in practical two-tower setups (InfoNCE loss, asymmetric two-tower architecture, plain SGD on the item side) and corrects a common misconception in prior works that orthogonality of the gradient alone implies norm inflation for deep encoders. Empirical studies support the theory via geometry-first investigation: configurations that satisfy these premises exhibit strictly orthogonal embedding movements and a robust statistically significant frequency--norm coupling, whereas violations of any premise break orthogonality and yield non-systematic update trajectories. The results provide theoretical grounds for popularity bias in cosine-trained two-tower models (particularly in recommender systems, though not limited to them) and show when it should be expected in production systems.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.08068v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "Theoretical Grounds for Popularity Bias in Two-Tower Models Trained with Cosine-Based Loss"
+      },
+      "source_dates": {
+        "published_at": "2026-11-06T11:19:40Z",
+        "updated_at": "2026-11-06T11:19:40Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.08068v1",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "In two-tower retrieval models trained with cosine-based losses, item frequency often correlates positively with embedding norm, causing magnitude to dominate dot-product retrieval scores over directional similarity. This work proves sufficient conditions—combining InfoNCE loss, asymmetric two-tower encoders, and plain Stochastic Gradient Descent (SGD) on items—under which embedding updates remain orthogonal to current embeddings and monotonically inflate norms. Geometry-first empirical analyses confirm strict frequency-norm coupling whenever all theoretical premises hold.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.08068v1"
+          ]
+        },
+        "zh": {
+          "text": "余弦损失训练的双塔召回模型易因高频物品嵌入范数膨胀引发流行度偏置。本文证明在InfoNCE损失、非对称双塔与物品侧朴素随机梯度下降下，参数更新与原嵌入正交并单调增大范数。几何实验证实满足该条件时词频与范数显著正相关。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.08068v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.08068v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.06044",
+      "title": "Do Search-Augmented Recommenders Use the Latest Search Episode?",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Affiliation: Huawei Technologies Co., Ltd. , Shanghai , China",
+      "venue": "WSDM",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.06044"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "When a user returns to a recommendation feed after searching, does the latest search help rank the next item? FocalSwap tests this at prediction time by masking or replacing the latest episode or the full search history while holding the target, candidate set, recommendation history, and trained scorer fixed. Our primary comparisons on SESRec and UniSAR checkpoints found no consistent ranking benefit from retaining the latest episode. In separate calibration tests, FocalSwap recovered a planted latest-episode signal and detected reliance on the current query in a GenSAR checkpoint trained from released code. For the full-history comparison, three UniSAR checkpoints scored the same 66,139 requests from 2,170 users. Replacing each episode with one matched on category and activity profile changed 44.1% to 44.8% of target ranks. In each run, the original histories yielded higher observed mean reciprocal rank (RR) than neutral masking and lower mean RR than matched replacement. Under the primary donor assignment, mean RR was 0.002770 to 0.006604 higher with matched replacement than with masking. Bonferroni-adjusted confidence intervals for this paired difference stayed above zero in every checkpoint under that assignment and all five alternatives. Search audits should report how often ranks change and whether the target ranks higher with the original history than with a matched alternative.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.06044v3",
+        "source_version": "v3",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "Do Search-Augmented Recommenders Use the Latest Search Episode?"
+      },
+      "source_dates": {
+        "published_at": "2026-11-04T06:48:29Z",
+        "updated_at": "2026-12-07T06:47:41Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2611.06044v3",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Search-augmented recommendation models incorporate user search histories to rank feed items, yet their sensitivity to the most recent query remains unclear. FocalSwap audits frozen scorers at prediction time by masking or replacing either the latest search episode or full search history with category-matched donor episodes. Across SESRec and UniSAR checkpoints on 66,139 requests, retaining the latest episode yields no consistent ranking gain, while matched full-history replacement alters 44.1% to 44.8% of target ranks.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.06044v3"
+          ]
+        },
+        "zh": {
+          "text": "搜索增强推荐利用检索历史辅助排序，但最新搜索的实际收益尚不明确。FocalSwap固定打分器，通过掩码或同类替换在预测期审计搜索效用。实验表明保留最新搜索无稳定增益，全历史替换改变44.1%–44.8%目标排名。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.06044v3"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.06044v3"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2607.24402",
+      "title": "CogRec: Structure-Cognitive Fast-and-Slow Reasoning for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: [; Affiliation: School of Cyber Security, University of Chinese Academy of Sciences , Beijing , China; Affiliation: School of Artificial Intelligence, Beijing Normal University , Beijing , China; Affiliation: Institute of Information Engineering, Chinese Academy of Sciences , Beijing , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2607.24402"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation reformulates next-item prediction as identifier sequence generation, yet existing methods mainly treat the generated identifiers as target sequences to be memorized, leaving their hierarchical and relational structure underused for explicit reasoning. We propose CogRec, a structure-cognitive fast-and-slow reasoning framework that grounds intermediate reasoning in the same SID topology used for target generation. CogRec augments the vertical SID hierarchy with intra-layer semantic graphs and introduces SID Routing to represent recommendation reasoning through layer-wise Match, LateralJump, and Explore operations. These operations provide a structural interpretation of fast localization and slow navigation. A supervised multi-stage pipeline aligns newly introduced SID tokens, establishes direct generation, and trains natural-language and SID Routing branches from a shared checkpoint. Experiments on three Amazon Reviews 2014 categories show dataset-dependent effects of SID Routing. Routing improves Hit@10 and NDCG@10 over its direct-generation counterpart on Beauty and Sports, while reducing both metrics on Toys. These results characterize the benefits and dataset-dependent behavior of SID-grounded intermediate reasoning for generative recommendation. Code is available at https://github.com/caskcsg/CogRec.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2607.24402v4",
+        "source_version": "v4",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "CogRec: Structure-Cognitive Fast-and-Slow Reasoning for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-07-27T13:19:55Z",
+        "updated_at": "2026-12-07T07:36:24Z",
+        "source_version": "v4",
+        "source_url": "https://arxiv.org/abs/2607.24402v4",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing generative recommenders predict Semantic ID (SID) sequences via memorization while underusing hierarchical identifier topology for intermediate reasoning. CogRec introduces structure-cognitive fast-and-slow reasoning by augmenting vertical SID hierarchies with intra-layer semantic graphs and executing layer-wise Match, LateralJump, and Explore routing operations. Multi-stage supervised experiments on Amazon Reviews 2014 show SID Routing improves Hit@10 and NDCG@10 on Beauty and Sports while degrading both metrics on Toys.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2607.24402v4"
+          ]
+        },
+        "zh": {
+          "text": "生成式推荐多直接记忆语义标识符序列，缺乏对层级拓扑的显式推理。CogRec融合层内语义图，以匹配、跳转与探索路由执行快慢推理。实验显示其在Beauty与Sports上提升Hit@10和NDCG@10，在Toys上下降。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2607.24402v4"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2607.24402v4"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2606.01670",
+      "title": "Time-aware Diffusion based on Preference Disentanglement for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Central South University , Changsha , China; Affiliation: National Super Computing Center , Tianjin , China; Affiliation: Renmin University of China , Beijing , China; Affiliation: Hong Kong Polytechnic University , Hong Kong , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.01670"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Recently, Generative Recommenders (GRs) have emerged as a transformative recommendation paradigm by replacing item IDs with Semantic IDs (SIDs). Owing to the exceptional generative capabilities of diffusion models, a few pioneering works attempt to develop GRs with diffusion models as backbones. A fundamental limitation of existing diffusion-based GRs is that the diffusion process is applied uniformly to all interacted items. However, user preference is shaped by multifaceted time-evolving factors and thus exhibits a non-stationary distribution in temporal dimension. To bridge this gap, we propose TDPM, a novel GR framework that explicitly integrates the time-evolving user preferences into the diffusion process over the discrete SID tokens. Specifically, user preference is disentangled into (i) long-term preference which represents the user's stable profile accumulated over a long time-span, and (ii) short-term preference which reflects the user's recent behavioral trend triggered by focal events. Crucially, these disentangled preferences are further synthesized for the Time-Aware Diffusion: long-term preference governs a global noise schedule to preserve stable profile, while short-term preference regulates a local noise schedule to drive reconstruction of transient intents. Extensive experiments on three public real-world datasets demonstrate the significant superiority of TDPM over state-of-the-art baselines.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2606.01670v4",
+        "source_version": "v4",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "Time-aware Diffusion based on Preference Disentanglement for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-06-01T04:27:49Z",
+        "updated_at": "2026-12-07T09:51:12Z",
+        "source_version": "v4",
+        "source_url": "https://arxiv.org/abs/2606.01670v4",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Diffusion-based generative recommenders over Semantic IDs (SIDs) typically apply uniform noise schedules across interacted items, ignoring non-stationary temporal user preferences. Time-aware Diffusion based on Preference Disentanglement (TDPM) separates user histories into stable long-term profiles and event-driven short-term trends over discrete SID tokens. Long-term preferences govern a global noise schedule while short-term intents regulate local schedules, outperforming state-of-the-art generative recommendation baselines across three public datasets.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2606.01670v4"
+          ]
+        },
+        "zh": {
+          "text": "扩散生成式推荐常对语义标识符均匀加噪，忽略了用户偏好的非平稳时序演化。TDPM解耦长期稳定画像与短期动态趋势，分别调控全局与局部扩散噪声调度。在三个公开数据集上的实验表明，TDPM显著优于现有最优基线。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2606.01670v4"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2606.01670v4"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2511.03155",
+      "title": "Understanding the Core: Generative Temporal-Hierarchical Behavior Modeling for Recommendation",
+      "collection": "related",
+      "category": "generative-pre-training-for-ctr",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2511.03155"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Industrial recommender systems observe abundant user behaviors, but the core behavior, the deepest interaction in the hierarchy and typically the strongest signal for the primary recommendation objective, is sparse. Core-behavior-only next-token prediction yields sequences too short for effective interest modeling, whereas incorporating exposure and engagement behaviors enriches temporal evidence but can dilute this objective. The central challenge is to exploit dense behavioral trajectories while prioritizing the core behavior. We view such histories as temporal-hierarchical: user interest evolves over time, while behaviors at different engagement depths play unequal roles. We propose GAMER, a decoder-only framework adopting a Core-Centric Behavior Modeling perspective, organizing heterogeneous user behaviors into temporal-hierarchical sequences to support a core objective via generative pretraining. GAMER consolidates each local user-item behavior chain into its deepest observed state, termed a consolidated chain state, and serializes these states chronologically to preserve temporal coverage and engagement depth. Its Temporal-Hierarchical Attention (T-Hier Attention) conditions causal sequence modeling on behavior depth. The pretrained backbone supports Core-Behavior Item Retrieval, Behavior-Conditioned Item Generation, and User Response Prediction. We further construct ShortVideoAD, a short-video advertising benchmark with sessionized histories, an explicit behavior hierarchy, and semantic item IDs. Experiments on ShortVideoAD and public datasets demonstrate the effectiveness and transferability of GAMER. On ShortVideoAD core-behavior item retrieval with semantic IDs, GAMER achieves relative gains of 22.13% in HR@10 and 33.73% in NDCG@10 over MBGen, the strongest baseline, and also benefits Behavior-Conditioned Item Generation and CVR prediction.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2511.03155v3",
+        "source_version": "v3",
+        "retrieved_at": "2026-12-09T01:38:13Z",
+        "license": null,
+        "source_title": "Understanding the Core: Generative Temporal-Hierarchical Behavior Modeling for Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2025-11-05T03:27:01Z",
+        "updated_at": "2026-12-07T07:25:28Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2511.03155v3",
+        "verified_at": "2026-12-09T01:38:13Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "In industrial recommenders, sparse core conversions and dense shallow engagements create a trade-off between sequence length and objective alignment during generative pretraining. GAMER, a decoder-only framework, consolidates local user-item behavior chains into deepest observed states and applies Temporal-Hierarchical Attention conditioned on engagement depth across retrieval, generation, and response prediction. On the ShortVideoAD semantic-ID benchmark, GAMER improves HR@10 by 22.13% and NDCG@10 by 33.73% over MBGen.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2511.03155v3"
+          ]
+        },
+        "zh": {
+          "text": "工业推荐核心转化稀疏而浅层交互稠密，直接序列预训练易稀释主目标。GAMER将局部行为链聚合为最深状态，以时序层级注意力支撑召回与响应预估。在ShortVideoAD上，HR@10与NDCG@10较MBGen提升22.13%和33.73%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-09",
+          "source_urls": [
+            "https://arxiv.org/abs/2511.03155v3"
+          ]
+        }
+      },
+      "added_at": "2026-12-09T01:38:13Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2511.03155v3"
       },
       "change_history": [],
       "reading_tier": null
