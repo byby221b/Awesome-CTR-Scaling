@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-34 papers · Updated 2026-12-09
+37 papers · Updated 2026-12-10
 
 <a id="paper-2411-13700"></a>
 
@@ -143,3 +143,15 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2611-06044"></a>
 
 - **Do Search-Augmented Recommenders Use the Latest Search Episode?**: Search-augmented recommendation models incorporate user search histories to rank feed items, yet their sensitivity to the most recent query remains unclear. FocalSwap audits frozen scorers at prediction time by masking or replacing either the latest search episode or full search history with category-matched donor episodes. Across SESRec and UniSAR checkpoints on 66,139 requests, retaining the latest episode yields no consistent ranking gain, while matched full-history replacement alters 44.1% to 44.8% of target ranks. — [Paper](https://arxiv.org/abs/2611.06044) (Affiliation: Huawei Technologies Co., Ltd. , Shanghai , China · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2612-12838"></a>
+
+- **RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research**: Autonomous research agents often overfit observed validation metrics while failing on unseen data. RSI-Exam 1.0 introduces an executable benchmark of 80 expert-curated tasks across six domains, giving agents 12 hours to optimize working baselines on visible inputs before evaluating generalization once on hidden test inputs. Across 19 evaluated systems, the top performer achieves 48.7/100, and all agents exhibit performance drops on hidden inputs. — [Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam) (University of North Carolina at Chapel Hill · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-10395"></a>
+
+- **AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents**: Evaluating automated research agents typically relies on rigid starter baselines that distort native agent workflows. AutoResearch Arena establishes an end-to-end benchmark featuring four from-scratch tasks and one PPO starter task, coupling final-artifact scores with six-dimensional process audits across plans, traces, and execution logs. Evaluating seven frameworks across 140 conditions yields 125 valid scores while exposing unverified estimator modifications and logging sensitivities. — [Paper](https://arxiv.org/abs/2612.10395) · [Code](https://github.com/agentos-openlab/researchclaweval-arena) (Southern university of science and technology · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-13650"></a>
+
+- **When Early Offline Evaluation Rejects Better Conversion Models**: Early offline evaluation of conversion rate (CVR) models on recent clicks favors models with lower logits on pending conversions, consistently rejecting superior delayed-feedback models on 30-day Criteo benchmarks. This work proposes a decision rule combining inverse probability of censoring weighting and label imputation that declares a winner only when both agree beyond a bias margin. It cuts 7-day Criteo false decisions from 25.0% to 2.5% and decides 1.4 days faster with zero errors in a 21-week e-commerce replay. — [Paper](https://arxiv.org/abs/2612.13650) (Affiliation: University of Maine at Presque Isle, Maine, USA · arXiv 2026). Reading priority: Unrated.

@@ -6,7 +6,7 @@
 
 Systems, serving infrastructure and hardware-aware optimization.
 
-53 papers · Updated 2026-12-09
+54 papers · Updated 2026-12-10
 
 <a id="paper-2510-18239"></a>
 
@@ -219,3 +219,7 @@ Systems, serving infrastructure and hardware-aware optimization.
 <a id="paper-2611-23910"></a>
 
 - **MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems**: MLE agents propose, implement, train and evaluate changes to industrial search rankers, while engineers retain objective design and final review. Parallel experiments, an online-calibrated objective and context engineering address long feedback cycles and diminishing returns. One campaign completed 1,097 experiments and accepted 325; the best model improved search volume by 0.23% online. The earlier acceptance-rate comparison uses a different objective and search constraint. This is a practical approach to exploring scalable ranking architectures, not evidence that autonomous search universally outperforms engineers. — [Paper](https://arxiv.org/abs/2611.23910) (Meta · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-08713"></a>
+
+- **QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction**: Existing training-free KV-cache eviction methods score atypicality in keys or values alone, failing across models with differing channel dominance. QUILL introduces a closed-form ridge leverage score coupling keys and values through query covariance to measure readout contribution, accelerated to linear complexity via random-feature approximation. Experiments show QUILL consistently outperforms eviction baselines under tight cache budgets across both prefill-heavy and decoding-heavy workloads. — [Paper](https://arxiv.org/abs/2612.08713) (AAAI 2027). Reading priority: Unrated.

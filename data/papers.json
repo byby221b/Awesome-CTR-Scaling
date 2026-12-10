@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -35556,7 +35556,7 @@
       "collection": "related",
       "category": "retrieval-reranking-scaling",
       "affiliation": "University of Amsterdam; Johns Hopkins University",
-      "venue": "arXiv",
+      "venue": "SIGIR",
       "year": 2026,
       "tags": [],
       "links": [
@@ -35623,6 +35623,14 @@
             "venue"
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/3f0c2a23e41903327e5044db15968539f882a196"
+        },
+        {
+          "at": "2026-12-10T01:38:11Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2610.23510v1"
         }
       ],
       "reading_tier": null
@@ -38787,7 +38795,7 @@
       "collection": "related",
       "category": "retrieval-reranking-scaling",
       "affiliation": "Independent Researcher; The Pennsylvania State University",
-      "venue": "arXiv",
+      "venue": "SIGIR",
       "year": 2026,
       "tags": [],
       "links": [
@@ -38857,9 +38865,26 @@
             "venue"
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/3f0c2a23e41903327e5044db15968539f882a196"
+        },
+        {
+          "at": "2026-12-10T01:38:11Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2610.26938v1"
+        },
+        {
+          "at": "2026-12-10T01:38:11Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "doi"
+          ],
+          "source_url": "https://arxiv.org/abs/2610.26938v1"
         }
       ],
-      "reading_tier": null
+      "reading_tier": null,
+      "doi": "10.1145/3848000.3850202"
     },
     {
       "id": "2610.28369",
@@ -69253,6 +69278,755 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2511.03155v3"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.12838",
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "University of North Carolina at Chapel Hill",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.12838"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/aiming-lab/RSI-Exam"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.12838v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research"
+      },
+      "source_dates": {
+        "published_at": "2026-12-08T00:00:00Z",
+        "updated_at": "2026-12-08T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.12838v1",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Autonomous research agents often overfit observed validation metrics while failing on unseen data. RSI-Exam 1.0 introduces an executable benchmark of 80 expert-curated tasks across six domains, giving agents 12 hours to optimize working baselines on visible inputs before evaluating generalization once on hidden test inputs. Across 19 evaluated systems, the top performer achieves 48.7/100, and all agents exhibit performance drops on hidden inputs.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12838v1"
+          ]
+        },
+        "zh": {
+          "text": "自动化科研智能体在迭代代码与实验时易对可见指标过拟合，导致在未见输入上失效。RSI-Exam 1.0 构建涵盖六大领域的 80 项可执行科研基准任务，限定智能体在 12 小时内基于可见输入优化既有基线，再通过独立验证器在隐藏测试集上执行单次泛化评测。19 个评测系统中最优均分为 48.7/100，且所有系统在隐藏集上均出现分数回落。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12838v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.12838v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.12957",
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Imperial College London",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.12957"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26times on the RTX PRO 6000 and NVIDIA's NVFP4 by 1.23times on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.12957v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving"
+      },
+      "source_dates": {
+        "published_at": "2026-12-08T00:00:00Z",
+        "updated_at": "2026-12-08T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.12957v1",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Generic model quantization schemes overlook hardware-specific optimization opportunities in low-latency serving. QScientist introduces an automated agentic framework that co-designs deployment-specific quantization recipes and native GPU kernels without human intervention. Within a 4-hour search at matched accuracy, QScientist outperforms MACaQ by 1.26x on RTX PRO 6000 and NVFP4 by 1.23x on H200 with vLLM.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12957v1"
+          ]
+        },
+        "zh": {
+          "text": "通用量化方案难以充分释放特定部署硬件的端到端推理收益。QScientist 提出全自动科研智能体框架，针对特定模型与硬件组合协同搜索定制量化策略与底层 GPU 算子实现。在 4 小时无人干预探索下，其在保持精度对齐的同时，于 RTX PRO 6000 上较 MACaQ 提速 1.26 倍，在 H200（vLLM）上较 NVFP4 提速 1.23 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12957v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.12957v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.10395",
+      "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Southern university of science and technology",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.10395"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/agentos-openlab/researchclaweval-arena"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow. Unlike evaluations that rely heavily on fixed baselines, our suite includes four from-scratch tasks and one with PPO starter code, preserving each framework's native workflow. The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs. Across seven frameworks and four model configurations, 125 of 140 evaluation conditions yielded valid task scores. Where scores were comparable, the leading framework varied by task and model. An audit of one run uncovered an unsupported sensitivity claim and a change to the final estimator with no recorded retest. Separate measurement audits found that trajectory metrics were sensitive to logging choices and that agreement between two judges varied by process dimension. Code and benchmark results are available in the GitHub repository and on the live leaderboard.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.10395v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents"
+      },
+      "source_dates": {
+        "published_at": "2026-12-07T00:00:00Z",
+        "updated_at": "2026-12-07T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.10395v1",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Evaluating automated research agents typically relies on rigid starter baselines that distort native agent workflows. AutoResearch Arena establishes an end-to-end benchmark featuring four from-scratch tasks and one PPO starter task, coupling final-artifact scores with six-dimensional process audits across plans, traces, and execution logs. Evaluating seven frameworks across 140 conditions yields 125 valid scores while exposing unverified estimator modifications and logging sensitivities.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.10395v1"
+          ]
+        },
+        "zh": {
+          "text": "现有自动化科研评测多依赖固定基线，难以保留智能体原生工作流并检验实验严谨性。AutoResearch Arena 构建包含 4 项从零构建任务与 1 项强化学习初始代码任务的端到端基准，结合最终产物得分与基于实验轨迹和执行日志的六维过程审计。在 7 种框架共 140 组评测中产出 125 组有效得分，并审计检出缺乏复测记录的估计器变更等实验缺陷。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.10395v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.10395v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.13650",
+      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Affiliation: University of Maine at Presque Isle, Maine, USA",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.13650"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout windows, yet a comparison one day after each window rejected it every time. Inverse probability of censoring weighting and label imputation remove most of this bias, but each fails under conditions found in real data, and their residual error matters more as traffic grows. Using only information available at each decision, a rule that declares a winner only when both corrections agree beyond a bias margin chose wrongly in 2.5% of Criteo comparisons with 7-day labels, and only between nearly tied models, against 25.0% for direct comparison. In a 21-week e-commerce replay with 30-day labels, it never chose wrongly and decided 1.4 days sooner on average than an equally safe test on imputed labels after three days. Opposite shifts in conversion rate and delays can still mislead both corrections. Delayed feedback thus changes how such models should be evaluated, not just trained.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.13650v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "When Early Offline Evaluation Rejects Better Conversion Models"
+      },
+      "source_dates": {
+        "published_at": "2026-12-08T18:35:04Z",
+        "updated_at": "2026-12-08T18:35:04Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.13650v1",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Early offline evaluation of conversion rate (CVR) models on recent clicks favors models with lower logits on pending conversions, consistently rejecting superior delayed-feedback models on 30-day Criteo benchmarks. This work proposes a decision rule combining inverse probability of censoring weighting and label imputation that declares a winner only when both agree beyond a bias margin. It cuts 7-day Criteo false decisions from 25.0% to 2.5% and decides 1.4 days faster with zero errors in a 21-week e-commerce replay.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.13650v1"
+          ]
+        },
+        "zh": {
+          "text": "转化率（CVR）模型在近期点击样本上做早期离线评估时，未归因样本会系统性偏向预测值更低的模型，导致 Criteo 30 天窗口上的更优延迟反馈模型在次日评估中全部被误拒。本文结合逆删失概率加权与标签插补，设计双校正超出偏差裕度一致判定准则。该准则将 Criteo 7 天标签误判率从 25.0% 降至 2.5%，并在 21 周电商回放中实现零误判且平均提前 1.4 天完成决策。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.13650v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.13650v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.12974",
+      "title": "GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: JD.COM , Beijing , China",
+      "venue": "WSDM",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.12974"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "E-commerce search commonly uses multi-stage cascades that optimize query understanding, retrieval, relevance, and ranking with stage-specific objectives, creating objective mismatches and information loss across stages. Generative retrieval offers a more unified alternative through discrete Semantic IDs, but quantizing continuous item embeddings into finite codes can discard fine-grained semantics. Retrieving candidate sets also incurs multi-step autoregressive decoding and beam expansion, while a limited set of decoding paths must cover diverse query facets. These limitations make semantic fidelity, candidate coverage, and efficient retrieval-ranking integration difficult to achieve together. To address these challenges, we propose GRAM-RR, a unified reasoning-aligned retrieval and ranking framework for search advertising. GRAM-RR replaces discrete ID decoding with continuous latent intent generation and jointly optimizes rationale learning, retrieval, and ranking within a unified student objective. Specifically, reward-aligned Chain-of-Thought (CoT) supervision distills behavior-grounded reasoning signals into continuous intent states during training. Fast-Thinking Inference bypasses explicit CoT and ID generation, directly generating multiple intent embeddings for parallel retrieval and downstream ranking. Extensive offline experiments and an online A/B test on live traffic demonstrate improvements in retrieval/ranking quality and statistically significant business gains.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.12974v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search"
+      },
+      "source_dates": {
+        "published_at": "2026-12-08T11:29:55Z",
+        "updated_at": "2026-12-08T11:29:55Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.12974v1",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Discrete Semantic ID decoding in generative e-commerce search suffers from quantization semantic loss and multi-step autoregressive latency. GRAM-RR unifies retrieval and ranking by generating continuous latent intent embeddings, distilling reward-aligned Chain-of-Thought reasoning during training while bypassing explicit reasoning and ID decoding via Fast-Thinking Inference online. Offline evaluations and live search advertising A/B tests confirm significant retrieval, ranking, and revenue gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12974v1"
+          ]
+        },
+        "zh": {
+          "text": "电商搜索生成式召回依赖离散语义 ID（Semantic ID）自回归解码，易引发量化细粒度语义丢失与多步束搜索延迟。GRAM-RR 提出统一推理对齐召回排序框架，训练期通过奖励对齐思维链监督将行为推理蒸馏至连续潜在意图状态，在线通过快思考推理直接并行生成多意图向量用于召回与排序。离线实验与搜索广告线上 A/B 测试均取得显著排序指标与业务增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12974v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.12974v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.12810",
+      "title": "OPERA Technical Report",
+      "collection": "core",
+      "category": "foundation-models-multi-scenario",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Multi-task",
+        "Multi-scenario",
+        "Serving",
+        "Video/Live"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.12810"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Industrial recommendation feeds serving tens of millions of daily active users interleave heterogeneous content (product videos, short dramas, live streams, and ads) on one page. Conventional cascades decouple fine ranking from cross-source blending, redundantly re-scoring retained candidates across isolated pipelines while limiting re-ranking to a few dozen items per request. We present OPERA (One-Pass Estimation for Ranking and Allocation of Heterogeneous Content), a production redesign that unifies pointwise prediction vertically across stages and horizontally across content types while decoupling shared estimation from business-specific allocation. OPERA (1) unifies event tracking, labels, and multi-task scoring in a shared model (Overture) with sample-type-aware feature masking; (2) validates cross-stage agreement via production replay before merging fine ranking and blending into one-pass serving, while relocating position-dependent policies to the served order; and (3) reinvests the reclaimed latency into business-specific delivery channels and type-based slot reservation for heuristic and generative sequence generation, scaling re-ranking roughly eightfold to hundreds of candidates with minimal net latency overhead. Deployed across our video feed in 2025-2026, a joint A/B test lifted effective consumption PV by 13.36% and item-page views (IPV) by 12.01%, alongside higher order and add-to-cart counts; on an evaluated traffic subset, page-level diversity satisfaction rose by 26.12 percentage points over the legacy baseline. Pool-size studies show that candidate-pool scaling depends on aligned allocation rules and fusion weights, while exposure guardrails govern the production operating point. Extending this design to a purchase-oriented feed via service colocation scaled re-ranking to roughly a thousand candidates, lifting attributed orders and transaction value.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.12810v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "OPERA Technical Report"
+      },
+      "source_dates": {
+        "published_at": "2026-12-08T09:32:33Z",
+        "updated_at": "2026-12-08T09:32:33Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.12810v1",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Industrial feeds interleaving videos, live streams, and ads suffer from redundant scoring across decoupled fine-ranking and blending cascades. OPERA introduces a one-pass production architecture using a shared multi-task estimator with sample-type-aware feature masking, decoupling score estimation from business allocation and scaling re-ranking candidate pools eightfold. Live A/B testing lifts effective consumption PV by 13.36%, item-page views by 12.01%, and page diversity satisfaction by 26.12 percentage points.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12810v1"
+          ]
+        },
+        "zh": {
+          "text": "混合短视频、直播与广告的工业信息流常将精排与混排解耦，导致跨链路重复打分且重排候选受限于数十条。OPERA 提出单次前向统一预估与分配架构，采用带样本类型感知特征掩码的共享多任务模型（Overture）合并精排与混排打分，并将省下的延迟用于将重排规模扩大约 8 倍至数百候选。线上 A/B 测试实现有效消费 PV 提升 13.36%、商品详情页浏览量提升 12.01%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12810v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.12810v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.12107",
+      "title": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation",
+      "collection": "core",
+      "category": "scalable-architecture",
+      "affiliation": "Affiliation: 1 University of Illinois Chicago 2 Amazon 3 Stanford University {yliu363, psyu}@uic.edu huiyuach@amazon.com {cjr63, gmzhang}@stanford.edu",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Loop Scaling",
+        "Sequence Modeling",
+        "Scaling Law",
+        "Architecture"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.12107"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Scaling sequential recommenders through deeper stacks increases computational depth and parameter count together, raising the question of how much independent parameterization is needed to preserve recommendation performance. We introduce RecScale, a framework that combines recursive parameter sharing with depth-specific low-rank specialization, decoupling computational depth from the number of independent encoder blocks. We instantiate RecScale on attention-based HSTU and state-space Mamba-2 encoders, jointly training shared weights and adapters from scratch. Experiments on four Amazon datasets show that, at a matched effective depth of 16, sharing two blocks across eight loop iterations reduces encoder parameters by approximately 87.5%, with average relative performance losses of approximately 3-4%. Adding depth-specific specialization narrows HSTU's average NDCG@10 loss to 0.94% and yields a 1.50% gain for Mamba-2, while retaining encoder parameter reductions of at least 57.7% and 59.0%, respectively. Further analyses characterize how shared block count, adapter rank, computational depth, and loop strategy shape this trade-off. These findings show that stacking less and looping more offers a parameter-efficient alternative to independent depth expansion. Our code is available at https://github.com/KevinC2015/RecScale",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.12107v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-07T21:26:55Z",
+        "updated_at": "2026-12-07T21:26:55Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.12107v1",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Deepening sequential recommenders simultaneously inflates compute depth and parameter memory. RecScale decouples computational depth from independent parameterization by combining recursive block looping with depth-specific low-rank adapters on HSTU and Mamba-2 encoders. At effective depth 16 across four Amazon benchmarks, RecScale cuts encoder parameters by over 57.7%, keeping HSTU NDCG@10 within 0.94% of full stacking while improving Mamba-2 by 1.50%.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12107v1"
+          ]
+        },
+        "zh": {
+          "text": "序列推荐模型通过堆叠层数扩展深度时会同步推高参数量。RecScale 结合跨层递归参数共享与深度特定低秩适配器（Adapter），在 HSTU 与 Mamba-2 编码器上实现计算深度与独立参数规模解耦。在四个 Amazon 数据集等效 16 层深度下，RecScale 减少至少 57.7% 编码器参数，使 HSTU 的 NDCG@10 相对损失收窄至 0.94%，并为 Mamba-2 带来 1.50% 正向增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12107v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.12107v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.10052",
+      "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Affiliation: University of Edinburgh; Affiliation: Imperial College London",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.10052"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference. Human and chip memory, by contrast, survives only when actively refreshed. Existing methods either re-assess the whole memory at every step, which does not scale, or evict tokens regardless of future information. We propose Refreshable Memory (RefMem): every key-value pair is re-assessed against the latest query, per layer and head, each time it crosses a window boundary. This turns the KV cache into an adaptive-size recurrent state, with a policy learnt first by self-distillation and then from task rewards, under a penalty enforcing sub-linear memory growth. The same recurrence applies in training: sequences are processed chunk by chunk and the compressed memory is carried across them, while the gradient flows throughout the sequence. When Qwen3-4B-Thinking is post-trained by RLVR on prompts up to 160k tokens, RefMem's accuracy is statistically indistinguishable from that of full memory on six long-context benchmarks, whereas one-shot eviction (DMS) and compaction into text (inspired by MemAgent) are markedly inferior. At the same time, RefMem fits $\\sim$3$\\times$ more context in a training step on an H200, and serves up to 6$\\times$ more requests at once on SGLang, with 2.2$\\times$ the throughput. Hence, RefMem holds promise for training on longer contexts with fewer accelerators.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.10052v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "Training at Long Context via an Adaptive-Size Refreshable Memory"
+      },
+      "source_dates": {
+        "published_at": "2026-12-06T22:16:54Z",
+        "updated_at": "2026-12-06T22:16:54Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.10052v1",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Linear KV-cache growth bottlenecks long-sequence Transformer training and serving. Refreshable Memory (RefMem) converts the KV cache into an adaptive-size recurrent state by reassessing key-value pairs against the latest query per layer and head at window boundaries, carrying gradients across chunks during training. On 160k-token sequences, RefMem matches full-memory accuracy while fitting ~3x longer training contexts on H200 and achieving 2.2x serving throughput on SGLang.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.10052v1"
+          ]
+        },
+        "zh": {
+          "text": "Transformer 的键值缓存（KV Cache）随序列长度线性增长，制约长序列训练与推理。RefMem 提出可刷新自适应记忆机制，在窗口边界处按层与注意力头针对最新查询重新评估键值对，将缓存转化为支持跨分块梯度回传的循环状态。在 160k 长度任务上，其精度与全量缓存无统计学差异，并在 H200 上提升约 3 倍单步训练上下文容量，在 SGLang 上实现 2.2 倍推理吞吐。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.10052v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.10052v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.09817",
+      "title": "CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation:; Affiliation: † University of Toronto, Canada ‡ Fujitsu Limited, Japan",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "MoE",
+        "Sparse Activation",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.09817"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "We propose Column-wise Mixture of Experts (CMoE) to tackle the problem of reducing compute and data movement costs of LLM inference on multi-accelerator platforms. CMoE introduces coarse-grained structured sparsity into attention and feedforward layers of an LLM, allowing for efficient utilisation of high-speed data movement mechanisms used to move data to/from accelerators' local memories. CMoE partitions each weight matrix of a feedforward layer column-wise across E experts. A router activates k out of these E experts for each input token, thereby reducing compute and weight data movement by k/E. CMoE similarly adds a router to a multi-head attention layer, treating heads as experts, to achieve similar sparsity and reductions in compute and data movement. CMoE further introduces a logit biasing technique to encourage routers to repeat expert selections across consecutive tokens, amplifying data movement savings beyond the sparsity-induced baseline. Empirical evaluation using 1B-parameter LLaMA 2 and Falcon, at 50% and 75% sparsity levels, demonstrates the effectiveness of CMoE in realising compute and data movement savings with modest impact on model perplexity. These benefits and end-to-end inference-time speedups continue to be realised as model sizes vary from 250M to 13B parameters.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.09817v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement"
+      },
+      "source_dates": {
+        "published_at": "2026-12-06T15:27:53Z",
+        "updated_at": "2026-12-06T15:27:53Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.09817v1",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Memory bandwidth and data movement bottleneck multi-accelerator inference. Column-wise Mixture of Experts (CMoE) introduces coarse-grained structured sparsity by partitioning FFN weight columns and attention heads into experts, pairing top-k routing with logit biasing to encourage consecutive tokens to reuse loaded expert weights. Evaluations from 250M to 13B models at 50% and 75% sparsity demonstrate substantial compute and weight-movement reductions with minimal perplexity impact.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.09817v1"
+          ]
+        },
+        "zh": {
+          "text": "多加速器推理受限于权重搬运与计算开销。列式混合专家（CMoE）将前馈层权重按列切分并将注意力头视作专家，引入粗粒度结构化稀疏激活，同时通过路由对数几率偏置（Logit Biasing）促使相邻词元复用已加载专家以放大访存节省。在 250M 至 13B 规模模型 50% 与 75% 稀疏度评测中，CMoE 在保持困惑度基本稳定的前提下显著降低了数据搬运并实现端到端推理加速。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.09817v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.09817v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.08713",
+      "title": "QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction",
+      "collection": "related",
+      "category": "engineering-serving",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.08713"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Key--Value (KV) cache eviction is a powerful technique for long-context inference in large language models, bounding the memory and latency of decoding by keeping only a fixed budget of cached pairs. Existing training-free methods keep the pairs that are atypical in a single channel, either the key or the value. We find, however, that the channel in which atypicality signals importance is not fixed: it varies across models, some key-dominant and others value-dominant. What a pair contributes is neither channel in isolation but the readout it offers to the queries that attend to it, which couples the two. We therefore introduce QUILL (QUery-Induced readout Leverage for Long-context eviction), a training-free score that measures the atypicality of each pair on this readout. Under a mild assumption, the atypicality admits a closed form as a ridge leverage score that couples the values with the keys through the query covariance. A random-feature approximation further reduces the cost of the score from cubic to linear in the cache size for a fixed feature dimension, with a worst-case guarantee on the selected pairs. Extensive experiments demonstrate that QUILL surpasses state-of-the-art eviction baselines on both prefill-heavy and decoding-heavy tasks under tight cache budgets, and is the only method robust across models.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.08713v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction"
+      },
+      "source_dates": {
+        "published_at": "2026-12-05T09:04:06Z",
+        "updated_at": "2026-12-05T09:04:06Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.08713v1",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing training-free KV-cache eviction methods score atypicality in keys or values alone, failing across models with differing channel dominance. QUILL introduces a closed-form ridge leverage score coupling keys and values through query covariance to measure readout contribution, accelerated to linear complexity via random-feature approximation. Experiments show QUILL consistently outperforms eviction baselines under tight cache budgets across both prefill-heavy and decoding-heavy workloads.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.08713v1"
+          ]
+        },
+        "zh": {
+          "text": "现有免训练键值缓存（KV Cache）淘汰策略仅孤立评估键或值单通道异常度，难以适配不同通道主导的模型。QUILL 提出查询诱导读出杠杆分，通过查询协方差耦合键与值导出闭式岭杠杆评分，并利用随机特征近似将计算复杂度由三次方降至缓存大小的线性阶。实验表明其在严格显存预算下的重预填充与重解码任务中均稳健优于现有淘汰基线。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.08713v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.08713v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.22788",
+      "title": "IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Zhejiang University , Hangzhou , China; Affiliation: Alibaba International Digital Commercial Group , Hangzhou , China; Affili",
+      "venue": "WSDM",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.22788"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Personalized generative retrieval in search should jointly satisfy the user's immediate search intent and long-term preference. Recent end-to-end approaches, primarily explored in recommendation, unify item tokenization and sequence generation within a single model, allowing semantic identifiers (SIDs) to be optimized toward the downstream generation objective. However, these methods often treat the query merely as an input feature, without explicitly leveraging it to guide either identifier learning or sequence generation. This leaves intent guidance weak in both the tokenization and the generation stage, causing generated semantic identifiers to drift toward high-frequency token patterns rather than the current search intent. In this work, we find that incorporating additional query-related evidence into the framework of end-to-end generative retrieval is important. Based on this finding, we propose IntentGR, an intent-enhanced end-to-end framework that strengthens query semantics at four complementary stages of the retrieval pipeline. Query-Aware Semantic Behavior Representation (QBR) introduces query-level behavioral evidence as a new input signal; Query-Semantic Alignment (QSA), Long-Tail Query Enrichment (LQE), and Query-conditioned Attention Modulation (QAM) then serve as integration mechanisms at the optimization, training-distribution, and decoding stages to fully exploit this evidence. Experiments on the public AOL4PS benchmark and AE, a large-scale industrial e-commerce dataset, show that IntentGR improves Recall@10 by 8.11% and 11.96% over the strongest baseline, with strong gains on long-tail queries. These results suggest that enriched query-related input evidence, together with effective integration mechanisms, is beneficial for building intent-aware end-to-end generative search systems.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.22788v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search"
+      },
+      "source_dates": {
+        "published_at": "2026-11-17T13:51:07Z",
+        "updated_at": "2026-12-08T06:16:53Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2611.22788v2",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "End-to-end personalized generative search retrieval often treats queries as passive features, causing generated Semantic IDs to drift toward high-frequency item patterns. IntentGR injects query-level behavioral evidence (QBR) and integrates it across tokenization, training distribution, and decoding via Query-Semantic Alignment, Long-Tail Query Enrichment, and Query-conditioned Attention Modulation. IntentGR improves Recall@10 by 8.11% on AOL4PS and 11.96% on a large-scale industrial e-commerce dataset.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.22788v2"
+          ]
+        },
+        "zh": {
+          "text": "端到端个性化生成式搜索召回常将查询仅作普通输入特征，导致生成的语义标识符（SID）向高频模式漂移而偏离实时搜索意图。IntentGR 引入查询感知语义行为表征（QBR），并通过查询语义对齐、长尾查询增强与查询条件注意力调制在词元化、训练分布与解码四阶段强化意图引导。在公开基准 AOL4PS 与大规模工业电商数据集上，Recall@10 分别较最强基线提升 8.11% 与 11.96%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.22788v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.22788v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2601.22694",
+      "title": "Semantic Tokens Beat IDs in Large Ranking Models: A Scaling Law Perspective",
+      "collection": "core",
+      "category": "scaling-law-theory",
+      "affiliation": "Affiliation: Daorui Xiao \\corresponding , Xiaojia Chang",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [
+        "Scaling Law",
+        "Tokenization",
+        "Embedding Design"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2601.22694"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Recent studies on scaling up ranking models have achieved substantial improvement for recommendation systems and search engines. However, most large-scale ranking systems rely on item and query IDs, where each item or query is treated as an independent categorical symbol and mapped to a learned embedding. As items and queries rapidly appear and disappear, these embeddings become difficult to train and maintain. This instability impedes effective learning of neural network parameters and limits the scalability of ranking models. In this paper, we show that semantic tokens possess greater scaling potential compared to item and query IDs. Our proposed framework TRM improves the token generation and application pipeline, leading to a 72% reduction in sparse storage while achieving a 0.85% increase in AUC. Extensive experiments further show that TRM consistently outperforms state-of-the-art models as model capacity scales.Finally, TRM has been successfully deployed on large-scale personalized search engines, yielding a 0.26% improvement in user active days and a 0.75% reduction in change query ratio through an A/B test. We present the first complete replacement of both item and query IDs with semantic tokens in large-scale ranking scenarios, demonstrating superior scalability.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2601.22694v3",
+        "source_version": "v3",
+        "retrieved_at": "2026-12-10T01:38:11Z",
+        "license": null,
+        "source_title": "Semantic Tokens Beat IDs in Large Ranking Models: A Scaling Law Perspective"
+      },
+      "source_dates": {
+        "published_at": "2026-01-30T08:12:59Z",
+        "updated_at": "2026-12-08T03:36:37Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2601.22694v3",
+        "verified_at": "2026-12-10T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Rapidly churning item and query IDs destabilize embedding training and bottleneck capacity scaling in large ranking models. TRM completely replaces both item and query IDs with semantic tokens via an enhanced token generation and application pipeline. TRM reduces sparse storage by 72% while boosting AUC by 0.85%, exhibits superior scaling laws as model capacity grows, and yields +0.26% user active days in live personalized search A/B tests.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2601.22694v3"
+          ]
+        },
+        "zh": {
+          "text": "大规模排序模型依赖的物品与查询 ID 随高频更迭难以充分训练，制约模型容量扩展。TRM 框架构建语义词元生成与应用链路，在工业级大规模排序场景首次实现用语义词元（Semantic Tokens）完全替代物品与查询 ID。实验表明 TRM 削减 72% 稀疏存储并提升 0.85% AUC，随参数扩展展现出更优 Scaling 潜力，并在个性化搜索引擎线上 A/B 测试中提升 0.26% 用户活跃天数。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-10",
+          "source_urls": [
+            "https://arxiv.org/abs/2601.22694v3"
+          ]
+        }
+      },
+      "added_at": "2026-12-10T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2601.22694v3"
       },
       "change_history": [],
       "reading_tier": null

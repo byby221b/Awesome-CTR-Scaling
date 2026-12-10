@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-162 papers · Updated 2026-12-09
+164 papers · Updated 2026-12-10
 
 <a id="paper-2605-12617"></a>
 
@@ -655,3 +655,11 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2606-01670"></a>
 
 - **Time-aware Diffusion based on Preference Disentanglement for Generative Recommendation**: Diffusion-based generative recommenders over Semantic IDs (SIDs) typically apply uniform noise schedules across interacted items, ignoring non-stationary temporal user preferences. Time-aware Diffusion based on Preference Disentanglement (TDPM) separates user histories into stable long-term profiles and event-driven short-term trends over discrete SID tokens. Long-term preferences govern a global noise schedule while short-term intents regulate local schedules, outperforming state-of-the-art generative recommendation baselines across three public datasets. — [Paper](https://arxiv.org/abs/2606.01670) (Affiliation: Central South University , Changsha , China; Affiliation: National Super Computing Center , Tianjin , China; Affiliation: Renmin University of China , Beijing , China; Affiliation: Hong Kong Polytechnic University , Hong Kong , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-12974"></a>
+
+- **GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search**: Discrete Semantic ID decoding in generative e-commerce search suffers from quantization semantic loss and multi-step autoregressive latency. GRAM-RR unifies retrieval and ranking by generating continuous latent intent embeddings, distilling reward-aligned Chain-of-Thought reasoning during training while bypassing explicit reasoning and ID decoding via Fast-Thinking Inference online. Offline evaluations and live search advertising A/B tests confirm significant retrieval, ranking, and revenue gains. — [Paper](https://arxiv.org/abs/2612.12974) (Affiliation: JD.COM , Beijing , China · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2611-22788"></a>
+
+- **IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search**: End-to-end personalized generative search retrieval often treats queries as passive features, causing generated Semantic IDs to drift toward high-frequency item patterns. IntentGR injects query-level behavioral evidence (QBR) and integrates it across tokenization, training distribution, and decoding via Query-Semantic Alignment, Long-Tail Query Enrichment, and Query-conditioned Attention Modulation. IntentGR improves Recall@10 by 8.11% on AOL4PS and 11.96% on a large-scale industrial e-commerce dataset. — [Paper](https://arxiv.org/abs/2611.22788) (Affiliation: Zhejiang University , Hangzhou , China; Affiliation: Alibaba International Digital Commercial Group , Hangzhou , China; Affili · WSDM 2027). Reading priority: Unrated.

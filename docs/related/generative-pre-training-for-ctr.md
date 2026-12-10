@@ -6,7 +6,7 @@
 
 Generative objectives and pre-training for discriminative CTR tasks.
 
-6 papers · Updated 2026-12-09
+6 papers · Updated 2026-12-10
 
 <a id="paper-2512-14041"></a>
 

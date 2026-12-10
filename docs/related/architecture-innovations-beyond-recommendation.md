@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-432 papers · Updated 2026-12-09
+433 papers · Updated 2026-12-10
 
 <a id="paper-2606-16825"></a>
 
@@ -1735,3 +1735,7 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2612-07395"></a>
 
 - **MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale**: Sparse attention reduces theoretical floating-point operations in long-context sequence modeling, yet hardware throughput remains bottlenecked by arithmetic intensity and memory access. MiniMax Sparse Attention 2 (MSA2) co-designs a shared-key-value multi-query main branch, a low-precision pooled index branch with two-layer lookahead for cache offloading, and custom sparse kernels. Deployed in MiniMax-M4, MSA2 shrinks per-token key-value cache by 4x and achieves 4.48x prefill and 8.00x decoding 8-bit floating-point throughput. — [Paper](https://arxiv.org/abs/2612.07395) (MiniMax · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-10052"></a>
+
+- **Training at Long Context via an Adaptive-Size Refreshable Memory**: Linear KV-cache growth bottlenecks long-sequence Transformer training and serving. Refreshable Memory (RefMem) converts the KV cache into an adaptive-size recurrent state by reassessing key-value pairs against the latest query per layer and head at window boundaries, carrying gradients across chunks during training. On 160k-token sequences, RefMem matches full-memory accuracy while fitting ~3x longer training contexts on H200 and achieving 2.2x serving throughput on SGLang. — [Paper](https://arxiv.org/abs/2612.10052) (Affiliation: University of Edinburgh; Affiliation: Imperial College London · arXiv 2026). Reading priority: Unrated.

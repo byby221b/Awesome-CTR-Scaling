@@ -8,7 +8,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [Meta](#company-meta) (74)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
-- [Alibaba](#company-alibaba) (76)
+- [Alibaba](#company-alibaba) (77)
 - [Meituan](#company-meituan) (18)
 - [Tencent](#company-tencent) (45)
 - [Google](#company-google) (30)
@@ -23,13 +23,13 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Tubi](#company-tubi) (1)
 - [Pinterest](#company-pinterest) (7)
 - [Yandex](#company-yandex) (6)
-- [JD](#company-jd) (7)
+- [JD](#company-jd) (8)
 - [VK](#company-vk) (2)
 - [Microsoft](#company-microsoft) (12)
 - [Walmart](#company-walmart) (2)
 - [Snap](#company-snap) (4)
 - [Xiaohongshu](#company-xiaohongshu) (10)
-- [Amazon](#company-amazon) (11)
+- [Amazon](#company-amazon) (12)
 - [Capital One](#company-capital-one) (3)
 - [Shopify](#company-shopify) (3)
 - [Liquid AI](#company-liquid-ai) (5)
@@ -322,6 +322,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking](topics/efficiency-deployment.md#paper-2611-40289) · 2026 · Core
 - [BAD: Backtracking Autoregressive Decoding in Generative Recommendation](related/generative-recommendation.md#paper-2612-07775) · 2026 · Related
 - [LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction](related/generative-recommendation.md#paper-2612-11153) · 2027 · Related
+- [IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search](related/generative-recommendation.md#paper-2611-22788) · 2027 · Related
 
 <a id="company-meituan"></a>
 
@@ -617,6 +618,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [CompileMask: Bridging the Gap Between Expressiveness and Efficiency in Attention Masking](related/architecture-innovations-beyond-recommendation.md#paper-2610-13474) · 2026 · Related
 - [BELT : BEhavior-Aligned Low-Rank KV Cache Compression with Learned Top-k Rank Allocation](related/architecture-innovations-beyond-recommendation.md#paper-2610-17966) · 2026 · Related
 - [LRMoE: Demand-Side Load Re-Calibration for Efficient MoE Training on Memory-Constrained Nodes](related/architecture-innovations-beyond-recommendation.md#paper-2610-37720) · 2026 · Related
+- [GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search](related/generative-recommendation.md#paper-2612-12974) · 2027 · Related
 
 <a id="company-vk"></a>
 
@@ -688,6 +690,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [MELODI: Similarity-Identity Decoupling for Lightweight Ranking](topics/efficiency-deployment.md#paper-2611-31940) · 2026 · Core
 - [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](related/generative-recommendation.md#paper-2611-40349) · 2026 · Related
 - [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](topics/efficiency-deployment.md#paper-2612-02036) · 2026 · Core
+- [RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation](topics/scalable-architecture.md#paper-2612-12107) · 2026 · Core
 
 <a id="company-capital-one"></a>
 
