@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-164 papers · Updated 2026-12-11
+165 papers · Updated 2026-12-12
 
 <a id="paper-2605-12617"></a>
 
@@ -482,7 +482,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2611-07425"></a>
 
-- **BRIDGE: Bridging the Semantic Quantization Gap for Generative Recommendation**: BRIDGE addresses the semantic information lost when a generative recommender sees only discrete semantic IDs. It supplies frozen codebook centroids as reasoning anchors, distills neighborhood structure through a privileged EMA teacher and allocates more recurrent computation to difficult early ID levels. Across three Amazon benchmarks, average Recall@10 and NDCG@10 improve by 10.9% and 9.7% over the strongest baseline. A one-week, 5%-traffic e-commerce advertising A/B test reports a 0.65% eCPM gain. The method suggests preserving quantizer geometry and varying compute by ID depth; the abstract gives no matched-budget efficiency result. — [Paper](https://arxiv.org/abs/2611.07425) (Kuaishou Technology · arXiv 2026). Reading priority: Unrated.
+- **BRIDGE: Bridging the Semantic Quantization Gap for Generative Recommendation**: BRIDGE addresses the semantic information lost when a generative recommender sees only discrete semantic IDs. It supplies frozen codebook centroids as reasoning anchors, distills neighborhood structure through a privileged EMA teacher and allocates more recurrent computation to difficult early ID levels. Across three Amazon benchmarks, average Recall@10 and NDCG@10 improve by 10.9% and 9.7% over the strongest baseline. A one-week, 5%-traffic e-commerce advertising A/B test reports a 0.65% eCPM gain. The method suggests preserving quantizer geometry and varying compute by ID depth; the abstract gives no matched-budget efficiency result. — [Paper](https://arxiv.org/abs/2611.07425) (Kuaishou Technology · WSDM 2027). Reading priority: Unrated.
 
 <a id="paper-2611-06323"></a>
 
@@ -663,3 +663,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2611-22788"></a>
 
 - **IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search**: End-to-end personalized generative search retrieval often treats queries as passive features, causing generated Semantic IDs to drift toward high-frequency item patterns. IntentGR injects query-level behavioral evidence (QBR) and integrates it across tokenization, training distribution, and decoding via Query-Semantic Alignment, Long-Tail Query Enrichment, and Query-conditioned Attention Modulation. IntentGR improves Recall@10 by 8.11% on AOL4PS and 11.96% on a large-scale industrial e-commerce dataset. — [Paper](https://arxiv.org/abs/2611.22788) (Affiliation: Zhejiang University , Hangzhou , China; Affiliation: Alibaba International Digital Commercial Group , Hangzhou , China; Affili · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2608-12845"></a>
+
+- **FSGR: Mitigating Token Frequency Bias for Fair SID-Based Generative Recommendation**: Semantic ID (SID)-based generative recommendation suffers from token frequency bias, systematically over-predicting high-frequency tokens due to imbalanced codebooks and item popularity skew. Fair SID-based Generative Recommendation (FSGR) introduces Balanced Semantic Quantization during codebook construction to improve utilization and applies two-stage Hierarchical Frequency Calibration fine-tuning during training. Experiments on three public datasets across two backbone models show improved token-level and item-group exposure fairness. — [Paper](https://arxiv.org/abs/2608.12845) (arXiv 2026). Reading priority: Unrated.

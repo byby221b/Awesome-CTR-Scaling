@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-434 papers · Updated 2026-12-11
+435 papers · Updated 2026-12-12
 
 <a id="paper-2606-16825"></a>
 
@@ -1134,7 +1134,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2611-09109"></a>
 
-- **DARIC: A Position-Independent KV Cache Reuse System with Distribution-Aware Recomputation**: DARIC reuses position-independent KV caches while selectively recomputing tokens to restore interactions between cached chunks. Its selection rule follows observed distributions of cache deviations, balancing recomputation overhead against generation quality. A lightweight system design aims to preserve existing inference-engine optimizations rather than requiring a separate execution path. Across the evaluated language models and datasets, the paper reports faster time to first token with little quality loss. Reusing shared content or user-history segments could be useful for generative recommendation, but the applicable sharing patterns, cache-management costs, and recommendation quality have not been established. — [Paper](https://arxiv.org/abs/2611.09109) (Lenovo Research · arXiv 2026). Reading priority: Unrated.
+- **DARIC: A Position-Independent KV Cache Reuse System with Distribution-Aware Recomputation**: DARIC reuses position-independent KV caches while selectively recomputing tokens to restore interactions between cached chunks. Its selection rule follows observed distributions of cache deviations, balancing recomputation overhead against generation quality. A lightweight system design aims to preserve existing inference-engine optimizations rather than requiring a separate execution path. Across the evaluated language models and datasets, the paper reports faster time to first token with little quality loss. Reusing shared content or user-history segments could be useful for generative recommendation, but the applicable sharing patterns, cache-management costs, and recommendation quality have not been established. — [Paper](https://arxiv.org/abs/2611.09109) (Lenovo Research · SIGMOD 2027). Reading priority: Unrated.
 
 <a id="paper-2607-00466"></a>
 
@@ -1390,7 +1390,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2611-15291"></a>
 
-- **Learning Rate Transfer and Feature Learning Across Depth for Constrained Spectral Optimizers: Complete Scion**: Complete Scion studies learning-rate transfer across depth for constrained spectral optimizers. It derives residual scaling proportional to inverse depth for Frank-Wolfe and projected normalized steepest-descent methods, supporting depth and width transfer while retaining feature learning. Experiments on language Transformers, vision Transformers and MLP-Mixers observe the predicted transfer under suitable scaling. This provides an optimizer-specific recipe to investigate for deep CTR models, rather than a guarantee that one learning rate transfers across arbitrary architectures. — [Paper](https://arxiv.org/abs/2611.15291) (CVN CentraleSupélec; Framatome · arXiv 2026). Reading priority: Unrated.
+- **Learning Rate Transfer and Feature Learning Across Depth for Constrained Spectral Optimizers: Complete Scion**: Complete Scion studies learning-rate transfer across depth for constrained spectral optimizers. It derives residual scaling proportional to inverse depth for Frank-Wolfe and projected normalized steepest-descent methods, supporting depth and width transfer while retaining feature learning. Experiments on language Transformers, vision Transformers and MLP-Mixers observe the predicted transfer under suitable scaling. This provides an optimizer-specific recipe to investigate for deep CTR models, rather than a guarantee that one learning rate transfers across arbitrary architectures. — [Paper](https://arxiv.org/abs/2611.15291) (CVN CentraleSupélec; Framatome · TMLR 2026). Reading priority: Unrated.
 
 <a id="paper-2611-26363"></a>
 
@@ -1743,3 +1743,7 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2612-14596"></a>
 
 - **Geometric Signatures of Compounding Error in Sequential Recommendation**: Autoregressive feedback in sequential recommenders propagates initial ranking errors into subsequent predictions. By extending Ollivier-Ricci curvature via optimal transport over counterfactual rollout endpoints across three Amazon Reviews categories, this study characterizes hidden-state manifold detours and negative trajectory-level curvature. Results show autoregressive continuations diverge from clean trajectories with lower retrieval accuracy and straighter off-manifold paths, providing a geometric framework for sequential stability analysis. — [Paper](https://arxiv.org/abs/2612.14596) (Affiliation: Independent Researcher · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-15200"></a>
+
+- **LORE: Learning to Omit Redundant Experts**: Directly pruning Mixture-of-Experts (MoE) models degrades accuracy when remaining experts cannot absorb reassigned tokens. Learning to Omit Redundant Experts (LORE) introduces frequency-adaptive differentiated routing costs as an auxiliary loss during supervised fine-tuning, guiding replaceable experts to transfer tokens to popular peers prior to pruning. At 50% expert pruning, LORE outperforms baselines by 3.7 percentage points on OLMoE-7B and retains over 96% performance on Qwen3-30B. — [Paper](https://arxiv.org/abs/2612.15200) (arXiv 2026). Reading priority: Unrated.

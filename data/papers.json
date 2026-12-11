@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -49222,8 +49222,8 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "Kuaishou Technology",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -49273,7 +49273,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.07425"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-11T17:02:38Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.07425v2"
+        },
+        {
+          "at": "2026-12-11T17:02:38Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.07425v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -50308,8 +50325,8 @@
       "collection": "related",
       "category": "other",
       "affiliation": "Shenzhen Technology University; The Hong Kong Polytechnic University; McGill University; Shenzhen University",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -50359,7 +50376,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.07523"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-11T17:02:38Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.07523v1"
+        },
+        {
+          "at": "2026-12-11T17:02:38Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.07523v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -51490,7 +51524,7 @@
       "collection": "related",
       "category": "other",
       "affiliation": "Wildberries and Russ",
-      "venue": "arXiv",
+      "venue": "RecSys",
       "year": 2026,
       "tags": [],
       "links": [
@@ -51541,7 +51575,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.09294"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-11T17:02:38Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.09294v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -52054,8 +52097,8 @@
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "Lenovo Research",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "SIGMOD",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -52107,7 +52150,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.09109"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-11T17:02:38Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.09109v1"
+        },
+        {
+          "at": "2026-12-11T17:02:38Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.09109v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -52384,7 +52444,7 @@
         "Ads"
       ],
       "title": "Slim Foundation Models for Latency-Critical Recommendation Serving",
-      "venue": "arXiv",
+      "venue": "NeurIPS (Workshop)",
       "year": 2026,
       "links": [
         {
@@ -52434,7 +52494,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.11013"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-11T17:02:38Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.11013v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -52701,7 +52770,7 @@
       "affiliation": "Wayfair LLC",
       "tags": [],
       "title": "Query- and Candidate-Aware Long User Sequence Modeling for Sponsored Product Ranking in Search",
-      "venue": "arXiv",
+      "venue": "RecSys (Workshop)",
       "year": 2026,
       "links": [
         {
@@ -52751,7 +52820,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.11675"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-11T17:02:38Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.11675v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -59070,7 +59148,7 @@
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "CVN CentraleSupélec; Framatome",
-      "venue": "arXiv",
+      "venue": "TMLR",
       "year": 2026,
       "tags": [],
       "links": [
@@ -59121,7 +59199,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.15291"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-11T17:02:38Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.15291v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -70548,6 +70635,436 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.13771v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.16389",
+      "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Serving",
+        "Long Sequence"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.16389"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "A model that compresses a document's key-value (KV) cache before users ask questions must preserve passages whose relevance is still unknown. In a fixed-width comparison on Gemma-4, rotating keys and values raises attention error on a dense model with separate projections and lowers it on a sparse mixture-of-experts (MoE) model with shared projections. We introduce Trans-KV, a streaming quantizer that retains every global cache position. Blockwise key-value alignment selects the candidate representations, and observed prefix queries guide bit allocation across key channels and value positions without external calibration. At a nominal 384 bytes per token per KV head, Trans-KV reduces geometric-mean full-context attention-output normalized mean-squared error (NMSE) by 64.8% on the dense model and 81.2% on the sparse model relative to a two-bit KIVI-style baseline. For inputs up to 16,384 tokens, the 448-byte configuration meets a prespecified 0.02 non-inferiority margin against bfloat16 (BF16) on scores pooled across six task groups, using the mean paired difference on the dense model and the 10% trimmed mean on the sparse model. At 128K tokens, the two configurations use 19.6%-27.6% of BF16 logical KV storage; the unfused decoder is slower than BF16 on single requests.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.16389v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T17:02:38Z",
+        "license": null,
+        "source_title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches"
+      },
+      "source_dates": {
+        "published_at": "2026-12-10T09:12:16Z",
+        "updated_at": "2026-12-10T09:12:16Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.16389v1",
+        "verified_at": "2026-12-11T17:02:38Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Trans-KV is a streaming Key-Value (KV) cache quantizer that preserves all global cache positions under unknown future queries. It uses blockwise key-value alignment to select representations and prefix queries to guide bit allocation across key channels and value positions without external calibration. At 384 bytes per token per KV head, Trans-KV reduces attention-output normalized mean-squared error by 64.8% on dense Gemma-4 and 81.2% on sparse Mixture-of-Experts models.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.16389v1"
+          ]
+        },
+        "zh": {
+          "text": "针对长序列键值（KV）缓存流式量化痛点，Trans-KV 保留全部全局位置，通过分块键值对齐与前缀查询引导无校准比特分配。在每头每词元 384 字节配置下，稠密与稀疏混合专家模型的注意力输出归一化均方误差分别降低 64.8% 与 81.2%，128K 长度下仅占 BF16 逻辑存储的 19.6%–27.6%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.16389v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T17:02:38Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.16389v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.16243",
+      "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: University of Chicago; Affiliation: University of California, Santa Cruz; Affiliation: Tensormesh Inc.",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.16243"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "KV cache optimizations, i.e., methods that modify the shape, data type, or content of the KV cache of LLMs, show large throughput gains and latency reductions in their research prototypes, yet they rarely make their way into production serving engines (e.g., vLLM, SGLang). The reason is twofold. First, researchers face a steep learning curve to rewrite the methods with the engine internals. Second, each optimization injects additional logic into the serving engines; accepting careless designs for it causes maintenance overhead and slowdown. To close this gap, our key insight is that, despite their diversity, KV cache optimizations can be composed from one small set of fundamental operations, each of which can be implemented once for each serving engine as a plugin, without changes to its source code. We build KVCC, the first complete system (DSL, compiler, and runtime) that compiles PyTorch-like code written for KV cache optimizations into programs that run in unmodified serving engines. KVCC separates the development complexity of KV cache optimizations from that of the serving engines: engines focus on extreme system performance on each model and hardware, while KV cache optimizations keep exploring optimization algorithms. We implement KVCC on vLLM and SGLang, and evaluate it with 14 methods on a wide range of workloads and model architectures. Compared with the methods' hand-written integrations in these engines, KVCC matches or exceeds their throughput with 22-631x fewer lines of code. KVCC also helps KV cache optimizations with no prior hand-written integration achieve up to 3.3x higher output throughput.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.16243v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T17:02:38Z",
+        "license": null,
+        "source_title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines"
+      },
+      "source_dates": {
+        "published_at": "2026-12-10T07:06:27Z",
+        "updated_at": "2026-12-10T07:06:27Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.16243v1",
+        "verified_at": "2026-12-11T17:02:38Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Key-Value (KV) cache optimizations rarely reach production engines due to high integration complexity and maintenance overhead. KV Cache Compiler (KVCC) provides a domain-specific language, compiler, and runtime that compiles PyTorch-like KV cache optimization code into plugins for unmodified vLLM and SGLang engines. Across 14 methods, KVCC matches or exceeds hand-written throughput with 22–631x fewer lines of code and delivers up to 3.3x higher output throughput.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.16243v1"
+          ]
+        },
+        "zh": {
+          "text": "键值（KV）缓存优化算法难以无侵入落地生产推理引擎。键值缓存编译器（KVCC）将类 PyTorch 优化代码编译为插件，无需修改引擎源码即可在 vLLM 与 SGLang 中运行。在 14 种方法评测中，KVCC 代码量减少 22–631 倍且吞吐持平或超越手写集成，最高提升输出吞吐 3.3 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.16243v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T17:02:38Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.16243v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.15876",
+      "title": "RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Affiliation: Meta , Bellevue , WA , USA",
+      "venue": "AdKDD",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.15876"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Modern ads ranking systems update models daily or hourly to track shifting user behavior. However, continual training exposes CVR prediction to heterogeneous and non-stationary label noise from accidental clicks, delayed attribution, and system artifacts. Such noisy updates can overwrite stable user preference patterns, leading to catastrophic forgetting. We introduce RoLGaL (Robust Learning with Guardrail-Guided Labeling), a framework for robust continual CVR training. RoLGaL combines label diffusion, guardrail-guided correction, and a multi-head auxiliary architecture to construct adjusted labels for auxiliary supervision. Rather than replacing the serving target, RoLGaL applies these adjusted labels solely to an auxiliary task, improving representation robustness while preserving primary-head calibration and adding zero inference latency. On the Criteo Attribution dataset, RoLGaL improves AUC by 0.25% and reduces LogLoss by 0.55%. Under simulated label corruption, it achieves 0.31% and 0.34% AUC lifts at 1% and 5% noise, respectively. In large-scale A/B testing at a leading advertising platform, RoLGaL achieves a statistically significant 0.23% lift in a primary revenue-related business metric with zero inference overhead, and has since been deployed across 10+ production CVR models.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.15876v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T17:02:38Z",
+        "license": null,
+        "source_title": "RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling"
+      },
+      "source_dates": {
+        "published_at": "2026-12-09T22:47:24Z",
+        "updated_at": "2026-12-09T22:47:24Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.15876v1",
+        "verified_at": "2026-12-11T17:02:38Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Continual Conversion Rate (CVR) training suffers from non-stationary label noise caused by accidental clicks and delayed attribution. Robust Learning with Guardrail-Guided Labeling (RoLGaL) combines label diffusion and guardrail-guided correction to generate adjusted labels exclusively for auxiliary-head supervision, preserving primary-head calibration with zero inference latency. RoLGaL improves AUC by 0.25% on Criteo Attribution and achieves a 0.23% revenue metric lift in online advertising A/B tests.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.15876v1"
+          ]
+        },
+        "zh": {
+          "text": "持续训练的转化率（CVR）模型易受延迟归因与误点噪声冲击。RoLGaL（护栏引导标签鲁棒学习）结合标签扩散与护栏校正构建辅助监督标签，在零推理开销下保持主头校准。它在 Criteo 数据集提升 0.25% AUC，线上广告 A/B 测试核心营收指标显著提升 0.23%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.15876v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T17:02:38Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.15876v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.15818",
+      "title": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Serving",
+        "Knowledge Distillation",
+        "Long Sequence"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.15818"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Key-value (KV) caching allows an autoregressive language model to generate tokens without recomputing its context, but the cache grows linearly with sequence length, so that GPU memory becomes the bottleneck. Existing compression methods rely on token eviction, quantization, system-level paging, or low-rank and cross-layer sharing, but those that share a compact representation across layers have so far been reported only up to 20x compression (without token eviction). Here we overcome this limit by storing a single compact latent vector per token for each block of 16 consecutive layers. Lightweight linear encoders and decoders map each block's keys and values into this shared latent space and reconstruct individual layers on the fly, so that the full cache is never materialized during inference. These maps are trained offline, once per model, by healing, that is, by distilling the output logits and hidden states obtained with the exact cache while the model weights are kept frozen. On LongBench, three models retain 97.7% of their average score at 27x compression and 96.9% at 47x. Llama-3.1-8B and Mistral-7B keep at least as much of their score at 47x as the strongest prior method reports at 20x, and Qwen2.5-7B does so at 27x with a longer healing recipe. With a cheap per-context correction, a long-context model answers retrieval queries over one and two million tokens with no measurable loss. However, generation is 1.6 to 2.3 times slower, and multi-document search loses 3 to 14 points of accuracy at 30x compression and above.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.15818v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T17:02:38Z",
+        "license": null,
+        "source_title": "Healing Unlocks Deep Cross-Layer KV Cache Compression"
+      },
+      "source_dates": {
+        "published_at": "2026-12-09T21:39:46Z",
+        "updated_at": "2026-12-09T21:39:46Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.15818v1",
+        "verified_at": "2026-12-11T17:02:38Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Autoregressive Key-Value (KV) caches grow linearly with sequence length and bottleneck GPU memory. This work stores one shared compact latent vector per token across every 16 consecutive layers, using offline-distilled linear encoders and decoders to reconstruct per-layer caches on the fly. Evaluated on LongBench, three models retain 97.7% of their average score at 27x compression and 96.9% at 47x compression.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.15818v1"
+          ]
+        },
+        "zh": {
+          "text": "自回归模型的键值（KV）缓存随序列线性增长并制约显存容量。该方法为每 16 个连续层仅存储单一紧凑潜向量，通过离线蒸馏训练轻量线性编解码器，在推理时动态重构各层缓存。在 LongBench 评测中，三个模型在 27 倍与 47 倍压缩率下分别保持 97.7% 与 96.9% 的平均得分。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.15818v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T17:02:38Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.15818v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.15200",
+      "title": "LORE: Learning to Omit Redundant Experts",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.15200"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Expert pruning reduces the memory footprint of Mixture-of-Experts (MoE) models, but directly removing experts can degrade performance when the remaining experts are unprepared to take over. Rather than merely identifying dispensable experts, we aim to make experts dispensable through adaptation before pruning. To this end, we introduce LORE (Learning to Omit Redundant Experts), a framework that trains the model to rely on fewer experts by accounting for both expert irreplaceability and popularity, two key factors governing expert retention. Specifically, during supervised fine-tuning, LORE assigns differentiated routing costs across experts and adaptively updates them from observed activation frequencies, giving lower costs to more popular experts, while introducing the expected routing cost as an auxiliary training loss. Joint optimization with the task loss drives replaceable experts to transfer their tokens to popular peers that adapt to take over, while preserving irreplaceable functionality, allowing low-usage experts to be pruned afterward. We evaluate LORE on OLMoE-7B and Qwen3-30B across seven benchmarks spanning four domains, with separate fine-tuning for each domain. LORE achieves the highest average benchmark score among the compared methods at both 25% and 50% expert pruning ratios. Notably, at 50% pruning, LORE outperforms the strongest competing baseline in average score by 3.7 percentage points on OLMoE-7B and 1.4 percentage points on Qwen3-30B, while retaining over 96% of the unpruned baseline's average performance on Qwen3-30B. These results support adaptation before pruning as an effective approach to MoE compression.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.15200v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-11T17:02:38Z",
+        "license": null,
+        "source_title": "LORE: Learning to Omit Redundant Experts"
+      },
+      "source_dates": {
+        "published_at": "2026-12-09T15:56:10Z",
+        "updated_at": "2026-12-10T18:13:22Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2612.15200v2",
+        "verified_at": "2026-12-11T17:02:38Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Directly pruning Mixture-of-Experts (MoE) models degrades accuracy when remaining experts cannot absorb reassigned tokens. Learning to Omit Redundant Experts (LORE) introduces frequency-adaptive differentiated routing costs as an auxiliary loss during supervised fine-tuning, guiding replaceable experts to transfer tokens to popular peers prior to pruning. At 50% expert pruning, LORE outperforms baselines by 3.7 percentage points on OLMoE-7B and retains over 96% performance on Qwen3-30B.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.15200v2"
+          ]
+        },
+        "zh": {
+          "text": "直接剪枝混合专家（MoE）模型易因剩余专家未经适配而导致精度下降。LORE（学习省略冗余专家）在微调阶段基于激活频率动态分配差异化路由代价并作为辅助损失，引导可替代专家向高频专家平滑转移流量后再执行剪枝。在 50% 剪枝率下，Qwen3-30B 保持超 96% 原始性能，OLMoE-7B 领先基线 3.7 个百分点。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.15200v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T17:02:38Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.15200v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2609.12842",
+      "title": "MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Affiliation: Alibaba International Digital Commerce Group , Beijing, China; Affiliation:; Affiliation: alin.fal@alibaba-inc.com, maoxingyuan.mxy@alibaba-inc.com, nsc383441@alibaba-inc.com, sichu.zjf@alibaba-inc.com yanwei.xy@alibaba-inc.com, jianan.yjn@alibaba-inc.com, luotao.lt@alibaba-inc.com, yuanhan@alibaba-inc.com",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2609.12842"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Multi-interest recommendation represents each user with multiple interest vectors for candidate retrieval. A single recommendation request can lead to several clicks. When each clicked item is assigned independently to its highest-scoring interest vector, several items from the same request can select the same vector. We propose MIMA, a Multi-Interest recommendation framework based on Multi-positive exclusive Assignment. MIMA encodes the user's history with a causal Transformer decoder and uses Hungarian matching during training to assign the positive items in each group to distinct interest vectors. When two clicked items favor the same interest vector, their scores against the remaining vectors help determine which item gets that match. At inference, a lightweight routing module weights the scores from each interest channel before merging the retrieved candidates. MIMA outperforms the evaluated baselines on three public datasets and a large-scale industrial dataset. A seven-day online A/B test also shows gains in both transaction count and transaction amount.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2609.12842v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-11T17:02:38Z",
+        "license": null,
+        "source_title": "MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment"
+      },
+      "source_dates": {
+        "published_at": "2026-09-11T13:36:25Z",
+        "updated_at": "2026-12-10T06:15:14Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2609.12842v2",
+        "verified_at": "2026-12-11T17:02:38Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Multi-interest retrieval often assigns multiple clicked items from one request to the same user interest vector, causing interest collapse. Multi-Interest Recommendation via Multi-positive Exclusive Assignment (MIMA) encodes user history with a causal Transformer decoder, applies Hungarian matching during training for exclusive positive-to-interest assignment, and routes channel scores during inference. MIMA outperforms baselines across four datasets and increases transaction count and amount in online A/B tests.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2609.12842v2"
+          ]
+        },
+        "zh": {
+          "text": "多兴趣召回中同次请求的多个点击易坍缩至同一兴趣向量。MIMA（多正样本互斥分配多兴趣推荐）采用因果 Transformer 解码器编码用户序列，训练期引入匈牙利匹配实现正样本与兴趣向量的互斥分配，推理期经轻量路由融合通道得分。它在四个数据集优于基线，并在线上 A/B 测试提升成交笔数与金额。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2609.12842v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T17:02:38Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2609.12842v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2608.12845",
+      "title": "FSGR: Mitigating Token Frequency Bias for Fair SID-Based Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2608.12845"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Semantic ID (SID)-based generative recommendation has recently achieved remarkable success. However, it introduces a previously overlooked fairness issue, which we term \\textbf{Token Frequency Bias}, where high-frequency SID tokens are systematically over-predicted while low-frequency SID tokens are under-predicted. This bias originates from the combined effects of (i) imbalanced semantic codebooks during SID construction and (ii) item popularity imbalance together with the maximum likelihood estimation objective during recommendation training. Since SIDs inherently encode semantic information, different SID tokens are often associated with items from different semantic categories. Consequently, token frequency bias can lead to unfair exposure across item categories. Existing SID methods mainly focus on improving codebook quality and overlook the impact of token frequency imbalance on downstream recommendation fairness, while LLM debiasing methods often yield suboptimal results when directly applied to SID-based recommendation. To address this issue, we propose \\textbf{FSGR}, a fairness optimization framework for SID-based generative recommendation, which jointly mitigates bias in SID construction and recommendation training. During SID construction, we introduce Balanced Semantic Quantization to improve codebook utilization and construct more balanced SID representations while preserving recommendation performance. During recommendation training, it adopts a two-stage training strategy and introduces Hierarchical Frequency Calibration fairness-aware fine-tuning on tokens of target items. Experiments on three public datasets with two LLM backbones demonstrate that FSGR improves token-level distributional fairness and item-group exposure fairness, while maintaining competitive recommendation performance.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2608.12845v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-11T17:02:38Z",
+        "license": null,
+        "source_title": "FSGR: Mitigating Token Frequency Bias for Fair SID-Based Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-08-13T05:34:51Z",
+        "updated_at": "2026-12-10T12:12:25Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2608.12845v2",
+        "verified_at": "2026-12-11T17:02:38Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Semantic ID (SID)-based generative recommendation suffers from token frequency bias, systematically over-predicting high-frequency tokens due to imbalanced codebooks and item popularity skew. Fair SID-based Generative Recommendation (FSGR) introduces Balanced Semantic Quantization during codebook construction to improve utilization and applies two-stage Hierarchical Frequency Calibration fine-tuning during training. Experiments on three public datasets across two backbone models show improved token-level and item-group exposure fairness.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2608.12845v2"
+          ]
+        },
+        "zh": {
+          "text": "基于语义标识（SID）的生成式推荐受码本失衡与热门偏置影响，易过度预测高频词元。FSGR（公平语义标识生成式推荐）在构码期引入均衡语义量化提升码本利用率，并在训练期通过两阶段层次频率校准微调目标词元。三个公开数据集实验表明，该框架在保持推荐性能的同时改善了词元分布与物品组曝光公平性。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-12",
+          "source_urls": [
+            "https://arxiv.org/abs/2608.12845v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T17:02:38Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2608.12845v2"
       },
       "change_history": [],
       "reading_tier": null

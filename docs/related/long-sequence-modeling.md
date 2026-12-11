@@ -6,7 +6,7 @@
 
 Long-history modeling, memory and compression for user behavior sequences.
 
-37 papers · Updated 2026-12-11
+37 papers · Updated 2026-12-12
 
 <a id="paper-2504-06780"></a>
 
@@ -146,7 +146,7 @@ Long-history modeling, memory and compression for user behavior sequences.
 
 <a id="paper-2611-11675"></a>
 
-- **Query- and Candidate-Aware Long User Sequence Modeling for Sponsored Product Ranking in Search**: This sponsored-product ranking framework supplements recent actions with long-term history retrieved through two channels: nearest neighbors of the current query and of the candidate product. Dedicated query/candidate tokens and candidate-aware early fusion condition the selected behavior sequence. Offline ablations improve ranking metrics over the production baseline, and an online A/B test increases CTR, attributed conversion rate and orders per impression. It offers a practical way to select relevant portions of long histories before applying a more expressive ranking model. — [Paper](https://arxiv.org/abs/2611.11675) (Wayfair LLC · arXiv 2026). Reading priority: Unrated.
+- **Query- and Candidate-Aware Long User Sequence Modeling for Sponsored Product Ranking in Search**: This sponsored-product ranking framework supplements recent actions with long-term history retrieved through two channels: nearest neighbors of the current query and of the candidate product. Dedicated query/candidate tokens and candidate-aware early fusion condition the selected behavior sequence. Offline ablations improve ranking metrics over the production baseline, and an online A/B test increases CTR, attributed conversion rate and orders per impression. It offers a practical way to select relevant portions of long histories before applying a more expressive ranking model. — [Paper](https://arxiv.org/abs/2611.11675) (Wayfair LLC · RecSys (Workshop) 2026). Reading priority: Unrated.
 
 <a id="paper-2609-37311"></a>
 

@@ -6,9 +6,9 @@
 
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
-- [Meta](#company-meta) (74)
+- [Meta](#company-meta) (75)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
-- [Alibaba](#company-alibaba) (77)
+- [Alibaba](#company-alibaba) (78)
 - [Meituan](#company-meituan) (18)
 - [Tencent](#company-tencent) (46)
 - [Google](#company-google) (30)
@@ -203,6 +203,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation](related/knowledge-distillation-compression.md#paper-2611-29094) · 2026 · Related
 - [Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation](related/generative-recommendation.md#paper-2611-37093) · 2026 · Related
 - [Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders](related/other.md#paper-2612-04678) · 2026 · Related
+- [RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling](related/other.md#paper-2612-15876) · 2026 · Related
 
 <a id="company-bytedance-tiktok"></a>
 
@@ -323,6 +324,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [BAD: Backtracking Autoregressive Decoding in Generative Recommendation](related/generative-recommendation.md#paper-2612-07775) · 2026 · Related
 - [LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction](related/generative-recommendation.md#paper-2612-11153) · 2027 · Related
 - [IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search](related/generative-recommendation.md#paper-2611-22788) · 2027 · Related
+- [MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment](related/retrieval-reranking-scaling.md#paper-2609-12842) · 2026 · Related
 
 <a id="company-meituan"></a>
 
@@ -495,7 +497,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [HiGenTrans: Hierarchical LLM Knowledge Transfer for Generative Recommendation](related/knowledge-distillation-compression.md#paper-2611-01129) · 2026 · Related
 - [ZeroGR: Filtering-First Constrained Decoding for Generative Recommendation](topics/efficiency-deployment.md#paper-2611-04715) · 2026 · Core
 - [OneLatent: Latent Reasoning for Efficient Foundation Recommendation Models](topics/efficiency-deployment.md#paper-2610-30675) · 2026 · Core
-- [BRIDGE: Bridging the Semantic Quantization Gap for Generative Recommendation](related/generative-recommendation.md#paper-2611-07425) · 2026 · Related
+- [BRIDGE: Bridging the Semantic Quantization Gap for Generative Recommendation](related/generative-recommendation.md#paper-2611-07425) · 2027 · Related
 - [TAGR: Temporally Adaptive Generative Recommendation for Industrial Live-Streaming Advertising](related/generative-recommendation.md#paper-2608-24034) · 2027 · Related
 - [MuonRec: Shifting the Optimizer Paradigm Beyond Adam in Scalable Generative Recommendation](topics/efficiency-deployment.md#paper-2603-00416) · 2026 · Core
 - [RecoGEM: A Serving System for Production-Scale Generative Recommendation](topics/efficiency-deployment.md#paper-2611-12296) · 2026 · Core
@@ -1134,7 +1136,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## Lenovo
 
 - [CHARM+: Cross-Hardware Attention with Re-Merge Multistream Mechanism](related/architecture-innovations-beyond-recommendation.md#paper-2611-05906) · 2026 · Related
-- [DARIC: A Position-Independent KV Cache Reuse System with Distribution-Aware Recomputation](related/architecture-innovations-beyond-recommendation.md#paper-2611-09109) · 2026 · Related
+- [DARIC: A Position-Independent KV Cache Reuse System with Distribution-Aware Recomputation](related/architecture-innovations-beyond-recommendation.md#paper-2611-09109) · 2027 · Related
 
 <a id="company-uber"></a>
 

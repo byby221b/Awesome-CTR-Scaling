@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-37 papers · Updated 2026-12-11
+38 papers · Updated 2026-12-12
 
 <a id="paper-2411-13700"></a>
 
@@ -78,11 +78,11 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 
 <a id="paper-2611-07523"></a>
 
-- **OptST: Optimizing Semantic Tokenization for LLM-Enhanced Recommendation**: OptST adapts semantic tokenization of LLM-derived user profiles to downstream recommendation. A regularized low-rank transformation changes token assignments while keeping the pretrained encoder and base codebooks fixed; a straight-through estimator supplies training gradients, and an interaction-conditioned prefix selects semantic detail. It reports the highest AUC among evaluated conventional and LLM-enhanced baselines on four public datasets, with gains across backbones. The transferable idea is a task-aware interface between profile semantics and recommendation features. — [Paper](https://arxiv.org/abs/2611.07523) (Shenzhen Technology University; The Hong Kong Polytechnic University; McGill University; Shenzhen University · arXiv 2026). Reading priority: Unrated.
+- **OptST: Optimizing Semantic Tokenization for LLM-Enhanced Recommendation**: OptST adapts semantic tokenization of LLM-derived user profiles to downstream recommendation. A regularized low-rank transformation changes token assignments while keeping the pretrained encoder and base codebooks fixed; a straight-through estimator supplies training gradients, and an interaction-conditioned prefix selects semantic detail. It reports the highest AUC among evaluated conventional and LLM-enhanced baselines on four public datasets, with gains across backbones. The transferable idea is a task-aware interface between profile semantics and recommendation features. — [Paper](https://arxiv.org/abs/2611.07523) (Shenzhen Technology University; The Hong Kong Polytechnic University; McGill University; Shenzhen University · WSDM 2027). Reading priority: Unrated.
 
 <a id="paper-2611-09294"></a>
 
-- **Orthogonal Norm Growth in Two-Tower Retrieval: A Popularity Mechanism for Unified Discovery**: This study identifies conditions under which cosine-loss updates increase item-vector norms and alter raw-dot-product retrieval exposure. It distinguishes output gradients from actual encoder-induced vector movement, so the result is conditional rather than a general theorem about joint SGD. MovieLens 32M and Amazon Books ablations connect near-tangent movement, popularity-related norm growth and additional head-item exposure. Removing one norm-growth component also reduces recommendation utility. The work provides a diagnostic for shared search/recommendation representations, not a proven mitigation; experiments are recommendation-only, leaving joint-traffic prevalence open. — [Paper](https://arxiv.org/abs/2611.09294) (Wildberries and Russ · arXiv 2026). Reading priority: Unrated.
+- **Orthogonal Norm Growth in Two-Tower Retrieval: A Popularity Mechanism for Unified Discovery**: This study identifies conditions under which cosine-loss updates increase item-vector norms and alter raw-dot-product retrieval exposure. It distinguishes output gradients from actual encoder-induced vector movement, so the result is conditional rather than a general theorem about joint SGD. MovieLens 32M and Amazon Books ablations connect near-tangent movement, popularity-related norm growth and additional head-item exposure. Removing one norm-growth component also reduces recommendation utility. The work provides a diagnostic for shared search/recommendation representations, not a proven mitigation; experiments are recommendation-only, leaving joint-traffic prevalence open. — [Paper](https://arxiv.org/abs/2611.09294) (Wildberries and Russ · RecSys 2026). Reading priority: Unrated.
 
 <a id="paper-2611-09728"></a>
 
@@ -155,3 +155,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-13650"></a>
 
 - **When Early Offline Evaluation Rejects Better Conversion Models**: Early offline evaluation of conversion rate (CVR) models on recent clicks favors models with lower logits on pending conversions, consistently rejecting superior delayed-feedback models on 30-day Criteo benchmarks. This work proposes a decision rule combining inverse probability of censoring weighting and label imputation that declares a winner only when both agree beyond a bias margin. It cuts 7-day Criteo false decisions from 25.0% to 2.5% and decides 1.4 days faster with zero errors in a 21-week e-commerce replay. — [Paper](https://arxiv.org/abs/2612.13650) (Affiliation: University of Maine at Presque Isle, Maine, USA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-15876"></a>
+
+- **RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling**: Continual Conversion Rate (CVR) training suffers from non-stationary label noise caused by accidental clicks and delayed attribution. Robust Learning with Guardrail-Guided Labeling (RoLGaL) combines label diffusion and guardrail-guided correction to generate adjusted labels exclusively for auxiliary-head supervision, preserving primary-head calibration with zero inference latency. RoLGaL improves AUC by 0.25% on Criteo Attribution and achieves a 0.23% revenue metric lift in online advertising A/B tests. — [Paper](https://arxiv.org/abs/2612.15876) (Affiliation: Meta , Bellevue , WA , USA · AdKDD 2026). Reading priority: Unrated.
