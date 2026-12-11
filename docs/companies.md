@@ -10,7 +10,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
 - [Alibaba](#company-alibaba) (77)
 - [Meituan](#company-meituan) (18)
-- [Tencent](#company-tencent) (45)
+- [Tencent](#company-tencent) (46)
 - [Google](#company-google) (30)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (3)
@@ -396,6 +396,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation](topics/scalable-architecture.md#paper-2612-04890) · 2026 · Core
 - [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2612-05921) · 2026 · Related
 - [More Than a Match: State-Informed Attention for Unified Ranking](topics/unified-feature-sequence-modeling.md#paper-2612-10205) · 2026 · Core
+- [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](topics/efficiency-deployment.md#paper-2612-13790) · 2026 · Core
 
 <a id="company-google"></a>
 

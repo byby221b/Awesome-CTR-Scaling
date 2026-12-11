@@ -6,7 +6,7 @@
 
 Systems, serving infrastructure and hardware-aware optimization.
 
-54 papers · Updated 2026-12-10
+55 papers · Updated 2026-12-11
 
 <a id="paper-2510-18239"></a>
 
@@ -223,3 +223,7 @@ Systems, serving infrastructure and hardware-aware optimization.
 <a id="paper-2612-08713"></a>
 
 - **QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction**: Existing training-free KV-cache eviction methods score atypicality in keys or values alone, failing across models with differing channel dominance. QUILL introduces a closed-form ridge leverage score coupling keys and values through query covariance to measure readout contribution, accelerated to linear complexity via random-feature approximation. Experiments show QUILL consistently outperforms eviction baselines under tight cache budgets across both prefill-heavy and decoding-heavy workloads. — [Paper](https://arxiv.org/abs/2612.08713) (AAAI 2027). Reading priority: Unrated.
+
+<a id="paper-2612-12029"></a>
+
+- **Rearchitecting the KV Cache for On-CPU LLM Serving**: Prefix-cached Key-Value (KV) serving on CPUs suffers from low memory read bandwidth, redundant prefix reads in existing attention kernels, and runtime type-conversion overhead for quantized caches. TileKV shares single prefix reads across hit-request attention computations, stores KV in native INT8 for direct Intel AMX matrix multiplication, and schedules steps via predicted KV read latency. Implemented in vLLM, TileKV improves CPU serving goodput by up to 48.3x. — [Paper](https://arxiv.org/abs/2612.12029) (Affiliation: Yonsei University · arXiv 2026). Reading priority: Unrated.

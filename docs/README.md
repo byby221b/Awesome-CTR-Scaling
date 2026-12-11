@@ -9,8 +9,8 @@
 - [Scaling Law & Theory](topics/scaling-law-theory.md) (21) — Empirical laws, scaling recipes and theoretical limits for recommendation models.
 - [Scalable Architecture](topics/scalable-architecture.md) (46) — Transformer, mixer and sparse architectures built to scale industrial ranking.
 - [Unified Feature & Sequence Modeling](topics/unified-feature-sequence-modeling.md) (22) — Joint modeling of feature interactions, user histories and behavioral sequences.
-- [Foundation Models & Multi-Scenario](topics/foundation-models-multi-scenario.md) (27) — Shared foundations, multi-task learning and transfer across scenarios.
-- [Efficiency & Deployment](topics/efficiency-deployment.md) (51) — Training, inference and deployment techniques that make model scaling practical.
+- [Foundation Models & Multi-Scenario](topics/foundation-models-multi-scenario.md) (28) — Shared foundations, multi-task learning and transfer across scenarios.
+- [Efficiency & Deployment](topics/efficiency-deployment.md) (55) — Training, inference and deployment techniques that make model scaling practical.
 
 ## Related work
 
@@ -19,9 +19,9 @@
 - [Generative Recommendation](related/generative-recommendation.md) (164) — Generative retrieval, recommendation and ranking beyond discriminative CTR.
 - [Generative Pre-training for CTR](related/generative-pre-training-for-ctr.md) (6) — Generative objectives and pre-training for discriminative CTR tasks.
 - [Knowledge Distillation & Compression](related/knowledge-distillation-compression.md) (20) — Transferring, compressing and deploying larger recommendation models.
-- [Engineering & Serving](related/engineering-serving.md) (54) — Systems, serving infrastructure and hardware-aware optimization.
-- [Retrieval & Reranking Scaling](related/retrieval-reranking-scaling.md) (79) — Scaling retrieval and reranking stages of recommendation pipelines.
-- [Architecture Innovations Beyond Recommendation](related/architecture-innovations-beyond-recommendation.md) (433) — Transferable ideas from general-purpose model architecture research.
+- [Engineering & Serving](related/engineering-serving.md) (55) — Systems, serving infrastructure and hardware-aware optimization.
+- [Retrieval & Reranking Scaling](related/retrieval-reranking-scaling.md) (80) — Scaling retrieval and reranking stages of recommendation pipelines.
+- [Architecture Innovations Beyond Recommendation](related/architecture-innovations-beyond-recommendation.md) (434) — Transferable ideas from general-purpose model architecture research.
 - [Other](related/other.md) (37) — Adjacent research, diagnostics and other relevant recommendation methods.
 
 ## Tag vocabulary

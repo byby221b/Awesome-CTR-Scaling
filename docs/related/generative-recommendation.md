@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-164 papers · Updated 2026-12-10
+164 papers · Updated 2026-12-11
 
 <a id="paper-2605-12617"></a>
 

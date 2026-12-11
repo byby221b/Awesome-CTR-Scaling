@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -42525,7 +42525,7 @@
       "collection": "related",
       "category": "generative-pre-training-for-ctr",
       "affiliation": "DoorDash",
-      "venue": "arXiv",
+      "venue": "CIKM",
       "year": 2026,
       "tags": [],
       "links": [
@@ -42576,7 +42576,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2610.39090"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-11T01:38:11Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2610.39090v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -48709,7 +48718,7 @@
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "Writer",
-      "venue": "arXiv",
+      "venue": "NeurIPS (Workshop)",
       "year": 2026,
       "tags": [],
       "links": [
@@ -48764,7 +48773,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.03768"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-11T01:38:11Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.03768v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -70027,6 +70045,509 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2601.22694v3"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.09588",
+      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "MiniMax",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Attention",
+        "Long Sequence",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.09588"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM and costly host DRAM. Offloading cold KV to a disaggregated SSD pool offers scalable, low-cost capacity, but incurs long cross-node read latency. As existing sparse-attention offloading systems treat the model as a black box, they lose the opportunity to hide this latency behind inference computation. We present MFlashKV, a model-storage co-design for serving sparse attention from an HBM-SSD hierarchy, saving the cost of additional host DRAM. Its key insight is to make KV selection timing a model design choice. Specifically, a trained 2-layer lookahead produces the actual selections that attention consumes, eliminating prediction-induced corrections and creating separate windows for selection and fetching. Learned index compression and a shared, page-aligned KV representation reduce the work within these windows: the index stays in HBM, and each missing KV block requires one 4 KiB SSD read. To bound misses per window, a cache planner shares one exact-LRU HBM pool per GPU across layers and requests and warms it from prefill selections. A GPU-driven transport then batches asynchronous accesses for the remaining misses to local and remote SSDs without per-I/O CPU work at either endpoint. We apply MFlashKV to the 3T-parameter-class production model MiniMax-M4. MFlashKV preserves model accuracy and achieves HBM-level throughput while storing KV on SSDs. Compared with Janus, the state-of-the-art speculative prefetching system, MFlashKV delivers 1.5--1.8times the output throughput and reduces latency per output token by 48-52%.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.09588v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T01:38:11Z",
+        "license": null,
+        "source_title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving"
+      },
+      "source_dates": {
+        "published_at": "2026-12-06T00:00:00Z",
+        "updated_at": "2026-12-06T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.09588v1",
+        "verified_at": "2026-12-11T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Offloading massive Key-Value (KV) histories to remote SSDs exhausts host DRAM or incurs high cross-node read latency in long-context sparse attention serving. MFlashKV co-designs a trained 2-layer lookahead selector, HBM-resident learned index compression, and GPU-driven asynchronous 4 KiB SSD transport to overlap fetching with computation. On a 3T-parameter production model, it matches HBM-level throughput and achieves 1.5-1.8x higher output throughput than speculative prefetching baseline Janus.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.09588v1"
+          ]
+        },
+        "zh": {
+          "text": "长序列稀疏注意力推理中，冷 Key-Value（KV）缓存卸载至远端 SSD 面临高跨节点读取延迟与主机内存开销。MFlashKV 协同设计双层前瞻选择器、常驻 HBM 的学习索引压缩与 GPU 驱动异步 SSD 传输以隐藏 I/O 延迟。在 3T 参数模型上实现 HBM 级吞吐，输出吞吐达推测预取基线 Janus 的 1.5–1.8 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.09588v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.09588v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.14885",
+      "title": "Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: State Key Laboratory of Mathematical Engineering and Advanced Computing; Affiliation: Shanghai Jiao Tong University; Affiliation: National Research Center of Parallel Computer Engineering and Technology",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "MoE",
+        "Sparse Activation",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.14885"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Batching amortizes weight transfers when offloading dense LLMs, yet it can backfire for mixture-of-experts (MoE) models. Because requests in a batch can activate different experts, a larger batch may require more experts than the GPU cache can hold and more PCIe transfers than computation can hide. Addressing these bottlenecks in isolation falls short: better caching leaves fewer reliable prefetch candidates, while shorter transfers allow more prefetches to fit within the compute-transfer overlap window. We present Ferry, a lossless MoE offloading system that coordinates expert movement to minimize exposed transfer time. Built on an expert activation predictor and a shared GPU frame pool, Ferry integrates three components: (1) a lookahead cache that combines decayed access history with next-step forecasts to retain experts with high near-term demand; (2) a window-aware prefetcher that measures the overlap window online and adjusts prefetch depth to maximize expected latency savings; and (3) an expert transport pipeline that overlaps transfers of losslessly compressed weights with GPU decompression. Across Switch-large-128, Qwen3-30B-A3B, and Mixtral-8x7B on RTX 4090D and A40 at batch sizes 1-32, Ferry achieves 1.18-2.95x the decode throughput of the fastest baseline among vLLM, llama.cpp, DeepSpeed, MoE-Infinity, and Diff-MoE, and reduces time to first token by 34.0% on average relative to the lowest-latency baseline.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.14885v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T01:38:11Z",
+        "license": null,
+        "source_title": "Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading"
+      },
+      "source_dates": {
+        "published_at": "2026-12-09T12:26:03Z",
+        "updated_at": "2026-12-09T12:26:03Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.14885v1",
+        "verified_at": "2026-12-11T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Batched Mixture-of-Experts (MoE) offloading frequently activates more experts than GPU cache capacity, exposing PCIe transfer latency. Ferry coordinates expert movement via a lookahead cache combining decayed history with next-step forecasts, an online window-aware prefetcher, and a lossless compression-decompression overlap pipeline. Across batch sizes 1-32 on Mixtral-8x7B and Qwen3-30B-A3B, Ferry achieves 1.18-2.95x higher decode throughput and reduces time to first token by 34.0% on average.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.14885v1"
+          ]
+        },
+        "zh": {
+          "text": "批处理混合专家（MoE）卸载易激活超出 GPU 缓存容量的专家并暴露 PCIe 传输延迟。Ferry 结合历史衰减与单步预测的前瞻缓存、在线窗口感知预取器及无损压缩传输与解压重叠流水线来协同调度专家。在 1–32 批大小下，其解码吞吐达最优基线的 1.18–2.95 倍，首 Token 延迟平均降低 34.0%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.14885v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.14885v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.14596",
+      "title": "Geometric Signatures of Compounding Error in Sequential Recommendation",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Affiliation: Independent Researcher",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.14596"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "When sequential recommenders feed their predictions back into the input history, an initial ranking error can affect subsequent recommendations. We study how this error propagation changes the geometry of the model's hidden states. By replacing items in observed user sequences with counterfactual alternatives, we compare continuations that return to the observed sequence with those generated autoregressively. Across three Amazon Reviews categories, autoregressive continuations remain separated from the clean trajectories and show lower retrieval accuracy. Their hidden-state paths exhibit lower bending energy and greater straightness, while moving farther from clean reference states. Together with increased manifold detour ratios, these findings are consistent with trajectories that cut across the model's natural activation manifold. To measure how nearby contexts evolve, we extend Ollivier-Ricci curvature from static item neighbourhoods to distributions of counterfactual rollout endpoints, using optimal transport to compare these distributions. The resulting trajectory-level curvature is negative on average in all three categories, indicating that nearby contexts tend to produce more widely separated future distributions. Higher static curvature of recent-history items is associated with less expansive dynamics in two categories, with substantial variation across domains. These results characterize the geometry of compounding error and provide a framework for studying the stability of sequential recommendation.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.14596v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T01:38:11Z",
+        "license": null,
+        "source_title": "Geometric Signatures of Compounding Error in Sequential Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-09T08:54:51Z",
+        "updated_at": "2026-12-09T08:54:51Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.14596v1",
+        "verified_at": "2026-12-11T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Autoregressive feedback in sequential recommenders propagates initial ranking errors into subsequent predictions. By extending Ollivier-Ricci curvature via optimal transport over counterfactual rollout endpoints across three Amazon Reviews categories, this study characterizes hidden-state manifold detours and negative trajectory-level curvature. Results show autoregressive continuations diverge from clean trajectories with lower retrieval accuracy and straighter off-manifold paths, providing a geometric framework for sequential stability analysis.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.14596v1"
+          ]
+        },
+        "zh": {
+          "text": "序列推荐自回归反馈会将初始排序误差传播至后续预测。本文在三个 Amazon 数据集上基于最优传输将 Ollivier-Ricci 曲率扩展至反事实推演终点分布，刻画隐状态流形偏离特征。实验表明自回归轨迹呈现负曲率、流形绕行率升高且检索精度下降，为序列推荐稳定性提供了几何分析框架。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.14596v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.14596v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.14174",
+      "title": "Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast",
+      "collection": "core",
+      "category": "foundation-models-multi-scenario",
+      "affiliation": "Xiangjun; Yang",
+      "venue": "WSDM",
+      "year": 2027,
+      "tags": [
+        "Foundation Model",
+        "User Modeling",
+        "Generative Rec",
+        "Video/Live"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.14174"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Foundation models encode objective, largely static world knowledge, formalized in language and, increasingly, in pixels and other modalities. But how well do they capture the knowledge embedded in user behavior - signals that are noisy, context-dependent, and irreducibly subjective? Much of modern recommendation implicitly assumes the two coincide: cold-start leans on multi-modal embedding similarity, and generative retrieval derives semantic IDs from frozen multi-modal encoders. We make this assumption explicit and measure its cost. Using large-scale short-video data, we quantify the gap between objective content understanding (frozen foundation model embeddings) and subjective content understanding (models tuned end-to-end to interaction data) through two tasks. First, we predict a content item's lifetime engagement rates along a graded ladder of subjective signal - a learned head over frozen embeddings versus end-to-end fine-tuning. End-to-end adaptation wins consistently over the strongest frozen embedding alternative; notably, the gap is largest for the smallest backbone and narrows as the encoder scales from 2B to 8B, suggesting scale partially - but far from fully - substitutes for behavioral supervision. Second, we autoregressively forecast engagement-intensity trajectories over a content's first 24 hours to locate the crossover at which observed behavior renders content understanding uninformative. Objective knowledge carries real but narrow value: it is worth at most about one hour of early engagement traffic, after which observed behavior dominates. Beyond quantifying practitioner folklore, we contribute strong machine learning models for engagement forecasting, and argue that the gap is governed by the platform's distribution policy, making the alignment of semantic and behavioral similarity a central obstacle for foundation model powered recommenders.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.14174v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T01:38:11Z",
+        "license": null,
+        "source_title": "Objective vs. Subjective Content Understanding: Quantifying the Gap Between World Knowledge in Foundation Models And User Behavior For Short-Video Engagement Forecast"
+      },
+      "source_dates": {
+        "published_at": "2026-12-09T02:01:35Z",
+        "updated_at": "2026-12-09T02:01:35Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.14174v1",
+        "verified_at": "2026-12-11T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Modern recommenders often rely on frozen multimodal foundation model embeddings for cold-start and semantic ID generation, implicitly equating objective world knowledge with subjective user behavior. Evaluating lifetime engagement prediction and 24-hour trajectory forecasting on large-scale short-video data, end-to-end behavioral adaptation consistently outperforms frozen backbones from 2B to 8B parameters. Objective content representations match at most one hour of early engagement traffic before observed behavioral signals dominate.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.14174v1"
+          ]
+        },
+        "zh": {
+          "text": "现有推荐常直接复用冻结多模态基座表征构建语义 ID 与冷启动特征，隐式混同客观世界知识与主观用户行为。大规模短视频终身互动率与 24 小时轨迹预测表明，2B 至 8B 规模下端到端行为微调均显著优于冻结表征。客观内容特征至多等价于早期约 1 小时真实曝光反馈，此后完全由行为信号主导。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.14174v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.14174v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.13864",
+      "title": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Affiliation: University of Maine at Presque Isle",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.13864"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Teams often tune the weight $λ$ of a diversity or calibration re-ranker on offline logs within a small accuracy budget. We check whether such choices keep the budget on KuaiRec's nearly fully observed matrix (1,411 users $\\times$ 3,327 videos). For 14 recommenders combined with MMR or calibrated re-ranking, a predefined rule picks the $λ$ that maximizes diversity among liked items within a 2% loss of NDCG@10, and each choice is checked on held-out users (100 random splits). Weights chosen on other users' logs exceed the budget in 38% of checks and twice it in 23%, against 20% and 5% when chosen on fully observed feedback. Twofold excesses concentrate on calibrated re-ranking of the seven models trained on positive plays (56% against none). There the logs understate the accuracy cost, especially when re-ranking shifts lists toward longer videos; a duration-adjusted label lowers it only to 37% (against 4%). Uniform 1% subsamples show no median understatement but much noise: they rank base models well (Kendall's $τ$ = 0.79 for NDCG; logs 0.36), yet misjudge the sign of a re-ranker's NDCG effect in 28% of comparisons. Ranking models rests on large differences; tuning $λ$ rests on far smaller ones.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.13864v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T01:38:11Z",
+        "license": null,
+        "source_title": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec"
+      },
+      "source_dates": {
+        "published_at": "2026-12-08T19:03:49Z",
+        "updated_at": "2026-12-08T19:03:49Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.13864v1",
+        "verified_at": "2026-12-11T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Offline tuning of diversity or calibration re-ranking weights on sparse interaction logs assumes accuracy budgets generalize to unseen exposures. Auditing 14 recommenders with Maximal Marginal Relevance (MMR) and calibrated re-ranking on KuaiRec's dense feedback matrix under a 2% NDCG@10 loss budget shows log-selected weights exceed the budget in 38% of held-out checks. Understatement is severest when calibrated re-ranking shifts exposure toward longer videos.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.13864v1"
+          ]
+        },
+        "zh": {
+          "text": "在稀疏交互日志上离线调优多样性或校准重排权重时，往往难以守住预设精度损失预算。基于 KuaiRec 全量反馈矩阵对 14 种模型与重排策略在 2% NDCG@10 损失预算下审计表明，日志选参在 38% 的留出检验中超支。当校准重排向长视频偏移时，离线日志对精度代价的低估尤为显著。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.13864v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.13864v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.13790",
+      "title": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: 1 School of Computer Science and Technology, University of Science and Technology of China, Hefei, China 2 Weixin AI, Tencent Inc, Beijing, China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Attention",
+        "Long Sequence",
+        "Serving",
+        "Quantization"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.13790"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Low-bit Key-Value (KV) caches alleviate storage pressure in long-context LLM serving. NVFP4 pairs 4-bit payloads with hierarchical scales, but costly dequantization on Hopper can offset its bandwidth savings. We present BiTonic, an FP8 execution pipeline for efficient NVFP4 KV cache decoding on Hopper. It co-designs fixed-scale numerical preparation, online paged packing, and register-direct K reconstruction. Smoothing addresses reconstruction-range constraints, while layout-matched updates produce operands for cooperative DQ and attention computation without repacking existing cache entries. On NVIDIA H100 across 2K--128K contexts, BiTonic achieves geometric mean decoding speedups of 2.60$\\times$, 2.01$\\times$, 2.29$\\times$, and 2.54$\\times$ over BF16, FP8, INT4, and NVFP4 KV baselines, respectively, while retaining average accuracy close to BF16 KV on the evaluated tasks. Integrated into vLLM, it delivers 1.83--2.07$\\times$ peak end-to-end output-token throughput relative to BF16 KV.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.13790v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T01:38:11Z",
+        "license": null,
+        "source_title": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores"
+      },
+      "source_dates": {
+        "published_at": "2026-12-08T11:47:30Z",
+        "updated_at": "2026-12-08T11:47:30Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.13790v1",
+        "verified_at": "2026-12-11T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Decompression overhead on Hopper GPUs often offsets bandwidth savings from 4-bit NVFP4 Key-Value (KV) caches in long-context serving. BiTonic introduces an FP8 execution pipeline featuring fixed-scale numerical smoothing, online paged packing, and register-direct K reconstruction without repacking cached entries. On NVIDIA H100 across 2K-128K contexts, BiTonic achieves 2.01-2.60x decoding speedups over FP8 and BF16 baselines and 1.83-2.07x peak end-to-end vLLM throughput.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.13790v1"
+          ]
+        },
+        "zh": {
+          "text": "长上下文推理中，4 比特 NVFP4 键值（KV）缓存在 Hopper 架构上的反量化开销易抵消带宽收益。BiTonic 构建 FP8 执行流水线，协同设计固定缩放数值平滑、在线分页打包与寄存器直连 K 重建，避免缓存重排。在 H100 的 2K–128K 长度下解码较 FP8 与 BF16 提速 2.01–2.60 倍，集成 vLLM 端到端峰值吞吐提升 1.83–2.07 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.13790v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.13790v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.12029",
+      "title": "Rearchitecting the KV Cache for On-CPU LLM Serving",
+      "collection": "related",
+      "category": "engineering-serving",
+      "affiliation": "Affiliation: Yonsei University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.12029"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "We present TileKV, a new KV cache for prefix caching in LLM serving on CPUs with matrix engines. Unlike existing KV caches for GPUs, TileKV targets the time of reading cached KV, not only its size, because CPUs read cached KV at a far lower rate than GPUs. On such CPUs, 1) a hit request is expensive because existing attention kernels read its cached prefix many times, and 2) a quantized KV format is not always faster because of type conversion at every read. Specifically, TileKV first ensures that the attention computations of a hit request share each read of its cached prefix, so that the request reads the prefix only a few times. Second, to reduce the number of bytes to read, TileKV stores cached KV as INT8, a type that the matrix engine can multiply directly without type conversion. Lastly, TileKV forms each step based on the predicted time of reading cached KV, to keep decode requests within their TPOT SLO. We implement TileKV in vLLM on CPUs with Intel AMX. Experiments show that TileKV improves goodput over vLLM by up to 48.3x.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.12029v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T01:38:11Z",
+        "license": null,
+        "source_title": "Rearchitecting the KV Cache for On-CPU LLM Serving"
+      },
+      "source_dates": {
+        "published_at": "2026-12-07T20:18:37Z",
+        "updated_at": "2026-12-07T20:18:37Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.12029v1",
+        "verified_at": "2026-12-11T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Prefix-cached Key-Value (KV) serving on CPUs suffers from low memory read bandwidth, redundant prefix reads in existing attention kernels, and runtime type-conversion overhead for quantized caches. TileKV shares single prefix reads across hit-request attention computations, stores KV in native INT8 for direct Intel AMX matrix multiplication, and schedules steps via predicted KV read latency. Implemented in vLLM, TileKV improves CPU serving goodput by up to 48.3x.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12029v1"
+          ]
+        },
+        "zh": {
+          "text": "CPU 前缀键值（KV）缓存推理受限于低内存带宽、注意力核重复读取及量化类型转换开销。TileKV 在命中请求间共享前缀单次读取，采用原生 INT8 存储直接适配 Intel AMX 矩阵乘而无需转换，并基于预测读取耗时调度步长以保障延迟目标。集成至 vLLM 后有效吞吐最高提升 48.3 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12029v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.12029v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.13771",
+      "title": "Async Attention",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: Aleph Alpha Research; Affiliation: TU Darmstadt; Affiliation: Lab1141; Affiliation: Hessian.AI",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Architecture",
+        "Attention",
+        "Long Sequence",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.13771"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cache / vector database, hiding its latency while keeping GPU memory usage constant. Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens. Average accuracy drops by 0.3 percentage points. In exchange, across context lengths of 128k-10M, async attention reduces the attention decode latency by 1.9-4.9x (dense on GPU), 3.3-7.5x (sparse on GPU), and at least 52-124x (sparse on CPU).",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.13771v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-11T01:38:11Z",
+        "license": null,
+        "source_title": "Async Attention"
+      },
+      "source_dates": {
+        "published_at": "2026-12-03T18:07:31Z",
+        "updated_at": "2026-12-03T18:07:31Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.13771v1",
+        "verified_at": "2026-12-11T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Long-context decoding stalls GPU execution as layers synchronously wait for attention to read massive Key-Value (KV) caches. Asynchronous attention delays consuming attention outputs to later steps, moving attention off the critical path to overlap with subsequent layers or run as sparse retrieval on CPU memory. On 12B-parameter Mixture-of-Experts (MoE) models trained on 3.5T tokens across 128K-10M contexts, it incurs a 0.3% accuracy drop while reducing attention decode latency by 1.9-7.5x on GPU and 52-124x on CPU.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.13771v1"
+          ]
+        },
+        "zh": {
+          "text": "长序列解码中各层需同步等待注意力模块读取庞大键值（KV）缓存，导致严重延迟与显存瓶颈。异步注意力将注意力输出延迟至后续步骤消费以移出关键路径，支持与后续层并行计算或在 CPU 上对卸载缓存执行稀疏检索。在 12B 混合专家模型与 128K–10M 长度下仅损失 0.3% 精度，GPU 与 CPU 注意力解码延迟分别降低 1.9–7.5 倍和 52–124 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-11",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.13771v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-11T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.13771v1"
       },
       "change_history": [],
       "reading_tier": null

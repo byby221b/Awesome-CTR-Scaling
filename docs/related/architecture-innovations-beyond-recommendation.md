@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-433 papers · Updated 2026-12-10
+434 papers · Updated 2026-12-11
 
 <a id="paper-2606-16825"></a>
 
@@ -1010,7 +1010,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2611-03768"></a>
 
-- **Multi-layer Indexer: Overlapping Selection and Attention in DeepSeek Sparse Attention**: MLI overlaps sparse-attention selection and computation by letting a layer attend to the previous indexer layer's selected tokens while its own indexer runs. It composes with IndexCache's cross-layer reuse and needs no retraining or new weights for its default implementation. In SGLang evaluations on DeepSeek-V3.2 and GLM-5, equal-retention decode gains reach 14.5% and 9.8%, respectively; LongBench and RULER quality stays within a few percentage points of IndexCache. It trades selection freshness for overlap rather than proving exact equivalence. — [Paper](https://arxiv.org/abs/2611.03768) (Writer · arXiv 2026). Reading priority: Unrated.
+- **Multi-layer Indexer: Overlapping Selection and Attention in DeepSeek Sparse Attention**: MLI overlaps sparse-attention selection and computation by letting a layer attend to the previous indexer layer's selected tokens while its own indexer runs. It composes with IndexCache's cross-layer reuse and needs no retraining or new weights for its default implementation. In SGLang evaluations on DeepSeek-V3.2 and GLM-5, equal-retention decode gains reach 14.5% and 9.8%, respectively; LongBench and RULER quality stays within a few percentage points of IndexCache. It trades selection freshness for overlap rather than proving exact equivalence. — [Paper](https://arxiv.org/abs/2611.03768) (Writer · NeurIPS (Workshop) 2026). Reading priority: Unrated.
 
 <a id="paper-2611-04376"></a>
 
@@ -1739,3 +1739,7 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2612-10052"></a>
 
 - **Training at Long Context via an Adaptive-Size Refreshable Memory**: Linear KV-cache growth bottlenecks long-sequence Transformer training and serving. Refreshable Memory (RefMem) converts the KV cache into an adaptive-size recurrent state by reassessing key-value pairs against the latest query per layer and head at window boundaries, carrying gradients across chunks during training. On 160k-token sequences, RefMem matches full-memory accuracy while fitting ~3x longer training contexts on H200 and achieving 2.2x serving throughput on SGLang. — [Paper](https://arxiv.org/abs/2612.10052) (Affiliation: University of Edinburgh; Affiliation: Imperial College London · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-14596"></a>
+
+- **Geometric Signatures of Compounding Error in Sequential Recommendation**: Autoregressive feedback in sequential recommenders propagates initial ranking errors into subsequent predictions. By extending Ollivier-Ricci curvature via optimal transport over counterfactual rollout endpoints across three Amazon Reviews categories, this study characterizes hidden-state manifold detours and negative trajectory-level curvature. Results show autoregressive continuations diverge from clean trajectories with lower retrieval accuracy and straighter off-manifold paths, providing a geometric framework for sequential stability analysis. — [Paper](https://arxiv.org/abs/2612.14596) (Affiliation: Independent Researcher · arXiv 2026). Reading priority: Unrated.

@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-79 papers · Updated 2026-12-10
+80 papers · Updated 2026-12-11
 
 <a id="paper-2603-04816"></a>
 
@@ -323,3 +323,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2612-08068"></a>
 
 - **Theoretical Grounds for Popularity Bias in Two-Tower Models Trained with Cosine-Based Loss**: In two-tower retrieval models trained with cosine-based losses, item frequency often correlates positively with embedding norm, causing magnitude to dominate dot-product retrieval scores over directional similarity. This work proves sufficient conditions—combining InfoNCE loss, asymmetric two-tower encoders, and plain Stochastic Gradient Descent (SGD) on items—under which embedding updates remain orthogonal to current embeddings and monotonically inflate norms. Geometry-first empirical analyses confirm strict frequency-norm coupling whenever all theoretical premises hold. — [Paper](https://arxiv.org/abs/2612.08068) (Affiliation: Wildberries and Russ Moscow, Russia atamanyuk.andrey@rwb.ru · ICDM 2026). Reading priority: Unrated.
+
+<a id="paper-2612-13864"></a>
+
+- **Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec**: Offline tuning of diversity or calibration re-ranking weights on sparse interaction logs assumes accuracy budgets generalize to unseen exposures. Auditing 14 recommenders with Maximal Marginal Relevance (MMR) and calibrated re-ranking on KuaiRec's dense feedback matrix under a 2% NDCG@10 loss budget shows log-selected weights exceed the budget in 38% of held-out checks. Understatement is severest when calibrated re-ranking shifts exposure toward longer videos. — [Paper](https://arxiv.org/abs/2612.13864) (Affiliation: University of Maine at Presque Isle · arXiv 2026). Reading priority: Unrated.
