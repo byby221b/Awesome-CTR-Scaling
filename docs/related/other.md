@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-38 papers · Updated 2026-12-14
+39 papers · Updated 2026-12-15
 
 <a id="paper-2411-13700"></a>
 
@@ -106,11 +106,11 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 
 <a id="paper-2611-34436"></a>
 
-- **Grounding User Preferences in Shared Multimodal Concepts for Recommendation**: MKGE assigns canonical identities to recurring visual-textual concepts, grounds user histories in those concepts, and combines direct user-item evidence with concept-mediated preferences. On three public benchmarks it outperforms the compared collaborative, knowledge-graph, multimodal and LLM/MLLM recommenders across six metrics; removing or rewiring user-concept links particularly harms low-activity users. Shared semantic coordinates offer a reusable user-modeling component for ranking, but the evidence does not establish a CTR scaling law or production-scale gain. — [Paper](https://arxiv.org/abs/2611.34436) (Fudan University · arXiv 2026). Reading priority: Unrated.
+- **Grounding User Preferences in Shared Multimodal Concepts for Recommendation**: MKGE assigns canonical identities to recurring visual-textual concepts, grounds user histories in those concepts, and combines direct user-item evidence with concept-mediated preferences. On three public benchmarks it outperforms the compared collaborative, knowledge-graph, multimodal and LLM/MLLM recommenders across six metrics; removing or rewiring user-concept links particularly harms low-activity users. Shared semantic coordinates offer a reusable user-modeling component for ranking, but the evidence does not establish a CTR scaling law or production-scale gain. — [Paper](https://arxiv.org/abs/2611.34436) (Fudan University · WSDM 2027). Reading priority: Unrated.
 
 <a id="paper-2612-04678"></a>
 
-- **Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders**: DUL improves frozen recommenders by steering upstream auxiliary models through a lightweight additive interface. Semantic and geometric anchors retain upstream capability and limit drift while recommendation supervision sets the update direction. Across four frozen recommenders and thirteen datasets, it improves all 52 baseline settings and beats direct fine-tuning in 45. This offers a way to reuse fixed serving models while improving their inputs; the reported tests do not establish production CTR gains. — [Paper](https://arxiv.org/abs/2612.04678) (University of Pennsylvania; Meta; Virginia Polytechnic Institute and State University · arXiv 2026). Reading priority: Unrated.
+- **Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders**: DUL improves frozen recommenders by steering upstream auxiliary models through a lightweight additive interface. Semantic and geometric anchors retain upstream capability and limit drift while recommendation supervision sets the update direction. Across four frozen recommenders and thirteen datasets, it improves all 52 baseline settings and beats direct fine-tuning in 45. This offers a way to reuse fixed serving models while improving their inputs; the reported tests do not establish production CTR gains. — [Paper](https://arxiv.org/abs/2612.04678) (University of Pennsylvania; Meta; Virginia Polytechnic Institute and State University · WSDM 2027). Reading priority: Unrated.
 
 <a id="paper-2612-04785"></a>
 
@@ -159,3 +159,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-15876"></a>
 
 - **RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling**: Continual Conversion Rate (CVR) training suffers from non-stationary label noise caused by accidental clicks and delayed attribution. Robust Learning with Guardrail-Guided Labeling (RoLGaL) combines label diffusion and guardrail-guided correction to generate adjusted labels exclusively for auxiliary-head supervision, preserving primary-head calibration with zero inference latency. RoLGaL improves AUC by 0.25% on Criteo Attribution and achieves a 0.23% revenue metric lift in online advertising A/B tests. — [Paper](https://arxiv.org/abs/2612.15876) (Affiliation: Meta , Bellevue , WA , USA · AdKDD 2026). Reading priority: Unrated.
+
+<a id="paper-2612-18769"></a>
+
+- **RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement**: Existing autonomous research and self-evolution benchmarks evaluate single-task static outcomes or simplified tasks, failing to verify whether research improvements compound under leakage-free controls. RSI-Compass introduces an open, plug-and-play evaluation framework and verifiable container suite to measure autonomous research, self-improvement, and recursive self-improvement across six frontier systems and three evolution paradigms. Experiments reveal that outer-loop self-improvement reliably boosts long-horizon research for mid-tier agents, while aggressive naive updates trigger negative transfer as target models scale up. — [Paper](https://arxiv.org/abs/2612.18769) · [Code](https://github.com/hypervolve-ai/rsi-compass) (Hypervolve AI · arXiv 2026). Reading priority: Unrated.

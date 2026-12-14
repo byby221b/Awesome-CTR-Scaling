@@ -6,7 +6,7 @@
 
 Transferring, compressing and deploying larger recommendation models.
 
-20 papers · Updated 2026-12-14
+20 papers · Updated 2026-12-15
 
 <a id="paper-2411-16122"></a>
 
@@ -82,8 +82,8 @@ Transferring, compressing and deploying larger recommendation models.
 
 <a id="paper-2612-03849"></a>
 
-- **Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs**: RESELL distills an LLM teacher’s serendipitous-intent reasoning into a student, then uses reinforcement learning to align a lightweight sequential recommender with that guidance. Serving uses only the lightweight recommender, with no heavy LLM computation. Four datasets show improved serendipity while retaining strong overall accuracy. The transferable idea is moving exploratory semantic guidance into training; this is not an independently verified conference acceptance. — [Paper](https://arxiv.org/abs/2612.03849) (Shandong University; Kuaishou Technology; University of Amsterdam · arXiv 2026). Reading priority: Unrated.
+- **Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs**: RESELL distills an LLM teacher’s serendipitous-intent reasoning into a student, then uses reinforcement learning to align a lightweight sequential recommender with that guidance. Serving uses only the lightweight recommender, with no heavy LLM computation. Four datasets show improved serendipity while retaining strong overall accuracy. The transferable idea is moving exploratory semantic guidance into training; this is not an independently verified conference acceptance. — [Paper](https://arxiv.org/abs/2612.03849) (Shandong University; Kuaishou Technology; University of Amsterdam · WSDM 2027). Reading priority: Unrated.
 
 <a id="paper-2612-03208"></a>
 
-- **Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation**: IntReg builds a domain intent pool and represents each history as a contextual mixture of intents. Its frozen semantic distribution regularizes collaborative predictions with sequence-adaptive strength, limiting semantic drift during behavior-based training. On four datasets, gains reach 14.5% in overall N@10 and 22.4% in tail-item H@10 over existing LLM-as-Extractor models. This suggests preserving semantic supervision beyond embedding initialization; the maxima are benchmark-specific. — [Paper](https://arxiv.org/abs/2612.03208) (Sungkyunkwan University; Hankuk University of Foreign Studies · arXiv 2026). Reading priority: Unrated.
+- **Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation**: IntReg builds a domain intent pool and represents each history as a contextual mixture of intents. Its frozen semantic distribution regularizes collaborative predictions with sequence-adaptive strength, limiting semantic drift during behavior-based training. On four datasets, gains reach 14.5% in overall N@10 and 22.4% in tail-item H@10 over existing LLM-as-Extractor models. This suggests preserving semantic supervision beyond embedding initialization; the maxima are benchmark-specific. — [Paper](https://arxiv.org/abs/2612.03208) (Sungkyunkwan University; Hankuk University of Foreign Studies · WSDM 2027). Reading priority: Unrated.

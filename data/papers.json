@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -64171,8 +64171,8 @@
       "collection": "related",
       "category": "other",
       "affiliation": "Fudan University",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -64225,7 +64225,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.34436"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.34436v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.34436v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -64847,8 +64864,8 @@
       "collection": "related",
       "category": "retrieval-reranking-scaling",
       "affiliation": "Taobao & Tmall Group of Alibaba",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -64898,7 +64915,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.35508"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.35508v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.35508v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -65770,8 +65804,8 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "East China Normal University; Ant Group",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "KDD",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -65821,7 +65855,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.01219"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.01219v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.01219v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -65833,8 +65884,8 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "The University of British Columbia; The Hong Kong Polytechnic University; The Hong Kong University of Science and Technology; The University of Hong Kong",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "KDD",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -65884,7 +65935,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.01572"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.01572v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.01572v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -66085,8 +66153,8 @@
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "University of Electronic Science and Technology of China; South China University of Technology",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "AAAI",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -66136,7 +66204,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.01990"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.01990v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.01990v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -66208,8 +66293,8 @@
       "collection": "related",
       "category": "knowledge-distillation-compression",
       "affiliation": "Shandong University; Kuaishou Technology; University of Amsterdam",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -66262,7 +66347,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.03849"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.03849v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.03849v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -66271,8 +66373,8 @@
       "collection": "related",
       "category": "knowledge-distillation-compression",
       "affiliation": "Sungkyunkwan University; Hankuk University of Foreign Studies",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -66325,8 +66427,27 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.03208"
       },
-      "change_history": [],
-      "reading_tier": null
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.03208v2"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "doi",
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.03208v2"
+        }
+      ],
+      "reading_tier": null,
+      "doi": "10.1145/3862322.3863886"
     },
     {
       "id": "2612.02602",
@@ -66643,8 +66764,8 @@
       "collection": "related",
       "category": "retrieval-reranking-scaling",
       "affiliation": "Meituan",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "AAAI",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -66697,7 +66818,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.02056"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.02056v2"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.02056v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -67202,8 +67340,8 @@
       "collection": "core",
       "category": "scalable-architecture",
       "affiliation": "The Hong Kong University of Science and Technology (Guangzhou); Tencent Inc.; Renmin University of China; Northwestern Polytechnical University; The Hong Kong Polytechnic University",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "AAAI",
+      "year": 2027,
       "tags": [
         "Architecture",
         "Embedding Design",
@@ -67257,7 +67395,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.04890"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.04890v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.04890v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -67266,8 +67421,8 @@
       "collection": "related",
       "category": "other",
       "affiliation": "University of Pennsylvania; Meta; Virginia Polytechnic Institute and State University",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -67317,8 +67472,27 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.04678"
       },
-      "change_history": [],
-      "reading_tier": null
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.04678v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "doi",
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.04678v1"
+        }
+      ],
+      "reading_tier": null,
+      "doi": "10.1145/3862322.3863631"
     },
     {
       "id": "2612.04884",
@@ -67326,8 +67500,8 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "Beijing University of Posts and Telecommunications; Kuaishou Technology",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -67377,8 +67551,27 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.04884"
       },
-      "change_history": [],
-      "reading_tier": null
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.04884v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "doi",
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.04884v1"
+        }
+      ],
+      "reading_tier": null,
+      "doi": "10.1145/3862322.3863677"
     },
     {
       "id": "2612.04785",
@@ -67446,8 +67639,8 @@
       "collection": "related",
       "category": "retrieval-reranking-scaling",
       "affiliation": "Nanjing University; Nanjing University of Finance & Economics; Baidu Inc.",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "AAAI",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -67497,7 +67690,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.05551"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.05551v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2612.05551v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -68068,7 +68278,7 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "Affiliation: AXXX, AI Center , Moscow , Russian Federation; Affiliation: AXXX, HSE University , Moscow , Russian Federation",
-      "venue": "arXiv",
+      "venue": "RecSys",
       "year": 2026,
       "tags": [],
       "links": [
@@ -68127,9 +68337,26 @@
             "tags"
           ],
           "source_url": "https://arxiv.org/abs/2611.40864v1"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://doi.org/10.1145/3773078.3831806"
+        },
+        {
+          "at": "2026-12-14T16:18:00Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "doi"
+          ],
+          "source_url": "https://doi.org/10.1145/3773078.3831806"
         }
       ],
-      "reading_tier": null
+      "reading_tier": null,
+      "doi": "10.1145/3773078.3831806"
     },
     {
       "id": "2612.07395",
@@ -71151,6 +71378,806 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2608.12845v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.18769",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Hypervolve AI",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.18769"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/hypervolve-ai/rsi-compass"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound. We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls. Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments. Built to be plug-and-play and algorithm-agnostic, RSI-Compass provides open tasks, verifiable containers, and a live leaderboard for researchers building and benchmarking the next generation of self-improving agents. Code: https://github.com/hypervolve-ai/rsi-compass",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.18769v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement"
+      },
+      "source_dates": {
+        "published_at": "2026-12-11T00:00:00Z",
+        "updated_at": "2026-12-11T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.18769v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing autonomous research and self-evolution benchmarks evaluate single-task static outcomes or simplified tasks, failing to verify whether research improvements compound under leakage-free controls. RSI-Compass introduces an open, plug-and-play evaluation framework and verifiable container suite to measure autonomous research, self-improvement, and recursive self-improvement across six frontier systems and three evolution paradigms. Experiments reveal that outer-loop self-improvement reliably boosts long-horizon research for mid-tier agents, while aggressive naive updates trigger negative transfer as target models scale up.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18769v1"
+          ]
+        },
+        "zh": {
+          "text": "现有自动化科研基准仅评估单任务静态结果或简化任务，缺乏无泄漏控制下的自我演进复利评测。RSI-Compass提出开源可扩展评测框架与可验证容器套件，系统评估六种前沿科研智能体与三种自演进范式。实验表明外循环自我改进能显著提升长周期科研表现，但激进更新在模型规模扩大时易引发负迁移。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18769v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.18769v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.18616",
+      "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: Inria, CAMUS Team, France; Affiliation: ICube, ICPS Team, France; Affiliation: University of Strasbourg, France",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Attention",
+        "Long Sequence",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.18616"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact critical-leaf particle-to-particle (P2P), rank-r spectral quadrupole (p = 2) far-field corrections (M2P) via Stein's identity, and monopole (p = 0) approximations on negligible clusters. Evaluating N KV sources against G << N queries (d = 128) favors metric-clustered treecodes (P2M + M2P + P2P over BIRCH balls) over spatial octrees or Fast Multipole (M2L) methods. We co-design (i) a zero-padding CSR-packed SoA layout with five CUDA-Graph-safe fused Triton kernels (64-wide Tensor Core tiles, zero host sync) and (ii) a 100% GPU multiblock BIRCH builder/flusher (2.53 us/tok) via matrix-free Cholesky-QR subspace iteration. On RTX 5090, our kernel reaches 1,760 GB/s (98.2% GDDR7 peak) and 7.37x speedup over cuDNN SDPA at 256k context (1.93x-2.00x on untuned H100 NVL). Across Qwen2.5-7B (128k, YaRN) and Llama-3.1-8B (64k RTX 5090; 128k H100 NVL), BIRCH-TC achieves 1.45x end-to-end speedup and 3/3 needle retrieval at 8.4%-8.6% KV bytes (11.6x-11.9x compression, 0.5% P2P tokens). On 128k Llama-3.1-8B, +1.0%-1.2% far-field bytes cuts KL divergence vs. hard pruning by 14.0x-25.6x on RULER (KL = 0.0031 at 8.6% B, 99% Top-1; KL = 0.0007 at 19.5% B, 100% Top-1), avoids a +1.39 PPL collapse on 128k prose (Moby Dick: 12.468 vs. 12.491 exact at 10.2% B), and beats Quest by 5.5x-33x in KL.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.18616v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs"
+      },
+      "source_dates": {
+        "published_at": "2026-12-11T14:51:14Z",
+        "updated_at": "2026-12-11T14:51:14Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.18616v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Long-context decoding is memory-bandwidth bound, and sparse KV eviction degrades fidelity below 15-20% budgets. BIRCH-TC introduces a training-free, GPU-resident treecode KV attention with four-tier multipole far-field approximations, CSR-packed SoA layouts, and CUDA-Graph-safe fused Triton kernels. It achieves 7.37x kernel speedup over cuDNN SDPA at 256k context on RTX 5090 and 1.45x end-to-end speedup at 8.4%-8.6% KV bytes while cutting KL divergence by 14.0x-25.6x over hard pruning.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18616v1"
+          ]
+        },
+        "zh": {
+          "text": "超长序列解码受限于显存带宽，而稀疏KV硬驱逐在低预算下严重损伤精度。BIRCH-TC提出免训练驻留GPU的树码注意力机制，结合四级多极远场近似与兼容CUDA Graph的融合Triton算子。在256k上下文下算子较cuDNN SDPA提速7.37倍，仅需8.4%-8.6%的KV字节即可实现1.45倍端到端加速，KL散度降低14.0-25.6倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18616v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.18616v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.18252",
+      "title": "DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2026,
+      "tags": [
+        "MoE",
+        "Quantization",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.18252"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "The massive parameter count of Mixture-of-Experts (MoE) models makes compression essential, yet existing methods either treat quantization and pruning as disjoint objectives or unify them through weight-space surrogates that break down under rotation and vector quantization, causing catastrophic accuracy degradation. At ultra-low bit widths, which units to prune and how many bits the remaining units receive are one allocation question, not two. Pruning has no independent identity because its cost is a reconstruction error like any other: the error of replacing a unit's weights with zero. We propose DartMoQP, a unified mixed-precision quantization and structured pruning framework at micro-expert granularity: 0-bit enters the candidate set as a regular bitwidth priced in the same proxy-loss space as quantization, and an exact dynamic program allocates the bit budget across micro-experts. The 0-bit price can be measured directly by zeroing or extrapolated from an approximation of the quantization loss; the framework is robust to this choice. Further designs include quantizer-matched sensitivity metrics; as a side benefit, mixed-precision allocation reduces seed-induced PPL variation under TurboQuant's random rotation. Evaluated on five MoE models across 0.5-3 bpw (raw weight bits), DartMoQP achieves state-of-the-art performance; at 1 bpw, average downstream task scores rise from 0.30+ to 0.50+ on multiple models. Code is available at https://github.com/zzningxp/DartMoQ",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.18252v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models"
+      },
+      "source_dates": {
+        "published_at": "2026-12-11T09:54:20Z",
+        "updated_at": "2026-12-11T09:54:20Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.18252v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing MoE compression methods treat quantization and pruning separately or rely on fragile weight-space surrogates that degrade at ultra-low bitwidths. DartMoQP unifies mixed-precision quantization and structured pruning at micro-expert granularity by pricing 0-bit pruning in the same proxy-loss space as quantization via exact dynamic programming. Across five MoE models at 0.5-3 bits per weight, DartMoQP achieves state-of-the-art compression, lifting average downstream scores at 1 bpw from 0.30+ to 0.50+.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18252v1"
+          ]
+        },
+        "zh": {
+          "text": "现有MoE压缩方法割裂量化与剪枝，在极低比特下易出现严重精度坍缩。DartMoQP在微专家粒度统一混合精度量化与结构化剪枝，将0比特剪枝纳入同一代理损失空间并通过精确动态规划分配比特预算。在五种MoE模型0.5-3 bpw测试中刷新SOTA，1 bpw下多个模型下游任务均分从0.30+提升至0.50+。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18252v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.18252v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.18227",
+      "title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Long Sequence",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.18227"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Key-value (KV) cache compression is essential for reducing the persistent memory footprint of long-context large language model inference. However, existing methods either suffer substantial quality degradation under extremely low-bit compression or rely on calibration data and predictor fitting. In this paper, we show that the exact dependency between adjacent-layer KV caches can be decomposed into a weight-derived static mapping and an activation-dependent dynamic mapping. Based on this insight, we propose PrismCache, a training-free predictive KV cache compression framework that separates these two components through the Weight-Derived Base Transform (WBT) and the Chunk-Level Correction (CLC). The WBT derives shared closed-form adjacent-layer predictors solely from model weights to capture the static component. These predictors remain fixed throughout inference. The CLC adapts WBT predictions to activation-dependent variations via a lightweight per-channel diagonal affine correction, while compressing the remaining prediction residuals to capture the dynamic component. Experiments under extremely low-bit settings show that PrismCache reduces WikiText-2 perplexity by about 17\\% and improves LongBench scores by about 11\\% on average compared with representative calibration-free baselines. Meanwhile, PrismCache achieves performance competitive with calibration-based baselines, while requiring neither calibration data nor predictor training.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.18227v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression"
+      },
+      "source_dates": {
+        "published_at": "2026-12-11T09:35:06Z",
+        "updated_at": "2026-12-11T09:35:06Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.18227v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing ultra-low-bit KV cache compression methods suffer severe quality drops or require offline calibration data and predictor training. PrismCache decomposes adjacent-layer KV dependencies into a closed-form Weight-Derived Base Transform from model weights and a lightweight per-channel Chunk-Level Correction with residual compression. Under extremely low-bit settings, this training-free framework reduces WikiText-2 perplexity by 17% and improves LongBench scores by 11% on average over calibration-free baselines.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18227v1"
+          ]
+        },
+        "zh": {
+          "text": "极低比特KV缓存压缩面临质量大幅退化或依赖离线校准数据与预测器训练的痛点。PrismCache将相邻层KV依赖解耦为基于模型权重的闭式静态变换（WBT）与轻量逐通道动态残差修正（CLC），实现免训练预测式压缩。在极低比特设置下，较免校准基线在WikiText-2上降低约17%困惑度，LongBench均分提升约11%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18227v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.18227v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.18209",
+      "title": "Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [
+        "MoE",
+        "Sparse Activation",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.18209"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Mixture-of-Experts (MoE) models offer substantial computational efficiency via sparse activation, but suffer from systematic over-activation. Although fixed Top-K routing imposes a uniform compute budget, the predetermined K is often over-provisioned, leaving several selected experts to contribute negligibly to the final output. Existing training-free methods decide which experts to drop predominantly from the router's gating scores. We argue this signal is insufficient on its own: these scores are optimized for load balancing and stability, not to reflect how much each expert actually contributes to the output. A more faithful criterion is the marginal change in the output induced by skipping an expert, yet this quantity appears intractable, as it depends on the very expert output we seek to avoid computing. We propose CASE (Contribution-Aware Skipping of Experts), a plug-and-play method that estimates this marginal effect via a lightweight local approximation around the layer output. The estimator uses only quantities already available in the forward pass together with a lightweight surrogate for the expert evaluation. It yields an accurate per-activated-expert importance ranking while adding about 2\\% of Full-$K$ expert-projection FLOPs, and is realized as a fused Triton kernel with negligible overhead. Requiring no training, calibration, or model modification, CASE skips 50\\% of exact expert evaluations across 10 math, code, and reasoning benchmarks while retaining 99\\% of full-model accuracy on most models, delivering up to 1.5x end-to-end throughput speedup.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.18209v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs"
+      },
+      "source_dates": {
+        "published_at": "2026-12-11T09:22:13Z",
+        "updated_at": "2026-12-11T09:22:13Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.18209v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Fixed Top-K routing in MoE models causes over-activation, while router gating scores fail to reflect actual expert output contributions. CASE (Contribution-Aware Skipping of Experts) estimates the marginal layer-output change from skipping an expert via a lightweight local surrogate and fused Triton kernel, adding only 2% of Full-K expert-projection FLOPs. Without training or calibration, CASE skips 50% of expert evaluations across 10 benchmarks, retaining 99% accuracy and delivering up to 1.5x throughput speedup.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18209v1"
+          ]
+        },
+        "zh": {
+          "text": "MoE固定Top-K路由存在过激活开销，而门控分数无法真实反映专家对输出的实际贡献。CASE利用前向传播中间量构建轻量局部近似与融合Triton算子，仅增加约2%专家投影计算量即可估计跳过专家的边际输出变化。无需训练或校准，在10项基准上跳过50%专家计算并保持99%精度，端到端吞吐最高提升1.5倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18209v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.18209v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.18101",
+      "title": "CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Affiliation: AMAP, Alibaba Group, Beijing, China {chuhuan.zy,tuolei.wsy,yanzhuang.yz,pengjie.wpj}@alibaba-inc.com",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.18101"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "On mobility and local-service platforms such as AMAP, user-generated photo-and-text notes, physical points of interest, or POIs, and in-store products reflect coupled facets of the same local-life intent. Yet existing retrieval routes separate multimodal content matching from geographic and collaborative signals, leaving these entities disconnected and failing to capture shared experiences across distinct venues or bridge note-to-note and POI-to-note queries. We present CEMA, short for Cross-Entity Multimodal Alignment, a two-stage framework that unifies notes, POIs, and auxiliary product semantics in a shared embedding space. Stage 1 adapts a vision-language backbone through six generative tasks linking note content, venue attributes, spatial cues, and product semantics. Stage 2 trains an independent shared encoder via weighted contrastive alignment over session note clicks, product clicks, and POI navigation paired with structured geographic and category negatives. Daily incremental offline encoding and precomputed neighbor lists enable millisecond identifier-based online retrieval over tens of millions of notes and POIs. Offline experiments across multiple model scales show that CEMA consistently outperforms lexical and pretrained multimodal baselines on both retrieval directions. In an AMAP production A/B test, CEMA delivers statistically significant lifts of 2.94% in card PV_CTR, 2.25% in card UV_CTR, and 2.51% in card clicks per user while improving feed novelty, and has served full production traffic across AMAP homepage discovery feeds for the past three months.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.18101v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP"
+      },
+      "source_dates": {
+        "published_at": "2026-12-11T07:42:42Z",
+        "updated_at": "2026-12-11T07:42:42Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.18101v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Local-service retrieval routes typically separate multimodal note matching from geographic and collaborative POI signals. CEMA (Cross-Entity Multimodal Alignment) unifies notes, POIs, and products via six generative adaptation tasks on a vision-language backbone followed by weighted contrastive alignment with geographic and category negatives for millisecond ID-based retrieval. In AMAP production A/B tests, CEMA delivers +2.94% card PV_CTR, +2.25% UV_CTR, and +2.51% clicks per user.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18101v1"
+          ]
+        },
+        "zh": {
+          "text": "本地生活检索常将多模态内容匹配与地理及协同信号割裂，难以桥接笔记与POI跨实体意图。高德提出两阶段跨实体多模态对齐框架CEMA，先通过六项生成任务适配视觉语言骨干网，再结合结构化地理与类目负样本进行加权对比对齐，支持千万级实体毫秒级检索。全量上线高德首页信息流，卡片PV_CTR提升2.94%，UV_CTR提升2.25%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18101v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.18101v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.18060",
+      "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
+      "collection": "related",
+      "category": "engineering-serving",
+      "affiliation": "Affiliation: Harvard University; Affiliation: University of Chicago; Affiliation: Snowflake AI Research * Equal contribution; Affiliation: University of California, San Diego",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.18060"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "LLM serving engines batch requests on a GPU and cache each request's attention keys and values (KV) so later decode steps can reuse them. Bursty arrivals and unpredictable generation lengths can fill the KV cache midway through decoding, even when the requests fit at admission. Today's engines cannot adapt the KV cache to such a burst. They fix one KV datatype for the whole engine at startup and specialize their decode kernels and CUDA graphs to it, so they can absorb a burst only by preempting running requests, which stalls them. A fixed low-precision cache avoids some preemptions, but it lowers output quality even at light load and can still exceed the decode latency limit due to high arithmetic intensity. We argue that an LLM serving engine should treat the KV datatype as a system primitive that it can change for running requests. We present Downshift, which adapts the KV precision of running requests to memory pressure and decode latency. Its nested INT8 format frees memory blocks in place by dropping low-order bits within one decode step, and its mixed-precision attention kernel keeps decoding the whole batch under the same CUDA graph. As pressure subsides, Downshift writes new KV pages at higher precision. Optional deferred verification uses spare compute to check provisional tokens against the INT8 base. We implement Downshift on vLLM 0.26. Across five models and three workloads on RTX PRO 6000, H100 and H200, Downshift reduces the latency service-level objective (SLO) miss rate by 54% and 89% compared to static FP8 KV and BF16 KV, respectively. On the agentic workload with Qwen3-8B, Downshift cuts the SLO miss rate from 27% with FP8 offloading to 1% under the same host-memory budget. With alternating bursts and light load, Downshift with deferred verification preserves INT8 outputs while meeting the SLO for 99.6% of requests.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.18060v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision"
+      },
+      "source_dates": {
+        "published_at": "2026-12-11T07:00:55Z",
+        "updated_at": "2026-12-11T07:00:55Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.18060v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Static KV cache datatypes in serving engines force request preemptions during traffic bursts or degrade output quality under light load. Downshift dynamically adapts running requests' KV precision using an in-place nested INT8 format and a mixed-precision attention kernel under a single CUDA graph, paired with optional deferred verification. Implemented on vLLM, Downshift reduces latency SLO miss rates by 54% and 89% compared to static FP8 and BF16 KV across H100 and H200 GPUs.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18060v1"
+          ]
+        },
+        "zh": {
+          "text": "推理引擎固定KV缓存精度在突发流量下易触发请求抢占停顿，全程低精度则会损失轻载生成质量。Downshift利用嵌套INT8格式在单解码步内原地释放低位显存，配合单一CUDA Graph下的混合精度注意力算子动态调节运行中请求的KV精度。基于vLLM实现后，较静态FP8和BF16分别降低54%和89%的延迟SLO违约率。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.18060v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.18060v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.17676",
+      "title": "Fix the Code, Tune the Gain: A Gain--Shape Family for Embedding Quantization",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Affiliation: Elastic",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.17676"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Gain-shape quantizers compress an embedding into a discrete code for its direction and a scalar gain for its magnitude. Existing methods fix the gain in advance, with arguments about the reconstruction: the projection gain minimizes the mean-squared reconstruction error, the stored norm preserves the vector's length, and the unbiased gain of DRIVE and RaBitQ removes the bias of inner-product estimates. None of these criteria targets recall, the quantity that matters in retrieval. We show that these gains are members of a single one-parameter family, obtained by minimizing an anisotropic loss whose weight $λ\\in[0,1]$ trades the error parallel to the vector against the orthogonal error. For every $λ$, the best code is the same: the cosine-optimal code that RaBitQ already uses. RaBitQ's quantizer is therefore the $λ\\to 0$ end of the family, the projection gain is the $λ= 1$ end, and the stored norm lies between them. Because the code does not depend on $λ$, it can be computed once and the gain moved along the family afterwards. The same family describes Lucene's Optimized Scalar Quantizer (OSQ), which minimizes the same loss but ties its rounding thresholds to its scale, so that changing $λ$ moves its code as well as its gain. On 16 embedding datasets of the VIBE benchmark, with up to 21 million vectors, fixing the code and tuning the gain matches OSQ at one bit and is ahead of it at two bits on all 16 datasets, by $1.6$ points of recall@10 on average (significantly on 14). Most datasets prefer gains near the unbiased gain, which RaBitQ uses, but at one bit several prefer a gain between the unbiased and the stored-norm gains, which beats RaBitQ's gain by up to $1.9$ points and every gain used in the literature by up to $1.5$.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.17676v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "Fix the Code, Tune the Gain: A Gain--Shape Family for Embedding Quantization"
+      },
+      "source_dates": {
+        "published_at": "2026-12-10T21:09:32Z",
+        "updated_at": "2026-12-10T21:09:32Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.17676v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing gain-shape embedding quantizers fix scalar gains using reconstruction or unbiased inner-product criteria without directly optimizing retrieval recall. This paper proves that RaBitQ, projection gain, and stored norm belong to a single anisotropic loss family sharing the identical cosine-optimal discrete code, enabling one-time encoding and post-hoc gain tuning. Across 16 VIBE datasets up to 21M vectors, post-hoc gain tuning beats Lucene's OSQ at 2 bits by 1.6 recall@10 points on average and surpasses RaBitQ at 1 bit by up to 1.9 points.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.17676v1"
+          ]
+        },
+        "zh": {
+          "text": "现有增益-形状向量量化器预先固定标量增益以最小化重构误差，未直接针对检索召回率优化。本文证明投影增益、存储范数与RaBitQ同属单参数各向异性损失族且共享同一余弦最优离散码，支持一次编码后动态调优增益。在最高2100万向量的16个VIBE数据集上，2比特Recall@10平均超越OSQ 1.6个百分点，1比特最高超越RaBitQ 1.9个百分点。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.17676v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.17676v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.17664",
+      "title": "Configuring Project-then-Quantize Embedding Compression: An Exact Distortion-Rate Law and Recall Prediction",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Affiliation: Elastic",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.17664"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Embeddings for vector search are often compressed by projecting them onto a principal subspace, rotating, and quantizing each coordinate with a few bits. In deployments, the number of dimensions, the bits per dimension, the subspace, and the number of candidates to rerank are set by rules of thumb; in published evaluations, by sweeping configurations and measuring recall on each, which requires encoding the database once per configuration. We show that, averaged over a random rotation, the reconstruction error of every such encoder is exactly $2(1 - \\barρ) + \\barρ\\,c$ for any data, where $\\barρ$ is the average norm of the projected data and $c$ depends only on the codebook through its dimension and bitrate. For a principal subspace, the spectrum gives $\\barρ$ up to a small remainder, so one eigendecomposition predicts the distortion of every configuration, with a median error of $0.3\\%$ on sixteen embedding datasets and no fitted parameter, and orders the configurations by recall. For every bitrate and codebook, PCA minimizes the distortion among all subspaces up to a gap that is computable before quantizing ($0.3\\%$ of the distortion in the median configuration). Finally, we step from distortion to retrieval: from the exact distribution of each candidate's score error, we derive a training-free recall estimator. Its estimates are within $0.6$ percentage points of the measured recall on average, in configurations with a recall of at least $80\\%$. This accuracy makes it possible to find the smallest configuration, in code bits, that reaches a target recall from a small sample of queries and without quantizing the database.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.17664v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "Configuring Project-then-Quantize Embedding Compression: An Exact Distortion-Rate Law and Recall Prediction"
+      },
+      "source_dates": {
+        "published_at": "2026-12-10T21:02:10Z",
+        "updated_at": "2026-12-10T21:02:10Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.17664v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Configuring subspace projection, random rotation, and bitwidth for vector search compression typically requires exhaustive database re-encoding sweeps. This paper derives an exact parameter-free distortion-rate law from a single eigendecomposition and builds a training-free recall estimator from candidate score error distributions. Across 16 embedding datasets, it predicts distortion with 0.3% median error and estimates recall within 0.6 percentage points on average, identifying minimal-bit configurations without quantizing the database.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.17664v1"
+          ]
+        },
+        "zh": {
+          "text": "向量检索中投影降维与旋转量化的维度及比特配置通常依赖耗时的数据集重复编码网格搜索。本文推导出精确的无参数率失真定律，仅需一次特征分解即可预测任意配置失真度（中位误差0.3%），并从候选打分误差分布导出免训练召回率估计器。在16个数据集上召回率平均预测误差仅0.6个百分点，无需量化全库即可定位达标最小比特配置。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.17664v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.17664v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.17611",
+      "title": "Factorizing Sequences for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: University of California, San Diego; Affiliation: University of Minnesota, Twin Cities",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.17611"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "A user who buys a camp stove often buys a pot next, yet a typical generative recommender trained on such purchases can still recommend other stoves. The recommender fails because the semantic ID (SID) it generates for each item is fixed from that item's content before training, so items that could substitute for each other share an SID prefix. To change which items share a prefix, interaction sequences must shape the SID of the generated item, and even then a shared prefix is symmetric and cannot record which item comes next. We therefore introduce PAIR, which factorizes the sequence. Which items are used together shapes the SID, and which item comes next shapes the ranking. The tokenizer of PAIR, PairCode, gives items used together the same first token, learned from consecutive pairs counted in either order. PAIR then re-ranks the decoded candidates with the direction of those pairs. Because the first token pools evidence across the items that share it, older history items can be represented by their first token alone, which further improves accuracy. On three datasets, PAIR improves NDCG@10 by 5.0% to 15.1% over the strongest baseline, with the largest gains on rare items.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.17611v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "Factorizing Sequences for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-10T20:00:08Z",
+        "updated_at": "2026-12-10T20:00:08Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.17611v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Content-derived static Semantic IDs assign shared prefixes to substitutable items and fail to capture asymmetric sequential transitions in generative recommendation. PAIR factorizes sequential modeling by learning PairCode tokenizers that assign identical first tokens to co-used items while re-ranking decoded candidates using transition directionality, allowing older history items to be compressed to their first token. Across three datasets, PAIR improves NDCG@10 by 5.0% to 15.1% over the strongest baseline, with the largest gains on rare items.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.17611v1"
+          ]
+        },
+        "zh": {
+          "text": "传统静态内容Semantic ID使可替代物品共享前缀，难以捕捉互补共现与非对称顺序转移。PAIR对序列进行解耦：通过PairCode分词器为共现物品分配相同首Token以支持远期历史单Token压缩，再利用序列转移方向对解码候选重排。在三个数据集上NDCG@10较最强基线提升5.0%至15.1%，长尾稀有物品收益尤为显著。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.17611v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.17611v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2611.41578",
+      "title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: University of Electronic Science and Technology of China , Chengdu , China",
+      "venue": "KDD",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.41578"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress. However, existing LLM-based methods often overlook POI categories as direct carriers of user mobility intents and neglect collaborative semantics between users and POIs, leading to a disconnect between users' mobility intents and their behavioral patterns. To address this issue, we propose AlignGPR, a progressive collaborative-semantic aligned framework for LLM-based generative POI recommendation, which captures the deep semantic association of POI category $\\rightarrow$ mobility intent $\\rightarrow$ behavioral pattern. AlignGPR introduces Dual Category-Collaborative Tokenization to encode category knowledge and collaborative signals into POI and user semantic identifiers (SIDs) via residual quantization. The resulting SID prefixes largely preserve category semantics, while collaborative signals enable fine-grained discrimination for autoregressive generation from user intent to specific POIs. AlignGPR further introduces Progressive Multi-level LLM Alignment, which extends the LLM vocabulary with SIDs and progressively aligns the LLM through concept-level index-language grounding, knowledge-level trajectory preference understanding, and task-level generative POI prediction. Experiments on three real-world datasets show that AlignGPR consistently outperforms the strongest baseline, improving MRR by up to 15.99% with only supervised fine-tuning on a 1.5B LLM.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2611.41578v4",
+        "source_version": "v4",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-11-30T16:37:47Z",
+        "updated_at": "2026-12-10T20:05:26Z",
+        "source_version": "v4",
+        "source_url": "https://arxiv.org/abs/2611.41578v4",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "LLM-based generative POI recommenders often overlook category-driven mobility intents and user-POI collaborative semantics. AlignGPR introduces Dual Category-Collaborative Tokenization via residual quantization to preserve category prefixes and fine-grained collaborative discrimination in Semantic IDs, coupled with Progressive Multi-level LLM Alignment. Using supervised fine-tuning on a 1.5B LLM across three real-world datasets, AlignGPR improves MRR by up to 15.99% over the strongest baseline.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.41578v4"
+          ]
+        },
+        "zh": {
+          "text": "现有LLM生成式POI推荐常忽略POI类目承载的移动意图及用户-POI协同语义。AlignGPR提出双类目-协同残差量化分词构建Semantic ID，使前缀保留类目语义并融合协同区分度，配合三阶段渐进式多层级LLM对齐训练。在1.5B模型上仅需监督微调，即可在三个真实数据集上将MRR较最强基线最高提升15.99%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2611.41578v4"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2611.41578v4"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.17464",
+      "title": "MaLaCo: Masked Latent Completion for Efficient Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.17464"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Semantic-ID (SID) recommenders retrieve items by generating short discrete identifiers, but masked-diffusion decoding repeatedly processes every beam hypothesis through the full history backbone. We introduce masked latent completion (MaLaCo), which factorizes retrieval into a single bidirectional history-completion pass followed by trie-constrained SID generation with a small autoregressive head. Beam-dependent computation is therefore confined to the head. On one A100, at beam width 50, MaLaCo reduces amortized generation cost from $13.097$ to $0.526$ ms/query at batch $20$ ($24.9 \\times $) and single-request latency from $24.453$ to $9.984$ ms ($2.4 \\times $), despite a higher total parameter count relative to LLaDA-Rec, a leading generative retrieval baseline. Across four datasets, MaLaCo improves Recall@$k$ over LLaDA-Rec at every reported cutoff \\(k\\geq10\\), with larger gains at deeper cutoffs. It trades Recall@1 for stronger deep recall on Industrial & Scientific, Musical Instruments, and Video Games, while also improving Recall@1 on Arts, Crafts & Sewing. We further introduce a collision-aware SID construction pipeline combining balanced residual quantization, last-level deduplication, learned candidate refinement, and catalog-level assignment. Across all four catalogs, it reduces the excess-collision rate from \\(18.12\\%\\)--\\(31.04\\%\\) to at most \\(0.0122\\%\\). On an item-arrival partition of Arts, the method inserts the newest quarter of the catalog without changing existing identifiers or introducing new collisions. After recommender retraining, the extended vocabulary obtains \\(0.04526\\) Recall@10 versus \\(0.04598\\) after complete vocabulary refitting, a $1.6\\%$ relative shortfall. Together, these results position MaLaCo as an efficient, high-recall candidate generator with collision-aware and stably extensible semantic identifiers.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.17464v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "MaLaCo: Masked Latent Completion for Efficient Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-09-29T05:29:08Z",
+        "updated_at": "2026-09-29T05:29:08Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.17464v1",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Masked-diffusion Semantic-ID recommenders suffer high latency by repeatedly running every beam hypothesis through the full history backbone, alongside severe ID collisions. MaLaCo decouples retrieval into a single bidirectional history-completion pass and a lightweight trie-constrained autoregressive head, paired with a collision-aware balanced residual quantization pipeline that cuts excess collisions from 18.12%-31.04% to under 0.0122%. On an A100 at beam width 50, MaLaCo achieves 24.9x amortized generation speedup (0.526 ms/query) and 2.4x lower single-request latency while improving Recall@k (k>=10) over LLaDA-Rec.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.17464v1"
+          ]
+        },
+        "zh": {
+          "text": "掩码扩散生成式推荐需将所有Beam假设重复送入历史主干网络导致高延迟，且易发生SID冲突。MaLaCo将检索解耦为单次双向历史隐状态补全与轻量Trie约束自回归头，并提出冲突感知均衡残差量化管线将超额冲突率从18.12%-31.04%降至0.0122%以下。在A100上Beam=50时均摊生成提速24.9倍（0.526 ms/query），单请求延迟降低2.4倍，且Recall@k(k>=10)全面超越LLaDA-Rec。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.17464v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.17464v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2605.17267",
+      "title": "RAGR: Review-Augmented Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Dalian University of Technology , Dalian , China; Affiliation: City University of Hong Kong , Hong Kong , China",
+      "venue": "WSDM",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2605.17267"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sequential recommendation (SR) is traditionally formulated as next-item prediction over chronological interactions. Although recent generative recommendation (GR) methods introduce semantic IDs, autoregressive decoding, and unified token spaces, they largely inherit this item-only assumption. We argue that this design constitutes a structural bottleneck, because user decision-making is not purely behavioral: while item interactions reveal what users choose, review feedback often explains why they choose it by exposing latent evaluative factors. Motivated by this, we propose Review-Augmented Generative Recommendation (RAGR), a framework integrating reviews directly into the generative user sequence rather than treating them as auxiliary side information. Specifically, Review-Augmented User Sequence Modeling chronologically interleaves item and review semantic IDs into a mixed behavioral-semantic sequence, enabling review token to participate directly in autoregressive next-token generation. To preserve the recommendation objective, an Item-Centric Task Generation Alignment strategy based on direct preference optimization (DPO) encourages the model to favor item tokens over review tokens at prediction positions. Experiments on three real-world datasets demonstrate consistent, significant gains over strong GR backbones. Code is available at https://github.com/Applied-Machine-Learning-Lab/WSDM2027_RAGR.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2605.17267v4",
+        "source_version": "v4",
+        "retrieved_at": "2026-12-14T16:18:00Z",
+        "license": null,
+        "source_title": "RAGR: Review-Augmented Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-05-17T05:21:23Z",
+        "updated_at": "2026-12-11T03:33:00Z",
+        "source_version": "v4",
+        "source_url": "https://arxiv.org/abs/2605.17267v4",
+        "verified_at": "2026-12-14T16:18:00Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Generative sequential recommenders typically model item-only chronological Semantic IDs, omitting explicit evaluative rationales contained in user reviews. RAGR (Review-Augmented Generative Recommendation) chronologically interleaves item and review Semantic IDs into a unified autoregressive sequence and applies a DPO-based Item-Centric Task Generation Alignment strategy to prioritize item tokens at prediction steps. Experiments across three real-world datasets demonstrate consistent, statistically significant accuracy gains over strong generative recommendation backbones.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2605.17267v4"
+          ]
+        },
+        "zh": {
+          "text": "现有生成式序列推荐通常仅建模纯物品交互序列，忽略了用户评论中蕴含的决策归因语义。RAGR将物品与评论的Semantic ID按时间顺序交织构建混合行为-语义序列进行统一自回归生成，并引入基于DPO的物品中心任务对齐策略确保预测位优先生成物品Token。在三个真实数据集上较主流生成式推荐基线取得一致显著提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-15",
+          "source_urls": [
+            "https://arxiv.org/abs/2605.17267v4"
+          ]
+        }
+      },
+      "added_at": "2026-12-14T16:18:00Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2605.17267v4"
       },
       "change_history": [],
       "reading_tier": null

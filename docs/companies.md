@@ -8,7 +8,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [Meta](#company-meta) (75)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
-- [Alibaba](#company-alibaba) (78)
+- [Alibaba](#company-alibaba) (79)
 - [Meituan](#company-meituan) (18)
 - [Tencent](#company-tencent) (46)
 - [Google](#company-google) (30)
@@ -202,7 +202,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](related/engineering-serving.md#paper-2611-23910) · 2026 · Related
 - [HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation](related/knowledge-distillation-compression.md#paper-2611-29094) · 2026 · Related
 - [Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation](related/generative-recommendation.md#paper-2611-37093) · 2026 · Related
-- [Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders](related/other.md#paper-2612-04678) · 2026 · Related
+- [Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders](related/other.md#paper-2612-04678) · 2027 · Related
 - [RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling](related/other.md#paper-2612-15876) · 2026 · Related
 
 <a id="company-bytedance-tiktok"></a>
@@ -319,12 +319,13 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search](related/retrieval-reranking-scaling.md#paper-2611-28645) · 2027 · Related
 - [LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-32590) · 2026 · Core
 - [DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-35395) · 2026 · Core
-- [From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search](related/retrieval-reranking-scaling.md#paper-2611-35508) · 2026 · Related
+- [From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search](related/retrieval-reranking-scaling.md#paper-2611-35508) · 2027 · Related
 - [OmniPreRank: Progressive Computation Reuse for Pre-Ranking as a Step towards Unified Ranking](topics/efficiency-deployment.md#paper-2611-40289) · 2026 · Core
 - [BAD: Backtracking Autoregressive Decoding in Generative Recommendation](related/generative-recommendation.md#paper-2612-07775) · 2026 · Related
 - [LTV-GPT: A Generative Framework for Any-Horizon Customer Lifetime Value Prediction](related/generative-recommendation.md#paper-2612-11153) · 2027 · Related
 - [IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search](related/generative-recommendation.md#paper-2611-22788) · 2027 · Related
 - [MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment](related/retrieval-reranking-scaling.md#paper-2609-12842) · 2026 · Related
+- [CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP](related/retrieval-reranking-scaling.md#paper-2612-18101) · 2026 · Related
 
 <a id="company-meituan"></a>
 
@@ -347,7 +348,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation](related/architecture-innovations-beyond-recommendation.md#paper-2611-34276) · 2026 · Related
 - [MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services](related/generative-recommendation.md#paper-2611-36946) · 2026 · Related
 - [Grouped Mixture-of-Experts](related/architecture-innovations-beyond-recommendation.md#paper-2611-36205) · 2026 · Related
-- [Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking](related/retrieval-reranking-scaling.md#paper-2612-02056) · 2026 · Related
+- [Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking](related/retrieval-reranking-scaling.md#paper-2612-02056) · 2027 · Related
 
 <a id="company-tencent"></a>
 
@@ -395,7 +396,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Scenario- and Value-Aware Model Scaling for Ad Ranking on Heterogeneous Traffic](topics/efficiency-deployment.md#paper-2612-00834) · 2026 · Core
 - [Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation](related/generative-recommendation.md#paper-2612-01649) · 2026 · Related
 - [Yuanbao-Reranker v1.5: Joint Pruning of FFN Width, Attention Heads, and Layer](related/retrieval-reranking-scaling.md#paper-2612-01429) · 2026 · Related
-- [RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation](topics/scalable-architecture.md#paper-2612-04890) · 2026 · Core
+- [RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation](topics/scalable-architecture.md#paper-2612-04890) · 2027 · Core
 - [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2612-05921) · 2026 · Related
 - [More Than a Match: State-Informed Attention for Unified Ranking](topics/unified-feature-sequence-modeling.md#paper-2612-10205) · 2026 · Core
 - [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](topics/efficiency-deployment.md#paper-2612-13790) · 2026 · Core
@@ -505,8 +506,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [From Tokens to Behaviors: Rethinking Generative Recommendation for User Trajectory Prediction](related/generative-recommendation.md#paper-2611-16159) · 2026 · Related
 - [Exploration of Reinforcement Learning in Generative Recommendation Models](related/generative-recommendation.md#paper-2611-19742) · 2026 · Related
 - [AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling](related/architecture-innovations-beyond-recommendation.md#paper-2611-26106) · 2026 · Related
-- [Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs](related/knowledge-distillation-compression.md#paper-2612-03849) · 2026 · Related
-- [Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation](related/generative-recommendation.md#paper-2612-04884) · 2026 · Related
+- [Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs](related/knowledge-distillation-compression.md#paper-2612-03849) · 2027 · Related
+- [Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation](related/generative-recommendation.md#paper-2612-04884) · 2027 · Related
 - [LiveCast: Probabilistic Future-State Forecasting for Survival-Based Watch-Time Prediction](related/other.md#paper-2612-11107) · 2026 · Related
 - [Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation](related/generative-recommendation.md#paper-2611-36031) · 2027 · Related
 
@@ -552,7 +553,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [PRIME: Frequency-Aware Unified Pruning and Merging for MoE Compression](related/architecture-innovations-beyond-recommendation.md#paper-2610-13982) · 2026 · Related
 - [Multi-View Latent MoE: Letting Every Router Shape Expert Computation](related/architecture-innovations-beyond-recommendation.md#paper-2610-40577) · 2026 · Related
 - [Rethinking Latent Reasoning for Generative Recommendation: Beyond Teacher-Generated CoT and Recurrent Hidden-State Feedback](related/generative-recommendation.md#paper-2611-09006) · 2026 · Related
-- [Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval](related/retrieval-reranking-scaling.md#paper-2612-05551) · 2026 · Related
+- [Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval](related/retrieval-reranking-scaling.md#paper-2612-05551) · 2027 · Related
 
 <a id="company-shopee"></a>
 
@@ -970,7 +971,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [PACERec: Progressive Adaptation of LLM Item Embeddings with Collaborative Evidence for Recommendation](related/long-sequence-modeling.md#paper-2611-03068) · 2026 · Related
 - [Numerical Embeddings for CTR Prediction: A Taxonomy, Unified Benchmark, and Open-Source FuxiCTR Extension](related/other.md#paper-2611-01090) · 2026 · Related
 - [Where Beam Search Loses Top-Ranked Items:First-Step Coverage in Generative Recommendation](related/generative-recommendation.md#paper-2611-01072) · 2026 · Related
-- [Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation](related/generative-recommendation.md#paper-2612-01219) · 2026 · Related
+- [Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation](related/generative-recommendation.md#paper-2612-01219) · 2027 · Related
 
 <a id="company-d-matrix"></a>
 

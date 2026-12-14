@@ -6,7 +6,7 @@
 
 Systems, serving infrastructure and hardware-aware optimization.
 
-55 papers · Updated 2026-12-14
+56 papers · Updated 2026-12-15
 
 <a id="paper-2510-18239"></a>
 
@@ -227,3 +227,7 @@ Systems, serving infrastructure and hardware-aware optimization.
 <a id="paper-2612-12029"></a>
 
 - **Rearchitecting the KV Cache for On-CPU LLM Serving**: Prefix-cached Key-Value (KV) serving on CPUs suffers from low memory read bandwidth, redundant prefix reads in existing attention kernels, and runtime type-conversion overhead for quantized caches. TileKV shares single prefix reads across hit-request attention computations, stores KV in native INT8 for direct Intel AMX matrix multiplication, and schedules steps via predicted KV read latency. Implemented in vLLM, TileKV improves CPU serving goodput by up to 48.3x. — [Paper](https://arxiv.org/abs/2612.12029) (Affiliation: Yonsei University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-18060"></a>
+
+- **Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision**: Static KV cache datatypes in serving engines force request preemptions during traffic bursts or degrade output quality under light load. Downshift dynamically adapts running requests' KV precision using an in-place nested INT8 format and a mixed-precision attention kernel under a single CUDA graph, paired with optional deferred verification. Implemented on vLLM, Downshift reduces latency SLO miss rates by 54% and 89% compared to static FP8 and BF16 KV across H100 and H200 GPUs. — [Paper](https://arxiv.org/abs/2612.18060) (Affiliation: Harvard University; Affiliation: University of Chicago; Affiliation: Snowflake AI Research * Equal contribution; Affiliation: University of California, San Diego · arXiv 2026). Reading priority: Unrated.

@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-81 papers · Updated 2026-12-14
+84 papers · Updated 2026-12-15
 
 <a id="paper-2603-04816"></a>
 
@@ -286,7 +286,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 
 <a id="paper-2611-35508"></a>
 
-- **From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search**: This industrial visual reranker distills search and filter behavior into a product encoder that needs only product content at serving time. A retrieval-augmented vision-language model reads query attributes in the same catalog schema; an offline ranking policy weighs attribute agreement by intent. On the disclosed e-commerce platform, human-judged top-1 exact match improved by 5.54 points; online transactions and GMV rose 2.16% and 4.11%. The reusable idea is training from privileged behavior signals without requiring them in serving. — [Paper](https://arxiv.org/abs/2611.35508) (Taobao & Tmall Group of Alibaba · arXiv 2026). Reading priority: Unrated.
+- **From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search**: This industrial visual reranker distills search and filter behavior into a product encoder that needs only product content at serving time. A retrieval-augmented vision-language model reads query attributes in the same catalog schema; an offline ranking policy weighs attribute agreement by intent. On the disclosed e-commerce platform, human-judged top-1 exact match improved by 5.54 points; online transactions and GMV rose 2.16% and 4.11%. The reusable idea is training from privileged behavior signals without requiring them in serving. — [Paper](https://arxiv.org/abs/2611.35508) (Taobao & Tmall Group of Alibaba · WSDM 2027). Reading priority: Unrated.
 
 <a id="paper-2612-00706"></a>
 
@@ -314,11 +314,11 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 
 <a id="paper-2612-02056"></a>
 
-- **Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking**: GloP groups candidates by query during training and combines RankNet preferences with token cross-entropy, then deploys independent pointwise scoring. Across three backbones on BEIR, BRIGHT and TREC-DL it improves ranking while preserving pointwise inference efficiency; as an added objective it improves 11 of 12 aggregate results for already fine-tuned rerankers. It shows how cross-candidate supervision can be separated from deployment-time listwise computation. — [Paper](https://arxiv.org/abs/2612.02056) (Meituan · arXiv 2026). Reading priority: Unrated.
+- **Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking**: GloP groups candidates by query during training and combines RankNet preferences with token cross-entropy, then deploys independent pointwise scoring. Across three backbones on BEIR, BRIGHT and TREC-DL it improves ranking while preserving pointwise inference efficiency; as an added objective it improves 11 of 12 aggregate results for already fine-tuned rerankers. It shows how cross-candidate supervision can be separated from deployment-time listwise computation. — [Paper](https://arxiv.org/abs/2612.02056) (Meituan · AAAI 2027). Reading priority: Unrated.
 
 <a id="paper-2612-05551"></a>
 
-- **Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval**: This study models dense-retrieval scaling under a fixed index-memory budget by jointly accounting for embedding width and numerical precision. Effective capacity and a low-bit distortion floor explain why wider embeddings need not be memory-optimal. Experiments examine budget allocation and transfer across domains and corpus sizes. It informs retrieval-stage capacity planning, rather than establishing a CTR scaling law. — [Paper](https://arxiv.org/abs/2612.05551) (Nanjing University; Nanjing University of Finance & Economics; Baidu Inc. · arXiv 2026). Reading priority: Unrated.
+- **Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval**: This study models dense-retrieval scaling under a fixed index-memory budget by jointly accounting for embedding width and numerical precision. Effective capacity and a low-bit distortion floor explain why wider embeddings need not be memory-optimal. Experiments examine budget allocation and transfer across domains and corpus sizes. It informs retrieval-stage capacity planning, rather than establishing a CTR scaling law. — [Paper](https://arxiv.org/abs/2612.05551) (Nanjing University; Nanjing University of Finance & Economics; Baidu Inc. · AAAI 2027). Reading priority: Unrated.
 
 <a id="paper-2612-08068"></a>
 
@@ -331,3 +331,15 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2609-12842"></a>
 
 - **MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment**: Multi-interest retrieval often assigns multiple clicked items from one request to the same user interest vector, causing interest collapse. Multi-Interest Recommendation via Multi-positive Exclusive Assignment (MIMA) encodes user history with a causal Transformer decoder, applies Hungarian matching during training for exclusive positive-to-interest assignment, and routes channel scores during inference. MIMA outperforms baselines across four datasets and increases transaction count and amount in online A/B tests. — [Paper](https://arxiv.org/abs/2609.12842) (Affiliation: Alibaba International Digital Commerce Group , Beijing, China; Affiliation:; Affiliation: alin.fal@alibaba-inc.com, maoxingyuan.mxy@alibaba-inc.com, nsc383441@alibaba-inc.com, sichu.zjf@alibaba-inc.com yanwei.xy@alibaba-inc.com, jianan.yjn@alibaba-inc.com, luotao.lt@alibaba-inc.com, yuanhan@alibaba-inc.com · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-18101"></a>
+
+- **CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP**: Local-service retrieval routes typically separate multimodal note matching from geographic and collaborative POI signals. CEMA (Cross-Entity Multimodal Alignment) unifies notes, POIs, and products via six generative adaptation tasks on a vision-language backbone followed by weighted contrastive alignment with geographic and category negatives for millisecond ID-based retrieval. In AMAP production A/B tests, CEMA delivers +2.94% card PV_CTR, +2.25% UV_CTR, and +2.51% clicks per user. — [Paper](https://arxiv.org/abs/2612.18101) (Affiliation: AMAP, Alibaba Group, Beijing, China {chuhuan.zy,tuolei.wsy,yanzhuang.yz,pengjie.wpj}@alibaba-inc.com · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-17676"></a>
+
+- **Fix the Code, Tune the Gain: A Gain--Shape Family for Embedding Quantization**: Existing gain-shape embedding quantizers fix scalar gains using reconstruction or unbiased inner-product criteria without directly optimizing retrieval recall. This paper proves that RaBitQ, projection gain, and stored norm belong to a single anisotropic loss family sharing the identical cosine-optimal discrete code, enabling one-time encoding and post-hoc gain tuning. Across 16 VIBE datasets up to 21M vectors, post-hoc gain tuning beats Lucene's OSQ at 2 bits by 1.6 recall@10 points on average and surpasses RaBitQ at 1 bit by up to 1.9 points. — [Paper](https://arxiv.org/abs/2612.17676) (Affiliation: Elastic · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-17664"></a>
+
+- **Configuring Project-then-Quantize Embedding Compression: An Exact Distortion-Rate Law and Recall Prediction**: Configuring subspace projection, random rotation, and bitwidth for vector search compression typically requires exhaustive database re-encoding sweeps. This paper derives an exact parameter-free distortion-rate law from a single eigendecomposition and builds a training-free recall estimator from candidate score error distributions. Across 16 embedding datasets, it predicts distortion with 0.3% median error and estimates recall within 0.6 percentage points on average, identifying minimal-bit configurations without quantizing the database. — [Paper](https://arxiv.org/abs/2612.17664) (Affiliation: Elastic · arXiv 2026). Reading priority: Unrated.

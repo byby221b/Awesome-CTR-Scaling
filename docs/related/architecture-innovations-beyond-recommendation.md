@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-435 papers · Updated 2026-12-14
+435 papers · Updated 2026-12-15
 
 <a id="paper-2606-16825"></a>
 
@@ -1682,7 +1682,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2612-01990"></a>
 
-- **RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding**: RIVET derives sparse draft paths from an MoE model without training: verifier history selects FFN layers to skip, router statistics allocate expert budgets, and router scores choose experts. The full target model verifies drafts with the standard speculative acceptance rule, preserving its output distribution. End-to-end speedup reaches 1.55× over vanilla MoE autoregressive decoding on the evaluated generation tasks. This suggests adaptive compute allocation for generative serving; recommendation-specific latency and quality are not evaluated. — [Paper](https://arxiv.org/abs/2612.01990) (University of Electronic Science and Technology of China; South China University of Technology · arXiv 2026). Reading priority: Unrated.
+- **RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding**: RIVET derives sparse draft paths from an MoE model without training: verifier history selects FFN layers to skip, router statistics allocate expert budgets, and router scores choose experts. The full target model verifies drafts with the standard speculative acceptance rule, preserving its output distribution. End-to-end speedup reaches 1.55× over vanilla MoE autoregressive decoding on the evaluated generation tasks. This suggests adaptive compute allocation for generative serving; recommendation-specific latency and quality are not evaluated. — [Paper](https://arxiv.org/abs/2612.01990) (University of Electronic Science and Technology of China; South China University of Technology · AAAI 2027). Reading priority: Unrated.
 
 <a id="paper-2612-02368"></a>
 
