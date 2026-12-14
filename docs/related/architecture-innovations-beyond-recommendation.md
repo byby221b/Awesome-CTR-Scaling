@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-435 papers · Updated 2026-12-12
+435 papers · Updated 2026-12-14
 
 <a id="paper-2606-16825"></a>
 
@@ -1386,7 +1386,7 @@ Transferable ideas from general-purpose model architecture research.
 
 <a id="paper-2611-19446"></a>
 
-- **Architectures and KV Replay for Depth-Recurrent Language Models**: This work studies the KV-memory cost of repeatedly applying shared language-model blocks. It compares looped hybrids with recurrent mixers and attention anchors, dedicated recurrent workspaces, and training with KV replay across selected recurrence iterations. Results indicate that hybrid quality depends on mixer choice and sufficiently frequent attention anchors; replay can share KV states while retaining performance close to separately cached looped Transformers. It offers a cache-aware path for exploring depth recurrence in recommendation, without claiming validated CTR gains. — [Paper](https://arxiv.org/abs/2611.19446) (arXiv 2026). Reading priority: Unrated.
+- **Architectures and KV Replay for Depth-Recurrent Language Models**: This work studies the KV-memory cost of repeatedly applying shared language-model blocks. It compares looped hybrids with recurrent mixers and attention anchors, dedicated recurrent workspaces, and training with KV replay across selected recurrence iterations. Results indicate that hybrid quality depends on mixer choice and sufficiently frequent attention anchors; replay can share KV states while retaining performance close to separately cached looped Transformers. It offers a cache-aware path for exploring depth recurrence in recommendation, without claiming validated CTR gains. — [Paper](https://arxiv.org/abs/2611.19446) (NeurIPS (Workshop) 2026). Reading priority: Unrated.
 
 <a id="paper-2611-15291"></a>
 

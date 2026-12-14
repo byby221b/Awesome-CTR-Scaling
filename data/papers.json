@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-12",
+    "updated": "2026-12-14",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -57064,8 +57064,8 @@
       "collection": "related",
       "category": "knowledge-distillation-compression",
       "affiliation": "Zhejiang University; Huawei Technologies Co., Ltd.",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -57115,7 +57115,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.18244"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T01:38:06Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.18244v2"
+        },
+        {
+          "at": "2026-12-14T01:38:06Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.18244v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -59088,7 +59105,7 @@
       "collection": "related",
       "category": "architecture-innovations-beyond-recommendation",
       "affiliation": "",
-      "venue": "arXiv",
+      "venue": "NeurIPS (Workshop)",
       "year": 2026,
       "tags": [],
       "links": [
@@ -59139,7 +59156,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.19446"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T01:38:06Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.19446v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -60147,7 +60173,7 @@
       "collection": "related",
       "category": "engineering-serving",
       "affiliation": "Meta",
-      "venue": "arXiv",
+      "venue": "NeurIPS (Workshop)",
       "year": 2026,
       "tags": [],
       "links": [
@@ -60198,7 +60224,16 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.23910"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T01:38:06Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.23910v2"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -61047,8 +61082,8 @@
       "collection": "core",
       "category": "scalable-architecture",
       "affiliation": "AI VK; Lomonosov Moscow State University",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [
         "Architecture",
         "Feature Interaction",
@@ -61102,7 +61137,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.27514"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T01:38:06Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.27514v1"
+        },
+        {
+          "at": "2026-12-14T01:38:06Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.27514v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -61471,8 +61523,8 @@
       "collection": "related",
       "category": "retrieval-reranking-scaling",
       "affiliation": "Alibaba; Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences; University of Amsterdam",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -61522,7 +61574,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.28645"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T01:38:06Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.28645v1"
+        },
+        {
+          "at": "2026-12-14T01:38:06Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.28645v1"
+        }
+      ],
       "reading_tier": null
     },
     {
@@ -62533,8 +62602,8 @@
       "collection": "related",
       "category": "other",
       "affiliation": "KAIST",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -62584,7 +62653,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2611.31951"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-14T01:38:06Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.31951v1"
+        },
+        {
+          "at": "2026-12-14T01:38:06Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2611.31951v1"
+        }
+      ],
       "reading_tier": null
     },
     {

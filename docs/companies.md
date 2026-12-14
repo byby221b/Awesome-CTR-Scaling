@@ -316,7 +316,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [RecMem: Recurrent Memory Compression for Long-Sequence Generative Recommendation](topics/efficiency-deployment.md#paper-2611-17921) · 2026 · Core
 - [Learning to Reason with Predictive Gains for Generative Recommendation](related/generative-recommendation.md#paper-2611-21441) · 2026 · Related
 - [DNA: Unlocking Depth Scaling in CTR Models](topics/scalable-architecture.md#paper-2611-25659) · 2026 · Core
-- [PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search](related/retrieval-reranking-scaling.md#paper-2611-28645) · 2026 · Related
+- [PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search](related/retrieval-reranking-scaling.md#paper-2611-28645) · 2027 · Related
 - [LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-32590) · 2026 · Core
 - [DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation](topics/foundation-models-multi-scenario.md#paper-2611-35395) · 2026 · Core
 - [From Visual Similarity to Exact Match: Joint Mining of Product and User Interactions for VLM Ranking in E-commerce Multimodal Search](related/retrieval-reranking-scaling.md#paper-2611-35508) · 2026 · Related
@@ -528,7 +528,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](related/architecture-innovations-beyond-recommendation.md#paper-2611-10649) · 2026 · Related
 - [FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-07542) · 2026 · Related
 - [SoScale: Second-Order Scale Search for FP4 Quantization](related/architecture-innovations-beyond-recommendation.md#paper-2611-16426) · 2026 · Related
-- [RACE: Ranking-Uncertainty Aware Capacity-Adaptive Customization for Efficient Sequential Recommendation](related/knowledge-distillation-compression.md#paper-2611-18244) · 2026 · Related
+- [RACE: Ranking-Uncertainty Aware Capacity-Adaptive Customization for Efficient Sequential Recommendation](related/knowledge-distillation-compression.md#paper-2611-18244) · 2027 · Related
 - [Lost in a Few Heads: Diagnosing and Repairing Block Selection in Sparse Attention](related/architecture-innovations-beyond-recommendation.md#paper-2611-21917) · 2026 · Related
 - [Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference](topics/efficiency-deployment.md#paper-2611-23339) · 2026 · Core
 - [Augmenting Pretrained Language Models with N-gram Embeddings through Incremental Training](related/architecture-innovations-beyond-recommendation.md#paper-2611-20415) · 2026 · Related
@@ -628,7 +628,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## VK
 
 - [Long-Term Optimization for Large-Scale GR](related/generative-recommendation.md#paper-2607-02818) · 2026 · Related
-- [Deep Cross-Division Network for Product-and-Ratio Feature Interactions in Industrial Ranking](topics/scalable-architecture.md#paper-2611-27514) · 2026 · Core
+- [Deep Cross-Division Network for Product-and-Ratio Feature Interactions in Industrial Ranking](topics/scalable-architecture.md#paper-2611-27514) · 2027 · Core
 
 <a id="company-microsoft"></a>
 

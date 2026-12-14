@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-38 papers · Updated 2026-12-12
+38 papers · Updated 2026-12-14
 
 <a id="paper-2411-13700"></a>
 
@@ -102,7 +102,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 
 <a id="paper-2611-31951"></a>
 
-- **User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems**: UF2O maintains separate recommendation views for multiple foundation models and combines their scores adaptively for each user, avoiding direct alignment of heterogeneous embedding spaces. Combining four foundation models on four datasets improves static and sequential recommendation, with gains up to 7% over the strongest fusion baseline. Its contribution is user-specific score fusion of complementary representations; the evidence does not establish industrial serving or scaling-law gains. — [Paper](https://arxiv.org/abs/2611.31951) (KAIST · arXiv 2026). Reading priority: Unrated.
+- **User-Adaptive Fusion of Multiple Foundation Models for Recommender Systems**: UF2O maintains separate recommendation views for multiple foundation models and combines their scores adaptively for each user, avoiding direct alignment of heterogeneous embedding spaces. Combining four foundation models on four datasets improves static and sequential recommendation, with gains up to 7% over the strongest fusion baseline. Its contribution is user-specific score fusion of complementary representations; the evidence does not establish industrial serving or scaling-law gains. — [Paper](https://arxiv.org/abs/2611.31951) (KAIST · WSDM 2027). Reading priority: Unrated.
 
 <a id="paper-2611-34436"></a>
 

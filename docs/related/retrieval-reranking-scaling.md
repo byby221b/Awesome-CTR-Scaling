@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-81 papers · Updated 2026-12-12
+81 papers · Updated 2026-12-14
 
 <a id="paper-2603-04816"></a>
 
@@ -278,7 +278,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 
 <a id="paper-2611-28645"></a>
 
-- **PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search**: PROSPER uses LLMs for sparse first-stage product retrieval while preserving literal matches such as brands and model identifiers. A residual component reinforces underweighted literal terms, and a top-k lexical window encourages early sparsification. Offline evaluations and online A/B tests report retrieval improvements and revenue gains in industrial hybrid retrieval, without numerical magnitudes in the abstract. Its relevance to scaling is combining semantic expansion with deployable sparse recall while protecting exact product intent. — [Paper](https://arxiv.org/abs/2611.28645) (Alibaba; Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences; University of Amsterdam · arXiv 2026). Reading priority: Unrated.
+- **PROSPER: LLMs as Sparse Retrievers for First-Stage Product Search**: PROSPER uses LLMs for sparse first-stage product retrieval while preserving literal matches such as brands and model identifiers. A residual component reinforces underweighted literal terms, and a top-k lexical window encourages early sparsification. Offline evaluations and online A/B tests report retrieval improvements and revenue gains in industrial hybrid retrieval, without numerical magnitudes in the abstract. Its relevance to scaling is combining semantic expansion with deployable sparse recall while protecting exact product intent. — [Paper](https://arxiv.org/abs/2611.28645) (Alibaba; Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences; University of Amsterdam · WSDM 2027). Reading priority: Unrated.
 
 <a id="paper-2611-33844"></a>
 

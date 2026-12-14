@@ -4,7 +4,7 @@
 
 A curated library of **scaling laws and scalable ranking/CTR models** for industrial recommendation systems.
 
-**1016 papers** · **175 core** · **841 related** · Updated 2026-12-12
+**1016 papers** · **175 core** · **841 related** · Updated 2026-12-14
 
 <a id="table-of-contents"></a>
 
