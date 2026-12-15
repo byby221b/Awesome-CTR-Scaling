@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-169 papers · Updated 2026-12-15
+174 papers · Updated 2026-12-16
 
 <a id="paper-2605-12617"></a>
 
@@ -42,7 +42,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2604-05329"></a>
 
-- **STAMP**: STAMP attributes costly and unstable semantic-ID learning to redundant input tokens and sparse output supervision. It prunes low-information tokens during the forward pass and adds auxiliary multi-step prediction, pairing compact inputs with denser learning signals; experiments report lower memory use and faster training while maintaining or improving recommendation performance. — [Paper](https://arxiv.org/abs/2604.05329) (Zhejiang / Alibaba · 2026). Reading priority: Read first.
+- **STAMP**: STAMP attributes costly and unstable semantic-ID learning to redundant input tokens and sparse output supervision. It prunes low-information tokens during the forward pass and adds auxiliary multi-step prediction, pairing compact inputs with denser learning signals; experiments report lower memory use and faster training while maintaining or improving recommendation performance. — [Paper](https://arxiv.org/abs/2604.05329) (Zhejiang / Alibaba · WSDM 2027). Reading priority: Read first.
 
 <a id="paper-2604-14878"></a>
 
@@ -110,7 +110,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2607-01170"></a>
 
-- **Diffusion-GR2**: Diffusion-GR2 accelerates a reasoning reranker by converting autoregressive decoding into block-parallel diffusion. Conversion fine-tuning teaches valid permutations, on-policy distillation corrects the mismatch with the model's own trajectories, and reinforcement learning further aligns ranking; Amazon Beauty experiments recover near-autoregressive accuracy while increasing decoding throughput. — [Paper](https://arxiv.org/abs/2607.01170) (Meta · 2026). Reading priority: Worth reading.
+- **Diffusion-GR2**: Diffusion-GR2 accelerates a reasoning reranker by converting autoregressive decoding into block-parallel diffusion. Conversion fine-tuning teaches valid permutations, on-policy distillation corrects the mismatch with the model's own trajectories, and reinforcement learning further aligns ranking; Amazon Beauty experiments recover near-autoregressive accuracy while increasing decoding throughput. — [Paper](https://arxiv.org/abs/2607.01170) (Meta · WSDM 2027). Reading priority: Worth reading.
 
 <a id="paper-2606-31693"></a>
 
@@ -130,11 +130,11 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2607-02818"></a>
 
-- **Long-Term Optimization for Large-Scale GR**: This work trains a two-tower retriever for session-level reward using autoregressive off-policy REINFORCE and multi-step importance-weight correction. A learned feedback simulator supports sequential offline evaluation and lookahead selection at inference; the reported longer-term gains are model-based and off-policy estimates on Yambda-5B, rather than demonstrated online user outcomes. — [Paper](https://arxiv.org/abs/2607.02818) (VK · 2026). Reading priority: Worth reading.
+- **Long-Term Optimization for Large-Scale GR**: This work trains a two-tower retriever for session-level reward using autoregressive off-policy REINFORCE and multi-step importance-weight correction. A learned feedback simulator supports sequential offline evaluation and lookahead selection at inference; the reported longer-term gains are model-based and off-policy estimates on Yambda-5B, rather than demonstrated online user outcomes. — [Paper](https://arxiv.org/abs/2607.02818) (VK · KDD (Workshop) 2026). Reading priority: Worth reading.
 
 <a id="paper-2607-08365"></a>
 
-- **DaV-Gen**: DaV-Gen combines fast vector-based candidate drafting with generative verification inside a jointly trained model. Contrastive learning shapes the drafting space, while a fused likelihood-and-similarity score verifies candidates, seeking the efficiency of retrieval and the precision of generative scoring without the objective mismatches of separately optimized cascade stages. — [Paper](https://arxiv.org/abs/2607.08365) (2026). Reading priority: Worth reading.
+- **DaV-Gen**: DaV-Gen combines fast vector-based candidate drafting with generative verification inside a jointly trained model. Contrastive learning shapes the drafting space, while a fused likelihood-and-similarity score verifies candidates, seeking the efficiency of retrieval and the precision of generative scoring without the objective mismatches of separately optimized cascade stages. — [Paper](https://arxiv.org/abs/2607.08365) (IJCAI 2026). Reading priority: Worth reading.
 
 <a id="paper-2607-12277"></a>
 
@@ -683,3 +683,23 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2605-17267"></a>
 
 - **RAGR: Review-Augmented Generative Recommendation**: Generative sequential recommenders typically model item-only chronological Semantic IDs, omitting explicit evaluative rationales contained in user reviews. RAGR (Review-Augmented Generative Recommendation) chronologically interleaves item and review Semantic IDs into a unified autoregressive sequence and applies a DPO-based Item-Centric Task Generation Alignment strategy to prioritize item tokens at prediction steps. Experiments across three real-world datasets demonstrate consistent, statistically significant accuracy gains over strong generative recommendation backbones. — [Paper](https://arxiv.org/abs/2605.17267) (Affiliation: Dalian University of Technology , Dalian , China; Affiliation: City University of Hong Kong , Hong Kong , China · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2612-21865"></a>
+
+- **Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation**: Autoregressive generative recommendation using shared Semantic IDs often sacrifices item-specific transition memorization while struggling to generalize across unseen item transitions. TMGRec condenses user histories via textual soft tokens into global semantic interests, conditions local decoding on recent Semantic IDs, and integrates a plug-and-play collaborative retrieval-augmented memory bank. Across four datasets and 26 baselines, TMGRec achieves a 26.4% relative improvement in NDCG@10 over the strongest baseline. — [Paper](https://arxiv.org/abs/2612.21865) (Affiliation: South China University of Technology , Guangzhou , Guangdong , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-21451"></a>
+
+- **Latent Readouts for LLM-Based Recommendation**: LLM-based recommenders typically construct user latent states via costly hidden-state feedback or preliminary generation passes. ReadRec appends learned readout tokens to the interaction history prompt, aggregating historical evidence via causal attention and training jointly under next-title prediction. Adding only 6,144 parameters to a 1.5B decoder, ReadRec improves accuracy across three domains, cuts online pipeline parameters by 50.2%, and achieves 2.65x–2.68x higher online throughput on an A800 GPU. — [Paper](https://arxiv.org/abs/2612.21451) (Affiliation: School of Computer Science and Technology , University of Chinese Academy of Sciences , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-20909"></a>
+
+- **TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation**: Standard vector quantization for Semantic ID construction optimizes pointwise reconstruction, discarding pairwise inter-item relational topology essential for generative recommendation. TopoSID builds collaborative interaction and attribute graphs to compute a parameter-free multi-order topological similarity score theoretically equivalent to GCN propagation, supervising pairwise Semantic ID alignment without graph training bottlenecks. Deployed in online advertising A/B tests, TopoSID delivers +1.77% revenue, +2.90% ROI, and +4.64% GMV with zero extra inference latency. — [Paper](https://arxiv.org/abs/2612.20909) (AAAI 2027). Reading priority: Unrated.
+
+<a id="paper-2612-19841"></a>
+
+- **Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation**: Reinforcement learning alignment in end-to-end generative recommendation suffers from sparse rewards, low signal-to-noise ratios, and high training overhead. Lim-PO proves theoretically that for non-reasoning generative recommenders, trajectory-probability-weighted supervised fine-tuning exactly reproduces policy optimization algorithms including GRPO at substantially lower computational cost. Empirical evaluations confirm significant improvements in both recommendation accuracy and post-training efficiency. — [Paper](https://arxiv.org/abs/2612.19841) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2606-15331"></a>
+
+- **HoloRec: Holistic Encoding and Interleaved Reasoning for Generative Recommendation**: Existing generative recommenders rely on flat semantic representations and external chain-of-thought (CoT) annotations disconnected from generation objectives. HoloRec constructs a hierarchical semantic encoding matrix via multi-granularity nested residual quantization with holistic reconstruction loss, supporting both fast supervised alignment and an interleaved reasoning mode that generates endogenous CoT steps on the fly. Experiments on public datasets show consistent improvements over baselines, especially in sparse scenarios, with modest inference overhead in thinking mode. — [Paper](https://arxiv.org/abs/2606.15331) (Affiliation: Institute of Information Engineering, Chinese Academy of Sciences; Affiliation: University of Chinese Academy of Sciences , Beijing , China; Affiliation: School of Artificial Intelligence, Beijing Normal University , Beijing , China; Affiliation: Institute of Information Engineering, Chinese Academy of Sciences , Beijing , China · arXiv 2026). Reading priority: Unrated.

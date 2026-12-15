@@ -149,7 +149,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [ChronoID](related/generative-recommendation.md#paper-2606-14260) · 2026 · Related
 - [G2Rec](related/generative-recommendation.md#paper-2606-20554) · 2026 · Related
 - [GR2 Technical Report](related/generative-recommendation.md#paper-2606-31984) · 2026 · Related
-- [Diffusion-GR2](related/generative-recommendation.md#paper-2607-01170) · 2026 · Related
+- [Diffusion-GR2](related/generative-recommendation.md#paper-2607-01170) · 2027 · Related
 - [LoopFM](related/knowledge-distillation-compression.md#paper-2605-29280) · 2026 · Related
 - [SOLARIS](related/engineering-serving.md#paper-2604-12110) · 2026 · Related
 - [FreeScale](related/engineering-serving.md#paper-2604-24073) · 2026 · Related
@@ -210,7 +210,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## ByteDance / TikTok
 
 - [RankMixer: Scaling Up Ranking Models in Industrial Recommenders](topics/scalable-architecture.md#paper-2507-15551) · 2025 · Core
-- [Zenith: Scaling Up Ranking Models for Billion-Scale Livestreaming Recommendation](topics/scalable-architecture.md#paper-2601-21285) · 2026 · Core
+- [Zenith: Scaling Up Ranking Models for Billion-Scale Livestreaming Recommendation](topics/scalable-architecture.md#paper-2601-21285) · 2027 · Core
 - [TokenMixer-Large: Scaling Up Large Ranking Models in Industrial Recommenders](topics/scalable-architecture.md#paper-2602-06563) · 2026 · Core
 - [MSN: A Memory-based Sparse Activation Scaling Framework for Large-scale Industrial Recommendation](topics/scalable-architecture.md#paper-2602-07526) · 2026 · Core
 - [ReST: From Language to Behavior: Scaling Sequence Transformers for Industrial Recommendation Ranking with Rec-Native Designs](topics/scalable-architecture.md#paper-2609-01240) · 2026 · Core
@@ -261,7 +261,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [ENCODE](related/long-sequence-modeling.md#paper-2508-13567) · 2025 · Related
 - [MUSE](related/long-sequence-modeling.md#paper-2512-07216) · 2026 · Related
 - [DeGRe](related/generative-recommendation.md#paper-2605-25749) · 2026 · Related
-- [STAMP](related/generative-recommendation.md#paper-2604-05329) · 2026 · Related
+- [STAMP](related/generative-recommendation.md#paper-2604-05329) · 2027 · Related
 - [SSRLive](related/generative-recommendation.md#paper-2606-06970) · 2026 · Related
 - [ShopX](related/generative-recommendation.md#paper-2606-31693) · 2026 · Related
 - [UniSGR](related/generative-recommendation.md#paper-2607-04068) · 2026 · Related

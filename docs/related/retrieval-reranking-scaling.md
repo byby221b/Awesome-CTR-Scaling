@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-84 papers · Updated 2026-12-15
+86 papers · Updated 2026-12-16
 
 <a id="paper-2603-04816"></a>
 
@@ -343,3 +343,11 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2612-17664"></a>
 
 - **Configuring Project-then-Quantize Embedding Compression: An Exact Distortion-Rate Law and Recall Prediction**: Configuring subspace projection, random rotation, and bitwidth for vector search compression typically requires exhaustive database re-encoding sweeps. This paper derives an exact parameter-free distortion-rate law from a single eigendecomposition and builds a training-free recall estimator from candidate score error distributions. Across 16 embedding datasets, it predicts distortion with 0.3% median error and estimates recall within 0.6 percentage points on average, identifying minimal-bit configurations without quantizing the database. — [Paper](https://arxiv.org/abs/2612.17664) (Affiliation: Elastic · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-22932"></a>
+
+- **FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search**: Two-tower pre-ranking models in short-video search lack early cross-side interactions, while discriminative alignment obscures fine-grained semantic diversity across relevant candidates. FiGen formulates cross-tower alignment as conditional generation using bidirectional query-to-video and video-to-query generators paired with target-aware cross-attention for late interaction. Offline benchmarks and online A/B tests on Kuaishou Search confirm significant gains in user satisfaction at daily hundreds-of-millions user scale. — [Paper](https://arxiv.org/abs/2612.22932) (AAAI 2026). Reading priority: Unrated.
+
+<a id="paper-2612-21696"></a>
+
+- **Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation**: Production search and recommendation retrieval requires large-k approximate nearest neighbor search, where disk-based graph indexes waste I/O bandwidth fetching full-precision candidate vectors. RevANN retains vectors in DRAM while packing adjacency lists of nearby vectors into shared SSD pages. At 90% recall, it delivers 4.8x to 10x higher QPS per dollar than Helmsman and PipeANN while matching in-memory HNSW throughput using 4x to 10x less DRAM. — [Paper](https://arxiv.org/abs/2612.21696) (Affiliation: Sun Yat-sen University; Affiliation: Pengcheng Laboratory · arXiv 2026). Reading priority: Unrated.

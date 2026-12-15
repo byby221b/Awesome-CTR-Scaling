@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-435 papers · Updated 2026-12-15
+435 papers · Updated 2026-12-16
 
 <a id="paper-2606-16825"></a>
 

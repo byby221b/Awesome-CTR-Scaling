@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -3957,8 +3957,8 @@
       "collection": "core",
       "category": "scalable-architecture",
       "affiliation": "ByteDance",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "KDD (ADS)",
+      "year": 2027,
       "tags": [
         "Architecture",
         "Feature Interaction",
@@ -4030,6 +4030,22 @@
           ],
           "source_url": "https://arxiv.org/abs/2601.21285v4",
           "source_version": "v4"
+        },
+        {
+          "at": "2026-12-15T20:51:31Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2601.21285v4"
+        },
+        {
+          "at": "2026-12-15T20:51:31Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2601.21285v4"
         }
       ],
       "source_dates": {
@@ -11054,8 +11070,8 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "Zhejiang / Alibaba",
-      "venue": "",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -11109,6 +11125,23 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-12-15T20:51:31Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2604.05329v5"
+        },
+        {
+          "at": "2026-12-15T20:51:31Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "doi",
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2604.05329v5"
         }
       ],
       "source_dates": {
@@ -11118,7 +11151,8 @@
         "source_url": "https://arxiv.org/abs/2604.05329v3",
         "verified_at": "2026-10-02T04:50:24Z"
       },
-      "reading_tier": "prioritize"
+      "reading_tier": "prioritize",
+      "doi": "10.1145/3862322.3863428"
     },
     {
       "id": "2604.14878",
@@ -12351,8 +12385,8 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "Meta",
-      "venue": "",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [],
       "links": [
         {
@@ -12406,6 +12440,22 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-12-15T20:51:31Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2607.01170v5"
+        },
+        {
+          "at": "2026-12-15T20:51:31Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2607.01170v5"
         }
       ],
       "source_dates": {
@@ -12738,7 +12788,7 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "VK",
-      "venue": "",
+      "venue": "KDD (Workshop)",
       "year": 2026,
       "tags": [],
       "links": [
@@ -12793,6 +12843,14 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-12-15T20:51:31Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2607.02818v2"
         }
       ],
       "source_dates": {
@@ -12810,7 +12868,7 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "",
-      "venue": "",
+      "venue": "IJCAI",
       "year": 2026,
       "tags": [],
       "links": [
@@ -12865,6 +12923,14 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-12-15T20:51:31Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2607.08365v1"
         }
       ],
       "source_dates": {
@@ -22739,7 +22805,7 @@
       "collection": "related",
       "category": "other",
       "affiliation": "Meta",
-      "venue": "",
+      "venue": "WSDM (Workshop)",
       "year": 2026,
       "tags": [],
       "links": [
@@ -22794,6 +22860,14 @@
           ],
           "source_url": "https://github.com/byby221b/Awesome-CTR-Scaling/commit/a49e55867454f76e5a77114de99b196cb83fd797",
           "commit_sha": "a49e55867454f76e5a77114de99b196cb83fd797"
+        },
+        {
+          "at": "2026-12-15T20:51:31Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2601.02807v1"
         }
       ],
       "source_dates": {
@@ -72178,6 +72252,998 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2605.17267v4"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.21234",
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Salesforce AI Research",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.21234"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution. We introduce PREMORTEM, comprising 448 changes proposed, planned, implemented, and evaluated by state-of-the-art agents across 62 tasks in performance engineering, machine learning, and GPU kernel optimization. We evaluate twelve LLM judges under pointwise, pairwise, and listwise protocols, with access to improvement ideas, implementation plans, or code diffs. Given plans, eleven judges perform above chance in pointwise prediction (within-task AUROC: 0.602-0.728). The two strongest outperform the agent's in-loop reviewer (0.609), which sees only ideas, but neither surpasses it when given the same information. Pairwise prediction proves harder: distinguishing gains from regressions yields accuracies of 0.608-0.649 with plans and up to 0.753 with diffs. Including near-ties further reduces accuracy to 0.514-0.575 with plans and at most 0.671 with diffs. We also uncover a systematic bias toward later changes: all twelve judges favor changes building on earlier accepted improvements, even when the earlier changes are better. Providing measured task history mitigates this bias for the three judges tested. Increased reasoning effort, web search, and unweighted judge ensembles yield no statistically significant improvements. Finally, using recorded execution times, we find that ranking five candidate plans or diffs fails to reduce time per successful improvement, while pointwise filtering helps only when replacement ideas are sufficiently cheap to generate. Together, these findings reveal both the promise and limitations of LLM judges for improving the efficiency of autonomous experimentation",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.21234v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "PreMortem: Predicting the Payoff of Agentic Code Changes"
+      },
+      "source_dates": {
+        "published_at": "2026-12-13T00:00:00Z",
+        "updated_at": "2026-12-13T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.21234v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Autonomous coding and research agents generate iterative code modifications where most proposals fail to improve target metrics before costly execution. PreMortem evaluates twelve LLM judges on 448 agentic changes across 62 performance engineering, machine learning, and GPU kernel optimization tasks to prune the search space prior to execution. Pointwise evaluation on implementation plans achieves 0.602–0.728 within-task AUROC, while pairwise diff comparisons reach up to 0.753 accuracy.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.21234v1"
+          ]
+        },
+        "zh": {
+          "text": "自动化科研与编码智能体在迭代实验中多数代码修改无效且执行开销高昂。PreMortem 构建涵盖机器学习与 GPU 算子优化等 62 项任务的 448 次修改基准，评估 LLM 裁判在执行前的收益预测与搜索空间剪枝能力。基于计划的单点预测任务内 AUROC 达 0.602–0.728，基于代码差异的成对预测准确率最高达 0.753。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.21234v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.21234v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.22932",
+      "title": "FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.22932"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Short-video search pre-ranking must score thousands of candidate videos per query under strict latency constraints. The prevailing two-tower architecture, though efficient, lacks early cross-side interaction and struggles to capture query-conditioned matching signals. Existing interaction-enhanced methods mostly follow a discriminative alignment paradigm that fits one tower toward averaged representations, which weakens fine-grained supervision and obscures the inherent semantic diversity among relevant videos. We propose FiGen, a Fine-grained Generative alignment framework that reformulates cross-tower alignment as conditional generation. FiGen employs bidirectional Q2V and V2Q generators to synthesize fine-grained candidate-level representations with Inter-Level semantics and Intra-Level variations, together with target-aware cross-attention to aggregate the most informative generated semantics for late interaction, injecting rich cross-side information without compromising two-tower efficiency. Experiments on public and industry benchmarks, as well as online A/B testing on Kuaishou Search, show that FiGen significantly outperforms strong baselines. It consistently improves user satisfaction and has been deployed to serve hundreds of millions of active users daily.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.22932v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search"
+      },
+      "source_dates": {
+        "published_at": "2026-12-14T18:57:03Z",
+        "updated_at": "2026-12-14T18:57:03Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.22932v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Two-tower pre-ranking models in short-video search lack early cross-side interactions, while discriminative alignment obscures fine-grained semantic diversity across relevant candidates. FiGen formulates cross-tower alignment as conditional generation using bidirectional query-to-video and video-to-query generators paired with target-aware cross-attention for late interaction. Offline benchmarks and online A/B tests on Kuaishou Search confirm significant gains in user satisfaction at daily hundreds-of-millions user scale.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.22932v1"
+          ]
+        },
+        "zh": {
+          "text": "短视频搜索粗排双塔结构缺乏早期交叉交互，传统判别式对齐易损失相关候选的细粒度语义多样性。FiGen 将跨塔对齐重构为条件生成，利用双向生成器合成细粒度候选表征，并结合目标感知交叉注意力实现高效后交互。该方法在公开与工业基准上超越强基线，并在快手搜索全量上线服务数亿日活用户。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.22932v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.22932v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.22714",
+      "title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [
+        "Serving",
+        "Quantization",
+        "Attention"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.22714"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream the KV cache. Existing low-bit KV-cache methods often apply rotations to keys or allocate precision heuristically for each key dimension, although key errors affect attention scores through the distribution of incoming queries and RoPE couples key dimensions in fixed two-dimensional pairs. We present DEFECT, a query-calibrated mixed-precision KV-cache compression system for efficient long-context LLM serving. DEFECT uses each pre-RoPE coordinate pair as the common unit for codebook learning, precision allocation, storage layout, and fused decoding. During offline calibration, it learns candidate two-dimensional codebooks for every RoPE pair and weights their reconstruction errors by query energy. A global allocation solver then assigns mixed precision across all heads under a configurable target key-cache budget. At runtime, DEFECT stores pair-major label bands and reconstructs keys inside a fused Triton attention decoder. At 2.13 bits per element (BPE) for the KV cache, DEFECT remains competitive with compressed baselines operating at 2.41--4.61 BPE on retrieval and reasoning tasks while reducing measured KV-cache storage by $7.33\\times$ relative to the BF16 cache. On a single NVIDIA A800, end-to-end measurements show up to $1.59\\times$ speedup at large batch sizes, while DEFECT supports longer contexts within the same memory budget. Overall, DEFECT offers a favorable rate--quality frontier for KV cache quantization.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.22714v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving"
+      },
+      "source_dates": {
+        "published_at": "2026-12-14T17:14:39Z",
+        "updated_at": "2026-12-14T17:14:39Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.22714v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Long-context serving faces severe memory bandwidth bottlenecks from KV cache storage, while independent per-dimension quantization ignores RoPE coordinate coupling and incoming query distributions. DEFECT calibrates two-dimensional pre-RoPE codebooks weighted by query energy, allocates mixed precision across heads globally, and decodes keys within a fused Triton attention kernel. Operating at 2.13 bits per element, it reduces KV-cache storage by 7.33x over BF16 and achieves up to 1.59x end-to-end speedup on an NVIDIA A800.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.22714v1"
+          ]
+        },
+        "zh": {
+          "text": "长上下文推理受限于 KV-Cache 显存带宽瓶颈，且逐维启发式量化忽略了查询分布与 RoPE 二维坐标耦合。DEFECT 以 RoPE 前坐标对为单元离线校准查询能量加权码本并全局分配混合精度，在融合 Triton 注意力算子内完成解码。在 2.13 比特/元素下，KV-Cache 存储较 BF16 降低 7.33 倍，A800 端到端吞吐最高提升 1.59 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.22714v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.22714v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.21865",
+      "title": "Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: South China University of Technology , Guangzhou , Guangdong , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.21865"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Autoregressive generative recommendation (AGR) based on semantic IDs (SIDs) promotes knowledge sharing and generalization via shared tokens but may hinder transition pattern memorization due to weaker item distinctions. Meanwhile, most recommendations involve unseen transitions, which models predict far less accurately than seen ones, making generalization crucial to overall performance. To this end, we propose TMGRec, comprising TMGRec-B and a collaborative retrieval-augmented generation module CRAG. In TMGRec-B, we encode user histories with textual soft tokens and condense them into a generalizable global semantic interest driven by query-based aggregation and semantic contrastive learning. Guided by this interest, the decoder models local collaborative transitions using the SIDs of recently interacted items as its conditional prefix to enhance memorization. Furthermore, CRAG organizes each training sample's semantic interest, target item, and model predictions into a retrievable collaborative memory bank. Through local and global retrieval, it expands the candidate space and then adaptively integrates collaborative evidence based on relevance, reliability, and prediction confidence to enhance predictions. By jointly enhancing transition pattern memorization and generalization, TMGRec outperforms 26 baselines across 4 datasets, achieving a 26.4% relative gain in N@10 over the strongest baseline. Moreover, CRAG is a plug-and-play module applicable across diverse recommendation models. Code is available at https://anonymous.4open.science/r/AllRec_TMGRec-8C06/.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.21865v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-14T09:56:54Z",
+        "updated_at": "2026-12-14T09:56:54Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.21865v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Autoregressive generative recommendation using shared Semantic IDs often sacrifices item-specific transition memorization while struggling to generalize across unseen item transitions. TMGRec condenses user histories via textual soft tokens into global semantic interests, conditions local decoding on recent Semantic IDs, and integrates a plug-and-play collaborative retrieval-augmented memory bank. Across four datasets and 26 baselines, TMGRec achieves a 26.4% relative improvement in NDCG@10 over the strongest baseline.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.21865v1"
+          ]
+        },
+        "zh": {
+          "text": "基于共享语义 ID 的自回归生成式推荐易削弱局部转移模式记忆，且在未见物品转移上泛化受限。TMGRec 利用文本软 Token 聚合全局语义兴趣并结合近期语义 ID 前缀增强记忆，同时引入可插拔协同检索增强模块扩展候选证据。在 4 个数据集上，TMGRec 较最强基线在 N@10 上取得 26.4% 的相对提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.21865v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.21865v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.21696",
+      "title": "Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Affiliation: Sun Yat-sen University; Affiliation: Pengcheng Laboratory",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.21696"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Production search and recommendation return hundreds to thousands of results for downstream reranking. Existing disk-based ANNS systems then spend most I/Os fetching on-disk full-precision vectors of candidates already discovered, which lowers throughput and raises latency. Under typical search and recommendation settings, adjacency lists take most of a graph index's space. RevANN keeps vectors in DRAM and packs the adjacency lists of nearby vectors into shared SSD pages. At 90% recall it serves 4.8 to 10x the QPS per dollar of Helmsman and PipeANN, and matches in-memory HNSW's (0.7 to 1.1x) with 4 to 10x less DRAM.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.21696v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-14T07:55:16Z",
+        "updated_at": "2026-12-14T07:55:16Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.21696v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Production search and recommendation retrieval requires large-k approximate nearest neighbor search, where disk-based graph indexes waste I/O bandwidth fetching full-precision candidate vectors. RevANN retains vectors in DRAM while packing adjacency lists of nearby vectors into shared SSD pages. At 90% recall, it delivers 4.8x to 10x higher QPS per dollar than Helmsman and PipeANN while matching in-memory HNSW throughput using 4x to 10x less DRAM.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.21696v1"
+          ]
+        },
+        "zh": {
+          "text": "生产级搜推召回需返回成百上千候选供下游重排，现有磁盘图索引因频繁读取磁盘全精度向量导致吞吐受限。RevANN 将向量常驻 DRAM，并将邻近向量的邻接表紧凑打包至共享 SSD 页中。在 90% 召回率下，其单位成本 QPS 达基线的 4.8 至 10 倍，并以减少 4 至 10 倍 DRAM 的代价逼近纯内存 HNSW 性能。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.21696v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.21696v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.21451",
+      "title": "Latent Readouts for LLM-Based Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: School of Computer Science and Technology , University of Chinese Academy of Sciences , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.21451"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Language-model recommenders form latent states by feeding back hidden states or generating preliminary recommendations. Can the title decoder form these states as it reads the interaction history? ReadRec appends learned readouts to the history prompt. Causal attention lets each readout gather evidence from the history. Next-title prediction trains the readouts and decoder jointly. We derive how the readouts depend on historical tokens and how title supervision updates their queries. On three product domains, ReadRec improves all four metrics over the corresponding decoder baseline under both decoding settings. It leads IntuRec in 11 of 12 comparisons under B decoding and all 12 under D. Four readouts add 6,144 parameters to a 1.5B decoder. ReadRec reaches 2.65--2.68 times IntuRec's online throughput on an A800 and uses 50.2% fewer parameters in its online recommendation pipeline. The code is available at https://github.com/LIZESHENG13/ReadRec.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.21451v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "Latent Readouts for LLM-Based Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-14T04:07:41Z",
+        "updated_at": "2026-12-14T04:07:41Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.21451v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "LLM-based recommenders typically construct user latent states via costly hidden-state feedback or preliminary generation passes. ReadRec appends learned readout tokens to the interaction history prompt, aggregating historical evidence via causal attention and training jointly under next-title prediction. Adding only 6,144 parameters to a 1.5B decoder, ReadRec improves accuracy across three domains, cuts online pipeline parameters by 50.2%, and achieves 2.65x–2.68x higher online throughput on an A800 GPU.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.21451v1"
+          ]
+        },
+        "zh": {
+          "text": "现有基于语言模型的推荐方法常依赖回传隐状态或预生成中间结果，引入额外在线推理开销。ReadRec 在历史交互序列末端追加可学习读出槽位，通过因果注意力聚合历史证据并与下一物品预测联合训练。仅在 1.5B 解码器上增加 6,144 个参数，即减少 50.2% 在线链路参数并在 A800 上实现 2.65–2.68 倍在线吞吐提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.21451v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.21451v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.20940",
+      "title": "CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems",
+      "collection": "core",
+      "category": "scalable-architecture",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [
+        "Feature Interaction",
+        "Embedding Design"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.20940"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Feature selection is a critical step for optimizing large-scale deep recommendation systems. Most existing methods follow a score-only paradigm that assigns an independent scalar importance score to each feature field. However, such methods are prone to an early-score lock-in phenomenon: features favored during early optimization become entrenched through representation co-adaptation, preventing informative but initially underestimated features from recovering their utility. Furthermore, they fail to eliminate structural redundancy among highly correlated features. Consequently, the model inevitably converges on a suboptimal feature subset. To address these issues, we propose CRAFT, a structure-aware feature selection framework that explicitly models inter-feature dependencies to rectify credit misallocation. Specifically, CRAFT parameterizes feature dependencies in a differentiable manner and propagates feature representations over the learned graph, enabling the dependency structure to be jointly optimized with the recommendation objective. Additionally, we introduce causally-inspired counterfactual interventions over multiple features to estimate their joint effects, such as synergy and interference, which guide hierarchical credit reallocation along the learned dependency paths. Extensive experiments on four public datasets and five backbones demonstrate that CRAFT significantly outperforms existing methods. The learned dependency graph not only improves performance but also provides transparent insights into feature relationships, offering actionable guidance for subsequent feature engineering.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.20940v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "CRAFT: Correcting Credit Misattribution through Structure-Guided Reallocation for Feature Selection in Recommender Systems"
+      },
+      "source_dates": {
+        "published_at": "2026-12-13T16:32:43Z",
+        "updated_at": "2026-12-13T16:32:43Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.20940v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Independent scalar-scoring feature selection in deep recommendation suffers from early-score lock-in via representation co-adaptation and fails to prune redundant correlated features. CRAFT parameterizes a differentiable inter-feature dependency graph jointly optimized with recommendation objectives, applying counterfactual multi-feature interventions to reallocate credit for synergy and interference. Experiments across four public datasets and five backbones demonstrate consistent performance gains over existing feature selection baselines.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.20940v1"
+          ]
+        },
+        "zh": {
+          "text": "大规模推荐系统的独立标量特征选择易因表征协同适应产生早期分数锁定，且难以消除高相关特征冗余。CRAFT 构建可微特征依赖图与推荐目标联合优化，并引入多特征反事实干预估计协同与干扰效应以重分配特征归因。在 4 个公开数据集与 5 种骨干网络上的实验验证了其对特征子集寻优的显著提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.20940v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.20940v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.20909",
+      "title": "TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.20909"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation (GR) assigns each item a discrete Semantic ID (SID) via vector quantization and autoregressively predicts user preferences. However, existing quantization methods optimize purely pointwise reconstruction objectives, entirely ignoring the pairwise relational topology between items that is fundamental to recommendation quality. We propose TopoSID, a topological pairwise alignment framework for SID construction that explicitly injects inter-item relational structure into the discrete token space. TopoSID constructs an interaction graph and an attribute graph to capture collaborative and attribute-based item relationships, and defines a parameter-free multi-order topological similarity score that captures structural information theoretically equivalent to GCN propagation, yet avoids the optimization conflicts and scalability bottlenecks of jointly training a graph network. This score is then used as pairwise alignment objectives, supervising SID similarities to reflect high-order graph topology. Extensive experiments demonstrate that TopoSID generally improves recommendation quality across multiple tokenizer backbones, and an online A/B test on an advertising platform confirms significant gains in revenue (+1.77%), ROI (+2.90%), and GMV (+4.64%) with zero additional inference latency.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.20909v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-13T15:59:04Z",
+        "updated_at": "2026-12-13T15:59:04Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.20909v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Standard vector quantization for Semantic ID construction optimizes pointwise reconstruction, discarding pairwise inter-item relational topology essential for generative recommendation. TopoSID builds collaborative interaction and attribute graphs to compute a parameter-free multi-order topological similarity score theoretically equivalent to GCN propagation, supervising pairwise Semantic ID alignment without graph training bottlenecks. Deployed in online advertising A/B tests, TopoSID delivers +1.77% revenue, +2.90% ROI, and +4.64% GMV with zero extra inference latency.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.20909v1"
+          ]
+        },
+        "zh": {
+          "text": "生成式推荐现有的语义 ID 向量量化仅优化单点重构损失，忽略了物品间关键的成对拓扑关系。TopoSID 构建交互图与属性图，定义理论上等价于 GCN 传播的无参高阶拓扑相似度作为成对对齐目标，避免联合训练图网络的扩展瓶颈。广告平台在线 A/B 测试表明，该方法在零额外推理延迟下带来收入 +1.77%、ROI +2.90% 与 GMV +4.64% 增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.20909v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.20909v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.20436",
+      "title": "What to Measure When Allocating Precision in MoE Models",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: SICIAM, Shenzhen Research Institute of Big Data Shenzhen Loop Area Institute; Affiliation: AutoKernel The Chinese University of Hong Kong, Shenzhen",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "MoE",
+        "Quantization",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.20436"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Mixed-precision quantization reduces memory in mixture-of-experts (MoE) models, but directly evaluating every precision assignment is intractable. Existing methods therefore sum single-module output distortions to score an allocation. While this additive scoring accurately ranks allocations in dense models, it can fail in MoE models---even when each expert's distortion is measured exactly under standard routing. Surprisingly, freezing the original routing during single-expert measurement predicts joint distortion far better. To understand why and determine what signal should guide allocation, we introduce an analytical framework for MoE quantization distortion. Specifically, we decompose joint distortion exactly into fixed-route distortion along the original routing path and a signed routing residual from changes in expert selection. This decomposition reveals two findings. First, routing residuals of individual experts exhibit strong negative interactions and largely cancel among experts, so including them in an additive score can degrade allocation rankings. Second, at low precision, the fixed-route component dominates joint distortion and closely preserves its ranking across allocations, making it a reliable scoring target. Building on these findings, we design a two-stage allocator: it first initializes allocations by minimizing summed single-expert fixed-route sensitivities (efficiently approximated via Fisher information), and then jointly refines them to correct remaining interactions and approximation errors. Across Qwen3-30B-A3B, Qwen3.5-35B-A3B, and GPT-OSS-20B, our method quantizes experts to 2 bits on average with a mean accuracy drop under 3 percentage points. On Qwen3-30B-A3B, H100 serving reaches 2.47x FP16 (1.56x FP8) throughput and cuts FP16 memory by 79.7%.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.20436v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "What to Measure When Allocating Precision in MoE Models"
+      },
+      "source_dates": {
+        "published_at": "2026-12-13T05:13:06Z",
+        "updated_at": "2026-12-13T05:13:06Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.20436v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Additive single-module distortion scoring fails when allocating mixed-precision quantization across Mixture-of-Experts (MoE) models due to canceling routing residuals. This work decomposes joint MoE quantization error into fixed-route distortion and signed routing residuals, designing a two-stage allocator using Fisher-approximated fixed-route sensitivities followed by joint refinement. Quantizing experts to 2 bits on average keeps accuracy drops under 3 percentage points while achieving 2.47x FP16 (1.56x FP8) serving throughput on H100 GPUs.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.20436v1"
+          ]
+        },
+        "zh": {
+          "text": "混合专家（MoE）模型在动态路由下的单模块误差累加会因路由残差相互抵消而导致混合精度分配失效。本文提出将联合量化失真精确分解为固定路由失真与有符号路由残差，基于 Fisher 信息近似固定路由敏感度设计两阶段精度分配器。将专家平均量化至 2 比特时精度损失低于 3 个百分点，并在 H100 上实现 FP16 的 2.47 倍（FP8 的 1.56 倍）推理吞吐。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.20436v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.20436v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.20134",
+      "title": "ScaleShift: Shifting Block Scales to Accelerate Decode Attention on NVFP4 KV Caches",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Serving",
+        "Quantization",
+        "Attention"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.20134"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Attention during large language model (LLM) decoding reads the entire KV cache at every step, limiting long-context serving performance. On datacenter Blackwell GPUs, serving engines now use 4-bit NVFP4 KV caches to reduce HBM footprint and traffic. Yet we find that decode attention with these caches is no longer memory-bound and fails to fully utilize the available bandwidth. Our analysis of the trtllm-gen decode attention kernel used by serving engines reveals that faster KV cache reads expose two bottlenecks on the streaming multiprocessors: dequantization and softmax. Dequantization requires every key and value to pass through registers before reaching the Tensor Cores. Softmax maintains a running maximum, requiring cross-warp reductions and repeated rescaling of the intermediate output and running sum. We present ScaleShift, which restructures attention computation to address both bottlenecks. To eliminate this register-mediated dequantization path, ScaleShift feeds raw FP4 keys and values directly into mixed-precision MMAs and applies block scales to per-block partial results and attention probabilities rather than individual key and value elements. To eliminate running-maximum updates, it uses a fixed maximum and prevents exponential overflow with a power-of-two scale that adjusts the representable range. On B200, ScaleShift accelerates decode attention by up to 1.50x over trtllm-gen using the same NVFP4 format, achieving up to 93% of peak memory bandwidth. We integrate ScaleShift into vLLM and evaluate it on three models. It accelerates decoding steps by up to 1.23x and improves end-to-end throughput by 1.15x on a decode-heavy workload, with accuracy comparable to trtllm-gen on reasoning and long-context benchmarks. The code is available at https://github.com/bosungan/ScaleShift.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.20134v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "ScaleShift: Shifting Block Scales to Accelerate Decode Attention on NVFP4 KV Caches"
+      },
+      "source_dates": {
+        "published_at": "2026-12-12T17:23:43Z",
+        "updated_at": "2026-12-12T17:23:43Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.20134v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Using 4-bit NVFP4 KV caches on Blackwell GPUs shifts decode attention bottlenecks from HBM bandwidth to register-level dequantization and cross-warp softmax rescaling. ScaleShift feeds raw FP4 keys and values directly into mixed-precision Tensor Core MMAs by deferring block scales to partial outputs, and replaces running-maximum tracking with a fixed power-of-two scaled maximum. On NVIDIA B200, ScaleShift accelerates decode attention by up to 1.50x (reaching 93% peak memory bandwidth) and boosts vLLM end-to-end throughput by 1.15x.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.20134v1"
+          ]
+        },
+        "zh": {
+          "text": "Blackwell GPU 采用 NVFP4 KV-Cache 后，解码注意力瓶颈由显存带宽转移至寄存器反量化与跨 Warp Softmax 缩放。ScaleShift 将原始 FP4 键值直接送入混合精度 Tensor Core MMA 并将块缩放推迟至部分和，同时以二次幂定标固定最大值消除动态求极值开销。在 B200 上算子加速最高达 1.50 倍（达 93% 峰值带宽），集成至 vLLM 后端到端吞吐提升 1.15 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.20134v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.20134v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.19841",
+      "title": "Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.19841"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation has become an important direction in recommender systems. During reinforcement learning (RL) alignment of end-to-end generative recommenders, however, low signal-to-noise ratios and sparse rewards limit the gains from RL. The prevailing view is that these difficulties can be addressed by improving RL algorithms or by using a ranking model to provide additional supervision. Our main theorem shows that, for a range of RL algorithms including GRPO, supervised fine-tuning can fully reproduce their effects in no-thinking generative recommenders at substantially lower cost. Its weights are given by a function that depends solely on the probabilities of trajectories with nonzero reward. We call this family of methods Lim-PO. Our experiments demonstrate significant gains in both training performance and efficiency. These results suggest a new approach to designing post-training algorithms for generative recommendation.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.19841v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-12T10:35:35Z",
+        "updated_at": "2026-12-12T10:35:35Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.19841v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Reinforcement learning alignment in end-to-end generative recommendation suffers from sparse rewards, low signal-to-noise ratios, and high training overhead. Lim-PO proves theoretically that for non-reasoning generative recommenders, trajectory-probability-weighted supervised fine-tuning exactly reproduces policy optimization algorithms including GRPO at substantially lower computational cost. Empirical evaluations confirm significant improvements in both recommendation accuracy and post-training efficiency.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.19841v1"
+          ]
+        },
+        "zh": {
+          "text": "端到端生成式推荐在强化学习后训练对齐中面临奖励稀疏、信噪比低与计算开销大的痛点。Lim-PO 从理论上证明，在无显式推理链的生成式推荐器中，仅依赖非零奖励轨迹概率加权的监督微调即可等价复现 GRPO 等强化学习算法效果。实验表明该方法在推荐准确率与后训练效率上均取得显著提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.19841v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.19841v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.19766",
+      "title": "FacetRec: Composing Preference Facets for Sequential Recommendation",
+      "collection": "core",
+      "category": "scalable-architecture",
+      "affiliation": "Affiliation: School of Computer Science and Technology , University of Chinese Academy of Sciences , China; Affiliation: Xi’an Jiaotong-Liverpool University , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Sequence Modeling",
+        "User Modeling",
+        "Attention"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.19766"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "A user's history supports different next items through different combinations of observations. A single scoring vector ties every candidate to the same preference summary. We introduce FacetRec, which carries complementary preference facets from historical evidence to candidate ranking. Queries anchored in the latest contextual state and history mean allocate evidence competitively within the final encoder layer. Log-sum-exp composition lets each candidate draw support from the facets that match it. Next-item cross-entropy trains the entire model jointly. We characterize evidence allocation and show that composition induces a catalog mixture whose gradients distribute target support across facets. Experiments on Amazon Beauty, Toys, Sports, and Yelp achieve state-of-the-art performance, improving Hit@20 by up to 17.93% and NDCG@20 by up to 18.47% over the strongest baselines. The facet readout adds 132 stored parameters and reduces measured matrix and attention FLOPs by 15.18% on Beauty. These results establish complementary preference composition as a compact architecture for accurate sequential recommendation.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.19766v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "FacetRec: Composing Preference Facets for Sequential Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-12T08:49:38Z",
+        "updated_at": "2026-12-12T08:49:38Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.19766v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Compressing user interaction histories into a single scoring vector forces diverse candidate items to compete against a monolithic preference summary. FacetRec allocates historical evidence competitively across complementary preference facets in the final encoder layer and scores candidates via log-sum-exp facet composition under joint cross-entropy training. Adding only 132 stored parameters, FacetRec boosts Hit@20 by up to 17.93% and NDCG@20 by up to 18.47% across four benchmarks while cutting matrix and attention FLOPs by 15.18%.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.19766v1"
+          ]
+        },
+        "zh": {
+          "text": "传统序列推荐将用户历史压缩为单一打分向量，难以同时支撑多元化的下一物品候选匹配。FacetRec 在编码器末层通过竞争性注意力分配互补偏好切面，并采用 Log-Sum-Exp 组合机制支持各候选从匹配切面获取打分支持。仅增加 132 个存储参数，即在四个基准上将 Hit@20 与 NDCG@20 最高提升 17.93% 和 18.47%，并降低 15.18% 的矩阵与注意力计算量。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.19766v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.19766v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.19709",
+      "title": "Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: College of Computing and Data Science, Nanyang Technological University, Singapore",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Serving",
+        "Long Sequence"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.19709"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "KV cache quantization in inference engines can break a model entirely: with every layer quantized, vLLM's TurboQuant (k3v4) and int4 and llama.cpp's q4_0 all drop Qwen2.5-7B from 80% to 0% on GSM8K. We trace these collapses to one cause: every key carries a large offset shared by all tokens, and the quantizer spends its range on it. To this end, we propose PRO-KV, which estimates one mean from each request's prompt, subtracts it before the rotary position embedding (RoPE) and adds it back exactly, with no training, calibration or change to the cache format. Across six model families and contexts up to 256K tokens, PRO-KV restores accuracy wherever these formats collapse a model, raising Qwen3-4B under TurboQuant from 1 to 38 of 60 AIME problems, and it matches or beats vLLM's TurboQuant workaround of keeping four layers in 16-bit precision on multi-key retrieval. Notably, we find that subtracting a mean after RoPE can lower accuracy below the format alone, whereas PRO-KV's prompt mean matches or outperforms a mean calibrated offline on 131K tokens.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.19709v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV"
+      },
+      "source_dates": {
+        "published_at": "2026-12-12T06:50:52Z",
+        "updated_at": "2026-12-12T06:50:52Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.19709v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Low-bit KV cache quantization often collapses accuracy because all token keys share a large offset that consumes dynamic range. Pre-RoPE Offset Removal (PRO-KV) estimates a per-request prompt mean, subtracts it prior to Rotary Position Embedding (RoPE), and restores it afterward without training, calibration, or cache format changes. Across six model families and 256K contexts, PRO-KV recovers accuracy from 0% collapses and raises Qwen3-4B under TurboQuant from 1 to 38 solved AIME problems.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.19709v1"
+          ]
+        },
+        "zh": {
+          "text": "低比特 KV-Cache 量化常因所有 Token Key 共享大偏置占满量化动态范围而导致精度崩溃。PRO-KV 在旋转位置编码（RoPE）前减去按请求估算的 Prompt 均值并在其后精确还原，无需训练、离线校准或修改缓存格式。在 6 类模型与 256K 上下文评测中，该方法完全恢复崩溃精度，将 Qwen3-4B 在 TurboQuant 下的 AIME 解题数从 1 提升至 38。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.19709v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.19709v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.19625",
+      "title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: Sarvjeet Singh, Avani Devarasetty",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Ads",
+        "E-commerce",
+        "Serving",
+        "Knowledge Distillation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.19625"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Large language models (LLMs) can tailor Product Listing Ad (PLA) titles to surface catalog attributes relevant to a shopper's query, yet running an LLM inside a live ad auction violates strict latency and compute budgets. We present AI Retail Ads (AIRA), a deployed system that generates candidate titles offline, validates factual and brand integrity, indexes compact query-cohort shortlists via PLA Asset-Centric Storage and Selection (PASS), and selects the final title online against the exact query. The original merchant title competes directly in final selection so a generated title is served only when it outscores the catalog baseline. Across five English-speaking markets, millions of products, and billions of impressions, AIRA wins over half of eligible competitions with statistically significant gains in clicks and long clicks (exact magnitudes and traffic shares withheld). Scaling AIRA required solving four coupled problems. Multi-Agent Debate (MAD) optimizes one static prompt on a smaller generator, reaching 2.00x the offline predicted click-through-rate (pCTR) lift of a four-path larger-model baseline with 97.5% fewer accelerator-hours. Oracle distillation compresses a multi-call Teacher into an autorater achieving 95% overall in-distribution recall and 100% observed severe-error recall (in- and out-of-distribution) at 146x the initial judge's throughput. PASS clusters historical queries into intent cohorts offline and resolves shortlists for 93.5% of eligible traffic within latency limits. Finally, live serving exposes an Optimizer's Curse: maximizing pCTR over generated titles concentrates overprediction in winners (2.9x observational; 2.0x under randomized inventory expansion) and raises short clicks, which AIRA mitigates by pairing pCTR with predicted Landing Page Experience (pLPE) in a pool-relative selector validated in a randomized online experiment.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.19625v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising"
+      },
+      "source_dates": {
+        "published_at": "2026-12-12T04:09:54Z",
+        "updated_at": "2026-12-12T04:09:54Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.19625v1",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Running large language models inside live ad auctions violates strict latency budgets. AI Retail Ads (AIRA) decouples title generation offline using Multi-Agent Debate prompt optimization and distilled quality autoraters, then serves candidates online via intent-cohort shortlist indexing while mitigating predicted click-through-rate (pCTR) overprediction. Deployed across billions of impressions, AIRA reduces generation compute by 97.5%, achieves 2.00x offline pCTR lift, and wins over half of eligible competitions with significant click and long-click gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.19625v1"
+          ]
+        },
+        "zh": {
+          "text": "实时广告竞价延迟限制严苛，无法在线直接运行大语言模型生成商品标题。AI Retail Ads（AIRA）采用离线生成与在线选优架构，结合多智能体辩论优化静态提示词、蒸馏高吞吐质检模型与查询意图分群索引，并联合预估指标抑制赢家 pCTR 高估。在十亿级曝光线上部署中，AIRA 节省 97.5% 生成算力，离线 pCTR 提升达基线 2.00 倍，显著提升点击与长点击。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.19625v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.19625v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.09812",
+      "title": "Diagnosing Cross-Domain Gains in LLM-Enhanced Sequential Recommendation",
+      "collection": "core",
+      "category": "foundation-models-multi-scenario",
+      "affiliation": "Affiliation: Xiamen University , Xiamen , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Sequence Modeling",
+        "Multi-scenario",
+        "Embedding Design"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.09812"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Large language model (LLM) embeddings provide semantic information for items with sparse interaction histories, but improvements from LLM-enhanced cross-domain recommenders do not by themselves establish that transferable preferences have been learned. We examine the additional value of source-domain behavior when the LLM item embeddings are fixed. Our diagnostic framework covers item adapters, shared user embeddings, and mixed behavior sequences, using identity permutation, semantic permutation, inference-time source removal, auxiliary-only source training, and regularization replacement controls. For three Amazon domain pairs, LLM-enhanced models yield 7.85-10.40 percentage points in Recall@10 over SASRec, delivering long-tail gains, whereas the additional gains of cross-domain models vary across tasks and comparison baselines. With multiple-comparison correction, no detectable effects emerge from user matching or source-domain semantic correspondence. Single-domain counterparts reproduce most of the point-estimate gains of cross-domain models; relative to them, material source-domain gains (10% or more) are excluded in every setting, whereas noticeable gains (5-10%) remain possible on Dataset 1. The largest upper confidence bound (2.86 percentage points) lies below every lower bound of LLM-SA's Recall@10 gain over SASRec. Implementation choices produce changes comparable to the cross-domain increments. These findings motivate stronger baselines and diagnostic controls before attributing gains to cross-domain preference transfer.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.09812v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "Diagnosing Cross-Domain Gains in LLM-Enhanced Sequential Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-06T15:23:31Z",
+        "updated_at": "2026-12-12T15:33:15Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2612.09812v2",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Cross-domain sequential recommenders using large language model (LLM) item embeddings often claim preference transfer without isolating source-domain behavioral value. This study introduces a diagnostic framework with permutation, source-removal, and regularization controls across item adapters, shared user embeddings, and mixed sequences. Experiments on three Amazon domain pairs show fixed LLM embeddings yield 7.85-10.40 percentage points in Recall@10 over SASRec, while single-domain counterparts reproduce most gains and show no detectable effect from user matching.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.09812v2"
+          ]
+        },
+        "zh": {
+          "text": "融合大语言模型（LLM）物品表征的跨域序列推荐常将收益归因于偏好迁移，却未剥离源域行为的独立贡献。本文构建涵盖置换检验、推理期源域剔除与正则化对照的诊断框架，评测物品适配器、共享用户表征与混合序列。在三组亚马逊跨域数据集上，固定 LLM 表征相比 SASRec 带来 7.85–10.40 个百分点的 Recall@10 提升，而单域基线即可复现绝大多数跨域收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.09812v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.09812v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2606.15331",
+      "title": "HoloRec: Holistic Encoding and Interleaved Reasoning for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Institute of Information Engineering, Chinese Academy of Sciences; Affiliation: University of Chinese Academy of Sciences , Beijing , China; Affiliation: School of Artificial Intelligence, Beijing Normal University , Beijing , China; Affiliation: Institute of Information Engineering, Chinese Academy of Sciences , Beijing , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2606.15331"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation models that formulate the task as sequence generation overcome the objective fragmentation problem of traditional cascade architectures, yet existing approaches still suffer from flat semantic representations lacking hierarchical structure for multi-step reasoning and an externally constructed chain-of-thought (CoT) that requires expensive annotations and remains disconnected from the generation objective. We propose HoloRec, an endogenous chain-of-thought recommendation mechanism that unifies representation, reasoning, and generation by constructing a hierarchical semantic encoding matrix via multi-granularity nested residual quantization optimized by a holistic reconstruction loss. HoloRec supports two inference modes: a non-thinking mode that uses lightweight multi-granularity supervised alignment for fast prediction, and a thinking mode that employs an interleaved reasoning scheme to generate CoT steps on the fly, directly embedding reasoning into the generation process without external data. Experiments on multiple public recommendation datasets demonstrate that HoloRec consistently outperforms baselines, with especially significant gains in sparse scenarios, and the thinking mode achieves better accuracy than the non-thinking mode with only modest inference overhead.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2606.15331v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-15T20:51:31Z",
+        "license": null,
+        "source_title": "HoloRec: Holistic Encoding and Interleaved Reasoning for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-06-13T14:52:03Z",
+        "updated_at": "2026-12-14T03:24:09Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2606.15331v2",
+        "verified_at": "2026-12-15T20:51:31Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing generative recommenders rely on flat semantic representations and external chain-of-thought (CoT) annotations disconnected from generation objectives. HoloRec constructs a hierarchical semantic encoding matrix via multi-granularity nested residual quantization with holistic reconstruction loss, supporting both fast supervised alignment and an interleaved reasoning mode that generates endogenous CoT steps on the fly. Experiments on public datasets show consistent improvements over baselines, especially in sparse scenarios, with modest inference overhead in thinking mode.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2606.15331v2"
+          ]
+        },
+        "zh": {
+          "text": "现有生成式推荐受限于扁平语义表征及与生成目标割裂的外部思维链（CoT）标注。HoloRec 通过多粒度嵌套残差量化与整体重构损失构建层次化语义编码矩阵，统一表征、推理与生成，支持轻量快速对齐的非思考模式与实时交替生成内生推理步的思考模式。公开数据集实验表明，HoloRec 在稀疏场景提升显著，且思考模式仅引入有限推理开销即可进一步提升精度。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-16",
+          "source_urls": [
+            "https://arxiv.org/abs/2606.15331v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-15T20:51:31Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2606.15331v2"
       },
       "change_history": [],
       "reading_tier": null

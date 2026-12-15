@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-39 papers · Updated 2026-12-15
+40 papers · Updated 2026-12-16
 
 <a id="paper-2411-13700"></a>
 
@@ -14,7 +14,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 
 <a id="paper-2601-02807"></a>
 
-- **COFFEE**: COFFEE studies richer user–ad embeddings along three axes: event-source diversity, history length and event attributes or multimodal content. It evaluates which information sources give better returns and reports strong gains from enriched ad-impression histories, improving representation quality without increasing the online model’s inference or serving complexity. — [Paper](https://arxiv.org/abs/2601.02807) (Meta · 2026). Reading priority: Worth reading.
+- **COFFEE**: COFFEE studies richer user–ad embeddings along three axes: event-source diversity, history length and event attributes or multimodal content. It evaluates which information sources give better returns and reports strong gains from enriched ad-impression histories, improving representation quality without increasing the online model’s inference or serving complexity. — [Paper](https://arxiv.org/abs/2601.02807) (Meta · WSDM (Workshop) 2026). Reading priority: Worth reading.
 
 <a id="paper-2604-26489"></a>
 
@@ -163,3 +163,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-18769"></a>
 
 - **RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement**: Existing autonomous research and self-evolution benchmarks evaluate single-task static outcomes or simplified tasks, failing to verify whether research improvements compound under leakage-free controls. RSI-Compass introduces an open, plug-and-play evaluation framework and verifiable container suite to measure autonomous research, self-improvement, and recursive self-improvement across six frontier systems and three evolution paradigms. Experiments reveal that outer-loop self-improvement reliably boosts long-horizon research for mid-tier agents, while aggressive naive updates trigger negative transfer as target models scale up. — [Paper](https://arxiv.org/abs/2612.18769) · [Code](https://github.com/hypervolve-ai/rsi-compass) (Hypervolve AI · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-21234"></a>
+
+- **PreMortem: Predicting the Payoff of Agentic Code Changes**: Autonomous coding and research agents generate iterative code modifications where most proposals fail to improve target metrics before costly execution. PreMortem evaluates twelve LLM judges on 448 agentic changes across 62 performance engineering, machine learning, and GPU kernel optimization tasks to prune the search space prior to execution. Pointwise evaluation on implementation plans achieves 0.602–0.728 within-task AUROC, while pairwise diff comparisons reach up to 0.753 accuracy. — [Paper](https://arxiv.org/abs/2612.21234) (Salesforce AI Research · arXiv 2026). Reading priority: Unrated.
