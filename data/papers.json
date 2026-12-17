@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -24158,8 +24158,8 @@
       "collection": "core",
       "category": "scalable-architecture",
       "affiliation": "Alibaba International Digital Commerce Group",
-      "venue": "arXiv",
-      "year": 2026,
+      "venue": "WSDM",
+      "year": 2027,
       "tags": [
         "Architecture",
         "Attention",
@@ -24217,7 +24217,24 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2609.14978"
       },
-      "change_history": [],
+      "change_history": [
+        {
+          "at": "2026-12-17T01:38:15Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://arxiv.org/abs/2609.14978v2"
+        },
+        {
+          "at": "2026-12-17T01:38:15Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "year"
+          ],
+          "source_url": "https://arxiv.org/abs/2609.14978v2"
+        }
+      ],
       "reading_tier": "prioritize"
     },
     {
@@ -73244,6 +73261,318 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2606.15331v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.23625",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.23625"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Jeryi-Sun/ai-science-navigator"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgoals. Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans. Studies of four questions selected from its candidate list yielded measurable performance gains. Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.23625v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-17T01:38:15Z",
+        "license": null,
+        "source_title": "Finding scientific opportunities for artificial intelligence"
+      },
+      "source_dates": {
+        "published_at": "2026-12-15T00:00:00Z",
+        "updated_at": "2026-12-15T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.23625v1",
+        "verified_at": "2026-12-17T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Identifying high-potential scientific problems for artificial intelligence beyond predefined tasks remains difficult across diverse disciplines. This work develops AI Science Navigator to evaluate literature readiness and assemble task-specific evidence for research plan generation across 24,349 question records in 24 fields. The system improves evaluations of model-generated research plans and achieves measurable performance gains in empirical studies on four selected candidate questions.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-17",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.23625v1"
+          ]
+        },
+        "zh": {
+          "text": "人工筛选高价值科研切入点缺乏系统性证据支撑。本文提出智能科研导航系统，在24个学科的24349条记录上评估方法适用度并聚合证据辅助方案生成。该系统提升了生成方案评分，并在4项候选课题中取得可量化的性能增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-17",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.23625v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-17T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.23625v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.20844",
+      "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.20844"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/pgg3/delta-softmax"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict rank ceiling, and decaying attention variants weaken persistent facts. We present Delta-Softmax Attention, equipping full attention with key-selective erasure via a thresholded cosine kernel. Its interference-free erasure capacity scales exponentially with dimension while co-aged persistent facts have zero decay. Page-aligned kernels and Survival-Time RoPE convert soft decay during parallel training into physical page removal at inference, unlocking 0.0 B/tok 3{:}1 hybrids and doubling the asymptotic log-slope of test-time compute scaling. Delta-Softmax solves 8times super-rank overwriting and removes outdated pages at zero perplexity gap in native pretraining. For frozen models, Zero-LoRA self-distillation and Reinforcement Learning for Selective Erasure (RLSE) adapt Qwen3.5-9B with 0.38% added parameters, outperforming full memory on LongBench v2 (54.87% vs.\\ 53.28% in 2048 MB) and compressing 262K-token state by 12.0times to 689 MB at 0.0 B/tok.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.20844v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-17T01:38:15Z",
+        "license": null,
+        "source_title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling"
+      },
+      "source_dates": {
+        "published_at": "2026-12-13T00:00:00Z",
+        "updated_at": "2026-12-13T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.20844v1",
+        "verified_at": "2026-12-17T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Long-context attention suffers from linear memory growth, rank ceilings, or unintended decay of persistent facts. Delta-Softmax Attention introduces key-selective erasure via a thresholded cosine kernel alongside page-aligned kernels and Survival-Time Rotary Position Embedding to convert training soft decay into physical page removal during inference. Adapting Qwen3.5-9B with 0.38% added parameters achieves 54.87% on LongBench v2 and compresses a 262K-token state by 12.0x to 689 MB.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-17",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.20844v1"
+          ]
+        },
+        "zh": {
+          "text": "长序列注意力面临显存线性增长与持久信息衰减难题。本文提出键值选择性擦除注意力，以阈值余弦核与生存时间旋转位置编码实现推理期物理页移除。该方法仅增0.38%参数即超越全显存基线，并将262K状态压缩12倍至689MB。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-17",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.20844v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-17T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.20844v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.12933",
+      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "GoogleDeepMind",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.12933"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/jiangLLM/Poisson-Init"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel. Given standard rotary attention, our method initializes rotary query-key biases via RoPE's frequency hierarchy into local-to-global lookback windows across heads, and rescales each head's output projection to match the initial variance of uniform attention. On a 5B-parameter MoE activating 8 of 512 routed experts per token, our initialization reaches the 20k-step validation loss of standard, local-convolution, and auxiliary-loss baselines using 39%, 26%, and 18% fewer tokens, respectively. It also activates attention across all layers and keeps shallow experts actively learning without altering the model architecture or training objective. This approach is motivated by our finding that in bias-free rotary attention, purely positional scoring starts at a zero-gradient saddle point that deeper layers escape first. Once deeper layers monopolize local context, earlier attention layers stay idle and pass only single-token inputs to shallow experts, starving them of learnable signal.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.12933v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-17T01:38:15Z",
+        "license": null,
+        "source_title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining"
+      },
+      "source_dates": {
+        "published_at": "2026-12-08T00:00:00Z",
+        "updated_at": "2026-12-08T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.12933v1",
+        "verified_at": "2026-12-17T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "In sparse Mixture-of-Experts pretraining, bias-free rotary attention traps shallow layers near a zero-gradient saddle point, starving shallow routed experts of learnable signals. We propose a hyperparameter-free Poisson-kernel attention initialization that sets rotary query-key biases into local-to-global lookback windows and rescales head output projections. On a 5B-parameter model activating 8 of 512 experts, this method reaches 20k-step baseline validation loss using 18% to 39% fewer tokens.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-17",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12933v1"
+          ]
+        },
+        "zh": {
+          "text": "稀疏混合专家预训练中，无偏置旋转注意力易导致浅层专家过早停止更新。本文提出无超参泊松核注意力初始化，构建多尺度回溯偏置并校准输出投影方差。在512选8的50亿参数模型上，该方法节省18%至39%词元即达基线验证损失。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-17",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.12933v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-17T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.12933v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.14249",
+      "title": "Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.14249"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Title-generating LLM recommenders use item titles as textual identifiers, raising the question of whether title style is associated with item exposure. In this paper, we study title-style exposure shifts, the systematic amplification or suppression of title-style groups relative to user-history and item-pool reference distributions. We develop an empirical audit that (1) constructs title-style groups based on part-of-speech patterns, syntactic structures, and learned style embeddings; (2) measures distribution-level output divergence from convex mixtures of behavioral and availability-based references; and (3) quantifies group-level amplification and suppression relative to these references. We further examine the robustness of these shifts across grouping granularities and their variation across rank bands, and assess whether item popularity can explain the observed shifts. Experimental results across three Amazon product domains reveal persistent title-style exposure shifts under all three style representations. These shifts are often strongest at rank 1 but remain present at lower ranks without a consistent decay pattern. Ground-truth distributions are not markedly closer to the outputs than these two references, providing little evidence that the observed shifts mirror the style composition of the correct next items. Moreover, popularity-based distributions remain close to the item-pool distribution and show limited directional agreement with model outputs. Our findings highlight title-style exposure shifts as a measurable phenomenon in title-generating recommenders, motivating further investigation into the factors associated with these shifts and their implications for recommendation quality.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.14249v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-17T01:38:15Z",
+        "license": null,
+        "source_title": "Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-09T03:27:49Z",
+        "updated_at": "2026-12-09T03:27:49Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.14249v1",
+        "verified_at": "2026-12-17T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Large Language Model recommenders that generate item titles as identifiers risk biasing exposure toward specific linguistic styles. This study introduces an empirical audit grouping titles via part-of-speech patterns, syntactic structures, and learned style embeddings to quantify output divergence against user-history and item-pool distributions. Experiments across three Amazon domains reveal persistent title-style exposure shifts peaking at rank 1 that cannot be explained by ground-truth targets or item popularity.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-17",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.14249v1"
+          ]
+        },
+        "zh": {
+          "text": "以物品标题为标识符的大语言模型推荐存在标题风格曝光偏移问题。本文基于词性、句法与风格嵌入构建审计框架，量化输出相对于历史与物品池分布的偏离度。在三个亚马逊领域的实验证实了首位最显著且独立于流行度的持续风格偏移。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-17",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.14249v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-17T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.14249v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.22996",
+      "title": "What If Recommender Systems Were Circuits?",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.22996"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Recommender system research largely focused on learning richer user and item representations and designing novel objective functions, while many approaches still model user-item interactions as a simple factorization realized via a dot product. We revisit this factorised component from a probabilistic perspective, asking whether it can support tractable probabilistic inference and learning, without redesigning the underlying recommender architecture. To this end, we introduce CiRe, a plug-in interaction head that replaces the usual dot product with a nonnegative squared circuit, thus delivering a tractable generative model that can be trained with maximum likelihood, avoiding the use of negative sampling and supporting probabilistic queries over user--item interactions. We show that across nine recommender architectures and five datasets, CiRe frequently matches or improves top-$k$ ranking performance with the strongest results combining circuit parametrisation and likelihood training. For simple encoders, removing negative sampling can also reduce training time, whereas richer architectures exhibit different computational trade-offs, which we analyse.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.22996v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-17T01:38:15Z",
+        "license": null,
+        "source_title": "What If Recommender Systems Were Circuits?"
+      },
+      "source_dates": {
+        "published_at": "2026-10-05T15:04:36Z",
+        "updated_at": "2026-10-05T15:04:36Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.22996v1",
+        "verified_at": "2026-12-17T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Standard recommender systems rely on dot-product interaction heads that prevent tractable probabilistic inference and require negative sampling during training. We introduce Circuit Recommender (CiRe), a plug-in interaction module using a nonnegative squared probabilistic circuit to enable exact maximum likelihood learning and probabilistic user-item queries without altering backbone encoders. Evaluations across nine architectures and five datasets show that CiRe matches or improves top-k ranking performance while eliminating negative sampling.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-17",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.22996v1"
+          ]
+        },
+        "zh": {
+          "text": "传统推荐采用内积建模交互，难以支持精确概率推断且依赖负采样。本文提出非负平方概率电路交互头，在不改动底层编码器下实现精确极大似然训练。跨9种架构与5个数据集的实验表明，该方法免除负采样并匹配或提升排序性能。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-17",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.22996v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-17T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.22996v1"
       },
       "change_history": [],
       "reading_tier": null

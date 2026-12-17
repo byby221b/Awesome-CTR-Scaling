@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-174 papers · Updated 2026-12-16
+175 papers · Updated 2026-12-17
 
 <a id="paper-2605-12617"></a>
 
@@ -703,3 +703,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2606-15331"></a>
 
 - **HoloRec: Holistic Encoding and Interleaved Reasoning for Generative Recommendation**: Existing generative recommenders rely on flat semantic representations and external chain-of-thought (CoT) annotations disconnected from generation objectives. HoloRec constructs a hierarchical semantic encoding matrix via multi-granularity nested residual quantization with holistic reconstruction loss, supporting both fast supervised alignment and an interleaved reasoning mode that generates endogenous CoT steps on the fly. Experiments on public datasets show consistent improvements over baselines, especially in sparse scenarios, with modest inference overhead in thinking mode. — [Paper](https://arxiv.org/abs/2606.15331) (Affiliation: Institute of Information Engineering, Chinese Academy of Sciences; Affiliation: University of Chinese Academy of Sciences , Beijing , China; Affiliation: School of Artificial Intelligence, Beijing Normal University , Beijing , China; Affiliation: Institute of Information Engineering, Chinese Academy of Sciences , Beijing , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-14249"></a>
+
+- **Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation**: Large Language Model recommenders that generate item titles as identifiers risk biasing exposure toward specific linguistic styles. This study introduces an empirical audit grouping titles via part-of-speech patterns, syntactic structures, and learned style embeddings to quantify output divergence against user-history and item-pool distributions. Experiments across three Amazon domains reveal persistent title-style exposure shifts peaking at rank 1 that cannot be explained by ground-truth targets or item popularity. — [Paper](https://arxiv.org/abs/2612.14249) (AAAI 2027). Reading priority: Unrated.

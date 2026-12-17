@@ -278,7 +278,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [RACER](related/engineering-serving.md#paper-2605-04450) · 2026 · Related
 - [TransRetrieval](related/retrieval-reranking-scaling.md#paper-2608-25528) · 2026 · Related
 - [ID Balancing: Stable Training of Extremely Sparse MoE via PID-Based Load Control](related/architecture-innovations-beyond-recommendation.md#paper-2609-39137) · 2026 · Related
-- [LazFormer: Scaling Transformers for Industrial Recommendation via Transferable Generative Pre-training](topics/scalable-architecture.md#paper-2609-14978) · 2026 · Core
+- [LazFormer: Scaling Transformers for Industrial Recommendation via Transferable Generative Pre-training](topics/scalable-architecture.md#paper-2609-14978) · 2027 · Core
 - [IntBMoE: Integrating Block-Level Conditioning into Expert Composition for Full-Participation Mixture-of-Experts](topics/scalable-architecture.md#paper-2609-21346) · 2026 · Core
 - [Masked Diffusion Generative Recommendation](related/generative-recommendation.md#paper-2601-19501) · 2026 · Related
 - [Democratizing MoE inference on commodity GPUs with CoMoE](related/engineering-serving.md#paper-2610-09424) · 2026 · Related

@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-435 papers · Updated 2026-12-16
+437 papers · Updated 2026-12-17
 
 <a id="paper-2606-16825"></a>
 
@@ -1747,3 +1747,11 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2612-15200"></a>
 
 - **LORE: Learning to Omit Redundant Experts**: Directly pruning Mixture-of-Experts (MoE) models degrades accuracy when remaining experts cannot absorb reassigned tokens. Learning to Omit Redundant Experts (LORE) introduces frequency-adaptive differentiated routing costs as an auxiliary loss during supervised fine-tuning, guiding replaceable experts to transfer tokens to popular peers prior to pruning. At 50% expert pruning, LORE outperforms baselines by 3.7 percentage points on OLMoE-7B and retains over 96% performance on Qwen3-30B. — [Paper](https://arxiv.org/abs/2612.15200) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-20844"></a>
+
+- **Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling**: Long-context attention suffers from linear memory growth, rank ceilings, or unintended decay of persistent facts. Delta-Softmax Attention introduces key-selective erasure via a thresholded cosine kernel alongside page-aligned kernels and Survival-Time Rotary Position Embedding to convert training soft decay into physical page removal during inference. Adapting Qwen3.5-9B with 0.38% added parameters achieves 54.87% on LongBench v2 and compresses a 262K-token state by 12.0x to 689 MB. — [Paper](https://arxiv.org/abs/2612.20844) · [Code](https://github.com/pgg3/delta-softmax) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-12933"></a>
+
+- **Poisson-Kernel Attention Initialization for Sparse MoE Pretraining**: In sparse Mixture-of-Experts pretraining, bias-free rotary attention traps shallow layers near a zero-gradient saddle point, starving shallow routed experts of learnable signals. We propose a hyperparameter-free Poisson-kernel attention initialization that sets rotary query-key biases into local-to-global lookback windows and rescales head output projections. On a 5B-parameter model activating 8 of 512 experts, this method reaches 20k-step baseline validation loss using 18% to 39% fewer tokens. — [Paper](https://arxiv.org/abs/2612.12933) · [Code](https://github.com/jiangLLM/Poisson-Init) (GoogleDeepMind · arXiv 2026). Reading priority: Unrated.

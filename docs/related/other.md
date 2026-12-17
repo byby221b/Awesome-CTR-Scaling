@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-40 papers · Updated 2026-12-16
+42 papers · Updated 2026-12-17
 
 <a id="paper-2411-13700"></a>
 
@@ -167,3 +167,11 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-21234"></a>
 
 - **PreMortem: Predicting the Payoff of Agentic Code Changes**: Autonomous coding and research agents generate iterative code modifications where most proposals fail to improve target metrics before costly execution. PreMortem evaluates twelve LLM judges on 448 agentic changes across 62 performance engineering, machine learning, and GPU kernel optimization tasks to prune the search space prior to execution. Pointwise evaluation on implementation plans achieves 0.602–0.728 within-task AUROC, while pairwise diff comparisons reach up to 0.753 accuracy. — [Paper](https://arxiv.org/abs/2612.21234) (Salesforce AI Research · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-23625"></a>
+
+- **Finding scientific opportunities for artificial intelligence**: Identifying high-potential scientific problems for artificial intelligence beyond predefined tasks remains difficult across diverse disciplines. This work develops AI Science Navigator to evaluate literature readiness and assemble task-specific evidence for research plan generation across 24,349 question records in 24 fields. The system improves evaluations of model-generated research plans and achieves measurable performance gains in empirical studies on four selected candidate questions. — [Paper](https://arxiv.org/abs/2612.23625) · [Code](https://github.com/Jeryi-Sun/ai-science-navigator) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-22996"></a>
+
+- **What If Recommender Systems Were Circuits?**: Standard recommender systems rely on dot-product interaction heads that prevent tractable probabilistic inference and require negative sampling during training. We introduce Circuit Recommender (CiRe), a plug-in interaction module using a nonnegative squared probabilistic circuit to enable exact maximum likelihood learning and probabilistic user-item queries without altering backbone encoders. Evaluations across nine architectures and five datasets show that CiRe matches or improves top-k ranking performance while eliminating negative sampling. — [Paper](https://arxiv.org/abs/2612.22996) (arXiv 2026). Reading priority: Unrated.
