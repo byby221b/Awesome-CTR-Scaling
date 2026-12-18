@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -73573,6 +73573,435 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.22996v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.26479",
+      "title": "Stochastic Generalised Second-Price Auctions",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Affiliation: Booking.com , Amsterdam , The Netherlands",
+      "venue": "WSDM",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.26479"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sponsored advertisements in marketplaces are typically allocated deterministically through a Generalised Second-Price auction, ranking ads by the expected welfare they will entail. This creates a feedback loop in logged data: exposure is confounded with the allocated slot, near-miss candidates remain unobserved, and counterfactuals for new ranking models lack support in auction logs. Randomisation can make these effects identifiable, but in a priced allocation it is paid for in welfare and potential revenue. Our work studies score perturbations that concentrate exploration on near-ties, minimising opportunity cost. We show that multiplying each score by Fréchet noise leaves the ranking distribution invariant to the monetary scale of an auction, induces a Plackett--Luce policy with tractable item--position propensities, and admits a per-realisation critical price that leaves the incentives of value-maximising advertisers unchanged. Replaying 100M production auctions under four exploration strategies, we estimate that perturbation costs a few thousandths of a percent of revenue at reallocation rates for which $ε$-greedy already forgoes more than a percent, whilst scale-invariant randomisation keeps reserve-price incidence close to the deterministic baseline.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.26479v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-18T01:38:12Z",
+        "license": null,
+        "source_title": "Stochastic Generalised Second-Price Auctions"
+      },
+      "source_dates": {
+        "published_at": "2026-12-16T12:34:25Z",
+        "updated_at": "2026-12-16T12:34:25Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.26479v1",
+        "verified_at": "2026-12-18T01:38:12Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Deterministic Generalized Second-Price (GSP) auctions create exposure confounding and lack counterfactual log support for training new ranking models. This paper introduces score perturbations via multiplicative Frechet noise, inducing a scale-invariant Plackett-Luce policy with tractable propensities and incentive-compatible critical prices. Replaying 100M production auctions demonstrates that this exploration strategy costs only a few thousandths of a percent of revenue while keeping reserve-price incidence near the deterministic baseline.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.26479v1"
+          ]
+        },
+        "zh": {
+          "text": "确定性广义第二价格（GSP）拍卖会导致曝光混淆，使新排序模型缺乏反事实日志支撑。本文通过乘性 Fréchet 噪声扰动得分，诱导尺度不变的 Plackett-Luce 策略与激励相容临界价格以集中在近似平局处探索。1 亿次线上拍卖回放表明，该策略仅损失千分之几的收入，且底价触发率接近确定性基线。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.26479v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-18T01:38:12Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.26479v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.26242",
+      "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Affiliation: Apple",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.26242"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Music search queries are often ambiguous: \"red\" could be a song, an album, or an artist, depending on the user's intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user embedding, mean-pooled from the item embeddings in each user's history, requires no separate user tower or additional training. A relevance-gated score combines user features with the base ranker and prevents filter bubbles. The personalization term pairs a discovery signal (taste similarity) with a historical-match signal (play-count affinity), and the mechanism degrades gracefully when no history is available. Online A/B testing on the US storefront yields +0.26% overall conversion and +0.56% on affected sessions, and the mechanism now runs worldwide.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.26242v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-18T01:38:12Z",
+        "license": null,
+        "source_title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search"
+      },
+      "source_dates": {
+        "published_at": "2026-12-16T09:47:33Z",
+        "updated_at": "2026-12-16T09:47:33Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.26242v1",
+        "verified_at": "2026-12-18T01:38:12Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Ambiguous queries in music search make intent resolution challenging without risking filter bubbles. This work proposes a relevance-gated personalization mechanism for Apple Music search using mean-pooled historical item embeddings without an extra user tower, combining taste similarity and play-count affinity. Deployed globally after US storefront A/B tests, it achieves +0.26% overall conversion and +0.56% conversion on affected sessions.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.26242v1"
+          ]
+        },
+        "zh": {
+          "text": "音乐搜索中的歧义查询难以在不引发信息茧房的前提下精准解析意图。本文为 Apple Music 提出相关性门控个性化排序机制，直接均值池化历史物品表征而无需独立用户塔，并融合品味相似度与播放频次亲和力。全美线上 A/B 测试实现整体转化率提升 0.26%、受影响会话提升 0.56%，已全量上线。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.26242v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-18T01:38:12Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.26242v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.26106",
+      "title": "RecFormer: Unified Feature Interaction and Sequence Modeling from Co-Scaling to Industrial Serving",
+      "collection": "core",
+      "category": "unified-feature-sequence-modeling",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Unified FI+Seq",
+        "Long Sequence",
+        "Serving",
+        "Ads"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.26106"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Industrial ranking models increasingly unify feature interaction and sequence modeling to scale dense capacity and sequence length. Yet most existing unified backbones struggle to handle heterogeneous fields and multi-domain histories while balancing efficiency with bidirectional information flow, often incurring high complexity or behavioral noise. We propose RecFormer, a unified Encoder--Decoder architecture designed for dense--sequence co-scaling and industrial serving. A Domain-Aware SeqEncoder (DASE) applies domain-specific attention to each behavior domain without candidate conditioning for efficient encoding, while a Target-Aware SeqEncoder (TASE) updates compact Seq Memory Tokens condensed from long histories with candidate feedback. A SeqDecoder then reads both encoded sequences and Seq Memory Tokens into heterogeneous non-sequential tokens for scalable feature interaction. We co-design this architecture with training and serving optimizations such as ragged operators, agentic kernel fusion, user-shared precomputation, and mixed-precision inference. Experiments on public benchmarks and an industrial advertising dataset show that RecFormer outperforms prior baselines and scales steadily with dense capacity and sequence length. In production, multi-channel distillation transfers knowledge from an 11.5B offline teacher to a 3.5BA1.9B student with 12K sequences for online serving. Deployed to full traffic in Weixin Video Accounts Ads pCVR without increasing serving cost, RecFormer-1.1B achieves a +2.16% GMV lift over MixFormer-1.1B, and scaling further to RecFormer-3.5BA1.9B adds another +3.12% GMV lift with higher serving throughput.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.26106v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-18T01:38:12Z",
+        "license": null,
+        "source_title": "RecFormer: Unified Feature Interaction and Sequence Modeling from Co-Scaling to Industrial Serving"
+      },
+      "source_dates": {
+        "published_at": "2026-12-16T08:03:42Z",
+        "updated_at": "2026-12-16T08:03:42Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.26106v1",
+        "verified_at": "2026-12-18T01:38:12Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Unified ranking backbones often struggle to balance multi-domain sequence efficiency and bidirectional feature interaction. RecFormer introduces an Encoder-Decoder architecture combining Domain-Aware and Target-Aware SeqEncoders with Seq Memory Tokens, co-designed with ragged operators, kernel fusion, and multi-channel distillation from an 11.5B teacher to a 3.5BA1.9B student with 12K sequences. Deployed in Weixin Video Accounts Ads pCVR, RecFormer-1.1B and 3.5BA1.9B deliver +2.16% and an additional +3.12% GMV lift with higher serving throughput.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.26106v1"
+          ]
+        },
+        "zh": {
+          "text": "现有统一排序骨干难以兼顾多域长序列效率与双向特征交互。RecFormer 提出编码器-解码器架构，结合域感知与目标感知序列编码器压缩记忆 Token，并协同不规则算子、算子融合与多通道蒸馏（11.5B 教师蒸馏至 12K 序列的 3.5BA1.9B 学生）。在微信视频号广告 pCVR 全量上线后，1.1B 与 3.5BA1.9B 模型在不增加推理成本下分别带来 +2.16% 与额外 +3.12% 的 GMV 提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.26106v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-18T01:38:12Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.26106v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.25649",
+      "title": "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions",
+      "collection": "core",
+      "category": "foundation-models-multi-scenario",
+      "affiliation": "Affiliation: Walmart Global Tech , Sunnyvale , CA , USA",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "MoE",
+        "Multi-task",
+        "Representation Collapse"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.25649"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "A promotional slot often has to pick one action among unlike conversions: signing up for a subscription or credit product (binary), taking a delivery or completing transactions (counts), or redeeming cash rewards (continuous dollars). These labels do not share a relevance scale, and they are not worth the same. Standard learning-to-rank assumes they do, so richer label spaces produce more dispersed pairwise label differences and a shared optimizer can allocate capacity by label resolution rather than user affinity. Scalar per-type reweighting cannot compress that within-type dispersion. We formalize this as heterogeneous entity ranking and present CaVE, a comparable-value mixture-of-experts that makes expected-value ranking well-defined across types. CaVE maps each raw label to a common conversion event so per-type probabilities are comparable, pairs them with an externally estimated causal value term, and routes a shared expert pool with a type-conditioned gate so representations do not collapse. Two heads on the same representation give a controllable value-coverage choice. CaVE-M keeps value out of training, ranks by p*V at scoring, attains the highest value-weighted NDCG (0.762) and expected-value capture (0.870), and can retarget without retraining, but concentrates (coverage 0.332). CaVE-V folds value into training; it trades a little value quality (vNDCG 0.691) for broader coverage (0.622) and is what we deploy. In a large-scale online A/B test against a conversion-optimized production ranker, CaVE-V lifted 30-day customer lifetime revenue by 0.48%. High-value conversions rose, the low-value binary type fell, and click-through per user rose 16%, without collapsing onto a single type.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.25649v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-18T01:38:12Z",
+        "license": null,
+        "source_title": "CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions"
+      },
+      "source_dates": {
+        "published_at": "2026-12-15T23:56:16Z",
+        "updated_at": "2026-12-15T23:56:16Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.25649v1",
+        "verified_at": "2026-12-18T01:38:12Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Ranking across heterogeneous conversion actions (binary, counts, continuous dollars) suffers from dispersed label scales and representation collapse under standard learning-to-rank. CaVE (Comparable-Value Mixture-of-Experts) maps raw labels to a common conversion event paired with causal value estimates and routes a shared expert pool via a type-conditioned gate. In online A/B testing, CaVE-V lifts 30-day customer lifetime revenue by 0.48% and user click-through by 16% while maintaining broad type coverage (0.622).",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.25649v1"
+          ]
+        },
+        "zh": {
+          "text": "异构转化目标（二值、计数、连续金额）尺度不一，传统排序易因标签离散度差异产生表征坍缩。CaVE（可比价值混合专家模型）将原始标签映射至统一转化事件并结合因果价值估计，利用类型条件门控路由共享专家池。大规模线上 A/B 测试表明，CaVE-V 将 30 天用户生命周期收入提升 0.48%，人均点击提升 16%，且保持 0.622 的跨类型覆盖度。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.25649v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-18T01:38:12Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.25649v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.25623",
+      "title": "Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Meta AI, Menlo Park, USA",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.25623"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Modern recommender systems typically score user-item pairs independently, even though users consume recommendations as ordered slates. This mismatch prevents rankers from modeling how an item's utility depends on earlier recommendations and can place redundant content close together, reducing diversity and degrading user experience. To solve this problem, we propose Generative Contextual Ranking (GCR), which replaces independent scoring with autoregressive, request-level slate construction. At each step, GCR selects an item conditioned on the user's history and the items already placed, capturing inter-item effects such as topical redundancy, complementarity and position dependence. GCR is a lightweight architectural change that can be inserted at any ranking stage without a full-stack rewrite. Its principal cost is the serving overhead of autoregressive decoding, which we offset with a set of serving optimizations that improve throughput by approximately 10x. Experiments on a large-scale short-form video platform and on a public benchmark demonstrate GCR can improve offline prediction quality and deliver statistically significant online gains.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.25623v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-18T01:38:12Z",
+        "license": null,
+        "source_title": "Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates"
+      },
+      "source_dates": {
+        "published_at": "2026-12-15T23:31:12Z",
+        "updated_at": "2026-12-15T23:31:12Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.25623v1",
+        "verified_at": "2026-12-18T01:38:12Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Pointwise user-item scoring ignores inter-item dependencies in ordered recommendation slates, causing topical redundancy. Generative Contextual Ranking (GCR) performs autoregressive, request-level slate construction conditioned on user history and previously placed items, paired with serving optimizations that boost decoding throughput by approximately 10x. Evaluations on a large-scale short-form video platform and public benchmarks confirm both offline quality improvements and statistically significant online gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.25623v1"
+          ]
+        },
+        "zh": {
+          "text": "逐点独立打分忽略了推荐列表内的物品间依赖，易导致内容冗余与体验下降。生成式上下文排序（GCR）基于用户历史与已选物品进行请求级自回归序列生成以捕获互补性与位置依赖，并通过推理优化将解码吞吐量提升约 10 倍。在大型短视频平台与公开基准上的实验验证了其离线指标提升与显著的线上收益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.25623v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-18T01:38:12Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.25623v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2609.29983",
+      "title": "From Interests to Semantic IDs: Retrieval-Grounded Credit Assignment for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Emory University , Atlanta , GA , USA; Affiliation: Microsoft , Redmond , WA , USA; Affiliation: Cornell University , Ithaca , NY , USA",
+      "venue": "WSDM",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2609.29983"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Semantic IDs (SIDs) encode each catalog item as a short token sequence, enabling generative recommenders to predict the next item autoregressively. Reasoning-enhanced variants, an increasingly common extension, first generate a textual trace and then decode a next-item SID by beam search. Such recommenders are commonly trained with group-relative policy optimization under an exact-match SID reward, which is sparse in large catalogs. Two failure modes follow. When all rollouts in a group miss the target, the group yields zero advantage and no learning signal. Rollouts sharing the same SID reward receive identical advantages, however much their traces differ. In both cases the reward reflects only the decoded SID, never the reasoning that produced it. This creates a credit-assignment gap. We address this gap with retrieval-grounded query attribution. Each trace is structured into a history summary, a set of interest hypotheses, and a final SID. A frozen retriever executes every hypothesis as a catalog query, so that each hypothesis becomes independently verifiable rather than judged only through the final SID. A rollout is rewarded when any of its queries retrieves the target within the top-K, and per-query hit indicators localize that reward to individual hypotheses. Credit is thus assigned at the span level: only hypotheses that individually hit receive positive retrieval advantage, while the retrieval channel never updates the final SID span. Rollouts that share a SID reward can therefore receive different updates. Across experiments on three Amazon Reviews datasets, this yields consistent improvements in SID recommendation. On Video Games, an oracle analysis further reveals the potential of interest-conditioned SID decoding: selecting the target-relevant query among generated interests improves both recall and ranking.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2609.29983v3",
+        "source_version": "v3",
+        "retrieved_at": "2026-12-18T01:38:12Z",
+        "license": null,
+        "source_title": "From Interests to Semantic IDs: Retrieval-Grounded Credit Assignment for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-09-24T15:34:11Z",
+        "updated_at": "2026-12-16T00:49:24Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2609.29983v3",
+        "verified_at": "2026-12-18T01:38:12Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Reasoning-enhanced Semantic ID (SID) generative recommenders trained with exact-match SID rewards suffer from sparse signals and coarse credit assignment across reasoning traces. This paper introduces retrieval-grounded query attribution, structuring traces into history summaries, verifiable interest hypotheses executed by a frozen retriever, and final SIDs to assign span-level top-K retrieval rewards. Experiments across three Amazon Reviews datasets demonstrate consistent improvements in SID recommendation accuracy.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2609.29983v3"
+          ]
+        },
+        "zh": {
+          "text": "基于精确匹配奖励训练的推理增强型语义 ID（SID）生成式推荐面临奖励稀疏与推理轨迹信用分配粗粒度问题。本文提出检索锚定的查询归因机制，将生成轨迹结构化为历史摘要、冻结检索器可独立验证的兴趣假设及最终 SID，基于 Top-K 命中实现片段级奖励分配。在三个 Amazon Reviews 数据集上的实验均取得了稳定的生成推荐增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2609.29983v3"
+          ]
+        }
+      },
+      "added_at": "2026-12-18T01:38:12Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2609.29983v3"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2609.29973",
+      "title": "Learning Better Reasoning for Generative Recommendation with Semantic IDs",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Emory University , Atlanta , GA , USA; Affiliation: Microsoft , Redmond , WA , USA; Affiliation: Cornell University , Ithaca , NY , USA",
+      "venue": "WSDM",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2609.29973"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation reformulates item retrieval as sequence generation, allowing a unified model to directly generate the next item from a user's interaction history. Semantic IDs further make this paradigm effective and scalable by representing each item as discrete codes, enabling knowledge sharing among semantically related items. Recent studies introduce explicit reasoning before Semantic-ID generation, helping models summarize user interests and infer possible preference transitions. However, reasoning is not inherently beneficial: Inaccurate or uninformative reasoning may mislead subsequent item generation and ultimately degrade recommendation performance. This raises a central challenge: how can a recommender select and learn effective reasoning traces and progressively evolve toward better reasoning from its own generations? In this work, we propose Evo-Rec, a three-stage framework for learning better reasoning and further enhancing it through reinforcement learning. First, we align Semantic IDs with their textual and behavioral contexts, enabling the model to understand and generate item identifiers. Second, we sample multiple candidate reasoning traces and retain those that improve the prediction of the ground-truth item, providing a stronger reasoning initialization through supervised fine-tuning. Third, we further optimize the reasoning policy through reinforcement learning with catalog-constrained item generation and ranking-aware recommendation feedback. Experiments on three Amazon Review benchmarks show that Evo-Rec consistently outperforms discriminative, generative, and reasoning-enhanced recommenders across all evaluation metrics. These results demonstrate the effectiveness of our framework in learning better reasoning for SID-based generative recommendation.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2609.29973v3",
+        "source_version": "v3",
+        "retrieved_at": "2026-12-18T01:38:12Z",
+        "license": null,
+        "source_title": "Learning Better Reasoning for Generative Recommendation with Semantic IDs"
+      },
+      "source_dates": {
+        "published_at": "2026-09-24T15:24:54Z",
+        "updated_at": "2026-12-16T00:46:46Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2609.29973v3",
+        "verified_at": "2026-12-18T01:38:12Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Uninformative reasoning traces before Semantic ID (SID) generation can mislead preference transitions and degrade generative recommendation. Evo-Rec proposes a three-stage framework that first aligns SIDs with textual and behavioral contexts, next performs supervised fine-tuning on sampled traces that improve ground-truth item prediction, and finally optimizes the reasoning policy via reinforcement learning with catalog-constrained generation and ranking-aware feedback. Across three Amazon Review benchmarks, Evo-Rec consistently outperforms discriminative, generative, and reasoning-enhanced baselines.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2609.29973v3"
+          ]
+        },
+        "zh": {
+          "text": "语义 ID（SID）生成前的低质推理轨迹易误导兴趣迁移并损害推荐效果。Evo-Rec 提出三阶段框架：先对齐 SID 与文本及行为上下文，再筛选提升真实物品预测概率的候选轨迹进行监督微调，最后结合目录约束生成与排序感知反馈进行强化学习优化。该框架在三个 Amazon 基准上全面超越判别式与推理增强基线。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-18",
+          "source_urls": [
+            "https://arxiv.org/abs/2609.29973v3"
+          ]
+        }
+      },
+      "added_at": "2026-12-18T01:38:12Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2609.29973v3"
       },
       "change_history": [],
       "reading_tier": null

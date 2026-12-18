@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-175 papers · Updated 2026-12-17
+178 papers · Updated 2026-12-18
 
 <a id="paper-2605-12617"></a>
 
@@ -707,3 +707,15 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2612-14249"></a>
 
 - **Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation**: Large Language Model recommenders that generate item titles as identifiers risk biasing exposure toward specific linguistic styles. This study introduces an empirical audit grouping titles via part-of-speech patterns, syntactic structures, and learned style embeddings to quantify output divergence against user-history and item-pool distributions. Experiments across three Amazon domains reveal persistent title-style exposure shifts peaking at rank 1 that cannot be explained by ground-truth targets or item popularity. — [Paper](https://arxiv.org/abs/2612.14249) (AAAI 2027). Reading priority: Unrated.
+
+<a id="paper-2612-25623"></a>
+
+- **Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates**: Pointwise user-item scoring ignores inter-item dependencies in ordered recommendation slates, causing topical redundancy. Generative Contextual Ranking (GCR) performs autoregressive, request-level slate construction conditioned on user history and previously placed items, paired with serving optimizations that boost decoding throughput by approximately 10x. Evaluations on a large-scale short-form video platform and public benchmarks confirm both offline quality improvements and statistically significant online gains. — [Paper](https://arxiv.org/abs/2612.25623) (Affiliation: Meta AI, Menlo Park, USA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2609-29983"></a>
+
+- **From Interests to Semantic IDs: Retrieval-Grounded Credit Assignment for Generative Recommendation**: Reasoning-enhanced Semantic ID (SID) generative recommenders trained with exact-match SID rewards suffer from sparse signals and coarse credit assignment across reasoning traces. This paper introduces retrieval-grounded query attribution, structuring traces into history summaries, verifiable interest hypotheses executed by a frozen retriever, and final SIDs to assign span-level top-K retrieval rewards. Experiments across three Amazon Reviews datasets demonstrate consistent improvements in SID recommendation accuracy. — [Paper](https://arxiv.org/abs/2609.29983) (Affiliation: Emory University , Atlanta , GA , USA; Affiliation: Microsoft , Redmond , WA , USA; Affiliation: Cornell University , Ithaca , NY , USA · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2609-29973"></a>
+
+- **Learning Better Reasoning for Generative Recommendation with Semantic IDs**: Uninformative reasoning traces before Semantic ID (SID) generation can mislead preference transitions and degrade generative recommendation. Evo-Rec proposes a three-stage framework that first aligns SIDs with textual and behavioral contexts, next performs supervised fine-tuning on sampled traces that improve ground-truth item prediction, and finally optimizes the reasoning policy via reinforcement learning with catalog-constrained generation and ranking-aware feedback. Across three Amazon Review benchmarks, Evo-Rec consistently outperforms discriminative, generative, and reasoning-enhanced baselines. — [Paper](https://arxiv.org/abs/2609.29973) (Affiliation: Emory University , Atlanta , GA , USA; Affiliation: Microsoft , Redmond , WA , USA; Affiliation: Cornell University , Ithaca , NY , USA · WSDM 2027). Reading priority: Unrated.

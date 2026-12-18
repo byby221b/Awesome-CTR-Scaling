@@ -8,21 +8,21 @@
 
 - [Scaling Law & Theory](topics/scaling-law-theory.md) (21) — Empirical laws, scaling recipes and theoretical limits for recommendation models.
 - [Scalable Architecture](topics/scalable-architecture.md) (48) — Transformer, mixer and sparse architectures built to scale industrial ranking.
-- [Unified Feature & Sequence Modeling](topics/unified-feature-sequence-modeling.md) (22) — Joint modeling of feature interactions, user histories and behavioral sequences.
-- [Foundation Models & Multi-Scenario](topics/foundation-models-multi-scenario.md) (29) — Shared foundations, multi-task learning and transfer across scenarios.
+- [Unified Feature & Sequence Modeling](topics/unified-feature-sequence-modeling.md) (23) — Joint modeling of feature interactions, user histories and behavioral sequences.
+- [Foundation Models & Multi-Scenario](topics/foundation-models-multi-scenario.md) (30) — Shared foundations, multi-task learning and transfer across scenarios.
 - [Efficiency & Deployment](topics/efficiency-deployment.md) (67) — Training, inference and deployment techniques that make model scaling practical.
 
 ## Related work
 
 - [Long Sequence Modeling](related/long-sequence-modeling.md) (37) — Long-history modeling, memory and compression for user behavior sequences.
 - [Sample/Instance Compression for Sequence Modeling](related/sample-instance-compression-for-sequence-modeling.md) (4) — Compressing complete interactions and raw samples into sequence tokens.
-- [Generative Recommendation](related/generative-recommendation.md) (175) — Generative retrieval, recommendation and ranking beyond discriminative CTR.
+- [Generative Recommendation](related/generative-recommendation.md) (178) — Generative retrieval, recommendation and ranking beyond discriminative CTR.
 - [Generative Pre-training for CTR](related/generative-pre-training-for-ctr.md) (6) — Generative objectives and pre-training for discriminative CTR tasks.
 - [Knowledge Distillation & Compression](related/knowledge-distillation-compression.md) (20) — Transferring, compressing and deploying larger recommendation models.
 - [Engineering & Serving](related/engineering-serving.md) (56) — Systems, serving infrastructure and hardware-aware optimization.
-- [Retrieval & Reranking Scaling](related/retrieval-reranking-scaling.md) (86) — Scaling retrieval and reranking stages of recommendation pipelines.
+- [Retrieval & Reranking Scaling](related/retrieval-reranking-scaling.md) (87) — Scaling retrieval and reranking stages of recommendation pipelines.
 - [Architecture Innovations Beyond Recommendation](related/architecture-innovations-beyond-recommendation.md) (437) — Transferable ideas from general-purpose model architecture research.
-- [Other](related/other.md) (42) — Adjacent research, diagnostics and other relevant recommendation methods.
+- [Other](related/other.md) (43) — Adjacent research, diagnostics and other relevant recommendation methods.
 
 ## Tag vocabulary
 

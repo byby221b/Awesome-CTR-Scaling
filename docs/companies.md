@@ -6,7 +6,7 @@
 
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
-- [Meta](#company-meta) (75)
+- [Meta](#company-meta) (76)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
 - [Alibaba](#company-alibaba) (79)
 - [Meituan](#company-meituan) (18)
@@ -25,8 +25,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Yandex](#company-yandex) (6)
 - [JD](#company-jd) (8)
 - [VK](#company-vk) (2)
-- [Microsoft](#company-microsoft) (12)
-- [Walmart](#company-walmart) (2)
+- [Microsoft](#company-microsoft) (14)
+- [Walmart](#company-walmart) (3)
 - [Snap](#company-snap) (4)
 - [Xiaohongshu](#company-xiaohongshu) (10)
 - [Amazon](#company-amazon) (12)
@@ -41,7 +41,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Unbox AI](#company-unbox-ai) (2)
 - [Kimi](#company-kimi) (1)
 - [Qualcomm AI Research](#company-qualcomm-ai-research) (4)
-- [Apple](#company-apple) (2)
+- [Apple](#company-apple) (3)
 - [Infinigence AI](#company-infinigence-ai) (2)
 - [Orbital Industries](#company-orbital-industries) (1)
 - [Cursor Research](#company-cursor-research) (1)
@@ -204,6 +204,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation](related/generative-recommendation.md#paper-2611-37093) · 2026 · Related
 - [Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders](related/other.md#paper-2612-04678) · 2027 · Related
 - [RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling](related/other.md#paper-2612-15876) · 2026 · Related
+- [Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates](related/generative-recommendation.md#paper-2612-25623) · 2026 · Related
 
 <a id="company-bytedance-tiktok"></a>
 
@@ -647,6 +648,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Multi-GPU MoE Inference with Adaptive Expert Offloading](related/architecture-innovations-beyond-recommendation.md#paper-2611-10219) · 2026 · Related
 - [BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation](related/architecture-innovations-beyond-recommendation.md#paper-2611-11761) · 2026 · Related
 - [Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-33468) · 2026 · Related
+- [From Interests to Semantic IDs: Retrieval-Grounded Credit Assignment for Generative Recommendation](related/generative-recommendation.md#paper-2609-29983) · 2027 · Related
+- [Learning Better Reasoning for Generative Recommendation with Semantic IDs](related/generative-recommendation.md#paper-2609-29973) · 2027 · Related
 
 <a id="company-walmart"></a>
 
@@ -654,6 +657,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [Scaling and Stabilizing Large-Scale EBR](related/retrieval-reranking-scaling.md#paper-2607-10096) · 2026 · Related
 - [BehaveRec: When Does Long-Term Behavioral History Help Sequential Recommendation? A Study with Session, History, and Community Signals](related/long-sequence-modeling.md#paper-2610-36239) · 2026 · Related
+- [CaVE: Comparable-Value Mixture-of-Experts for Ranking Heterogeneous Conversions](topics/foundation-models-multi-scenario.md#paper-2612-25649) · 2026 · Core
 
 <a id="company-snap"></a>
 
@@ -809,6 +813,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [Decoding Looped Transformers Better for (Almost) Free](related/architecture-innovations-beyond-recommendation.md#paper-2610-02185) · 2026 · Related
 - [Stepped MoE: Segment-Level Routing with Configurable Inference Complexity](related/architecture-innovations-beyond-recommendation.md#paper-2610-07348) · 2026 · Related
+- [Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search](related/retrieval-reranking-scaling.md#paper-2612-26242) · 2026 · Related
 
 <a id="company-infinigence-ai"></a>
 

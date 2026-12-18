@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-86 papers · Updated 2026-12-17
+87 papers · Updated 2026-12-18
 
 <a id="paper-2603-04816"></a>
 
@@ -351,3 +351,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2612-21696"></a>
 
 - **Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation**: Production search and recommendation retrieval requires large-k approximate nearest neighbor search, where disk-based graph indexes waste I/O bandwidth fetching full-precision candidate vectors. RevANN retains vectors in DRAM while packing adjacency lists of nearby vectors into shared SSD pages. At 90% recall, it delivers 4.8x to 10x higher QPS per dollar than Helmsman and PipeANN while matching in-memory HNSW throughput using 4x to 10x less DRAM. — [Paper](https://arxiv.org/abs/2612.21696) (Affiliation: Sun Yat-sen University; Affiliation: Pengcheng Laboratory · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-26242"></a>
+
+- **Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search**: Ambiguous queries in music search make intent resolution challenging without risking filter bubbles. This work proposes a relevance-gated personalization mechanism for Apple Music search using mean-pooled historical item embeddings without an extra user tower, combining taste similarity and play-count affinity. Deployed globally after US storefront A/B tests, it achieves +0.26% overall conversion and +0.56% conversion on affected sessions. — [Paper](https://arxiv.org/abs/2612.26242) (Affiliation: Apple · arXiv 2026). Reading priority: Unrated.

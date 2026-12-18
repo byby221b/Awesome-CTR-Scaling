@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-42 papers · Updated 2026-12-17
+43 papers · Updated 2026-12-18
 
 <a id="paper-2411-13700"></a>
 
@@ -175,3 +175,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-22996"></a>
 
 - **What If Recommender Systems Were Circuits?**: Standard recommender systems rely on dot-product interaction heads that prevent tractable probabilistic inference and require negative sampling during training. We introduce Circuit Recommender (CiRe), a plug-in interaction module using a nonnegative squared probabilistic circuit to enable exact maximum likelihood learning and probabilistic user-item queries without altering backbone encoders. Evaluations across nine architectures and five datasets show that CiRe matches or improves top-k ranking performance while eliminating negative sampling. — [Paper](https://arxiv.org/abs/2612.22996) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-26479"></a>
+
+- **Stochastic Generalised Second-Price Auctions**: Deterministic Generalized Second-Price (GSP) auctions create exposure confounding and lack counterfactual log support for training new ranking models. This paper introduces score perturbations via multiplicative Frechet noise, inducing a scale-invariant Plackett-Luce policy with tractable propensities and incentive-compatible critical prices. Replaying 100M production auctions demonstrates that this exploration strategy costs only a few thousandths of a percent of revenue while keeping reserve-price incidence near the deterministic baseline. — [Paper](https://arxiv.org/abs/2612.26479) (Affiliation: Booking.com , Amsterdam , The Netherlands · WSDM 2027). Reading priority: Unrated.
