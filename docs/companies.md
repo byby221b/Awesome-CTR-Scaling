@@ -6,7 +6,7 @@
 
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
-- [Meta](#company-meta) (76)
+- [Meta](#company-meta) (79)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
 - [Alibaba](#company-alibaba) (79)
 - [Meituan](#company-meituan) (18)
@@ -205,6 +205,9 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders](related/other.md#paper-2612-04678) · 2027 · Related
 - [RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling](related/other.md#paper-2612-15876) · 2026 · Related
 - [Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates](related/generative-recommendation.md#paper-2612-25623) · 2026 · Related
+- [Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval](topics/unified-feature-sequence-modeling.md#paper-2612-27648) · 2026 · Core
+- [Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations](related/generative-recommendation.md#paper-2612-27628) · 2026 · Related
+- [N-best Verifier for Semantic-ID Generative Retrieval](related/retrieval-reranking-scaling.md#paper-2612-27573) · 2026 · Related
 
 <a id="company-bytedance-tiktok"></a>
 

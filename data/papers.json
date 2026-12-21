@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-18",
+    "updated": "2026-12-21",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -74002,6 +74002,310 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2609.29973v3"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.28748",
+      "title": "Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Hefei University of Technology; Affiliation: National University of Singapore; Affiliation: Singapore Management University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.28748"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Modern generative recommendation (GR) is largely built around generalization: semantic IDs (SIDs) allow related items to share discrete tokens and transfer knowledge across items. Yet generalization alone is insufficient for recommendation: when interaction patterns recur across users, effectively reusing such recurring knowledge is equally important. This raises a key question: when should a generative recommender generalize, and when should it remember? We revisit GR from a data-centric perspective by distinguishing interaction instances according to whether their target transitions are supported by recurring cross-user behaviors, yielding memory and generalization subsets. Our analysis shows that memory specialization improves performance on the memory subset at the cost of generalization and overall performance, while gradients from the two subsets frequently conflict. To address this trade-off, we propose MemOPSD, a memory-driven on-policy self-distillation framework. MemOPSD trains a memory-specialized teacher on recurring interactions and selectively transfers its knowledge only to memory samples while retaining the original GR objective on all training instances, strengthening memory without indiscriminately imposing memory-oriented supervision on generalization data. Since conventional distillation relies on fixed prefixes that differ from student-generated states at inference time, MemOPSD further performs on-policy distillation along student-generated SID trajectories, transferring memory knowledge at the states actually visited by the student. Extensive experiments on three benchmark datasets and four GR backbones demonstrate consistent improvements in overall and memory recommendation performance. The code is available at https://github.com/wangyu0627/MemOPSD.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.28748v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-21T01:38:11Z",
+        "license": null,
+        "source_title": "Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective"
+      },
+      "source_dates": {
+        "published_at": "2026-12-17T14:13:29Z",
+        "updated_at": "2026-12-17T14:13:29Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.28748v1",
+        "verified_at": "2026-12-21T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Generative recommendation (GR) using Semantic IDs (SIDs) faces gradient conflicts between cross-user recurring memory transitions and novel generalization transitions. MemOPSD trains a memory-specialized teacher on recurring interactions and selectively applies on-policy self-distillation along student-generated SID trajectories exclusively to memory instances. Experiments across three benchmarks and four GR backbones show consistent gains in both overall and memory recommendation metrics.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-21",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.28748v1"
+          ]
+        },
+        "zh": {
+          "text": "基于语义 ID（SID）的生成式推荐在跨用户高频复现的记忆样本与泛化样本之间存在显著梯度冲突。MemOPSD 在复现交互子集上训练记忆教师模型，并沿学生模型自生成的 SID 轨迹仅对记忆样本执行同策略自蒸馏。该方法在 3 个基准数据集与 4 种骨干网络上均稳定提升了整体与记忆子集推荐性能。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-21",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.28748v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-21T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.28748v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.27648",
+      "title": "Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval",
+      "collection": "core",
+      "category": "unified-feature-sequence-modeling",
+      "affiliation": "Affiliation: Meta , Menlo Park, CA , US",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Tokenization",
+        "Sequence Modeling",
+        "Generative Rec"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.27648"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Large language models (LLMs) can be adapted to recommendation by fine-tuning directly on user interaction histories (UIHs), yet UIH serialization is usually treated as incidental. On Feed Recommendations, keeping the model, semantic IDs (SIDs), and training recipe fixed and changing only the UIH format lifts exact Recall@400 by up to 69.6% on photo and 32.7% on video posts. Five takeaways emerge: recency tokens help; media type is the largest single improvement; tagging every action gives the best semantic recall at slightly lower exact video recall; removing apparently weak events hurts; and longer or broader histories add little. In a matched comparison, supervising only new interactions further improves exact Recall@400 by 34.3%. These results motivate a structure-before-scale hypothesis: fix what the model sees before scaling what it sees.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.27648v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-21T01:38:11Z",
+        "license": null,
+        "source_title": "Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval"
+      },
+      "source_dates": {
+        "published_at": "2026-12-16T23:27:33Z",
+        "updated_at": "2026-12-16T23:27:33Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.27648v1",
+        "verified_at": "2026-12-21T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Adapting large language models (LLMs) to generative retrieval relies heavily on how user interaction histories (UIHs) are serialized into Semantic ID (SID) sequences. Holding the backbone, SIDs, and recipe fixed on Feed Recommendations, structuring UIHs with recency tokens, media types, and full action tags boosts exact Recall@400 by up to 69.6% on photos and 32.7% on videos. Supervising exclusively on new interactions yields an additional 34.3% gain in exact Recall@400.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-21",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.27648v1"
+          ]
+        },
+        "zh": {
+          "text": "基于大语言模型的生成式召回对用户交互历史（UIH）的序列化格式高度敏感。在信息流推荐中固定模型与语义 ID（SID），仅引入时效 Token、媒体类型与全量行为标签优化序列结构，即可使图文与视频的精确 Recall@400 分别提升高达 69.6% 和 32.7%；仅对新交互施加监督还能进一步提升 34.3%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-21",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.27648v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-21T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.27648v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.27628",
+      "title": "Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Meta , Menlo Park, CA , US",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.27628"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Recent successes of large language models (LLMs) and reasoning models have inspired LLM-native generative retrieval, leveraging their language and reasoning capabilities. Such a model first tokenizes items and users as semantic IDs (SIDs), grounds them in language, then learns the recommendation system itself: what items and users are, and why they interact. As the backbone remains a LLM, it can also emit a rationale before the SIDs it recommends. Reasoning recommendation models have therefore attracted attention. We report on this approach for large-scale In-Feed Recommendations (IFR), describing three challenges and solutions. First, inference-time reasoning narrows exploration: a single rationale conditions the entire beam and collapses retrieval diversity, costly on IFR where user interests are highly diffuse. We show reasoning data retains its meaning when used as recommendation foundation rather than emitted at inference. Second, because the model is trained on logged sequences, serving reproduces the training data's temporal distribution, biasing toward old items for returning users with older histories. We solve this by conditioning SID generation on a recency token, guiding the model toward current items. Third, the SID corpus is not fixed. New items arrive continuously, leaving a trained model biased toward SIDs seen in training and weak on new items; we address this with incremental training via rolling-window masked sequence updates.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.27628v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-21T01:38:11Z",
+        "license": null,
+        "source_title": "Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations"
+      },
+      "source_dates": {
+        "published_at": "2026-12-16T23:02:36Z",
+        "updated_at": "2026-12-16T23:02:36Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.27628v1",
+        "verified_at": "2026-12-21T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Scaling LLM-native Semantic ID (SID) generative retrieval to large-scale In-Feed Recommendations faces collapsed beam diversity from inference-time reasoning, temporal bias toward old items, and continuous cold-start items. This work moves reasoning data exclusively to foundation training, conditions SID decoding on a recency token, and adopts rolling-window masked sequence incremental updates to handle dynamic item corpora.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-21",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.27628v1"
+          ]
+        },
+        "zh": {
+          "text": "大规模信息流中的原生大模型语义 ID（SID）生成式召回面临推理解释导致束搜索多样性坍缩、历史日志偏置旧物品及新物品持续冷启动三大痛点。该方案将推理语料前置为基座训练阶段监督，在 SID 解码时注入时效控制 Token，并采用滑动窗口掩码序列增量训练适配动态物品库。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-21",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.27628v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-21T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.27628v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.27569",
+      "title": "Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.27569"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative retrieval and recommendation models decode semantic IDs (SIDs), short code sequences produced by a residual-quantized autoencoder (RQ-VAE). An RQ-VAE can assign the same SID to several items, including items unseen during training. These collisions can substantially hurt retrieval, because even a correctly generated SID cannot identify the intended item. We propose Direct SID Collision Separation (DSCS), an RQ-VAE training objective that pushes apart the encodings of items sharing an SID. At high strength on the original path, DSCS reduces collisions but lowers reconstruction quality and retrieval on most catalogs. Where retrieval falls, the right SID is generated less often. One possible explanation is that the collision loss moves item encodings while the codebooks stay fixed between refits. We therefore propose Stage-Aware Quantized Residuals (SAQR), where each codebook learns by gradient from its own residual and so moves with the encodings. With SAQR, DSCS at low strength reduces collisions while preserving much of SAQR's reconstruction gain. Across five public datasets spanning four retrieval task types, DSCS+SAQR yields an average relative improvement of 20% in strict retrieval recall@10 over the original RQ-VAE.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.27569v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-21T01:38:11Z",
+        "license": null,
+        "source_title": "Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals"
+      },
+      "source_dates": {
+        "published_at": "2026-12-14T17:23:01Z",
+        "updated_at": "2026-12-14T17:23:01Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.27569v1",
+        "verified_at": "2026-12-21T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Residual-quantized autoencoders (RQ-VAEs) frequently assign identical Semantic IDs (SIDs) to distinct items, causing collisions that degrade generative retrieval accuracy. This paper introduces Direct SID Collision Separation (DSCS) to separate colliding item encodings alongside Stage-Aware Quantized Residuals (SAQR), where each codebook updates via gradients from its stage residual. Across five public datasets, DSCS+SAQR improves strict retrieval Recall@10 by an average of 20% over standard RQ-VAE.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-21",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.27569v1"
+          ]
+        },
+        "zh": {
+          "text": "残差量化自编码器（RQ-VAE）常将不同物品映射至相同语义 ID（SID），引发哈希冲突并损害生成式召回精度。本文提出直接冲突分离目标（DSCS）推开冲突物品编码，并结合阶段感知量化残差（SAQR）使各层码本随自身残差梯度同步更新，在 5 个公开数据集上使严格召回 Recall@10 平均相对提升 20%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-21",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.27569v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-21T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.27569v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.27573",
+      "title": "N-best Verifier for Semantic-ID Generative Retrieval",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Affiliation: Meta",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.27573"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Semantic-ID (SID) generative retrieval is trained by teacher-forced next-token prediction (NTP), yet serving returns ranked items after finite beam search and SID-to-item grounding, often with several relevant items per history. NTP therefore does not generally optimize the multi-positive item-ranking objective that serving ultimately requires. For a fixed candidate pool, the two objectives are equal only when there is only one positive candidate and each SID corresponds to exactly one candidate item---conditions broken by SID collisions and invalid or unretrieved routes. This paper presents the \\emph{$N$-best Verifier} (NBV), a parameter-efficient, serving-aligned post-training method. A frozen generator produces its implemented $N$-best item pool; NBV then uses frozen history states, candidate SID embeddings, and sequence scores to increase the aggregate probability assigned to relevant in-pool items over the generator's own distractors. In the OpenOneRec experiments, only a 3.23--4.82M-parameter ranker---0.06--0.19\\% of the corresponding generator---is trained; generation, search, and grounding remain fixed. Across four released OpenOneRec backbones, NBV improves Short Video Rec Recall@32 by 13.7--14.6\\% and Pass@32 by 14.2--16.2\\% over likelihood ranking on the identical pool, and substantially improves Ads Rec. A parameter-matched DIN adaptation retains most of these gains but trails NBV on 14 of 16 task--backbone--metric comparisons. This matched control isolates scoring architecture while holding frozen generator representations, pool-matched supervision, and parameter count fixed. On YaMBDa-5B, fixed and daily NBV improve mean R@100 by 7.35\\% and 9.39\\%, respectively, over RQ-NTP.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.27573v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-21T01:38:11Z",
+        "license": null,
+        "source_title": "N-best Verifier for Semantic-ID Generative Retrieval"
+      },
+      "source_dates": {
+        "published_at": "2026-12-13T03:44:31Z",
+        "updated_at": "2026-12-13T03:44:31Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.27573v1",
+        "verified_at": "2026-12-21T01:38:11Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Teacher-forced next-token prediction in Semantic-ID (SID) generative retrieval misaligns with multi-positive item ranking under finite beam search and SID collisions. The proposed N-best Verifier (NBV) trains a lightweight 3.23-4.82M parameter post-ranker over a frozen generator's N-best candidate pool using history states, SID embeddings, and sequence scores. On OpenOneRec short-video tasks, NBV boosts Recall@32 by 13.7-14.6% and Pass@32 by 14.2-16.2%, while improving Ads Rec and lifting YaMBDa-5B mean R@100 by up to 9.39%.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-21",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.27573v1"
+          ]
+        },
+        "zh": {
+          "text": "语义 ID（SID）生成式召回的逐 Token 预测目标与在线有限束搜索及 SID 冲突下的多正例排序目标存在错位。N-best Verifier（NBV）冻结生成器，仅训练占主干参数 0.06%–0.19% 的轻量级验证排序器重排候选池，在 OpenOneRec 短视频任务上将 Recall@32 提升 13.7%–14.6%，并在广告推荐与 YaMBDa-5B 上取得显著增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-21",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.27573v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-21T01:38:11Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.27573v1"
       },
       "change_history": [],
       "reading_tier": null

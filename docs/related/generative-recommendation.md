@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-178 papers · Updated 2026-12-18
+181 papers · Updated 2026-12-21
 
 <a id="paper-2605-12617"></a>
 
@@ -719,3 +719,15 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2609-29973"></a>
 
 - **Learning Better Reasoning for Generative Recommendation with Semantic IDs**: Uninformative reasoning traces before Semantic ID (SID) generation can mislead preference transitions and degrade generative recommendation. Evo-Rec proposes a three-stage framework that first aligns SIDs with textual and behavioral contexts, next performs supervised fine-tuning on sampled traces that improve ground-truth item prediction, and finally optimizes the reasoning policy via reinforcement learning with catalog-constrained generation and ranking-aware feedback. Across three Amazon Review benchmarks, Evo-Rec consistently outperforms discriminative, generative, and reasoning-enhanced baselines. — [Paper](https://arxiv.org/abs/2609.29973) (Affiliation: Emory University , Atlanta , GA , USA; Affiliation: Microsoft , Redmond , WA , USA; Affiliation: Cornell University , Ithaca , NY , USA · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2612-28748"></a>
+
+- **Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective**: Generative recommendation (GR) using Semantic IDs (SIDs) faces gradient conflicts between cross-user recurring memory transitions and novel generalization transitions. MemOPSD trains a memory-specialized teacher on recurring interactions and selectively applies on-policy self-distillation along student-generated SID trajectories exclusively to memory instances. Experiments across three benchmarks and four GR backbones show consistent gains in both overall and memory recommendation metrics. — [Paper](https://arxiv.org/abs/2612.28748) (Affiliation: Hefei University of Technology; Affiliation: National University of Singapore; Affiliation: Singapore Management University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-27628"></a>
+
+- **Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations**: Scaling LLM-native Semantic ID (SID) generative retrieval to large-scale In-Feed Recommendations faces collapsed beam diversity from inference-time reasoning, temporal bias toward old items, and continuous cold-start items. This work moves reasoning data exclusively to foundation training, conditions SID decoding on a recency token, and adopts rolling-window masked sequence incremental updates to handle dynamic item corpora. — [Paper](https://arxiv.org/abs/2612.27628) (Affiliation: Meta , Menlo Park, CA , US · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-27569"></a>
+
+- **Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals**: Residual-quantized autoencoders (RQ-VAEs) frequently assign identical Semantic IDs (SIDs) to distinct items, causing collisions that degrade generative retrieval accuracy. This paper introduces Direct SID Collision Separation (DSCS) to separate colliding item encodings alongside Stage-Aware Quantized Residuals (SAQR), where each codebook updates via gradients from its stage residual. Across five public datasets, DSCS+SAQR improves strict retrieval Recall@10 by an average of 20% over standard RQ-VAE. — [Paper](https://arxiv.org/abs/2612.27569) (arXiv 2026). Reading priority: Unrated.

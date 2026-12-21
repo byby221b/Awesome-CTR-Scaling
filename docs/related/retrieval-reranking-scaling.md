@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-87 papers · Updated 2026-12-18
+88 papers · Updated 2026-12-21
 
 <a id="paper-2603-04816"></a>
 
@@ -355,3 +355,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2612-26242"></a>
 
 - **Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search**: Ambiguous queries in music search make intent resolution challenging without risking filter bubbles. This work proposes a relevance-gated personalization mechanism for Apple Music search using mean-pooled historical item embeddings without an extra user tower, combining taste similarity and play-count affinity. Deployed globally after US storefront A/B tests, it achieves +0.26% overall conversion and +0.56% conversion on affected sessions. — [Paper](https://arxiv.org/abs/2612.26242) (Affiliation: Apple · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-27573"></a>
+
+- **N-best Verifier for Semantic-ID Generative Retrieval**: Teacher-forced next-token prediction in Semantic-ID (SID) generative retrieval misaligns with multi-positive item ranking under finite beam search and SID collisions. The proposed N-best Verifier (NBV) trains a lightweight 3.23-4.82M parameter post-ranker over a frozen generator's N-best candidate pool using history states, SID embeddings, and sequence scores. On OpenOneRec short-video tasks, NBV boosts Recall@32 by 13.7-14.6% and Pass@32 by 14.2-16.2%, while improving Ads Rec and lifting YaMBDa-5B mean R@100 by up to 9.39%. — [Paper](https://arxiv.org/abs/2612.27573) (Affiliation: Meta · arXiv 2026). Reading priority: Unrated.
