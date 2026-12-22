@@ -6,7 +6,7 @@
 
 Transferring, compressing and deploying larger recommendation models.
 
-20 papers · Updated 2026-12-21
+21 papers · Updated 2026-12-22
 
 <a id="paper-2411-16122"></a>
 
@@ -87,3 +87,7 @@ Transferring, compressing and deploying larger recommendation models.
 <a id="paper-2612-03208"></a>
 
 - **Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation**: IntReg builds a domain intent pool and represents each history as a contextual mixture of intents. Its frozen semantic distribution regularizes collaborative predictions with sequence-adaptive strength, limiting semantic drift during behavior-based training. On four datasets, gains reach 14.5% in overall N@10 and 22.4% in tail-item H@10 over existing LLM-as-Extractor models. This suggests preserving semantic supervision beyond embedding initialization; the maxima are benchmark-specific. — [Paper](https://arxiv.org/abs/2612.03208) (Sungkyunkwan University; Hankuk University of Foreign Studies · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2612-30726"></a>
+
+- **LLM2VM: Constrained Distillation of LLM Recommenders into Value Models**: Industrial multi-objective value models rely on manual formula tuning, whereas holistic LLM rankers are too slow for millisecond-level serving. LLM2VM post-trains an LLM teacher via listwise SFT and RankDAgger or RL rollouts, then applies constraint-guided GuardedDistillation to fit a lightweight CPU student serving in microseconds while preserving guardrail metrics. Recovering over 90% of teacher gains, online A/B tests on a billion-user platform improve watch time by up to 0.96% and sharing by up to 3.17%. — [Paper](https://arxiv.org/abs/2612.30726) (Affiliation: Meta · arXiv 2026). Reading priority: Unrated.

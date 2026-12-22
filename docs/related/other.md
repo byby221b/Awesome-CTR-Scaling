@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-43 papers · Updated 2026-12-21
+44 papers · Updated 2026-12-22
 
 <a id="paper-2411-13700"></a>
 
@@ -179,3 +179,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-26479"></a>
 
 - **Stochastic Generalised Second-Price Auctions**: Deterministic Generalized Second-Price (GSP) auctions create exposure confounding and lack counterfactual log support for training new ranking models. This paper introduces score perturbations via multiplicative Frechet noise, inducing a scale-invariant Plackett-Luce policy with tractable propensities and incentive-compatible critical prices. Replaying 100M production auctions demonstrates that this exploration strategy costs only a few thousandths of a percent of revenue while keeping reserve-price incidence near the deterministic baseline. — [Paper](https://arxiv.org/abs/2612.26479) (Affiliation: Booking.com , Amsterdam , The Netherlands · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2612-30146"></a>
+
+- **Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research**: Random traffic subsampling thins user-item interaction graphs and degrades evaluation fidelity in autonomous recommender research. Regional Sandbox trains the unchanged production ranking architecture on full traffic from a small self-contained region, accelerating streaming training by an order of magnitude and snapshot training by nearly two orders of magnitude. Paired with a multi-evaluator LLM agent framework on a major short-video platform, it matches live production quality and identifies deployable model improvements. — [Paper](https://arxiv.org/abs/2612.30146) (arXiv 2026). Reading priority: Unrated.

@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -74306,6 +74306,430 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.27573v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.30455",
+      "title": "Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: South China University of Technology; Affiliation: Tencent; Affiliation: The University of Hong Kong",
+      "venue": "EMNLP",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30455"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative retrieval replaces item IDs with Semantic IDs(SIDs) decoded autoregressively by a sequence model. Playing the role of tokenizer, the codebook largely determines the quality of generative retrieval. Existing codebook metrics, however, only characterize the global uniformity of code usage and do not reveal whether an individual SID correctly represents its item or separates it from others. To address this problem, we propose two metrics and a matching training objective. Firstly we build a query-centered triplet dataset (q, a, p, n) from large-scale user behavior. On top of this dataset we define Overlap, a prefix-based distance between two SIDs, and Pairwise Overlap Ranking (POR), the fraction of triplets where a codebook places the positive closer to the anchor than the hard negative. Both metrics correlate strongly with downstream Hit Rate in GR. We then introduce the Differentiable Soft Overlap Loss (DSOL) to incorporate these two metrics into training and optimize the codebook directly. On a public e-commerce benchmark (ESCI-us) and a large-scale industrial video search dataset, DSOL improves HR and POR over standard SID baselines.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.30455v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-22T01:38:15Z",
+        "license": null,
+        "source_title": "Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval"
+      },
+      "source_dates": {
+        "published_at": "2026-12-18T10:24:02Z",
+        "updated_at": "2026-12-18T10:24:02Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.30455v1",
+        "verified_at": "2026-12-22T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing codebook metrics in generative retrieval (GR) only assess global code uniformity without measuring item-level separability of Semantic IDs (SIDs). Using query-centered behavioral triplets, this paper defines prefix-based Overlap and Pairwise Overlap Ranking (POR), and optimizes codebooks directly via Differentiable Soft Overlap Loss (DSOL). Experiments on ESCI-us e-commerce and industrial video search datasets show consistent gains in Hit Rate and POR over standard SID baselines.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.30455v1"
+          ]
+        },
+        "zh": {
+          "text": "生成式检索（GR）现有码本指标仅评估全局码字均匀度，缺乏单物品表征区分度度量。本文基于行为三元组提出前缀重叠距离 Overlap 与成对重叠排序指标 POR，并设计可微软重叠损失 DSOL 直接优化语义 ID（SID）码本。在 ESCI-us 电商与工业级视频搜索数据集上，DSOL 的命中率（HR）与 POR 均显著优于标准 SID 基线。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.30455v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-22T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.30455v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.30146",
+      "title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30146"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "LLM agents can now implement new modeling ideas in hours, shifting the bottleneck in large-scale recommender systems from ideation to evaluation, where verifying a change in production still takes weeks to months. A common way to evaluate faster is to train on a random subsample of traffic, but random subsampling thins out the user-item interaction graph and degrades model quality. We instead propose the Regional Sandbox: train the unchanged production architecture on all data from one small, self-contained region, preserving dense local interactions at a fraction of the cost. Evaluated on the ranking model of a major short-form video platform, the Regional Sandbox matches production quality in a live regional experiment, whereas an equal-size random-subsample model significantly degrades satisfied user engagement. It trains an order of magnitude faster in streaming mode -- and nearly two orders of magnitude faster on a materialized snapshot -- while producing an offline signal with lower run-to-run noise and higher directional agreement with production than random subsampling. We further propose a multi-evaluator agent framework that coordinates sandbox and production evaluations through a shared journal, enabling engineers and LLM agents to find changes later adopted in production.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.30146v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-22T01:38:15Z",
+        "license": null,
+        "source_title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research"
+      },
+      "source_dates": {
+        "published_at": "2026-12-18T06:38:07Z",
+        "updated_at": "2026-12-18T06:38:07Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.30146v1",
+        "verified_at": "2026-12-22T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Random traffic subsampling thins user-item interaction graphs and degrades evaluation fidelity in autonomous recommender research. Regional Sandbox trains the unchanged production ranking architecture on full traffic from a small self-contained region, accelerating streaming training by an order of magnitude and snapshot training by nearly two orders of magnitude. Paired with a multi-evaluator LLM agent framework on a major short-video platform, it matches live production quality and identifies deployable model improvements.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.30146v1"
+          ]
+        },
+        "zh": {
+          "text": "大规模推荐系统随机流量采样会稀释交互图并降低评估保真度，制约自动化科研闭环。Regional Sandbox 在独立小区域全量数据上训练未修改的线上排序架构，流式与快照训练分别提速一至两个数量级，且与线上方向一致性显著高于随机采样。结合多评估器智能体框架，该方法在大型短视频平台对齐了线上实验质量并产出可落地上线改进。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.30146v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-22T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.30146v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.29876",
+      "title": "Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: City University of Hong Kong , Hong Kong , China; Affiliation: Shenzhen Technology University , Shenzhen , China; Affiliation: The Hong Kong Polytechnic University , Hong Kong , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.29876"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommenders decode items as semantic IDs (SIDs) from interaction history, yet users often express immediate preferences in natural language, including negations and mixed requests like \"something lighthearted, no politics.\" Fine-tuning the recommender on such requests causes request misreading: in diagnostic probes, polarity accuracy on held-out negation idioms falls from 67.6% to 40.0%, and single-polarity controllers cannot express mixed constraints. We propose ReqSteer, which keeps the recommender frozen and delegates parsing to a Compositional Request Reader scoring attributes and constraint count via textual entailment. Because SIDs form a finite catalog trie, Cumulative Descendant Look-Ahead aggregates over real descendant items so compliant candidates survive early beam pruning, while Co-Visitation History Support addresses user-agnostic tie-breaking. Under cross-annotation and dual-threshold evaluation on MIND, Beauty, and ML-25M, ReqSteer attains the highest positive satisfaction among frozen-backbone controllers in all three domains, outperforms a backbone-retrained controller sharing the same Reader on every ML-25M request metric and every Beauty ranking metric, improves joint satisfaction across all six MIND dual-condition groups, and transfers across five backbones and two domains without retraining.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.29876v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-22T01:38:15Z",
+        "license": null,
+        "source_title": "Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead"
+      },
+      "source_dates": {
+        "published_at": "2026-12-18T01:59:34Z",
+        "updated_at": "2026-12-18T01:59:34Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.29876v1",
+        "verified_at": "2026-12-22T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Fine-tuning generative recommenders on natural-language requests with negations degrades held-out negation polarity accuracy from 67.6% to 40.0%. ReqSteer freezes the Semantic ID (SID) recommender, parses mixed constraints via a textual-entailment Compositional Request Reader, and guides beam search over the catalog trie using Cumulative Descendant Look-Ahead and Co-Visitation History Support. Across MIND, Beauty, and ML-25M, ReqSteer achieves top positive satisfaction among frozen controllers and transfers across five backbones without retraining.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.29876v1"
+          ]
+        },
+        "zh": {
+          "text": "在含否定与混合约束的自然语言请求上微调生成式推荐模型，会导致否定极性准确率从 67.6% 降至 40.0%。ReqSteer 冻结语义 ID（SID）骨干网络，通过组合请求阅读器解析约束，并在目录前缀树束搜索中引入累积后代前瞻与共访历史支持。在 MIND、Beauty 和 ML-25M 上，该方法无需重训即可跨五个骨干网络迁移并取得最优约束满足度。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.29876v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-22T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.29876v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.29693",
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Meta Recommendation System; Affiliation: Stony Brook University; Affiliation: Meta FB",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.29693"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +33.8% Recall@32 on RecIF-Bench alongside a $>4\\times$ inference speedup and +9.6% HR@10 on Amazon over OneRec.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.29693v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-22T01:38:15Z",
+        "license": null,
+        "source_title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval"
+      },
+      "source_dates": {
+        "published_at": "2026-12-17T21:33:09Z",
+        "updated_at": "2026-12-17T21:33:09Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.29693v1",
+        "verified_at": "2026-12-22T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Flattening $N$-item histories into $N \\times L$ discrete Semantic ID (SID) tokens incurs quantization loss and $O(N^2L^2)$ attention cost in generative retrieval (GR). Establishing an equivalence between GR and sequential embedding-based retrieval, CRISP decouples continuous history modeling from discrete SID decoding via span-isolated attention, a hierarchical history pointer, and an SID output head. CRISP delivers +33.8% Recall@32 with over 4x inference speedup on RecIF-Bench and +9.6% HR@10 over OneRec on Amazon.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.29693v1"
+          ]
+        },
+        "zh": {
+          "text": "生成式检索将 $N$ 个历史物品展平为 $N \\times L$ 个离散语义 ID（SID）词元，引入量化损失与 $O(N^2L^2)$ 注意力开销。CRISP 建立生成式检索与连续序列检索的等价性，通过跨度隔离注意力、层级历史指针与 SID 输出头将连续历史表征与离散目标生成解耦。在 RecIF-Bench 上 Recall@32 提升 33.8% 且推理提速超 4 倍，Amazon HR@10 较 OneRec 提升 9.6%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.29693v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-22T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.29693v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.29601",
+      "title": "Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: University of Electronic Science and Technology of China, Chengdu, China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.29601"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation (GR) has emerged as a promising paradigm for end-to-end item retrieval, directly generating semantic identifiers (SIDs) of target items from user interaction histories. Recent studies have highlighted the value of dense recommendation (DR) knowledge for improving performance in GR. However, existing approaches primarily exploit DR knowledge for SID learning or auxiliary dense retrieval, leaving its potential for training the generative model itself underexplored. We propose DEGET, a progressive Dense-to-Generative Transfer framework that integrates DR knowledge of dense matching into GR's native encoder-decoder architecture. DEGET first jointly optimizes the semantic projector and encoder through full-catalog dense matching, enabling them to capture user preference knowledge from DR. The learned projector is then used to quantize items into SIDs. With the entire encoder and dense item representations frozen, which preserve user preference knowledge learned from the full catalog, DEGET trains the decoder to express this dense knowledge through SID generation, thereby grounding the shared SID embeddings in DR knowledge. These SID embeddings are subsequently combined with the frozen item representations for SID-based history encoding, and joint encoder-decoder adaptation internalizes the transferred knowledge within GR. Extensive experiments on real-world datasets demonstrate substantial improvements over strong recommendation baselines. By preserving baseline SID tokenizers and applying DEGET's progressive transfer strategy, existing GR methods also achieve consistent performance gains. Our code is available at https://github.com/yxhuang-Jade/DEGET.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.29601v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-22T01:38:15Z",
+        "license": null,
+        "source_title": "Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer"
+      },
+      "source_dates": {
+        "published_at": "2026-12-17T19:57:23Z",
+        "updated_at": "2026-12-17T19:57:23Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.29601v1",
+        "verified_at": "2026-12-22T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing generative recommendation (GR) methods underutilize dense recommendation (DR) knowledge when training the generative backbone itself. DEGET introduces a progressive Dense-to-Generative Transfer framework: it first trains an encoder and semantic projector via full-catalog dense matching to quantize Semantic IDs (SIDs), freezes them to ground decoder SID generation, and finally performs joint encoder-decoder adaptation. Experiments on real-world datasets show consistent gains over strong baselines and existing SID tokenizers.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.29601v1"
+          ]
+        },
+        "zh": {
+          "text": "现有生成式推荐（GR）主要将稠密推荐（DR）知识用于辅助检索或词元化，未能充分内化至生成模型训练。DEGET 提出渐进式稠密到生成迁移框架：先通过全库稠密匹配联合优化编码器与语义投影器以量化语义 ID（SID），再冻结编码器训练解码器对齐稠密知识，最后联合微调编码器与解码器。真实数据集实验验证了其对多种基线的一致增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.29601v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-22T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.29601v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.27765",
+      "title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Attention",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.27765"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Key-value (KV) cache compression is essential for long-context language model inference, yet preserving current attention outputs does not necessarily preserve future attention behavior. In softmax attention, discrepancies in historical partition mass can remain invisible to static compression objectives and become consequential when new tokens are appended. We develop a continuation-aware compression framework based on append-observational distortion (AOD), establishing representation limits for separable attention kernels, deriving compositional fidelity guarantees for quantized attention states, and showing that independently compressed historical blocks can be maintained without accumulating cross-block compression error. This analysis motivates mixed-precision allocation based on future observable distortion rather than current attention-output error alone. Controlled experiments on Qwen2.5-7B and Llama-3.1-8B under matched physical storage caps show that AOD-guided allocation reduces mean held-out next-token KL divergence by approximately 10%--12% relative to current-output-error allocation. The packed compression framework achieves a fourfold reduction in pre-decode KV storage, while offline profiling substantially reduces compression overhead. Together, these results demonstrate the practical value of continuation fidelity as an optimization principle for LLM memory management.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.27765v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-22T01:38:15Z",
+        "license": null,
+        "source_title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression"
+      },
+      "source_dates": {
+        "published_at": "2026-12-17T02:17:16Z",
+        "updated_at": "2026-12-17T02:17:16Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.27765v1",
+        "verified_at": "2026-12-22T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Static KV cache compression preserves current attention outputs while overlooking historical softmax partition-mass discrepancies that distort appended future tokens. This paper formulates append-observational distortion (AOD) to derive compositional fidelity guarantees for quantized attention blocks and guide mixed-precision allocation without cross-block error accumulation. On Qwen2.5-7B and Llama-3.1-8B, AOD reduces held-out next-token KL divergence by 10%--12% under matched memory caps and achieves a 4x reduction in pre-decode KV storage.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.27765v1"
+          ]
+        },
+        "zh": {
+          "text": "静态 KV 缓存压缩仅保持当前注意力输出，忽略了历史 Softmax 配分质量偏差对后续追加词元的干扰。本文提出追加观测失真（AOD）度量，建立分块量化状态组合保真度保证并指导混合精度分配，避免跨块误差累积。在 Qwen2.5-7B 与 Llama-3.1-8B 上，AOD 在相同显存上限下将下一词元 KL 散度降低 10%–12%，实现预解码 KV 存储 4 倍压缩。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.27765v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-22T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.27765v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.30726",
+      "title": "LLM2VM: Constrained Distillation of LLM Recommenders into Value Models",
+      "collection": "related",
+      "category": "knowledge-distillation-compression",
+      "affiliation": "Affiliation: Meta",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.30726"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Industrial recommendation systems usually rely on a lightweight value model to combine dozens of predictions and signals into a single score that ranks candidates, so every trade-off between competing objectives is made there. This model is often a hand-tuned formula, manually re-calibrated whenever user behavior or upstream predictions drift. Large language models, which learn jointly from user, item, and context signals, produce the holistic ranking judgments that such tuning approximates, but their long chains of thought are too expensive to serve in an industrial ranker, which must respond within milliseconds at millions of queries per second. We present LLM2VM, an end-to-end framework that trains a strong LLM recommender as a teacher and distills it into a lightweight online value model. The teacher is post-trained in two stages: supervised fine-tuning teaches it to rank each request's candidates listwise, and a second stage trains it on its own rollouts, either with our proposed RankDAgger method, so it also learns from states that oracle demonstrations never reach, or with reinforcement learning on user-feedback rewards. We further propose GuardedDistillation, a constraint-guided algorithm that fits a lightweight student to the teacher's per-request rankings while keeping guardrail metrics no worse than the baseline. The student serves in microseconds on CPU and recovers over 90% of the teacher's ranking gain. In seven-day online A/B tests on three surfaces of a content platform serving billions of users, LLM2VM increases watch time by 0.96%, sharing by 1.42%, and platform sessions by 0.04% on short-video surface A; watch time by 0.93%, sharing by 3.17%, and platform sessions by 0.06% on short-video surface B; and platform sessions by 0.02%, sessions of a high-priority cohort by 0.19%, and watch time by 0.62% on feed surface C. Several launches now serve live traffic.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.30726v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-22T01:38:15Z",
+        "license": null,
+        "source_title": "LLM2VM: Constrained Distillation of LLM Recommenders into Value Models"
+      },
+      "source_dates": {
+        "published_at": "2026-11-04T20:39:26Z",
+        "updated_at": "2026-11-04T20:39:26Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.30726v1",
+        "verified_at": "2026-12-22T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Industrial multi-objective value models rely on manual formula tuning, whereas holistic LLM rankers are too slow for millisecond-level serving. LLM2VM post-trains an LLM teacher via listwise SFT and RankDAgger or RL rollouts, then applies constraint-guided GuardedDistillation to fit a lightweight CPU student serving in microseconds while preserving guardrail metrics. Recovering over 90% of teacher gains, online A/B tests on a billion-user platform improve watch time by up to 0.96% and sharing by up to 3.17%.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.30726v1"
+          ]
+        },
+        "zh": {
+          "text": "工业排序多目标融合依赖人工调参的价值模型，而大模型排序器推理延迟难以满足毫秒级在线服务。LLM2VM 先通过列表级监督微调与 RankDAgger/强化学习后训练大模型教师，再以带护栏约束的 GuardedDistillation 蒸馏至微秒级 CPU 轻量学生模型，恢复超 90% 教师收益。在十亿级用户平台在线 A/B 测试中，观看时长最高提升 0.96%，分享率最高提升 3.17%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-22",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.30726v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-22T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.30726v1"
       },
       "change_history": [],
       "reading_tier": null

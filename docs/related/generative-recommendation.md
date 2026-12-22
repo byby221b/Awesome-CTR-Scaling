@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-181 papers · Updated 2026-12-21
+185 papers · Updated 2026-12-22
 
 <a id="paper-2605-12617"></a>
 
@@ -731,3 +731,19 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2612-27569"></a>
 
 - **Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals**: Residual-quantized autoencoders (RQ-VAEs) frequently assign identical Semantic IDs (SIDs) to distinct items, causing collisions that degrade generative retrieval accuracy. This paper introduces Direct SID Collision Separation (DSCS) to separate colliding item encodings alongside Stage-Aware Quantized Residuals (SAQR), where each codebook updates via gradients from its stage residual. Across five public datasets, DSCS+SAQR improves strict retrieval Recall@10 by an average of 20% over standard RQ-VAE. — [Paper](https://arxiv.org/abs/2612.27569) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-30455"></a>
+
+- **Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval**: Existing codebook metrics in generative retrieval (GR) only assess global code uniformity without measuring item-level separability of Semantic IDs (SIDs). Using query-centered behavioral triplets, this paper defines prefix-based Overlap and Pairwise Overlap Ranking (POR), and optimizes codebooks directly via Differentiable Soft Overlap Loss (DSOL). Experiments on ESCI-us e-commerce and industrial video search datasets show consistent gains in Hit Rate and POR over standard SID baselines. — [Paper](https://arxiv.org/abs/2612.30455) (Affiliation: South China University of Technology; Affiliation: Tencent; Affiliation: The University of Hong Kong · EMNLP 2026). Reading priority: Unrated.
+
+<a id="paper-2612-29876"></a>
+
+- **Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead**: Fine-tuning generative recommenders on natural-language requests with negations degrades held-out negation polarity accuracy from 67.6% to 40.0%. ReqSteer freezes the Semantic ID (SID) recommender, parses mixed constraints via a textual-entailment Compositional Request Reader, and guides beam search over the catalog trie using Cumulative Descendant Look-Ahead and Co-Visitation History Support. Across MIND, Beauty, and ML-25M, ReqSteer achieves top positive satisfaction among frozen controllers and transfers across five backbones without retraining. — [Paper](https://arxiv.org/abs/2612.29876) (Affiliation: City University of Hong Kong , Hong Kong , China; Affiliation: Shenzhen Technology University , Shenzhen , China; Affiliation: The Hong Kong Polytechnic University , Hong Kong , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-29693"></a>
+
+- **Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval**: Flattening $N$-item histories into $N \\times L$ discrete Semantic ID (SID) tokens incurs quantization loss and $O(N^2L^2)$ attention cost in generative retrieval (GR). Establishing an equivalence between GR and sequential embedding-based retrieval, CRISP decouples continuous history modeling from discrete SID decoding via span-isolated attention, a hierarchical history pointer, and an SID output head. CRISP delivers +33.8% Recall@32 with over 4x inference speedup on RecIF-Bench and +9.6% HR@10 over OneRec on Amazon. — [Paper](https://arxiv.org/abs/2612.29693) (Affiliation: Meta Recommendation System; Affiliation: Stony Brook University; Affiliation: Meta FB · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-29601"></a>
+
+- **Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer**: Existing generative recommendation (GR) methods underutilize dense recommendation (DR) knowledge when training the generative backbone itself. DEGET introduces a progressive Dense-to-Generative Transfer framework: it first trains an encoder and semantic projector via full-catalog dense matching to quantize Semantic IDs (SIDs), freezes them to ground decoder SID generation, and finally performs joint encoder-decoder adaptation. Experiments on real-world datasets show consistent gains over strong baselines and existing SID tokenizers. — [Paper](https://arxiv.org/abs/2612.29601) (Affiliation: University of Electronic Science and Technology of China, Chengdu, China · arXiv 2026). Reading priority: Unrated.

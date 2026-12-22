@@ -6,11 +6,11 @@
 
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
-- [Meta](#company-meta) (79)
+- [Meta](#company-meta) (81)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
 - [Alibaba](#company-alibaba) (79)
 - [Meituan](#company-meituan) (18)
-- [Tencent](#company-tencent) (46)
+- [Tencent](#company-tencent) (47)
 - [Google](#company-google) (30)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (3)
@@ -208,6 +208,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval](topics/unified-feature-sequence-modeling.md#paper-2612-27648) · 2026 · Core
 - [Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations](related/generative-recommendation.md#paper-2612-27628) · 2026 · Related
 - [N-best Verifier for Semantic-ID Generative Retrieval](related/retrieval-reranking-scaling.md#paper-2612-27573) · 2026 · Related
+- [Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](related/generative-recommendation.md#paper-2612-29693) · 2026 · Related
+- [LLM2VM: Constrained Distillation of LLM Recommenders into Value Models](related/knowledge-distillation-compression.md#paper-2612-30726) · 2026 · Related
 
 <a id="company-bytedance-tiktok"></a>
 
@@ -404,6 +406,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2612-05921) · 2026 · Related
 - [More Than a Match: State-Informed Attention for Unified Ranking](topics/unified-feature-sequence-modeling.md#paper-2612-10205) · 2026 · Core
 - [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](topics/efficiency-deployment.md#paper-2612-13790) · 2026 · Core
+- [Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval](related/generative-recommendation.md#paper-2612-30455) · 2026 · Related
 
 <a id="company-google"></a>
 
