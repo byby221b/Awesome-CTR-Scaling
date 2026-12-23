@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-44 papers · Updated 2026-12-22
+47 papers · Updated 2026-12-23
 
 <a id="paper-2411-13700"></a>
 
@@ -183,3 +183,15 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-30146"></a>
 
 - **Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research**: Random traffic subsampling thins user-item interaction graphs and degrades evaluation fidelity in autonomous recommender research. Regional Sandbox trains the unchanged production ranking architecture on full traffic from a small self-contained region, accelerating streaming training by an order of magnitude and snapshot training by nearly two orders of magnitude. Paired with a multi-evaluator LLM agent framework on a major short-video platform, it matches live production quality and identifies deployable model improvements. — [Paper](https://arxiv.org/abs/2612.30146) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-33828"></a>
+
+- **When Historical Labels Are Still Pending: Auditing Search-Onset Prediction at Feed Impressions**: Sequential feed impressions preceding the same user search risk label leakage when historical outcomes are supplied before their observation window resolves. Auditing search-onset prediction with resolution-gated label access reduces the mean Average Precision (AP) of NHP-OAM on dense Qilin impressions from 0.571 to 0.252, falling below a timing baseline of 0.302 AP. The study establishes strict cutoff verification rules for delayed historical labels in industrial benchmarks. — [Paper](https://arxiv.org/abs/2612.33828) (Affiliation: Fudan University , Shanghai , China · WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2612-32244"></a>
+
+- **Coarse-Grained Dynamics and Scaling Laws of Multi-Agent Collective AutoResearch**: Multi-agent autonomous research lacks theoretical modeling of how agents collectively expand knowledge through a shared record of verified results. Using statistical physics on a knowledge hypergraph, this work derives coarse-grained master equations and scaling laws linking group size to knowledge growth and completion time. Experiments with up to 256 language-model agents confirm the predicted linear-speedup conditions and crowding-limit scaling rates calibrated solely from single-agent trajectories. — [Paper](https://arxiv.org/abs/2612.32244) (Affiliation: Department of Applied Mathematics and Theoretical Physics, University of Cambridge · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-31572"></a>
+
+- **Search-Budget Parity Auditing for AutoResearch in Recommender Systems**: Automated recommender-systems research loops repeatedly tune proposed methods while running baselines once at default hyperparameters, inflating reported gains through asymmetric search budgets. Tare audits execution traces to extract trial counts and re-scores baselines at matched search budgets using benchmark reference curves, decomposing improvements into audited gain, tuning deficit, and reporting gap. On MovieLens-1M, Tare reduces 2.48 to 3.20 NDCG@10 placebo gains to within 0.17 points of zero, invalidating 8 of 12 cross-family claims. — [Paper](https://arxiv.org/abs/2612.31572) (WSDM 2027). Reading priority: Unrated.

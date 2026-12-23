@@ -6,7 +6,7 @@
 
 Systems, serving infrastructure and hardware-aware optimization.
 
-56 papers · Updated 2026-12-22
+58 papers · Updated 2026-12-23
 
 <a id="paper-2510-18239"></a>
 
@@ -231,3 +231,11 @@ Systems, serving infrastructure and hardware-aware optimization.
 <a id="paper-2612-18060"></a>
 
 - **Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision**: Static KV cache datatypes in serving engines force request preemptions during traffic bursts or degrade output quality under light load. Downshift dynamically adapts running requests' KV precision using an in-place nested INT8 format and a mixed-precision attention kernel under a single CUDA graph, paired with optional deferred verification. Implemented on vLLM, Downshift reduces latency SLO miss rates by 54% and 89% compared to static FP8 and BF16 KV across H100 and H200 GPUs. — [Paper](https://arxiv.org/abs/2612.18060) (Affiliation: Harvard University; Affiliation: University of Chicago; Affiliation: Snowflake AI Research * Equal contribution; Affiliation: University of California, San Diego · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-35527"></a>
+
+- **StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache**: Query-aware KV cache retrieval from CPU memory dominates batched long-context decoding latency due to unaligned per-request corrections. StrideKV retrieves KV entries once every s steps on a fixed batch-wide schedule, reusing the GPU-resident working set across intervening steps to eliminate transfer and synchronization stalls. At s=2, StrideKV matches ShadowKV accuracy within 0.60 points while improving A100 decoding throughput by 34.4-66.0% across 60K-244K contexts. — [Paper](https://arxiv.org/abs/2612.35527) (Affiliation: Peking University; Affiliation: Code: https://github.com/iPPLab/StrideKV . · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-32638"></a>
+
+- **Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse**: Encoding reusable text chunks in isolation for non-prefix KV cache reuse causes attention-routing mismatch when composed under arbitrary future contexts. SurroKV prepends a fixed, request-independent surrogate context during offline chunk KV construction and discards the surrogate before storage, incurring zero online memory or latency overhead. Across RULER, LongBench, and HELMET, SurroKV improves accuracy by 2.1%-12.7% under limited recomputation budgets. — [Paper](https://arxiv.org/abs/2612.32638) (ICLR 2027). Reading priority: Unrated.

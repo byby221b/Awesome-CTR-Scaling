@@ -6,7 +6,7 @@
 
 Transferring, compressing and deploying larger recommendation models.
 
-21 papers · Updated 2026-12-22
+22 papers · Updated 2026-12-23
 
 <a id="paper-2411-16122"></a>
 
@@ -91,3 +91,7 @@ Transferring, compressing and deploying larger recommendation models.
 <a id="paper-2612-30726"></a>
 
 - **LLM2VM: Constrained Distillation of LLM Recommenders into Value Models**: Industrial multi-objective value models rely on manual formula tuning, whereas holistic LLM rankers are too slow for millisecond-level serving. LLM2VM post-trains an LLM teacher via listwise SFT and RankDAgger or RL rollouts, then applies constraint-guided GuardedDistillation to fit a lightweight CPU student serving in microseconds while preserving guardrail metrics. Recovering over 90% of teacher gains, online A/B tests on a billion-user platform improve watch time by up to 0.96% and sharing by up to 3.17%. — [Paper](https://arxiv.org/abs/2612.30726) (Affiliation: Meta · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-34193"></a>
+
+- **DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation**: Compressing LLM text embeddings prior to behavioral learning discards fine-grained semantic directions critical for rare tail items in sequential recommendation. DualSpec trains a linear teacher to jointly predict next items and reconstruct full language embeddings, then distills these scores into a context-aware neural student. Across three Amazon categories, combining teacher and student improves NDCG@10 by 71.6%-89.5%, while the student alone retains 84%-91% of the gains. — [Paper](https://arxiv.org/abs/2612.34193) (Affiliation: School of Computer Science and Technology , University of Chinese Academy of Sciences , Beijing , China · arXiv 2026). Reading priority: Unrated.

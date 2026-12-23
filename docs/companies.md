@@ -6,15 +6,15 @@
 
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
-- [Meta](#company-meta) (81)
+- [Meta](#company-meta) (83)
 - [ByteDance / TikTok](#company-bytedance-tiktok) (33)
 - [Alibaba](#company-alibaba) (79)
-- [Meituan](#company-meituan) (18)
+- [Meituan](#company-meituan) (19)
 - [Tencent](#company-tencent) (47)
-- [Google](#company-google) (30)
+- [Google](#company-google) (31)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (3)
-- [Kuaishou](#company-kuaishou) (49)
+- [Kuaishou](#company-kuaishou) (51)
 - [Huawei](#company-huawei) (22)
 - [Baidu](#company-baidu) (12)
 - [Shopee](#company-shopee) (5)
@@ -29,7 +29,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Walmart](#company-walmart) (3)
 - [Snap](#company-snap) (4)
 - [Xiaohongshu](#company-xiaohongshu) (10)
-- [Amazon](#company-amazon) (12)
+- [Amazon](#company-amazon) (13)
 - [Capital One](#company-capital-one) (3)
 - [Shopify](#company-shopify) (3)
 - [Liquid AI](#company-liquid-ai) (5)
@@ -210,6 +210,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [N-best Verifier for Semantic-ID Generative Retrieval](related/retrieval-reranking-scaling.md#paper-2612-27573) · 2026 · Related
 - [Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](related/generative-recommendation.md#paper-2612-29693) · 2026 · Related
 - [LLM2VM: Constrained Distillation of LLM Recommenders into Value Models](related/knowledge-distillation-compression.md#paper-2612-30726) · 2026 · Related
+- [Preference Optimization for LLM-Native Music Recommendation](related/generative-recommendation.md#paper-2612-34227) · 2026 · Related
+- [Diffusion Generative Retrieval of Ordered Slates](related/generative-recommendation.md#paper-2612-31790) · 2026 · Related
 
 <a id="company-bytedance-tiktok"></a>
 
@@ -355,6 +357,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services](related/generative-recommendation.md#paper-2611-36946) · 2026 · Related
 - [Grouped Mixture-of-Experts](related/architecture-innovations-beyond-recommendation.md#paper-2611-36205) · 2026 · Related
 - [Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking](related/retrieval-reranking-scaling.md#paper-2612-02056) · 2027 · Related
+- [Beyond the Click Path: Cross-Entry Order Supervision for Conversion Rate Prediction](topics/foundation-models-multi-scenario.md#paper-2612-33820) · 2027 · Core
 
 <a id="company-tencent"></a>
 
@@ -442,6 +445,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [MV-IVF: Multi-Vector Retrieval via Multi-Vector Clustering](related/retrieval-reranking-scaling.md#paper-2611-09040) · 2026 · Related
 - [ERA: Embed, Route, Adapt for Cold-Start Cross-Model Latent Retrieval](related/retrieval-reranking-scaling.md#paper-2611-26919) · 2026 · Related
 - [ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval](related/retrieval-reranking-scaling.md#paper-2612-02602) · 2026 · Related
+- [RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone](topics/efficiency-deployment.md#paper-2612-32443) · 2026 · Core
 
 <a id="company-linkedin"></a>
 
@@ -517,6 +521,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation](related/generative-recommendation.md#paper-2612-04884) · 2027 · Related
 - [LiveCast: Probabilistic Future-State Forecasting for Survival-Based Watch-Time Prediction](related/other.md#paper-2612-11107) · 2026 · Related
 - [Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation](related/generative-recommendation.md#paper-2611-36031) · 2027 · Related
+- [UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders](topics/unified-feature-sequence-modeling.md#paper-2612-34300) · 2026 · Core
+- [From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation](related/generative-recommendation.md#paper-2612-35210) · 2027 · Related
 
 <a id="company-huawei"></a>
 
@@ -705,6 +711,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](related/generative-recommendation.md#paper-2611-40349) · 2026 · Related
 - [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](topics/efficiency-deployment.md#paper-2612-02036) · 2026 · Core
 - [RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation](topics/scalable-architecture.md#paper-2612-12107) · 2026 · Core
+- [Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives](related/retrieval-reranking-scaling.md#paper-2612-31943) · 2026 · Related
 
 <a id="company-capital-one"></a>
 

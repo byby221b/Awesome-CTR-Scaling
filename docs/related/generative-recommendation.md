@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-185 papers · Updated 2026-12-22
+192 papers · Updated 2026-12-23
 
 <a id="paper-2605-12617"></a>
 
@@ -747,3 +747,31 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2612-29601"></a>
 
 - **Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer**: Existing generative recommendation (GR) methods underutilize dense recommendation (DR) knowledge when training the generative backbone itself. DEGET introduces a progressive Dense-to-Generative Transfer framework: it first trains an encoder and semantic projector via full-catalog dense matching to quantize Semantic IDs (SIDs), freezes them to ground decoder SID generation, and finally performs joint encoder-decoder adaptation. Experiments on real-world datasets show consistent gains over strong baselines and existing SID tokenizers. — [Paper](https://arxiv.org/abs/2612.29601) (Affiliation: University of Electronic Science and Technology of China, Chengdu, China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-35385"></a>
+
+- **Exploiting Complementary Item Information for Generative Recommendation**: Relying on a single Semantic ID (SID) space restricts diverse item relationship modeling and loses fine-grained details through quantization. CVGR2 jointly models multiple independent SID views via interleaved temporal-view interaction with dense representation refinement, trained using a Learn-Before-Fuse strategy to prevent shortcut signal dominance. Across ten public datasets, CVGR2 improves mean Recall@10 by 23.06% over the strongest baseline. — [Paper](https://arxiv.org/abs/2612.35385) (Affiliation: Central South University , Changsha , China; Affiliation: Independent Researcher , Singapore · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-35210"></a>
+
+- **From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation**: Broadcasting uniform session-level rewards to every Semantic ID (SID) token misaligns credit assignment in generative recommendation for long-term engagement. Session-to-Token Policy Optimization (S2T-PO) traces the pathwise contribution of each SID token to the estimated long-term page value during post-training. S2T-PO improves Total Reward by 2.38%-3.94% on KuaiSim and increases online Advertiser Value by 2.56% and 9.36% across two advertising scenarios. — [Paper](https://arxiv.org/abs/2612.35210) (Affiliation: City University of Hong Kong , Hong Kong , China; Affiliation: Kuaishou Technology , Beijing , China · KDD 2027). Reading priority: Unrated.
+
+<a id="paper-2612-34367"></a>
+
+- **DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation**: Sequence-level reinforcement learning broadcasts a single outcome advantage across hierarchical Semantic IDs (SIDs), causing conflicting prefix and suffix credit signals. Dual-Granularity Hierarchical Credit Assignment (DG-HCA) grounds policy optimization in Constrained Beam Search retrieval feedback, combining trajectory-level ranking credit with SID-level relative credit and target-path recovery. Experiments on three Amazon datasets show that DG-HCA achieves the highest NDCG@10 across all benchmarks. — [Paper](https://arxiv.org/abs/2612.34367) (Affiliation: Harbin Institute of Technology, Shenzhen, China · ICLR 2027). Reading priority: Unrated.
+
+<a id="paper-2612-34227"></a>
+
+- **Preference Optimization for LLM-Native Music Recommendation**: Next-item generative recommendation over discrete Semantic IDs faces extreme reward sparsity during reinforcement post-training. Evaluating DPO, GRPO, and SDPO on a 3B backbone reveals that sparse rewards collapse group advantages in on-policy rollouts, whereas offline DPO consistently improves over the SFT anchor at 7-16x lower training compute cost. Tests on a large-scale industrial music platform confirm DPO as a robust default under alternate codebooks. — [Paper](https://arxiv.org/abs/2612.34227) (Affiliation: Meta Platforms, Menlo Park, CA, USA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-31790"></a>
+
+- **Diffusion Generative Retrieval of Ordered Slates**: Existing generative retrieval decoders generate items separately along semantic ID levels, limiting joint slate optimization and decoding efficiency. Diffusion Generative Retrieval of Ordered Slates (DiffROS) denoises a full-slate canvas by predicting all position slots in parallel at each semantic identifier level conditioned on lower levels. On 100-item slates with duplicate handling, DiffROS with three repair rounds recovers more target items than no-repeat autoregressive decoding using 12 forward passes versus 300. — [Paper](https://arxiv.org/abs/2612.31790) (Affiliation: Meta · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-30575"></a>
+
+- **GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering**: Fixed-catalog recommenders struggle to capture evolving or unrepresented user preferences that require extrapolating beyond observed interaction histories. Generative Recommendation via Continuous-Space Collaborative Filtering (GReCF) models continuous preference-field completion by representing users with adaptive multi-interest themes and injecting them into a diffusion model through residual preference attention with masked-interest training. Across three datasets including the million-interaction CIGR benchmark, GReCF delivers strong ranking, personalization, coverage, and cold-start extrapolation. — [Paper](https://arxiv.org/abs/2612.30575) (Affiliation: Beijing Zhongguancun Academy; Affiliation: Tianjin University; Affiliation: Tsinghua University 25b903046@stu.hit.edu.cn s-lizw25@bza.edu.cn · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2604-26427"></a>
+
+- **CARD: Non-Uniform Quantization of Visual Semantic Unit for Generative Recommendation**: Two-stage generative recommendation often suffers from weak cross-modal fusion supervision during Semantic ID (SID) construction and codeword imbalance caused by skewed item embedding distributions. CARD unifies textual, visual, and collaborative signals into a structured visual semantic unit before encoding and introduces Non-Uniform Residual Quantized Variational AutoEncoder (NU-RQ-VAE) with a learnable invertible transformation to balance latent distributions. Experiments across multiple recommendation datasets show that CARD improves codebook utilization, quantization accuracy, and overall recommendation performance. — [Paper](https://arxiv.org/abs/2604.26427) (Affiliation: University of Electronic Science and Technology of China , Chengdu , Sichuan , China; Affiliation: Southwestern University of Finance and Economics , Chengdu , Sichuan , China · arXiv 2026). Reading priority: Unrated.

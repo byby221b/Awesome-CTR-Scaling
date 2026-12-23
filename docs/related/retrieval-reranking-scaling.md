@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-88 papers · Updated 2026-12-22
+89 papers · Updated 2026-12-23
 
 <a id="paper-2603-04816"></a>
 
@@ -359,3 +359,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2612-27573"></a>
 
 - **N-best Verifier for Semantic-ID Generative Retrieval**: Teacher-forced next-token prediction in Semantic-ID (SID) generative retrieval misaligns with multi-positive item ranking under finite beam search and SID collisions. The proposed N-best Verifier (NBV) trains a lightweight 3.23-4.82M parameter post-ranker over a frozen generator's N-best candidate pool using history states, SID embeddings, and sequence scores. On OpenOneRec short-video tasks, NBV boosts Recall@32 by 13.7-14.6% and Pass@32 by 14.2-16.2%, while improving Ads Rec and lifting YaMBDa-5B mean R@100 by up to 9.39%. — [Paper](https://arxiv.org/abs/2612.27573) (Affiliation: Meta · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-31943"></a>
+
+- **Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives**: Training sequential recommenders on million-item catalogs makes full softmax prohibitively slow, while fixed-distribution negative sampling rarely selects informative hard negatives. This paper introduces pool-and-resample training with a rank-band proposal, scoring a large candidate pool without gradient backpropagation and applying importance resampling to approximate full softmax. On OTTO and MegaMarket, it improves Recall@20 over tuned gBCE by 18% and 32%, while beating full softmax by 4% to 5% in under one-quarter of training time. — [Paper](https://arxiv.org/abs/2612.31943) (Affiliation: Amazon , Seattle , WA , USA · arXiv 2026). Reading priority: Unrated.
