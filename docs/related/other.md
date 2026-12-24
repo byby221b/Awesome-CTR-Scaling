@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-47 papers · Updated 2026-12-23
+48 papers · Updated 2026-12-24
 
 <a id="paper-2411-13700"></a>
 
@@ -195,3 +195,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-31572"></a>
 
 - **Search-Budget Parity Auditing for AutoResearch in Recommender Systems**: Automated recommender-systems research loops repeatedly tune proposed methods while running baselines once at default hyperparameters, inflating reported gains through asymmetric search budgets. Tare audits execution traces to extract trial counts and re-scores baselines at matched search budgets using benchmark reference curves, decomposing improvements into audited gain, tuning deficit, and reporting gap. On MovieLens-1M, Tare reduces 2.48 to 3.20 NDCG@10 placebo gains to within 0.17 points of zero, invalidating 8 of 12 cross-family claims. — [Paper](https://arxiv.org/abs/2612.31572) (WSDM 2027). Reading priority: Unrated.
+
+<a id="paper-2306-17426"></a>
+
+- **Leveraging Watch-time Feedback for Short-Video Recommendations: A Causal Labeling Framework**: Directly using watch time as a supervision label in short-video recommendations fails to capture rich semantics and introduces bias. The proposed Debiased Multi-semantics-extracting Labeling (DML) framework constructs multi-semantic labels from watch-time distribution quantiles to prioritize relative ranking order, while applying causal adjustment to mitigate bias at the label level. Extensive offline and online experiments confirm that DML uncovers genuine user interests and enhances user engagement. — [Paper](https://arxiv.org/abs/2306.17426) (Affiliation: University of Science and Technology of China , Hefei , China; Affiliation: Kuaishou Technology , Beijing , China; Affiliation: University of Science and Technology of China & USTC Beijing Research Institute , Hefei , China · CIKM 2023). Reading priority: Unrated.

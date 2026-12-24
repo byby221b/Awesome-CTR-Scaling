@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-192 papers · Updated 2026-12-23
+198 papers · Updated 2026-12-24
 
 <a id="paper-2605-12617"></a>
 
@@ -775,3 +775,27 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2604-26427"></a>
 
 - **CARD: Non-Uniform Quantization of Visual Semantic Unit for Generative Recommendation**: Two-stage generative recommendation often suffers from weak cross-modal fusion supervision during Semantic ID (SID) construction and codeword imbalance caused by skewed item embedding distributions. CARD unifies textual, visual, and collaborative signals into a structured visual semantic unit before encoding and introduces Non-Uniform Residual Quantized Variational AutoEncoder (NU-RQ-VAE) with a learnable invertible transformation to balance latent distributions. Experiments across multiple recommendation datasets show that CARD improves codebook utilization, quantization accuracy, and overall recommendation performance. — [Paper](https://arxiv.org/abs/2604.26427) (Affiliation: University of Electronic Science and Technology of China , Chengdu , Sichuan , China; Affiliation: Southwestern University of Finance and Economics , Chengdu , Sichuan , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-37739"></a>
+
+- **Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation**: Standard generative sequential recommenders initialize generation from random noise and entangle long-term tastes with short-term interests inside a single trajectory. Personalized Multi-Flow matching (PMFlow) constructs a personalized prior directly from user history to shorten transport trajectories, then separates preference dynamics into a Global Preference Flow and an Instant Interest Flow fused at inference. Experiments across four benchmark datasets demonstrate consistent gains over discriminative, diffusion-based, and flow-based baselines. — [Paper](https://arxiv.org/abs/2612.37739) (Affiliation: Texas A&M University , College Station, Texas , USA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-36146"></a>
+
+- **Scale-aware Identifiers for Generative Recommendation**: Standard residual quantization (RQ) in generative recommendation directly subtracts selected codewords without accounting for projection magnitudes, producing non-orthogonal residuals and severe Semantic ID (SID) collisions. Scale-aware Identifiers for Generative Recommendation (SIGER) applies Scale-aware Residual Quantization (SRQ) to subtract scaled projections for minimum-norm orthogonal residuals and discretizes continuous magnitudes into quantile tokens. SIGER slashes SID collision rates from 5.26% to 0.04% and lifts Recall@5 by up to 9.6%. — [Paper](https://arxiv.org/abs/2612.36146) (Affiliation: University at Buffalo; Affiliation: Amazon · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2609-02062"></a>
+
+- **SPAR: Spatial Perception-Augmented Generative POI Recommendation at Industrial Scale**: Generative Point-of-Interest (POI) recommenders treat geography merely as textual metadata during Semantic ID (SID) tokenization, frequently recommending unreachable locations. Spatial Perception-Augmented Generative POI Recommendation (SPAR) fuses sinusoidal coordinate encodings with semantic embeddings via RQ-KMeans to build Spatially-Intrinsic SIDs, paired with multi-granular geospatial continual pre-training and task-vector anchored fine-tuning. Industrial online A/B testing shows SPAR delivers a 1.70% relative CTR lift and 2.46% GMV gain. — [Paper](https://arxiv.org/abs/2609.02062) (Affiliation: AMAP, Alibaba Group , Beijing , China; Affiliation: The Chinese University of Hong Kong, Shenzhen , Shenzhen , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2601-20199"></a>
+
+- **MERGE: Next-Generation Item Indexing Paradigm for Large-Scale Streaming Recommendation**: Vector Quantization (VQ) item indexing degrades under skewed and non-stationary item distributions in industrial streaming recommenders, causing imbalanced cluster occupancy and poor separation. MERGE introduces an adaptive streaming indexing paradigm that builds clusters from scratch, dynamically monitors occupancy, and constructs hierarchical discrete indices via fine-to-coarse merging. Offline evaluations and industrial online A/B tests confirm substantial improvements in assignment accuracy, cluster uniformity, and core business metrics. — [Paper](https://arxiv.org/abs/2601.20199) (Affiliation: ByteDance , Singapore , Singapore; Affiliation: ByteDance , Shanghai , China · CIKM 2026). Reading priority: Unrated.
+
+<a id="paper-2510-21242"></a>
+
+- **Bi-Level Optimization for Generative Recommendation: Bridging Tokenization and Generation**: Decoupling item tokenizer training from autoregressive recommender optimization misaligns discrete identifiers with downstream ranking objectives. Bi-Level Optimization for Generative Recommendation (BLOGER) unifies both stages: the lower level optimizes the recommender over tokenized sequences while the upper level updates the tokenizer via meta-learning and gradient surgery using joint tokenization and recommendation losses. BLOGER consistently outperforms two-stage generative baselines across real-world datasets without significant computational overhead. — [Paper](https://arxiv.org/abs/2510.21242) (Affiliation: University of Science and Technology of China , Hefei , China; Affiliation: Beihang University , Beijing , China; Affiliation: National University of Singapore , Singapore , Singapore; Affiliation: Upwork , Seattle , United States · SIGIR 2026). Reading priority: Unrated.
+
+<a id="paper-2507-06121"></a>
+
+- **Brownian Bridge Diffusion for Sequential Recommendation**: Diffusion-based sequential recommenders reconstruct target item representations from pure Gaussian noise, introducing redundant noise-reconstruction overhead that dilutes user preference modeling. Brownian Bridge Diffusion Recommendation (BBDRec) replaces the item-to-noise formulation with a Brownian bridge stochastic process that directly constructs a structured diffusion trajectory between user historical representations and target items. Evaluations across multiple public benchmarks demonstrate consistent accuracy gains over sequential and diffusion baselines. — [Paper](https://arxiv.org/abs/2507.06121) (Affiliation: University of Science and Technology of China , Hefei , China; Affiliation: National University of Singapore , Singapore , Singapore; Affiliation: ByteDance China , Shanghai , China · arXiv 2025). Reading priority: Unrated.

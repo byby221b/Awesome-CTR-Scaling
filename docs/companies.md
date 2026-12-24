@@ -7,14 +7,14 @@
 Company membership follows recorded affiliation aliases and preserved company-overview mentions. A paper may appear under multiple companies. This structural migration does not independently reverify affiliations or publication claims.
 
 - [Meta](#company-meta) (83)
-- [ByteDance / TikTok](#company-bytedance-tiktok) (33)
-- [Alibaba](#company-alibaba) (79)
+- [ByteDance / TikTok](#company-bytedance-tiktok) (35)
+- [Alibaba](#company-alibaba) (80)
 - [Meituan](#company-meituan) (19)
 - [Tencent](#company-tencent) (47)
 - [Google](#company-google) (31)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (3)
-- [Kuaishou](#company-kuaishou) (51)
+- [Kuaishou](#company-kuaishou) (55)
 - [Huawei](#company-huawei) (22)
 - [Baidu](#company-baidu) (12)
 - [Shopee](#company-shopee) (5)
@@ -29,7 +29,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Walmart](#company-walmart) (3)
 - [Snap](#company-snap) (4)
 - [Xiaohongshu](#company-xiaohongshu) (10)
-- [Amazon](#company-amazon) (13)
+- [Amazon](#company-amazon) (14)
 - [Capital One](#company-capital-one) (3)
 - [Shopify](#company-shopify) (3)
 - [Liquid AI](#company-liquid-ai) (5)
@@ -119,7 +119,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Sangfor Technologies](#company-sangfor) (1)
 - [Flower Labs](#company-flower-labs) (2)
 - [ColorfulClouds Technology](#company-colorfulclouds) (1)
-- [Etsy](#company-etsy) (1)
+- [Etsy](#company-etsy) (2)
 - [KRAFTON AI](#company-krafton-ai) (1)
 - [PayPal](#company-paypal) (1)
 - [actAVA AI](#company-actava-ai) (1)
@@ -250,6 +250,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [On-Policy Morphing into Hybrid Attention Models](related/architecture-innovations-beyond-recommendation.md#paper-2611-24809) · 2026 · Related
 - [Mixture-of-Loops Transformer](related/architecture-innovations-beyond-recommendation.md#paper-2611-34923) · 2026 · Related
 - [Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation](related/generative-recommendation.md#paper-2611-40810) · 2026 · Related
+- [MERGE: Next-Generation Item Indexing Paradigm for Large-Scale Streaming Recommendation](related/generative-recommendation.md#paper-2601-20199) · 2026 · Related
+- [Brownian Bridge Diffusion for Sequential Recommendation](related/generative-recommendation.md#paper-2507-06121) · 2025 · Related
 
 <a id="company-alibaba"></a>
 
@@ -334,6 +336,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search](related/generative-recommendation.md#paper-2611-22788) · 2027 · Related
 - [MIMA: Multi-Interest Recommendation via Multi-Positive Exclusive Assignment](related/retrieval-reranking-scaling.md#paper-2609-12842) · 2026 · Related
 - [CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP](related/retrieval-reranking-scaling.md#paper-2612-18101) · 2026 · Related
+- [SPAR: Spatial Perception-Augmented Generative POI Recommendation at Industrial Scale](related/generative-recommendation.md#paper-2609-02062) · 2026 · Related
 
 <a id="company-meituan"></a>
 
@@ -523,6 +526,10 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation](related/generative-recommendation.md#paper-2611-36031) · 2027 · Related
 - [UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders](topics/unified-feature-sequence-modeling.md#paper-2612-34300) · 2026 · Core
 - [From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation](related/generative-recommendation.md#paper-2612-35210) · 2027 · Related
+- [Unconstrained Monotonic Calibration of Predictions in Deep Ranking Systems](topics/scalable-architecture.md#paper-2504-14243) · 2025 · Core
+- [GradCraft: Elevating Multi-task Recommendations through Holistic Gradient Crafting](topics/foundation-models-multi-scenario.md#paper-2407-19682) · 2024 · Core
+- [LabelCraft: Empowering Short Video Recommendations with Automated Label Crafting](topics/foundation-models-multi-scenario.md#paper-2312-10947) · 2024 · Core
+- [Leveraging Watch-time Feedback for Short-Video Recommendations: A Causal Labeling Framework](related/other.md#paper-2306-17426) · 2023 · Related
 
 <a id="company-huawei"></a>
 
@@ -712,6 +719,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](topics/efficiency-deployment.md#paper-2612-02036) · 2026 · Core
 - [RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation](topics/scalable-architecture.md#paper-2612-12107) · 2026 · Core
 - [Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives](related/retrieval-reranking-scaling.md#paper-2612-31943) · 2026 · Related
+- [Scale-aware Identifiers for Generative Recommendation](related/generative-recommendation.md#paper-2612-36146) · 2026 · Related
 
 <a id="company-capital-one"></a>
 
@@ -1322,6 +1330,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## Etsy
 
 - [Speculative Decoding for Semantic-ID-Based Generative Recommendations](topics/efficiency-deployment.md#paper-2611-32855) · 2026 · Core
+- [Improving Both Active and New Shopping Mission Engagement with Lightweight Interest Modeling](topics/unified-feature-sequence-modeling.md#paper-2612-35836) · 2027 · Core
 
 <a id="company-krafton-ai"></a>
 

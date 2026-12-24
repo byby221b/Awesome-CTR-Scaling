@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-89 papers · Updated 2026-12-23
+90 papers · Updated 2026-12-24
 
 <a id="paper-2603-04816"></a>
 
@@ -363,3 +363,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2612-31943"></a>
 
 - **Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives**: Training sequential recommenders on million-item catalogs makes full softmax prohibitively slow, while fixed-distribution negative sampling rarely selects informative hard negatives. This paper introduces pool-and-resample training with a rank-band proposal, scoring a large candidate pool without gradient backpropagation and applying importance resampling to approximate full softmax. On OTTO and MegaMarket, it improves Recall@20 over tuned gBCE by 18% and 32%, while beating full softmax by 4% to 5% in under one-quarter of training time. — [Paper](https://arxiv.org/abs/2612.31943) (Affiliation: Amazon , Seattle , WA , USA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-36574"></a>
+
+- **BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking**: Pointwise neural rerankers suffer from cross-query score scale drift under shift-invariant listwise objectives, degrading global score thresholding. BandRank couples ListMLE relative ordering with a smooth two-sided softplus penalty anchored over query-shared grade intervals to enforce cross-query score consistency. On MultiVENT 2.0, BandRank improves nDCG@5 by 7.6 points and Recall@5 by 5.1 points while boosting full-pool candidate filtering transferred balanced accuracy by 6.1 points over pointwise BCE. — [Paper](https://arxiv.org/abs/2612.36574) (ICLR 2027). Reading priority: Unrated.

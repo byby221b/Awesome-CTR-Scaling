@@ -6,7 +6,7 @@
 
 Transferring, compressing and deploying larger recommendation models.
 
-22 papers · Updated 2026-12-23
+22 papers · Updated 2026-12-24
 
 <a id="paper-2411-16122"></a>
 
