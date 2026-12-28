@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-24",
+    "updated": "2026-12-28",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -75968,7 +75968,7 @@
       "collection": "related",
       "category": "generative-recommendation",
       "affiliation": "Affiliation: University of Electronic Science and Technology of China , Chengdu , Sichuan , China; Affiliation: Southwestern University of Finance and Economics , Chengdu , Sichuan , China",
-      "venue": "arXiv",
+      "venue": "SIGIR",
       "year": 2026,
       "tags": [],
       "links": [
@@ -76019,8 +76019,26 @@
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2604.26427v2"
       },
-      "change_history": [],
-      "reading_tier": null
+      "change_history": [
+        {
+          "at": "2026-12-28T01:38:08Z",
+          "kind": "venue_update",
+          "fields": [
+            "venue"
+          ],
+          "source_url": "https://doi.org/10.1145/3805712.3809538"
+        },
+        {
+          "at": "2026-12-28T01:38:08Z",
+          "kind": "metadata_enrichment",
+          "fields": [
+            "doi"
+          ],
+          "source_url": "https://doi.org/10.1145/3805712.3809538"
+        }
+      ],
+      "reading_tier": null,
+      "doi": "10.1145/3805712.3809538"
     },
     {
       "id": "2612.33075",
@@ -76818,6 +76836,618 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2306.17426v3"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.40502",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: Hashgrid ⋅ \\cdot University of Bucharest; Affiliation: github.com/hashgrid-labs/kvbits",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Serving",
+        "Quantization",
+        "Attention"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40502"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/hashgrid-labs/kvbits"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, and composes with SnapKV to reach 1 KB/token (144x) with zero accuracy drop. On one 24 GB L4, decoding is faster than FlashDecoding bf16 at matched batch sizes (7.9-9.0x faster than reconstructing K/V per layer) and unlocks 21-32x larger batches: up to 64 concurrent 32k sequences (over 2M cached tokens) and 2.0-5.25x higher peak throughput.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.40502v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-28T01:38:08Z",
+        "license": null,
+        "source_title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache"
+      },
+      "source_dates": {
+        "published_at": "2026-12-24T07:40:39Z",
+        "updated_at": "2026-12-24T07:40:39Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.40502v1",
+        "verified_at": "2026-12-28T01:38:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Long-context inference is severely bottlenecked by Key-Value (KV) cache memory capacity and bandwidth. This paper compresses all layers' keys and values of each token 64-72x into a shared 2 KB int4 code and computes attention directly on depth-local cyclic slices via a fused Triton kernel. On Qwen3-4B and Llama-3.1-8B-Instruct, the method retains 98.8-99.3% of bf16 LongBench accuracy while achieving 2.0-5.25x higher peak decoding throughput.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40502v1"
+          ]
+        },
+        "zh": {
+          "text": "针对长序列键值缓存（KV Cache）显存瓶颈，本文将单词元全层键值压缩64-72倍为2KB INT4共享编码，并用Triton算子直接计算注意力。实验保留98.8%-99.3%精度，峰值吞吐提升2.0-5.25倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40502v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-28T01:38:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.40502v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.41137",
+      "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: East China Normal University , Shanghai , China; Affiliation: Anhui Normal University , Wuhu , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.41137"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Semantic IDs (SIDs) allow generative recommenders to share information across items. With only a few tokens per item, each token should capture information that the others miss. Residual quantization can assign multiple tokens to similar attributes, while separate codebooks at successive levels limit token reuse across positions. We propose LARS-NTB, a framework that separates token selection from token ordering. Our tokenizer, LARS, represents each item embedding as a sparse linear combination of vectors from a shared codebook. It jointly estimates their coefficients using the Lasso, which tends to select one of several highly correlated vectors. This can leave room for complementary attributes. Because all positions share one codebook, each token denotes the same vector wherever it appears. Reordering the selected vectors together with their coefficients preserves the reconstruction but changes which items share a prefix. We exploit this flexibility in Near-Tie Branch Balancing (NTB), which reorders tokens to reduce the concentration of frequent items under a few prefixes. Across three datasets, LARS-NTB improves NDCG@10 by 5.08% to 7.91% over the strongest external baselines in autoregressive recommendation and achieves the highest mean NDCG@10 on each dataset in parallel recommendation. On Beauty, later tokens capture additional attributes, and a category mapping learned at the first position transfers to later positions.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.41137v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-28T01:38:08Z",
+        "license": null,
+        "source_title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-24T15:37:35Z",
+        "updated_at": "2026-12-24T15:37:35Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.41137v1",
+        "verified_at": "2026-12-28T01:38:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Residual quantization for Semantic IDs (SIDs) in generative recommendation often assigns redundant tokens to correlated attributes while isolating codebooks across positions. This paper proposes LARS-NTB, which decouples token selection from ordering by representing item embeddings via Lasso-estimated sparse linear combinations over a single shared codebook, followed by Near-Tie Branch Balancing (NTB) token reordering. Across three benchmarks, LARS-NTB improves autoregressive NDCG@10 by 5.08% to 7.91% and leads parallel recommendation.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.41137v1"
+          ]
+        },
+        "zh": {
+          "text": "针对生成式推荐语义ID（SID）属性冗余与码本孤立问题，LARS-NTB利用共享码本Lasso稀疏组合选取互补词元，并重排词元均衡高频前缀分支。在三个数据集上，自回归推荐NDCG@10提升5.08%-7.91%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.41137v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-28T01:38:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.41137v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.40880",
+      "title": "SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Affiliation: National University of Singapore , Singapore; Affiliation: Singapore Management University , Singapore",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40880"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "User behavior sequences, typically logged in chronological order, are fundamental to many e-commerce tasks such as sequential recommendation and purchase intention prediction. However, these sequences are often short, which poses challenges for sequence modeling methods that rely on longer input data to perform well. To address this, recent works have explored augmenting short sequences with pseudo interactions in reverse order. While these approaches show promise, they often overlook guidance from the final task signal, leaving the connection between augmented data and downstream performance ambiguous. In this paper, we propose SARAF: Sequence Augmentation with Reasoning and AI Feedback. SARAF is a novel and model-agnostic framework that leverages large language models (LLMs) to enhance short user sequences. It enriches the data by extracting user and item features from textual context and generates augmented sequences through reasoning. To ensure alignment with downstream tasks, SARAF introduces an AI-based labeler that ranks augmentation candidates for each raw sequence, creating a preference dataset. This dataset is then used to improve augmentation quality through Direct Preference Optimization (DPO). We validate SARAF on multiple public datasets through extensive experiments. Results demonstrate that SARAF effectively addresses the short sequence issue and significantly boosts the performance of state-of-the-art sequential recommendation models. It also consistently outperforms existing augmentation methods, highlighting its potential for data-centric improvements in sequence modeling.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.40880v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-28T01:38:08Z",
+        "license": null,
+        "source_title": "SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback"
+      },
+      "source_dates": {
+        "published_at": "2026-12-24T12:18:26Z",
+        "updated_at": "2026-12-24T12:18:26Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.40880v1",
+        "verified_at": "2026-12-28T01:38:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Short user behavior sequences limit sequential recommendation in e-commerce, while existing reverse-order pseudo-interaction augmentations lack alignment with downstream task signals. SARAF (Sequence Augmentation with Reasoning and AI Feedback) extracts contextual user-item features via large language models to generate candidate sequences, then applies an automated ranker and Direct Preference Optimization (DPO) for task alignment. Experiments across multiple public datasets demonstrate consistent performance gains over existing augmentation baselines.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40880v1"
+          ]
+        },
+        "zh": {
+          "text": "针对电商短行为序列增强缺乏下游信号指导的问题，SARAF从文本提取用户与物品特征并通过推理生成候选增强序列。该框架结合自动排序标注与直接偏好优化（DPO）对齐下游目标，在多个公开数据集上显著提升序列推荐性能。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40880v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-28T01:38:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.40880v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.40566",
+      "title": "Generalizable Generative Recommendation with Relationship-Aware Code Indices",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Leiden University , Leiden , The Netherlands; Affiliation: National University of Singapore , Singapore",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40566"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation casts item retrieval as sequence generation, often representing each item as a semantic identifier (SID) composed of discrete codes from learned codebooks. Within each codebook, proximity between code embeddings provides a basis for identifying related codes. However, standard supervision and decoding overlook these local relationships, limiting information sharing across related codes. In this paper, we propose GenGR, a framework that constructs relationship-aware code indices and incorporates their local neighborhoods into supervision and decoding for improved generalization. Specifically, geometry-guided reindexing constructs these indices by ordering codes within each codebook so that index differences serve as a local proxy for embedding proximity, enabling efficient neighborhood construction. Building on these indices, neighborhood supervision assigns distance-based target weights to related codes while retaining the exact code as the primary target. Adaptive neighborhood decoding uses the same indices to redistribute next-code probabilities before beam expansion, with stronger adjustments when predictions are uncertain. Experiments on three public benchmarks demonstrate improved ranking performance over the compared baselines. Further evaluation shows consistent gains over the evaluated generative baselines on unseen transitions between items observed during training.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.40566v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-28T01:38:08Z",
+        "license": null,
+        "source_title": "Generalizable Generative Recommendation with Relationship-Aware Code Indices"
+      },
+      "source_dates": {
+        "published_at": "2026-12-24T08:22:32Z",
+        "updated_at": "2026-12-24T08:22:32Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.40566v1",
+        "verified_at": "2026-12-28T01:38:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Standard training and decoding in generative recommendation with Semantic Identifiers (SIDs) overlook embedding proximity among discrete codes within learned codebooks. GenGR introduces geometry-guided reindexing so index differences reflect local embedding proximity, enabling distance-weighted neighborhood supervision and uncertainty-aware adaptive neighborhood decoding before beam expansion. Evaluations across three public benchmarks confirm consistent ranking improvements over baselines, including superior generalization on unseen transitions between training items.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40566v1"
+          ]
+        },
+        "zh": {
+          "text": "针对生成式推荐语义标识符（SID）忽略码本局部关系的问题，GenGR通过几何引导重排使索引差近似嵌入距离，并引入邻域加权监督与自适应邻域解码。实验在三个公开基准及未见物品转移上均取得一致排序增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40566v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-28T01:38:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.40566v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.40477",
+      "title": "KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models",
+      "collection": "related",
+      "category": "engineering-serving",
+      "affiliation": "Affiliation: Xidian University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40477"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Cross-layer mixed-precision quantization redistributes a fixed key-value (KV) cache budget across layers to mitigate performance losses from low-bit compression. Most existing methods prioritize layers by local reconstruction error or static estimates of layer sensitivity. In sparse mixture-of-experts (MoE) models, we find that layer groups with larger reductions in local KV error do not always yield larger end-to-end functional gains. Precision changes can also alter downstream expert selection, amplifying or eroding these gains. More importantly, even when the cache budget is fixed, raising the precision of the same layer group can reduce functional loss in one configuration and increase it in another. These findings shift our focus from estimating the sensitivity of individual layer groups to optimizing functional performance over complete configurations. We propose KVSteer, a certified adaptive functional search method. KVSteer uses functional feedback from natural execution to guide precision swaps between layer groups and reduces search costs through shared-prefix reuse and certified candidate elimination. On each of the six sparse MoE models we evaluate, KVSteer yields lower average KL divergence than precision allocation based on local sensitivity. In our main experiments, KVSteer achieves the highest average downstream task score at all three budgets and reduces average KL divergence by 7.2% relative to the strongest baseline at 5 bits. KVSteer also achieves a $3.31\\times$ forward-pass speedup while preserving the search results.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.40477v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-28T01:38:08Z",
+        "license": null,
+        "source_title": "KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models"
+      },
+      "source_dates": {
+        "published_at": "2026-12-24T07:24:49Z",
+        "updated_at": "2026-12-24T07:24:49Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.40477v1",
+        "verified_at": "2026-12-28T01:38:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "In sparse Mixture-of-Experts (MoE) models, layer-wise Key-Value (KV) cache precision changes alter downstream expert selection, making static local sensitivity estimates suboptimal. KVSteer formulates cross-layer mixed-precision allocation as an adaptive end-to-end functional search accelerated by shared-prefix reuse and certified candidate elimination. Evaluated across six sparse MoE models, KVSteer reduces average KL divergence by 7.2% at 5 bits over top baselines while achieving a 3.31x forward-pass speedup.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40477v1"
+          ]
+        },
+        "zh": {
+          "text": "针对稀疏混合专家（MoE）键值缓存量化引发专家路由偏移的问题，KVSteer利用共享前缀复用与认证剪枝搜索全局最优跨层精度配置。在6个MoE模型上，5比特平均KL散度降低7.2%，前向搜索加速3.31倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40477v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-28T01:38:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.40477v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.40324",
+      "title": "SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Affiliation: The Chinese University of Hong Kong; Affiliation: Huawei Leibniz Research Center; Affiliation: Hong Kong University of Science and Technology; Affiliation: University of Illinois Urbana-Champaign",
+      "venue": "ICLR",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40324"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sparse attention uses only a small part of the KV cache at each decoding step, while cluster-based indices rank and estimate groups of keys through their centroids. Existing methods cluster keys by angular similarity, even though attention depends on the inner products between keys and decoding queries. Keys that are close in angle can therefore induce very different logits, causing important keys to be diluted in both retrieval and estimation. We introduce SIEVE, which clusters keys in the score space induced by the query distribution. Its objective minimizes residual logit error under a robust query-induced metric and places additional weight on keys that are likely to become important retrieval targets. We show that this objective controls the errors of the attention estimate and the probability that important keys are not retrieved. On long-context benchmarks, SIEVE outperforms training-free sparse-attention baselines at equal budget and remains close to full attention while using only a small fraction of the KV cache. On long-reasoning benchmarks, it shows no significant difference from full attention in mean accuracy and retains more multi-sample coverage than the sparse baselines. Code is available at \\url{https://github.com/nguyenngocbaocmt02/SIEVE}.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.40324v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-28T01:38:08Z",
+        "license": null,
+        "source_title": "SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention"
+      },
+      "source_dates": {
+        "published_at": "2026-12-24T05:13:39Z",
+        "updated_at": "2026-12-24T05:13:39Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.40324v1",
+        "verified_at": "2026-12-28T01:38:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing cluster-based sparse attention methods group keys by angular similarity, diluting high-logit targets under query-key inner products. SIEVE clusters keys directly in the score space induced by the query distribution, minimizing residual logit error while prioritizing high-importance retrieval targets. Across long-context and long-reasoning benchmarks, SIEVE outperforms training-free sparse baselines at equal cache budgets and matches full attention mean accuracy using only a small KV cache fraction.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40324v1"
+          ]
+        },
+        "zh": {
+          "text": "针对稀疏注意力按角度聚类键向量易稀释高内积目标的问题，SIEVE在查询诱导得分空间内聚类以最小化残差对数几率误差并加权重要目标。实验在同等预算下优于免训练稀疏基线，以极小键值缓存开销逼近全注意力精度。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40324v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-28T01:38:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.40324v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.40254",
+      "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+      "collection": "related",
+      "category": "engineering-serving",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40254"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[τ]$. Through a layer- and component-level diagnostic study on Granite-3.1-3B-A800M-Instruct, we show that after sharing target KV caches, roughly 90% of the remaining acceptance gap comes from numerical expert output error rather than routing mismatch, while severe cross-prompt expert shift (Top-12 Jaccard 0.46) limits static offline mixed-precision allocation. We introduce two calibration-free runtime mechanisms exploiting structure native to MoE self-speculative decoding: (i) VECD-MoE (and its inversion-free orthogonal variant VECD-GS), which uses verified target observations inside each expert's routing cone to maintain an ephemeral dual-linear low-rank compensator over SwiGLU gate_up and down projections with zero permanent extra bits; and (ii) Dynamic Tiered Precision, reallocating equal 4.0-bit budgets across routing ranks or draft steps without calibration. Under lossless verification ($γ=6$), VECD-MoE cuts draft-target KL divergence by 48%-50%, beats out-of-sample static mixed-precision baselines across greedy ($T=0.0$) and stochastic ($T=0.6$) decoding, stacks orthogonally onto ProQuant and Hadamard-Clip (4-bit exceeding uniform 5-bit; 3-bit exceeding uniform 4-bit), and passes held-out blind evaluation (+0.51 to +0.53 $E[τ]$ at $T=0.6$, 13/16 wins). A fused dual-output Triton verify kernel emits BF16 outputs and exact quantization residuals from one weight load at $0.987\\times$ standard BF16 latency ($1.84\\times$ faster than two-pass).",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.40254v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-28T01:38:08Z",
+        "license": null,
+        "source_title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding"
+      },
+      "source_dates": {
+        "published_at": "2026-12-24T03:45:17Z",
+        "updated_at": "2026-12-24T03:45:17Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.40254v1",
+        "verified_at": "2026-12-28T01:38:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Low-bit quantized self-speculative decoding in Mixture-of-Experts (MoE) models suffers reduced acceptance lengths primarily driven by numerical expert output errors and cross-prompt expert shifts. This work introduces calibration-free VECD-MoE runtime low-rank error compensation, Dynamic Tiered Precision allocation, and a fused dual-output Triton verification kernel. Under lossless verification, the framework cuts draft-target KL divergence by 48%-50%, increases mean accepted length by 0.51-0.53, and accelerates verification by 1.84x.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40254v1"
+          ]
+        },
+        "zh": {
+          "text": "针对混合专家（MoE）低比特自投机解码接受率下降问题，本文提出免校准运行时低秩误差补偿（VECD-MoE）与动态分层精度机制。结合融合Triton验证算子，KL散度降低48%-50%，较双趟执行提速1.84倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40254v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-28T01:38:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.40254v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.40067",
+      "title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "Affiliation: Carnegie Mellon University, Pittsburgh, PA, USA",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40067"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context language-model inference is increasingly limited by the bandwidth and capacity required for the key-value (KV) cache. Many sparse-attention methods rely on the current query to determine which keys to fetch, placing selection on the critical path of attention. We present Predictive Sparse Attention (PSA), a post-training method that predicts which keys to fetch before the query is available. PSA uses the pre-softmax attention scores of one layer to predict those of the next, allowing the GPU to prefetch selected keys from host memory while the previous layer is still executing. Small predictors trained on 16K-token windows generalize to contexts of up to 128K tokens without changing the language model's weights. On Gemma 4 31B at a 32K context on one H100, PSA with the KV cache in host memory achieves $1.6\\times$ the best decoding throughput of dense attention with the cache in GPU memory, while keeping average scores on RULER and HELMET within 1.2 points of dense attention.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.40067v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-28T01:38:08Z",
+        "license": null,
+        "source_title": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference"
+      },
+      "source_dates": {
+        "published_at": "2026-12-23T23:10:58Z",
+        "updated_at": "2026-12-23T23:10:58Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.40067v1",
+        "verified_at": "2026-12-28T01:38:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Query-dependent key selection places sparse attention retrieval directly on the critical execution path during long-context inference. Predictive Sparse Attention (PSA) uses pre-softmax attention scores from the current layer to predict next-layer key importance before queries arrive, overlapping host-memory key prefetching with GPU computation while keeping backbone weights frozen. On Gemma 4 31B at 32K context, PSA achieves 1.6x the decoding throughput of GPU-resident dense attention within 1.2 accuracy points.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40067v1"
+          ]
+        },
+        "zh": {
+          "text": "针对稀疏注意力依赖当前查询选键阻塞关键路径的问题，预测式稀疏注意力（PSA）利用前层注意力分数提前预测并异步预取主机内存重要键。在H100的32K测试中，解码吞吐达显存稠密注意力的1.6倍，精度差在1.2分内。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40067v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-28T01:38:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.40067v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.38535",
+      "title": "ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: Houmo AI; Affiliation: Southeast University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "MoE",
+        "Sparse Activation",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.38535"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sparse mixture-of-experts (MoE) models expand parameter capacity while routing each token through only a small subset of experts. Existing post-routing compression methods further reduce inference cost, but typically retain a binary execution space in which each routed expert either runs in Full or contributes nothing. We study a richer full-or-light execution space, where experts not assigned Full computation still execute a low-cost Light Subnet. This changes the allocation objective: once a nonzero Light response is available, an expert's Full Contribution no longer reflects the marginal value of upgrading it from Light to Full. We formalize this marginal value as Promotion Utility and introduce ProFiMoE, a post-routing multi-fidelity inference framework for frozen pretrained MoE models. ProFiMoE combines Promotion-Aware Allocation (PAA), which estimates Promotion Utility before Full execution and adaptively assigns Full/Light fidelity, with Observed-Mass Rescaling (OMR), which calibrates the resulting mixed-fidelity aggregate using Prefix Coverage. We further analytically characterize the promotion residual, equal-cost cumulative allocation, Promotion-Utility proxy error, and first-order OMR correction. Across three MoE architectures and effective FFN pruning ratios from 10% to 60%, ProFiMoE consistently improves quality under matched channel-equivalent FFN budgets, with the largest gains under aggressive compression. At 50% and 60% pruning, ProFiMoE improves the seven-task average over ACE by 2.83 and 2.81 points on Qwen3, while achieving gains up to 0.81 points on Qwen3.6 and 1.25 points on Gemma4. On an NVIDIA A100, ProFiMoE further achieves up to 50.7% lower TTFT and 22.7% lower TPOT relative to the BF16 baseline at 60% effective FFN pruning.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.38535v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-28T01:38:08Z",
+        "license": null,
+        "source_title": "ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models"
+      },
+      "source_dates": {
+        "published_at": "2026-12-23T08:04:56Z",
+        "updated_at": "2026-12-23T08:04:56Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.38535v1",
+        "verified_at": "2026-12-28T01:38:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Post-routing compression for sparse Mixture-of-Experts (MoE) models typically enforces a binary execution choice where pruned experts contribute zero output. ProFiMoE introduces a full-or-light multi-fidelity execution space for frozen MoE models, combining Promotion-Aware Allocation (PAA) to estimate marginal upgrade utility with Observed-Mass Rescaling (OMR) calibration. At 60% effective feed-forward pruning on an NVIDIA A100, ProFiMoE improves multi-task quality while reducing time-to-first-token by 50.7% and time-per-output-token by 22.7%.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.38535v1"
+          ]
+        },
+        "zh": {
+          "text": "针对混合专家（MoE）路由后二值剪枝损精问题，ProFiMoE引入全量与轻量子网多保真空间，结合晋升效用分配与观测质量重缩放校准聚合输出。在60%剪枝下，A100首词与解码步延迟分别降低50.7%与22.7%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.38535v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-28T01:38:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.38535v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.37426",
+      "title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers",
+      "collection": "related",
+      "category": "architecture-innovations-beyond-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.37426"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Compressing long prefix key-value (KV) caches into compact parametric operators promises $O(1)$-memory inference, as recently formulated by NTK-Attention (Liang et al., 2025). However, scaling static Neural Tangent Kernel (NTK) prefix operators to factual retrieval and multi-hop reasoning exposes a fundamental Smoothness---Recall Paradox: a rank-$D_{\\mathrm{eff}}$ static operator achieves $1 - O(1/M)$ output cosine similarity on diffuse queries as prefix length $M$ grows, yet incurs an irreducible $Ω((1 - D_{\\mathrm{eff}}/M)\\mathrm{Var}(V))$ mean-squared error on sharp verbatim lookup, collapsing passkey recall to 0%. Further, under Rotary Position Embeddings (RoPE), token pooling fails to commute with $SO(2)^{d/2}$ rotations, inducing query-position covariate shift and high-frequency Dirichlet kernel cancellation across pooled keys. We resolve these pathologies by deriving Duo-NTK, a training-free, closed-form dual-regime composable memory over the exact partitioned Log-Sum-Exp (LSE) monoid that admits six major KV compression paradigms as boundary degenerations. Minimizing post-prefix reconstruction risk under a fixed memory budget bifurcates heads by spectral concentration: diffuse streaming heads (~65% of KV heads) compile into zero-KV-slot Cholesky NTK operators with closed-form holdout Wiener shrinkage at post-prefix Target-RoPE positions, freeing budget to concentrate un-averaged ridge-leverage span anchors with Top-$k$ chunk LSE routing onto sparse retrieval heads (~35%). We prove a chunk-count-independent partitioned error bound and closed-form Wiener optimality. Across Qwen2.5 (1.5B, 7B) and Llama-3.1-8B on LongBench and RULER (4K--16K) against 12 baselines (2023--2026), Duo-NTK (8.0x) ranks first on LongBench across both 7B/8B models (32.45 and 34.99) and reaches 75%--90% 16K RULER recall on Llama-3.1-8B at 3.6x--9.0x fewer active decode slots.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.37426v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-28T01:38:08Z",
+        "license": null,
+        "source_title": "Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers"
+      },
+      "source_dates": {
+        "published_at": "2026-12-22T16:31:31Z",
+        "updated_at": "2026-12-22T16:31:31Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.37426v1",
+        "verified_at": "2026-12-28T01:38:08Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Compressing long prefix Key-Value (KV) caches into static Neural Tangent Kernel (NTK) operators causes sharp verbatim lookup degradation and Rotary Position Embedding (RoPE) pooling shift. Duo-NTK derives a training-free dual-regime memory that compiles roughly 65% diffuse heads into zero-slot Cholesky NTK operators while concentrating un-averaged span anchors onto 35% sparse retrieval heads. At 8.0x compression, Duo-NTK ranks first on LongBench across 7B and 8B models against 12 baselines.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.37426v1"
+          ]
+        },
+        "zh": {
+          "text": "针对静态神经正切核（NTK）键值压缩检索坍缩与位置编码池化失配问题，Duo-NTK构建免训练双模态记忆，将65%扩散头编译为零槽位算子并向35%稀疏检索头集中预算。8倍压缩下在7B/8B模型LongBench居首。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-28",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.37426v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-28T01:38:08Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.37426v1"
       },
       "change_history": [],
       "reading_tier": null

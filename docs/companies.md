@@ -15,7 +15,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (3)
 - [Kuaishou](#company-kuaishou) (55)
-- [Huawei](#company-huawei) (22)
+- [Huawei](#company-huawei) (23)
 - [Baidu](#company-baidu) (12)
 - [Shopee](#company-shopee) (5)
 - [Coupang](#company-coupang) (4)
@@ -73,7 +73,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Tooploox](#company-tooploox) (1)
 - [Arm](#company-arm) (1)
 - [Disney](#company-disney) (1)
-- [Houmo AI](#company-houmo-ai) (2)
+- [Houmo AI](#company-houmo-ai) (3)
 - [StartLux](#company-startlux) (1)
 - [China Telecom](#company-china-telecom) (2)
 - [Atomic Machines](#company-atomic-machines) (1)
@@ -557,6 +557,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [DLA: Decomposed Latent Attention for Looped Language Models](related/architecture-innovations-beyond-recommendation.md#paper-2612-02990) · 2026 · Related
 - [IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving](related/architecture-innovations-beyond-recommendation.md#paper-2611-41127) · 2026 · Related
 - [Do Search-Augmented Recommenders Use the Latest Search Episode?](related/other.md#paper-2611-06044) · 2027 · Related
+- [SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention](related/architecture-innovations-beyond-recommendation.md#paper-2612-40324) · 2027 · Related
 
 <a id="company-baidu"></a>
 
@@ -1042,6 +1043,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [LoopQuant: Accurate and Efficient Post-Training Quantization for Looped Transformers](related/architecture-innovations-beyond-recommendation.md#paper-2610-16368) · 2026 · Related
 - [Fine-Grained Units, Flat Decisions: Hierarchical Micro-Expert Pruning for Mixture-of-Experts Models](related/architecture-innovations-beyond-recommendation.md#paper-2610-25717) · 2026 · Related
+- [ProFiMoE: Promotion-Aware Multi-Fidelity Inference for Mixture-of-Experts Models](topics/efficiency-deployment.md#paper-2612-38535) · 2026 · Core
 
 <a id="company-startlux"></a>
 

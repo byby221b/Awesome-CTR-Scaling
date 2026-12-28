@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-198 papers · Updated 2026-12-24
+200 papers · Updated 2026-12-28
 
 <a id="paper-2605-12617"></a>
 
@@ -774,7 +774,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
 <a id="paper-2604-26427"></a>
 
-- **CARD: Non-Uniform Quantization of Visual Semantic Unit for Generative Recommendation**: Two-stage generative recommendation often suffers from weak cross-modal fusion supervision during Semantic ID (SID) construction and codeword imbalance caused by skewed item embedding distributions. CARD unifies textual, visual, and collaborative signals into a structured visual semantic unit before encoding and introduces Non-Uniform Residual Quantized Variational AutoEncoder (NU-RQ-VAE) with a learnable invertible transformation to balance latent distributions. Experiments across multiple recommendation datasets show that CARD improves codebook utilization, quantization accuracy, and overall recommendation performance. — [Paper](https://arxiv.org/abs/2604.26427) (Affiliation: University of Electronic Science and Technology of China , Chengdu , Sichuan , China; Affiliation: Southwestern University of Finance and Economics , Chengdu , Sichuan , China · arXiv 2026). Reading priority: Unrated.
+- **CARD: Non-Uniform Quantization of Visual Semantic Unit for Generative Recommendation**: Two-stage generative recommendation often suffers from weak cross-modal fusion supervision during Semantic ID (SID) construction and codeword imbalance caused by skewed item embedding distributions. CARD unifies textual, visual, and collaborative signals into a structured visual semantic unit before encoding and introduces Non-Uniform Residual Quantized Variational AutoEncoder (NU-RQ-VAE) with a learnable invertible transformation to balance latent distributions. Experiments across multiple recommendation datasets show that CARD improves codebook utilization, quantization accuracy, and overall recommendation performance. — [Paper](https://arxiv.org/abs/2604.26427) (Affiliation: University of Electronic Science and Technology of China , Chengdu , Sichuan , China; Affiliation: Southwestern University of Finance and Economics , Chengdu , Sichuan , China · SIGIR 2026). Reading priority: Unrated.
 
 <a id="paper-2612-37739"></a>
 
@@ -799,3 +799,11 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2507-06121"></a>
 
 - **Brownian Bridge Diffusion for Sequential Recommendation**: Diffusion-based sequential recommenders reconstruct target item representations from pure Gaussian noise, introducing redundant noise-reconstruction overhead that dilutes user preference modeling. Brownian Bridge Diffusion Recommendation (BBDRec) replaces the item-to-noise formulation with a Brownian bridge stochastic process that directly constructs a structured diffusion trajectory between user historical representations and target items. Evaluations across multiple public benchmarks demonstrate consistent accuracy gains over sequential and diffusion baselines. — [Paper](https://arxiv.org/abs/2507.06121) (Affiliation: University of Science and Technology of China , Hefei , China; Affiliation: National University of Singapore , Singapore , Singapore; Affiliation: ByteDance China , Shanghai , China · arXiv 2025). Reading priority: Unrated.
+
+<a id="paper-2612-41137"></a>
+
+- **Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation**: Residual quantization for Semantic IDs (SIDs) in generative recommendation often assigns redundant tokens to correlated attributes while isolating codebooks across positions. This paper proposes LARS-NTB, which decouples token selection from ordering by representing item embeddings via Lasso-estimated sparse linear combinations over a single shared codebook, followed by Near-Tie Branch Balancing (NTB) token reordering. Across three benchmarks, LARS-NTB improves autoregressive NDCG@10 by 5.08% to 7.91% and leads parallel recommendation. — [Paper](https://arxiv.org/abs/2612.41137) (Affiliation: East China Normal University , Shanghai , China; Affiliation: Anhui Normal University , Wuhu , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-40566"></a>
+
+- **Generalizable Generative Recommendation with Relationship-Aware Code Indices**: Standard training and decoding in generative recommendation with Semantic Identifiers (SIDs) overlook embedding proximity among discrete codes within learned codebooks. GenGR introduces geometry-guided reindexing so index differences reflect local embedding proximity, enabling distance-weighted neighborhood supervision and uncertainty-aware adaptive neighborhood decoding before beam expansion. Evaluations across three public benchmarks confirm consistent ranking improvements over baselines, including superior generalization on unseen transitions between training items. — [Paper](https://arxiv.org/abs/2612.40566) (Affiliation: Leiden University , Leiden , The Netherlands; Affiliation: National University of Singapore , Singapore · arXiv 2026). Reading priority: Unrated.

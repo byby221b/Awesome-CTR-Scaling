@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-48 papers · Updated 2026-12-24
+49 papers · Updated 2026-12-28
 
 <a id="paper-2411-13700"></a>
 
@@ -199,3 +199,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2306-17426"></a>
 
 - **Leveraging Watch-time Feedback for Short-Video Recommendations: A Causal Labeling Framework**: Directly using watch time as a supervision label in short-video recommendations fails to capture rich semantics and introduces bias. The proposed Debiased Multi-semantics-extracting Labeling (DML) framework constructs multi-semantic labels from watch-time distribution quantiles to prioritize relative ranking order, while applying causal adjustment to mitigate bias at the label level. Extensive offline and online experiments confirm that DML uncovers genuine user interests and enhances user engagement. — [Paper](https://arxiv.org/abs/2306.17426) (Affiliation: University of Science and Technology of China , Hefei , China; Affiliation: Kuaishou Technology , Beijing , China; Affiliation: University of Science and Technology of China & USTC Beijing Research Institute , Hefei , China · CIKM 2023). Reading priority: Unrated.
+
+<a id="paper-2612-40880"></a>
+
+- **SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback**: Short user behavior sequences limit sequential recommendation in e-commerce, while existing reverse-order pseudo-interaction augmentations lack alignment with downstream task signals. SARAF (Sequence Augmentation with Reasoning and AI Feedback) extracts contextual user-item features via large language models to generate candidate sequences, then applies an automated ranker and Direct Preference Optimization (DPO) for task alignment. Experiments across multiple public datasets demonstrate consistent performance gains over existing augmentation baselines. — [Paper](https://arxiv.org/abs/2612.40880) (Affiliation: National University of Singapore , Singapore; Affiliation: Singapore Management University , Singapore · arXiv 2026). Reading priority: Unrated.

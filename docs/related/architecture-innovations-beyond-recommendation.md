@@ -6,7 +6,7 @@
 
 Transferable ideas from general-purpose model architecture research.
 
-437 papers · Updated 2026-12-24
+440 papers · Updated 2026-12-28
 
 <a id="paper-2606-16825"></a>
 
@@ -1755,3 +1755,15 @@ Transferable ideas from general-purpose model architecture research.
 <a id="paper-2612-12933"></a>
 
 - **Poisson-Kernel Attention Initialization for Sparse MoE Pretraining**: In sparse Mixture-of-Experts pretraining, bias-free rotary attention traps shallow layers near a zero-gradient saddle point, starving shallow routed experts of learnable signals. We propose a hyperparameter-free Poisson-kernel attention initialization that sets rotary query-key biases into local-to-global lookback windows and rescales head output projections. On a 5B-parameter model activating 8 of 512 experts, this method reaches 20k-step baseline validation loss using 18% to 39% fewer tokens. — [Paper](https://arxiv.org/abs/2612.12933) · [Code](https://github.com/jiangLLM/Poisson-Init) (GoogleDeepMind · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-40324"></a>
+
+- **SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention**: Existing cluster-based sparse attention methods group keys by angular similarity, diluting high-logit targets under query-key inner products. SIEVE clusters keys directly in the score space induced by the query distribution, minimizing residual logit error while prioritizing high-importance retrieval targets. Across long-context and long-reasoning benchmarks, SIEVE outperforms training-free sparse baselines at equal cache budgets and matches full attention mean accuracy using only a small KV cache fraction. — [Paper](https://arxiv.org/abs/2612.40324) (Affiliation: The Chinese University of Hong Kong; Affiliation: Huawei Leibniz Research Center; Affiliation: Hong Kong University of Science and Technology; Affiliation: University of Illinois Urbana-Champaign · ICLR 2027). Reading priority: Unrated.
+
+<a id="paper-2612-40067"></a>
+
+- **Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference**: Query-dependent key selection places sparse attention retrieval directly on the critical execution path during long-context inference. Predictive Sparse Attention (PSA) uses pre-softmax attention scores from the current layer to predict next-layer key importance before queries arrive, overlapping host-memory key prefetching with GPU computation while keeping backbone weights frozen. On Gemma 4 31B at 32K context, PSA achieves 1.6x the decoding throughput of GPU-resident dense attention within 1.2 accuracy points. — [Paper](https://arxiv.org/abs/2612.40067) (Affiliation: Carnegie Mellon University, Pittsburgh, PA, USA · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-37426"></a>
+
+- **Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers**: Compressing long prefix Key-Value (KV) caches into static Neural Tangent Kernel (NTK) operators causes sharp verbatim lookup degradation and Rotary Position Embedding (RoPE) pooling shift. Duo-NTK derives a training-free dual-regime memory that compiles roughly 65% diffuse heads into zero-slot Cholesky NTK operators while concentrating un-averaged span anchors onto 35% sparse retrieval heads. At 8.0x compression, Duo-NTK ranks first on LongBench across 7B and 8B models against 12 baselines. — [Paper](https://arxiv.org/abs/2612.37426) (arXiv 2026). Reading priority: Unrated.

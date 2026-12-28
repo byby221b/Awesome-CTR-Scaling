@@ -6,7 +6,7 @@
 
 Systems, serving infrastructure and hardware-aware optimization.
 
-58 papers · Updated 2026-12-24
+60 papers · Updated 2026-12-28
 
 <a id="paper-2510-18239"></a>
 
@@ -239,3 +239,11 @@ Systems, serving infrastructure and hardware-aware optimization.
 <a id="paper-2612-32638"></a>
 
 - **Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse**: Encoding reusable text chunks in isolation for non-prefix KV cache reuse causes attention-routing mismatch when composed under arbitrary future contexts. SurroKV prepends a fixed, request-independent surrogate context during offline chunk KV construction and discards the surrogate before storage, incurring zero online memory or latency overhead. Across RULER, LongBench, and HELMET, SurroKV improves accuracy by 2.1%-12.7% under limited recomputation budgets. — [Paper](https://arxiv.org/abs/2612.32638) (ICLR 2027). Reading priority: Unrated.
+
+<a id="paper-2612-40477"></a>
+
+- **KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models**: In sparse Mixture-of-Experts (MoE) models, layer-wise Key-Value (KV) cache precision changes alter downstream expert selection, making static local sensitivity estimates suboptimal. KVSteer formulates cross-layer mixed-precision allocation as an adaptive end-to-end functional search accelerated by shared-prefix reuse and certified candidate elimination. Evaluated across six sparse MoE models, KVSteer reduces average KL divergence by 7.2% at 5 bits over top baselines while achieving a 3.31x forward-pass speedup. — [Paper](https://arxiv.org/abs/2612.40477) (Affiliation: Xidian University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-40254"></a>
+
+- **Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding**: Low-bit quantized self-speculative decoding in Mixture-of-Experts (MoE) models suffers reduced acceptance lengths primarily driven by numerical expert output errors and cross-prompt expert shifts. This work introduces calibration-free VECD-MoE runtime low-rank error compensation, Dynamic Tiered Precision allocation, and a fused dual-output Triton verification kernel. Under lossless verification, the framework cuts draft-target KL divergence by 48%-50%, increases mean accepted length by 0.51-0.53, and accelerates verification by 1.84x. — [Paper](https://arxiv.org/abs/2612.40254) (arXiv 2026). Reading priority: Unrated.
