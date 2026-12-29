@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-200 papers · Updated 2026-12-28
+201 papers · Updated 2026-12-29
 
 <a id="paper-2605-12617"></a>
 
@@ -807,3 +807,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2612-40566"></a>
 
 - **Generalizable Generative Recommendation with Relationship-Aware Code Indices**: Standard training and decoding in generative recommendation with Semantic Identifiers (SIDs) overlook embedding proximity among discrete codes within learned codebooks. GenGR introduces geometry-guided reindexing so index differences reflect local embedding proximity, enabling distance-weighted neighborhood supervision and uncertainty-aware adaptive neighborhood decoding before beam expansion. Evaluations across three public benchmarks confirm consistent ranking improvements over baselines, including superior generalization on unseen transitions between training items. — [Paper](https://arxiv.org/abs/2612.40566) (Affiliation: Leiden University , Leiden , The Netherlands; Affiliation: National University of Singapore , Singapore · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-36042"></a>
+
+- **Large Decision Model and JEV as Recommender System: A Diagnostic Perspective**: Large Decision Models (LDMs) map input contexts and queries directly to probability distributions over allowed choices, serving as natural zero-shot recommendation rankers. Evaluating three LDMs across sequential, conversational, and generative recommendation tasks shows that they outperform baselines on all three dialogue datasets with fast probability-readout inference. However, diagnostic perturbations expose clear vulnerabilities, including reliance on memorized item titles, first-position bias in listwise ranking, and incomplete compliance with stated user dislikes. — [Paper](https://arxiv.org/abs/2612.36042) (Affiliation: UC San Diego; Affiliation: Adobe Research; Affiliation: University of Virginia; Affiliation: University of Toronto · arXiv 2026). Reading priority: Unrated.

@@ -37,12 +37,12 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Perplexity AI](#company-perplexity-ai) (1)
 - [NVIDIA](#company-nvidia) (24)
 - [StepFun](#company-stepfun) (1)
-- [Adobe Research](#company-adobe-research) (3)
+- [Adobe Research](#company-adobe-research) (4)
 - [Unbox AI](#company-unbox-ai) (2)
 - [Kimi](#company-kimi) (1)
 - [Qualcomm AI Research](#company-qualcomm-ai-research) (4)
 - [Apple](#company-apple) (3)
-- [Infinigence AI](#company-infinigence-ai) (2)
+- [Infinigence AI](#company-infinigence-ai) (3)
 - [Orbital Industries](#company-orbital-industries) (1)
 - [Cursor Research](#company-cursor-research) (1)
 - [SB Intuitions](#company-sb-intuitions) (1)
@@ -806,6 +806,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Complete-muE: Optimal Hyperparameter Transfer and Scaling for MoE Models](related/architecture-innovations-beyond-recommendation.md#paper-2605-23893) · 2026 · Related
 - [ShellElastic: Scalable Elastic Pretraining with Simultaneous Maximal Updates and Hyperparameter Transfer](related/architecture-innovations-beyond-recommendation.md#paper-2610-15124) · 2026 · Related
 - [Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals](related/architecture-innovations-beyond-recommendation.md#paper-2611-36567) · 2026 · Related
+- [Large Decision Model and JEV as Recommender System: A Diagnostic Perspective](related/generative-recommendation.md#paper-2612-36042) · 2026 · Related
 
 <a id="company-unbox-ai"></a>
 
@@ -843,6 +844,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 
 - [HAPMoE: Heterogeneity-Aware Automatic Parallelism Planning for Mixture-of-Experts Models Training](related/engineering-serving.md#paper-2609-39350) · 2026 · Related
 - [vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference](related/architecture-innovations-beyond-recommendation.md#paper-2611-06057) · 2026 · Related
+- [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](related/engineering-serving.md#paper-2612-40458) · 2026 · Related
 
 <a id="company-orbital-industries"></a>
 

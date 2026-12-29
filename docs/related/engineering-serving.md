@@ -6,7 +6,7 @@
 
 Systems, serving infrastructure and hardware-aware optimization.
 
-60 papers · Updated 2026-12-28
+63 papers · Updated 2026-12-29
 
 <a id="paper-2510-18239"></a>
 
@@ -247,3 +247,15 @@ Systems, serving infrastructure and hardware-aware optimization.
 <a id="paper-2612-40254"></a>
 
 - **Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding**: Low-bit quantized self-speculative decoding in Mixture-of-Experts (MoE) models suffers reduced acceptance lengths primarily driven by numerical expert output errors and cross-prompt expert shifts. This work introduces calibration-free VECD-MoE runtime low-rank error compensation, Dynamic Tiered Precision allocation, and a fused dual-output Triton verification kernel. Under lossless verification, the framework cuts draft-target KL divergence by 48%-50%, increases mean accepted length by 0.51-0.53, and accelerates verification by 1.84x. — [Paper](https://arxiv.org/abs/2612.40254) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-40458"></a>
+
+- **Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed**: Rivus is a distributed Key-Value (KV) caching framework designed to overcome GPU High Bandwidth Memory (HBM) capacity bottlenecks by serving remote CPU memory caches. It eliminates Remote Direct Memory Access (RDMA) fragmentation from paged memory management, overlaps layer-wise remote transfers with prefill computation, and schedules cluster bandwidth within compute windows. Rivus sustains 95.4–99.7% of local-GPU speed while reducing Time-To-First-Token (TTFT) by up to 19.9x and boosting prefill-heavy throughput by up to 3.13x. — [Paper](https://arxiv.org/abs/2612.40458) (Affiliation: Tsinghua University Infinigence AI Zhongguancun Academy Shanghai Jiao Tong University · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-39343"></a>
+
+- **FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving**: Offloading Key-Value (KV) caches to Solid-State Drives (SSDs) exposes random-read latency during decoding, while cross-head-collapsed key distillation on frozen backbones degrades retrieval accuracy. FlashAdapter-KV introduces post-training head-preserving cross-layer INT4 latent key indexing, zero-backbone-update distillation, and an asynchronous SSD I/O engine. On frozen Qwen3-8B, it restores 32K multi-needle retrieval to 90.0–92.0% under 18–34 B/token/layer budgets and achieves a 4.58x decoding speedup at 128K context length. — [Paper](https://arxiv.org/abs/2612.39343) (Affiliation: Xiamen University, wangyongshun38@gmail.com; Affiliation: Rapidai · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-35756"></a>
+
+- **DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving**: Offloading Key-Value (KV) caches to host DRAM bottlenecks dense attention on PCIe links, while conventional sparse attention degrades multi-turn accuracy. DemandKV unites learned sparse attention on frozen weights with demand-paged host-GPU caching, retaining a 68-byte per-head routing index in GPU High Bandwidth Memory (HBM) and fetching missed pages concurrently with compute. Across 27B–109B models, it matches full-KV accuracy while delivering 1.23x–3.39x higher goodput than SGLang-HiCache and up to 1.81x higher request capacity. — [Paper](https://arxiv.org/abs/2612.35756) (arXiv 2026). Reading priority: Unrated.

@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -77448,6 +77448,246 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.37426v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.40458",
+      "title": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
+      "collection": "related",
+      "category": "engineering-serving",
+      "affiliation": "Affiliation: Tsinghua University Infinigence AI Zhongguancun Academy Shanghai Jiao Tong University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.40458"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "We present Rivus, a distributed KV caching framework that serves remote CPU KV cache at near-GPU speed. Rivus achieves this through a sophisticated data plane with three key capabilities: (1) eliminating RDMA transfer fragmentation caused by PagedAttention, (2) overlapping layer-wise remote transfers with prefill computation, and (3) minimizing interference with GPU forward execution. Consequently, when the entire KV cache resides in remote CPU memory instead of local GPU HBM, Rivus achieves 95.4-99.7% of local-GPU performance across 16K-128K prefixes and 2K-8K extends (66.7-98.5% cache hit rate). To sustain this data plane across a cluster, where a single node can handle many concurrent transfers (KV load/offload, prefill-to-decode), Rivus schedules them within the compute overlap window at the minimum bandwidth required to complete on time, and adapts the control plane to support such transfers. Evaluated across frontier models (GLM-5.3, DeepSeek-V4-Pro, Llama 4 Maverick) and representative workloads, Rivus achieves up to 19.9x lower time-to-first-token (TTFT) and up to 3.13x higher prefill-heavy throughput at matched TTFT than three baselines (Mooncake, LMCache, FlexKV).",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.40458v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-29T01:38:15Z",
+        "license": null,
+        "source_title": "Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed"
+      },
+      "source_dates": {
+        "published_at": "2026-12-24T07:12:50Z",
+        "updated_at": "2026-12-24T07:12:50Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.40458v1",
+        "verified_at": "2026-12-29T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Rivus is a distributed Key-Value (KV) caching framework designed to overcome GPU High Bandwidth Memory (HBM) capacity bottlenecks by serving remote CPU memory caches. It eliminates Remote Direct Memory Access (RDMA) fragmentation from paged memory management, overlaps layer-wise remote transfers with prefill computation, and schedules cluster bandwidth within compute windows. Rivus sustains 95.4–99.7% of local-GPU speed while reducing Time-To-First-Token (TTFT) by up to 19.9x and boosting prefill-heavy throughput by up to 3.13x.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-29",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40458v1"
+          ]
+        },
+        "zh": {
+          "text": "针对GPU高带宽显存（HBM）受限痛点，Rivus构建分布式键值（KV）缓存框架。系统消除远程直接内存访问（RDMA）碎片并重叠逐层远端传输与预填充计算，达95.4%-99.7%本地性能，首词延迟最高降19.9倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-29",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.40458v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-29T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.40458v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.39343",
+      "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+      "collection": "related",
+      "category": "engineering-serving",
+      "affiliation": "Affiliation: Xiamen University, wangyongshun38@gmail.com; Affiliation: Rapidai",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.39343"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Serving long-context agents and multi-thousand-step reasoning models requires offloading historical KV caches beyond GPU HBM, yet same-layer (d=0) sparse selectors leave physical NVMe SSD random-read latency fully exposed on the decode critical path. While continued pre-training systems hide SSD latency via a 1.5-layer post-attention (2-M) lookahead window and an 18 B/tok/layer single shared key head, we find that distilling such cross-head-collapsed keys onto a 100% frozen dense GQA backbone triggers a severe Minority Spike-Head Starvation Paradox: achieving 82.44% mean diffuse attention-mass recall while collapsing RULER-32K multi-needle retrieval to 46.0%. We propose FlashAdapter-KV, which flips the compression axis to head-preserving cross-M-layer group-shared INT4 anchor latent keys, paired with zero-initialized Pre-RoPE signed w=4 soft-probe pooling, Complex Reduced-Rank Regression warm-started single-layer-graph Mass-KL distillation (50M tokens, zero backbone weight updates), and a GIL-free 4 KiB-aligned io_uring + O_DIRECT asynchronous SSD engine. On frozen Qwen3-8B, FlashAdapter-KV matches the exact 18.0 B (M=4) and 34.0 B/tok/layer (M=2) resident index budgets while restoring 32K MK3 to 90.0% and 92.0%, leading all sparse baselines on RULER-128K (68.77%) and 32K Long-CoT AIME 2024/2025 (75.00% mean, suppressing 32K infinite-loop derailment), and scaling physical NVMe decoding to 81.38 tok/s at 128K B=32 (4.58x over SparDA-dagger) past the HBM OOM wall.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.39343v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-29T01:38:15Z",
+        "license": null,
+        "source_title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving"
+      },
+      "source_dates": {
+        "published_at": "2026-12-23T15:26:31Z",
+        "updated_at": "2026-12-23T15:26:31Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.39343v1",
+        "verified_at": "2026-12-29T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Offloading Key-Value (KV) caches to Solid-State Drives (SSDs) exposes random-read latency during decoding, while cross-head-collapsed key distillation on frozen backbones degrades retrieval accuracy. FlashAdapter-KV introduces post-training head-preserving cross-layer INT4 latent key indexing, zero-backbone-update distillation, and an asynchronous SSD I/O engine. On frozen Qwen3-8B, it restores 32K multi-needle retrieval to 90.0–92.0% under 18–34 B/token/layer budgets and achieves a 4.58x decoding speedup at 128K context length.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-29",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.39343v1"
+          ]
+        },
+        "zh": {
+          "text": "固态硬盘（SSD）键值（KV）缓存卸载受限于随机读延迟与跨头蒸馏检索退化。FlashAdapter-KV提出保头跨层INT4潜键稀疏索引与异步引擎，冻结Qwen3-8B下32K检索达90%-92%，解码提速4.58倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-29",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.39343v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-29T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.39343v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.36042",
+      "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: UC San Diego; Affiliation: Adobe Research; Affiliation: University of Virginia; Affiliation: University of Toronto",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.36042"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Large Decision Models such as Jev have drawn wide attention for making choices: given a situation and a question, they return a probability for every allowed answer. This makes them natural rankers for recommender systems, but in practical recommendation pipelines, the choice of decision interface and input context can affect both ranking reliability and inference efficiency. We diagnose three Large Decision Models as zero-shot recommenders in sequential, conversational, and generative recommendation, comparing three ways of asking them against trained recommenders, text retrievers, and LLM prompting. Diagnostic experiments then vary item popularity, candidate order, context, item titles, and stated dislikes. On all three dialogue datasets, all three models outperform baselines, and they are fast because they read answer probabilities instead of generating text. They also break in clear ways: they rely on titles they already know, listwise choice favors the first candidate, and stated dislikes are recognized but only partly obeyed. Large Decision Models can already recommend and we show where to trust them and where not to.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.36042v2",
+        "source_version": "v2",
+        "retrieved_at": "2026-12-29T01:38:15Z",
+        "license": null,
+        "source_title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective"
+      },
+      "source_dates": {
+        "published_at": "2026-12-22T00:16:42Z",
+        "updated_at": "2026-12-23T05:43:38Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2612.36042v2",
+        "verified_at": "2026-12-29T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Large Decision Models (LDMs) map input contexts and queries directly to probability distributions over allowed choices, serving as natural zero-shot recommendation rankers. Evaluating three LDMs across sequential, conversational, and generative recommendation tasks shows that they outperform baselines on all three dialogue datasets with fast probability-readout inference. However, diagnostic perturbations expose clear vulnerabilities, including reliance on memorized item titles, first-position bias in listwise ranking, and incomplete compliance with stated user dislikes.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-29",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.36042v2"
+          ]
+        },
+        "zh": {
+          "text": "大型决策模型（LDM）直接输出候选答案概率，可作零样本推荐排序器。本文在序列、对话与生成式推荐中诊断三种LDM，其在三个对话数据集上均优于基线且读取概率推理高效，同时揭示了标题依赖、首位偏置与负反馈遵从不足等局限。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-29",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.36042v2"
+          ]
+        }
+      },
+      "added_at": "2026-12-29T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.36042v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.35756",
+      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+      "collection": "related",
+      "category": "engineering-serving",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.35756"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense attention stalls on much slower PCIe links. Sparse attention can decouple active BF16 KV residency and PCIe traffic from context length, yet existing sparse methods lose accuracy on real multi-turn, coding, and agent tasks. We present DemandKV, a serving system that unites learned sparse attention on frozen weights with demand-paged host-GPU KV caching. DemandKV retains the complete KV history in host DRAM and keeps only a compact 68 B per-KV-head routing index per token in GPU HBM (6.6%-13.3% of BF16 KV). To preserve full accuracy without fine-tuning the model, the router models token meaning apart from relative position, allocates larger budgets to sensitive layers, and restores unselected background tokens using a running value mean. As adjacent decode steps reuse most active tokens, a small HBM hot cache serves most reads locally; GPU kernels fetch the few missed pages directly from host DRAM in parallel with compute, and reuse existing host prefixes in place without bulk HBM reloads. On 4x H200 GPUs across 27B to 109B hybrid, MoE, and dense models, DemandKV matches Full-KV macro-average accuracy across all five benchmarks, lifts SLO-compliant request capacity by up to 1.81x over HBM-only engines, and delivers 1.23x-3.39x higher goodput than SGLang-HiCache (4.4x-36.4x over vLLM-Offload).",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.35756v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-29T01:38:15Z",
+        "license": null,
+        "source_title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving"
+      },
+      "source_dates": {
+        "published_at": "2026-12-21T19:57:16Z",
+        "updated_at": "2026-12-21T19:57:16Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.35756v1",
+        "verified_at": "2026-12-29T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Offloading Key-Value (KV) caches to host DRAM bottlenecks dense attention on PCIe links, while conventional sparse attention degrades multi-turn accuracy. DemandKV unites learned sparse attention on frozen weights with demand-paged host-GPU caching, retaining a 68-byte per-head routing index in GPU High Bandwidth Memory (HBM) and fetching missed pages concurrently with compute. Across 27B–109B models, it matches full-KV accuracy while delivering 1.23x–3.39x higher goodput than SGLang-HiCache and up to 1.81x higher request capacity.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-29",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.35756v1"
+          ]
+        },
+        "zh": {
+          "text": "主机内存卸载键值（KV）缓存受限于总线带宽与稀疏精度损失。DemandKV在冻结模型上结合学习式稀疏注意力与按需分级缓存，仅在高带宽显存（HBM）驻留68字节路由索引，对齐全量精度且有效吞吐提升1.23-3.39倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-29",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.35756v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-29T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.35756v1"
       },
       "change_history": [],
       "reading_tier": null
