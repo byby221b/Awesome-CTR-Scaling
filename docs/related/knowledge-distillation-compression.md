@@ -6,7 +6,7 @@
 
 Transferring, compressing and deploying larger recommendation models.
 
-22 papers · Updated 2026-12-29
+23 papers · Updated 2026-12-30
 
 <a id="paper-2411-16122"></a>
 
@@ -95,3 +95,7 @@ Transferring, compressing and deploying larger recommendation models.
 <a id="paper-2612-34193"></a>
 
 - **DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation**: Compressing LLM text embeddings prior to behavioral learning discards fine-grained semantic directions critical for rare tail items in sequential recommendation. DualSpec trains a linear teacher to jointly predict next items and reconstruct full language embeddings, then distills these scores into a context-aware neural student. Across three Amazon categories, combining teacher and student improves NDCG@10 by 71.6%-89.5%, while the student alone retains 84%-91% of the gains. — [Paper](https://arxiv.org/abs/2612.34193) (Affiliation: School of Computer Science and Technology , University of Chinese Academy of Sciences , Beijing , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-41739"></a>
+
+- **AMScale-D Technical Report**: Serving constraints limit direct online deployment of scaled advertising recommendation models. AMScale-D constructs In-Domain, Multi-Scenario Streaming, and Multi-Epoch Stationary teachers, transferring their capabilities via decoupled multi-teacher auxiliary towers, teacher logit debiasing, adaptive Jensen-Shannon divergence (A-JSD), and hidden-state distillation. This raises the knowledge transfer rate from 37% to 73% and delivers 0.6%–4.3% online GMV gains across five advertising scenarios. — [Paper](https://arxiv.org/abs/2612.41739) (arXiv 2026). Reading priority: Unrated.

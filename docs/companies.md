@@ -52,7 +52,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [Crusoe AI](#company-crusoe-ai) (1)
 - [Corma](#company-corma) (1)
 - [Gandara AI](#company-gandara-ai) (1)
-- [OPPO](#company-oppo) (1)
+- [OPPO](#company-oppo) (2)
 - [Albatross AI](#company-albatross-ai) (1)
 - [Criteo](#company-criteo) (3)
 - [Q Labs](#company-q-labs) (2)
@@ -905,6 +905,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 ## OPPO
 
 - [iS-KV: Online Low-Rank KV Cache Compression via Block-Incremental SVD](related/architecture-innovations-beyond-recommendation.md#paper-2610-02815) · 2026 · Related
+- [SpecTran: Spectral-Aware Transformer-based Adapter for LLM-Enhanced Sequential Recommendation](topics/scalable-architecture.md#paper-2601-21986) · 2026 · Core
 
 <a id="company-albatross-ai"></a>
 

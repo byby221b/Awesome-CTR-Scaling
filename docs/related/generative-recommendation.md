@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-201 papers · Updated 2026-12-29
+204 papers · Updated 2026-12-30
 
 <a id="paper-2605-12617"></a>
 
@@ -811,3 +811,15 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2612-36042"></a>
 
 - **Large Decision Model and JEV as Recommender System: A Diagnostic Perspective**: Large Decision Models (LDMs) map input contexts and queries directly to probability distributions over allowed choices, serving as natural zero-shot recommendation rankers. Evaluating three LDMs across sequential, conversational, and generative recommendation tasks shows that they outperform baselines on all three dialogue datasets with fast probability-readout inference. However, diagnostic perturbations expose clear vulnerabilities, including reliance on memorized item titles, first-position bias in listwise ranking, and incomplete compliance with stated user dislikes. — [Paper](https://arxiv.org/abs/2612.36042) (Affiliation: UC San Diego; Affiliation: Adobe Research; Affiliation: University of Virginia; Affiliation: University of Toronto · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-42339"></a>
+
+- **DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation**: Existing generative recommendation evaluations fit Semantic ID (SID) tokenizers on full multi-year catalogs, leaking future item distributions and hiding codebook drift. DriftSID-Bench introduces a strictly causal 12-window benchmark showing that scale-aware orthogonal projection (SRQ-VAE) reduces inter-level residual coupling by 1.9x–6.7x, while parallel Multi-Token Prediction with listwise ranking loss (MTP-Rank) cuts GPU P99 decode latency by 1.3x–2.3x over Trie Beam Search. — [Paper](https://arxiv.org/abs/2612.42339) (Affiliation: https://rishabhmisra.github.io/datasets/driftsid-bench/ · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-44000"></a>
+
+- **Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation**: In generative recommendation beam search, merely blocking empty branches leaves surviving prefixes inflated by unavailable items' probabilities. BADGER groups items desired by similar users into a shared codebook, predicts the first two Semantic ID digits via a secondary head, and retrieves the final digit from an availability-filtered table. Across 100k+ item catalogs, BADGER improves Recall@10 by 17%–33% under 90% item unavailability while reducing decoder positions from 41–101 to 21. — [Paper](https://arxiv.org/abs/2612.44000) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2605-10207"></a>
+
+- **LASAR: Latent Adaptive Semantic Aligned Reasoning for Generative Recommendation**: Explicit token-by-token Chain-of-Thought reasoning incurs prohibitive latency for Semantic ID (SID) generative recommenders. LASAR introduces an SFT-then-RL latent reasoning framework that grounds SID semantics via two-stage SFT, aligns continuous latent steps with CoT segments to prevent representation drift, and employs a Policy Head to adaptively allocate reasoning depth per user. Across four datasets, LASAR outperforms baselines while running over 20x faster than explicit CoT generation. — [Paper](https://arxiv.org/abs/2605.10207) (arXiv 2026). Reading priority: Unrated.

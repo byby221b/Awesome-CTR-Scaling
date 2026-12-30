@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -77688,6 +77688,626 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2612.35756v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.42339",
+      "title": "DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: https://rishabhmisra.github.io/datasets/driftsid-bench/",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.42339"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommenders replace flat million-scale item embedding tables with compact $L$-token Semantic IDs (SIDs) from residual quantization of pretrained content embeddings. Existing offline evaluations share a structural flaw: the SID tokenizer is fit on the full multi-year item catalog before leave-last-one-out splitting, leaking future item distributions and hiding longitudinal codebook drift. We introduce DriftSID-Bench, an open-source, strictly causal 12-window benchmark of 396,166 chronological interactions across 22,993 users and 12,259 items in three permissively licensed domains (fashion, media, knowledge), where 57.3% of items arrive after the $T_4$ tokenizer freeze, yielding 83,304 Day-0 cold-start events. Evaluating four tokenizers and six sequential recommenders across three seeds yields four findings. First, scale-aware orthogonal projection (SRQ-VAE) reduces inter-level residual coupling $|\\cos(e_l, r_{l+1})|$ by $1.9\\times$ to $6.7\\times$ vs. Euclidean RQ-VAE and achieves the lowest out-of-distribution collision rate in all domains. Second, continuous dense retrieval (Dense-SASRec) beats discrete SID models on zero-shot Day-0 cold recall by $1.9\\times$ to $6.7\\times$ as leaf collisions bury cold items behind warm incumbents, whereas discrete prefix-decoded SIDs sharpen Head-Repeat memorization by up to $2.1\\times$ in compact parameter footprints. Third, parallel Multi-Token Prediction with joint listwise ranking loss (MTP-Rank) cuts single-query GPU P99 decode latency by $1.3\\times$ to $2.3\\times$ over 3-step Trie Beam Search while leading discrete SID models on Day-0 cold recall. Fourth, refitting a codebook at $T_8$ mutates over 99% of historical tuples and collapses frozen-recommender accuracy by 34% to 92%, whereas retraining recommender weights over a frozen SRQ-VAE codebook recovers up to 97% of a full joint re-index.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.42339v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-30T01:38:15Z",
+        "license": null,
+        "source_title": "DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-25T19:00:54Z",
+        "updated_at": "2026-12-25T19:00:54Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.42339v1",
+        "verified_at": "2026-12-30T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing generative recommendation evaluations fit Semantic ID (SID) tokenizers on full multi-year catalogs, leaking future item distributions and hiding codebook drift. DriftSID-Bench introduces a strictly causal 12-window benchmark showing that scale-aware orthogonal projection (SRQ-VAE) reduces inter-level residual coupling by 1.9x–6.7x, while parallel Multi-Token Prediction with listwise ranking loss (MTP-Rank) cuts GPU P99 decode latency by 1.3x–2.3x over Trie Beam Search.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.42339v1"
+          ]
+        },
+        "zh": {
+          "text": "现有生成式推荐评测在全量多年商品库上训练 Semantic ID 分词器，存在未来分布泄漏并掩盖码本漂移。DriftSID-Bench 构建严格因果的 12 窗口基准，证实尺度感知正交投影（SRQ-VAE）将层间残差耦合降低 1.9x–6.7x，且并行多 Token 预测结合列表级排序损失（MTP-Rank）将单请求 GPU P99 解码延迟较 Trie Beam Search 降低 1.3x–2.3x。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.42339v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-30T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.42339v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.44913",
+      "title": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Serving",
+        "Attention"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.44913"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Most two-bit KV-cache key quantizers either choose rotations under a white-noise assumption, which degrades sharply on hard two-bit retrieval, or rely on vector-quantization codebooks that add decode-time table lookups. We introduce KV-Kashin, a decode-lookup-free two-bit key quantizer that represents each key as two sign vectors plus packed scalar gains in fixed randomized-DCT bases (2.125 bits/element at head dimension d=128, extending to 3-4 bits). It combines a query-weighted sign-refinement encoder, which sharply improves over greedy encoding, with a closed-form per-head transform update fitted to the quantizer's measured attention-weighted error. In our packed SGLang server on one H200 GPU, KV-Kashin expands KV capacity by 6.9x over BF16, achieving up to 1.3x end-to-end throughput and over 1.35x (up to 2.26x) steady-state decode speedup on cold max-batch workloads (~1.5x faster decode than NOVA-KV). Paired with two-bit values, it achieves the lowest 32K WikiText-2 perplexity among two-bit methods, leads every transform baseline on 32K RULER-13 by over 7 points, and matches codebook-based NOVA-KV (90.8% vs. 90.1%).",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.44913v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-30T01:38:15Z",
+        "license": null,
+        "source_title": "KV-Kashin: Codebook-Free Two-Bit KV-Cache Compression"
+      },
+      "source_dates": {
+        "published_at": "2026-12-28T14:27:55Z",
+        "updated_at": "2026-12-28T14:27:55Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.44913v1",
+        "verified_at": "2026-12-30T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Two-bit KV-cache key quantizers typically suffer from white-noise rotation degradation or decode-time codebook lookup overhead. KV-Kashin introduces a codebook-free 2-bit key quantizer representing keys as two sign vectors and packed scalar gains in randomized-DCT bases with query-weighted sign refinement. On an H200 GPU, it expands KV capacity by 6.9x over BF16 and achieves 1.35x–2.26x steady-state decode speedup.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.44913v1"
+          ]
+        },
+        "zh": {
+          "text": "现有 2-bit KV-Cache 键量化器受限于白噪声旋转精度退化或解码期码本查表开销。KV-Kashin 提出无码本 2-bit 键量化方案，在随机离散余弦变换基下用双符号向量与打包标量增益表征键向量，并结合查询加权符号精炼编码。单卡 H200 实测较 BF16 提升 6.9 倍 KV 容量，稳态解码吞吐加速 1.35x–2.26x。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.44913v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-30T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.44913v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.44000",
+      "title": "Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.44000"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "A generative recommender writes the semantic ID of the next item digit by digit with beam search. In production, items sell out, close or leave the catalog at any moment, and the list must not contain them. Deployed systems block the branches that hold no available item, but a surviving branch keeps the probability of its unavailable items, so the beam is spent on the wrong branches and good items are lost. We first show that a simple table repairs most of this loss without any training. It stores how often each item was purchased, and during the search the score of a branch is multiplied by the share of its best available item. With 90% of the items unavailable, the table raises the Recall@10 of six generative recommenders by 10-23% on average and brings TIGER to 98% of what a near-exhaustive search reaches. One table serves all users, however, and in existing codebooks the items of a group are wanted by different users, so the model still has to write every digit. We therefore propose BADGER, which builds a codebook for the table: items share a group only when the same users want them. A second head on the frozen encoder of the deployed model writes the first two digits of the new IDs, and the last digit is read from the table. Any filter is applied without retraining, and unfiltered traffic is still served by the original head. On three catalogs with more than 100k items and these six backbones, BADGER has a higher Recall@10 than blocking in all 90 settings (79 significant), by 8-21% on average without a filter and by 17-33% when 90% of the items are unavailable. It needs 21 decoder positions instead of 41 to 101, and it remains better in 86 settings when blocking gets a beam 2.5 times as wide. On a seventh backbone, whose two decoders lose almost nothing under blocking, the method does not help.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.44000v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-30T01:38:15Z",
+        "license": null,
+        "source_title": "Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-27T22:34:10Z",
+        "updated_at": "2026-12-27T22:34:10Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.44000v1",
+        "verified_at": "2026-12-30T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "In generative recommendation beam search, merely blocking empty branches leaves surviving prefixes inflated by unavailable items' probabilities. BADGER groups items desired by similar users into a shared codebook, predicts the first two Semantic ID digits via a secondary head, and retrieves the final digit from an availability-filtered table. Across 100k+ item catalogs, BADGER improves Recall@10 by 17%–33% under 90% item unavailability while reducing decoder positions from 41–101 to 21.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.44000v1"
+          ]
+        },
+        "zh": {
+          "text": "生成式推荐在束搜索中仅屏蔽空分支会残留失效商品概率，导致搜索预算错配。BADGER 按相似用户偏好构建分组码本，利用冻结编码器上的辅助头生成前两位 Semantic ID，再通过实时过滤表直读末位以消除重训开销。在十万级商品库与 90% 下架率下，Recall@10 较分支屏蔽提升 17%–33%，解码步数从 41–101 降至 21。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.44000v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-30T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.44000v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.42842",
+      "title": "PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: Independent Researcher, Metaventions AI; Affiliation: https://orcid.org/0009-0001-6291-7311 ⋅ \\cdot https://github.com/Dicoangelo/pinforge; Affiliation: Zenodo DOI: 10.5281/zenodo.25546558 ⋅ \\cdot PyPI: pinforge-qec",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.42842"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Key-value (KV) caches dominate memory capacity and bandwidth during long-context LLM decoding. On real WikiText-2 prose, we identify an extreme static channel bias in Layer 0 keys of both Qwen/Qwen2.5-1.5B (99.95% DC mean energy vs 53.04% median) and Qwen/Qwen2.5-7B-Instruct (99.78% in NF4 and native BF16 vs 47.63% median), and prove that subtracting the per-channel mean mu_K before orthogonal rotation reduces expected rotated key MSE by (1-f_DC)^-1 (450x-2,000x at Layer 0). We present PinForge-QuasiQuant, a strictly byte-packed, zero-training KV-cache codec pairing prompt-local FP16 mu_K subtraction (2 B/head/ch, half of KIVI's 4 B metadata), two-round staggered FWHT, Panter-Dite Gaussian Lloyd-Max quantization, and per-token FP16 MMSE scaling, accelerated by PyTorch MPS/CUDA, single-launch K-tiled Triton CUDA, and fused Apple MLX Metal kernels inside drop-in PinForgeKVCache(transformers.Cache). On live NVIDIA A100-SXM4-40GB with full native BF16 Qwen2.5-7B-Instruct weights, fused Triton CUDA achieves bit-exact packed parity across FP16/BF16 and processes 16,384 tok x 28 layers in 22.90 ms at 4-bit (4.48x vs PyTorch CUDA) and 24.10 ms at 2-bit (1.96x). Live native-BF16 PinForgeKVCache scales from 4K to 16,384 tokens, shrinking KV bytes from 899.45 MB to 233.17 MB (4-bit, 3.86x) and 120.96 MB (2-bit, 7.44x, saving 776.1 MB peak VRAM at 86.1% BF16 speed) with 5/5 (100%) live Passkey NIAH at 4K and 8K. On 8K native-BF16 WikiText-2, PinForge beats NeurIPS 2024 KVQuant-1%-Sparse at both bit widths using 8.5%-15.3% less RAM (4-bit KL -46.6%, p=1.21e-5; 2-bit PPL 3.72 vs 3.77) and cuts PolarQuant* KL by -52.9% (p=5.38e-17). We also report Tesla T4 7B (6.70x Triton), Apple MLX (101.4x, 75.0% vs 68.8% 2-bit RULER), 36/36 vector wins, a 0.908 ms live 16x index over 28,187 vectors, honest caveats, and six Ed25519 + RFC 6962 Merkle receipts.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.42842v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-30T01:38:15Z",
+        "license": null,
+        "source_title": "PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression"
+      },
+      "source_dates": {
+        "published_at": "2026-12-26T14:32:00Z",
+        "updated_at": "2026-12-26T14:32:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.42842v1",
+        "verified_at": "2026-12-30T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Extreme static DC channel bias in early transformer layers degrades orthogonal-rotation KV-cache quantization. PinForge-QuasiQuant subtracts prompt-local FP16 per-channel means prior to staggered Fast Walsh-Hadamard Transforms and Lloyd-Max quantization, implemented via fused single-launch Triton CUDA kernels. On an A100 GPU at 16K context, it shrinks KV memory by 3.86x (4-bit) and 7.44x (2-bit) while accelerating CUDA processing by 4.48x at 4-bit.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.42842v1"
+          ]
+        },
+        "zh": {
+          "text": "浅层注意力键向量存在强静态直流通道偏置，导致正交旋转量化误差激增。PinForge-QuasiQuant 先扣除 FP16 通道均值，再执行交错快速 Walsh-Hadamard 变换与 Lloyd-Max 量化，并封装为融合 Triton CUDA 算子。A100 16K 上下文实测显示，4-bit 与 2-bit 分别压缩 KV 显存 3.86 倍与 7.44 倍，4-bit 算子加速达 4.48 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.42842v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-30T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.42842v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.41967",
+      "title": "ReFrame: Elastic Expert-KV Memory Sharing for Mixture-of-Experts Serving",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "Affiliation: University of Bristol; Affiliation: Beihang University; Affiliation: University of Manchester",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "MoE",
+        "Serving",
+        "Sparse Activation"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.41967"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "In large mixture-of-experts serving systems with limited GPU memory, expert weights and key-value (KV) state compete for capacity, yet most existing systems statically partition this memory between them. Since only a subset of resident experts is activated per token, substantial expert memory can remain underutilized. Therefore, static GPU memory partitioning prevents the underutilized memory from being used by the KV cache, causing requests to wait for KV capacity and reducing overall memory efficiency. To address this limitation, we present ReFrame, a serving runtime that dynamically shares GPU memory between expert weights and KV cache while preserving sufficient expert residency. First, typed frame rebinding enables GPU memory to alternate between expert and KV cache while retaining the native tensor and block views required by each consumer. Second, a bounded allocation policy coordinates when and how much memory to borrow, confines each loan to the triggering request, and uses private capacity first to leave shared blocks available for other requests. Finally, we evaluate ReFrame on two mixed workloads with Qwen3-235B-A22B. Against CPU-offloading baselines, the complete system achieves geometric mean speedups of 2.75 over vLLM 0.29 and 2.94x over SGLang 0.5.17 in trace completion time. An independent matched-batch comparison with vLLM 0.29 yields 2.74x, and a separate comparison with its 2,048-token batch budget yields 3.15x.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.41967v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-30T01:38:15Z",
+        "license": null,
+        "source_title": "ReFrame: Elastic Expert-KV Memory Sharing for Mixture-of-Experts Serving"
+      },
+      "source_dates": {
+        "published_at": "2026-12-25T09:02:38Z",
+        "updated_at": "2026-12-25T09:02:38Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.41967v1",
+        "verified_at": "2026-12-30T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Static GPU memory partitioning in Mixture-of-Experts (MoE) serving strands unactivated expert capacity while starving the KV cache. ReFrame dynamically shares GPU memory between expert weights and KV cache via typed frame rebinding and a request-bounded borrowing policy. Evaluated on Qwen3-235B-A22B mixed workloads, ReFrame achieves 2.75x and 2.94x geometric mean completion speedups over vLLM and SGLang baselines.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.41967v1"
+          ]
+        },
+        "zh": {
+          "text": "MoE 在线服务采用静态显存划分时，未激活专家占用大量闲置显存而 KV-Cache 容量受限。ReFrame 提出弹性显存共享运行时，通过类型化帧重绑定与请求级有界借用策略，在专家权重与 KV-Cache 间动态调配显存块。在 Qwen3-235B-A22B 混合负载下，端到端完成时间较 vLLM 与 SGLang 分别加速 2.75 倍与 2.94 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.41967v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-30T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.41967v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.41843",
+      "title": "GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation",
+      "collection": "core",
+      "category": "foundation-models-multi-scenario",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Multi-task",
+        "User Modeling",
+        "Video/Live"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.41843"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-term user retention is a critical objective in short-video recommendation. However, accurately optimizing retention remains challenging because users exhibit diverse behavioral patterns with different pathways toward long-term engagement. The same interaction signal may reflect different levels of long-term value for different users, making retention attribution difficult under a unified modeling paradigm. Moreover, reliable retention outcomes require a delayed observation window, whereas real-time interactions provide fresh but incomplete feedback, creating an inherent trade-off between label completeness and model responsiveness. To address these challenges, we propose GR-MARC (Group-Robust Multi-Attribution Reward Calibration), a unified framework for long-term retention optimization. GR-MARC leverages a delayed-feedback offline data stream with mature revisit labels to train a multi-attribution reward model, capturing complementary dimensions of long-term user value. To model behavioral heterogeneity, we introduce behavior-based user grouping and group-specific Meta adaptation for personalized reward estimation. Furthermore, group $χ^2$-DRO improves robustness across heterogeneous groups by emphasizing under-optimized populations, while contrastive teacher-student transfer enables knowledge sharing across related groups. To bridge delayed supervision and real-time decision making, GR-MARC calibrates the online policy with offline long-term rewards and optimizes session-level objectives through a GRPO-based calibration mechanism. Offline evaluations on a public benchmark dataset demonstrate improved model performance under chronological replay. Online A/B testing in a production short-video recommendation system further achieves a 0.048% relative improvement in user retention, validating the effectiveness of GR-MARC for real-world long-term value optimization.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.41843v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-30T01:38:15Z",
+        "license": null,
+        "source_title": "GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-25T06:46:16Z",
+        "updated_at": "2026-12-25T06:46:16Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.41843v1",
+        "verified_at": "2026-12-30T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Optimizing long-term user retention in short-video recommendation suffers from heterogeneous user engagement pathways and delayed feedback. GR-MARC trains an offline multi-attribution reward model using delayed revisit labels with behavior-based user grouping, group chi-square DRO, and contrastive transfer, then calibrates online session policies via GRPO. Production A/B testing in a short-video system demonstrates consistent online retention gains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.41843v1"
+          ]
+        },
+        "zh": {
+          "text": "短视频长期留存优化面临用户行为异质性与延迟反馈导致标签不完整的挑战。GR-MARC 利用成熟回访标签的离线延迟数据流训练多归因奖励模型，结合行为分组元自适应、群组卡方分布鲁棒优化与对比迁移，并通过 GRPO 校准在线实时会话策略，在工业级短视频系统在线 A/B 测试中取得正向留存增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.41843v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-30T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.41843v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.41824",
+      "title": "SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing",
+      "collection": "related",
+      "category": "engineering-serving",
+      "affiliation": "",
+      "venue": "AAAI",
+      "year": 2027,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.41824"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long-context LLM inference is increasingly constrained by the KV cache, whose memory footprint and per-step access cost grow with context length. To mitigate this bottleneck, KV retrieval preserves the complete historical cache for later access and dynamically selects a subset of KV pairs at each decode step. However, many existing retrieval methods reduce per-head selection cost by grouping tokens into pages and ranking pages rather than individual positions. We instead reduce full-history scoring along the head dimension. We find that each KV head can reuse token indices from one of a few source KV heads, yielding outputs closer to those under its own token-level top-$b$ indices than those from page-level proxies. Based on this observation, we propose SourceKV, which performs one-time offline calibration to select source heads and target-to-source routes. During decoding, only the selected source heads perform token-level scoring over the complete history; each KV head reuses its routed source indices and computes attention with its own retrieved KV pairs. Experiments on four long-context benchmarks and six models spanning dense, MoE, and hybrid-attention architectures show that SourceKV matches or outperforms all evaluated KV cache compression baselines while remaining close to FullKV, with 17.7% lower decode latency than FreeKV on an A800 GPU at 128K context.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.41824v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-30T01:38:15Z",
+        "license": null,
+        "source_title": "SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing"
+      },
+      "source_dates": {
+        "published_at": "2026-12-25T06:17:58Z",
+        "updated_at": "2026-12-25T06:17:58Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.41824v1",
+        "verified_at": "2026-12-30T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Long-context KV retrieval faces high per-head selection overhead or coarse page-level approximation errors. SourceKV calibrates target-to-source head routes offline so that only selected source KV heads perform full-history token-level scoring at decode time, while target heads reuse routed token indices with their own KV pairs. At 128K context on an A800 GPU, SourceKV reduces decode latency by 17.7% compared to FreeKV while matching FullKV accuracy.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.41824v1"
+          ]
+        },
+        "zh": {
+          "text": "长序列 KV 检索面临逐头全历史打分开销高或页级粒度近似精度受损的矛盾。SourceKV 通过离线校准构建跨头路由，在线解码时仅由少量源 KV 头执行全历史 Token 级打分，目标头直接复用路由索引读取自身 KV 对计算注意力。在 A800 128K 上下文实测中，其解码延迟较 FreeKV 降低 17.7%，精度逼近全量 KV。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.41824v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-30T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.41824v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.41739",
+      "title": "AMScale-D Technical Report",
+      "collection": "related",
+      "category": "knowledge-distillation-compression",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.41739"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "In this paper, we propose Advertising Model Scaling for Knowledge Distillation (AMScale-D), a comprehensive teacher-student distillation architecture that explores how to obtain stronger recommendation capability within practical serving constraints. We investigate three complementary scaling strategies to construct three distinct teachers. Specifically, we first explore model scaling in parameters, data, and features while keeping the architecture and training paradigm of the online-serving model unchanged, resulting in In-Domain Teacher. To alleviate label sparsity, we then incorporate data from multiple scenarios and investigate scenario scaling, resulting in Streaming LFM Teacher. To better capture users' long-term preferences, we replace the conventional streaming training paradigm with multi-epoch training, yielding Stationary LFM Teacher. We then develop a practical knowledge distillation framework that decouples teacher and student training and introduces multi-teacher auxiliary towers to ensure robust knowledge transfer. To further mitigate potential biases in teacher supervision, we incorporate a teacher debiasing module to calibrate teacher logits and introduce the adaptive Jensen-Shannon divergence (A-JSD) to improve the distillation objective. Finally, to facilitate more comprehensive knowledge transfer from teachers, we further introduce hidden-state distillation to exploit teachers' intermediate representations beyond logits-level supervision. Online AB tests across five advertising scenarios demonstrate consistent GMV improvements ranging from 0.6% to 4.3%. Furthermore, progressively incorporating multi-teacher supervision, teacher debiasing, A-JSD, and hidden-state distillation increases the knowledge transfer rate from 37% to 73%, while improving the Student's AUC gain from 0.344 percentage points (pp) to 0.745 pp.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.41739v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-30T01:38:15Z",
+        "license": null,
+        "source_title": "AMScale-D Technical Report"
+      },
+      "source_dates": {
+        "published_at": "2026-12-25T04:09:07Z",
+        "updated_at": "2026-12-25T04:09:07Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.41739v1",
+        "verified_at": "2026-12-30T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Serving constraints limit direct online deployment of scaled advertising recommendation models. AMScale-D constructs In-Domain, Multi-Scenario Streaming, and Multi-Epoch Stationary teachers, transferring their capabilities via decoupled multi-teacher auxiliary towers, teacher logit debiasing, adaptive Jensen-Shannon divergence (A-JSD), and hidden-state distillation. This raises the knowledge transfer rate from 37% to 73% and delivers 0.6%–4.3% online GMV gains across five advertising scenarios.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.41739v1"
+          ]
+        },
+        "zh": {
+          "text": "在线延迟约束限制了大规模广告推荐模型的直接部署。AMScale-D 从参数特征扩展、多场景流式及多轮静态训练三个维度构建异构教师，结合训推解耦的多教师辅助塔、教师纠偏、自适应 JS 散度（A-JSD）与隐状态蒸馏，将知识迁移率从 37% 提升至 73%，并在五个广告场景在线 A/B 测试中实现 0.6%–4.3% 的 GMV 增长。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.41739v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-30T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.41739v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2605.10207",
+      "title": "LASAR: Latent Adaptive Semantic Aligned Reasoning for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2605.10207"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Large Language Models (LLMs) achieve strong reasoning through Chain-of-Thought (CoT), yet token-by-token generation is too slow for latency-sensitive recommender systems. Latent reasoning performs multi-step inference in continuous hidden-state space at much lower cost, but bringing it to mainstream Semantic ID (SID) generative recommendation raises three challenges: (1) prior-less SID tokens hinder joint optimization with latent reasoning; (2) continuous trajectories suffer representation drift without intermediate supervision; and (3) a globally fixed reasoning depth is suboptimal across diverse user histories. We propose LASAR (Latent Adaptive Semantic Aligned Reasoning), an SFT-then-RL framework. First, two-stage SFT grounds SID semantics before introducing recurrent latent reasoning, enabling fast convergence. Second, LASAR aligns each latent step with a corresponding CoT segment during SFT and switches to terminal-state alignment during RL, preserving semantic guidance across variable reasoning depths. Third, a Policy Head learns to allocate reasoning steps according to each user history by balancing recommendation rewards against computational cost, reducing average reasoning depth while improving accuracy. Across four real-world datasets, LASAR achieves the strongest overall recommendation performance while adding modest inference overhead and running over 20$\\times$ faster than explicit CoT generation.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2605.10207v3",
+        "source_version": "v3",
+        "retrieved_at": "2026-12-30T01:38:15Z",
+        "license": null,
+        "source_title": "LASAR: Latent Adaptive Semantic Aligned Reasoning for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-05-11T08:52:53Z",
+        "updated_at": "2026-12-26T08:44:39Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2605.10207v3",
+        "verified_at": "2026-12-30T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Explicit token-by-token Chain-of-Thought reasoning incurs prohibitive latency for Semantic ID (SID) generative recommenders. LASAR introduces an SFT-then-RL latent reasoning framework that grounds SID semantics via two-stage SFT, aligns continuous latent steps with CoT segments to prevent representation drift, and employs a Policy Head to adaptively allocate reasoning depth per user. Across four datasets, LASAR outperforms baselines while running over 20x faster than explicit CoT generation.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2605.10207v3"
+          ]
+        },
+        "zh": {
+          "text": "显式逐 Token 思维链推理因高延迟难以落地 Semantic ID 生成式推荐。LASAR 提出先监督微调后强化学习的隐空间推理框架：通过两阶段微调锚定 SID 语义，在隐空间步进中对齐思维链片段以消除表征漂移，并由策略头按用户历史自适应分配推理深度。在四个数据集上取得最优推荐指标，推理速度较显式思维链快 20 倍以上。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2605.10207v3"
+          ]
+        }
+      },
+      "added_at": "2026-12-30T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2605.10207v3"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2601.21986",
+      "title": "SpecTran: Spectral-Aware Transformer-based Adapter for LLM-Enhanced Sequential Recommendation",
+      "collection": "core",
+      "category": "scalable-architecture",
+      "affiliation": "Affiliation: Zhejiang University , Hangzhou , China; Affiliation: OPPO Research Institute , Shenzhen , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Representation Collapse",
+        "Embedding Design",
+        "Sequence Modeling",
+        "Attention"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2601.21986"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Traditional sequential recommendation (SR) models learn low-dimensional item ID embeddings from user-item interactions, often overlooking textual information such as item titles or descriptions. Recent advances in Large Language Models (LLMs) have inspired a surge of research that encodes item textual information with high-dimensional semantic embeddings, and designs transformation methods to inject such embeddings into SR models. These embedding transformation strategies can be categorized into two types, both of which exhibits notable drawbacks: 1) adapter-based methods suffer from pronounced dimension collapse, concentrating information into a few dominant dimensions; 2) SVD-based methods are rigid and manual, considering only a few principal spectral components while discarding rich information in the remaining spectrum. To address these limitations, we propose SpecTran, a spectral-aware transformer-based adapter that operates in the spectral domain, attending to the full spectrum to select and aggregates informative components. A learnable spectral-position encoding injects singular-value cues as an inductive bias, guiding attention toward salient spectral components and promoting diversity across embedding dimensions. Across four real-world datasets and three SR backbones, it consistently outperforms strong baselines, achieving an average improvement of 9.17%.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2601.21986v3",
+        "source_version": "v3",
+        "retrieved_at": "2026-12-30T01:38:15Z",
+        "license": null,
+        "source_title": "SpecTran: Spectral-Aware Transformer-based Adapter for LLM-Enhanced Sequential Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-01-29T17:00:27Z",
+        "updated_at": "2026-12-25T09:15:23Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2601.21986v3",
+        "verified_at": "2026-12-30T01:38:15Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Injecting high-dimensional LLM semantic embeddings into sequential recommenders via standard adapters causes severe dimension collapse, while truncated SVD discards tail spectral information. SpecTran introduces a spectral-aware transformer adapter with learnable singular-value positional encodings to attend across the full spectrum and preserve embedding diversity. Evaluated across four datasets and three sequential backbones, SpecTran achieves an average performance gain of 9.17%.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2601.21986v3"
+          ]
+        },
+        "zh": {
+          "text": "将高维语义表征注入序列推荐模型时，常规适配器易引发严重的维度坍缩，而截断奇异值分解会丢失尾部谱信息。SpecTran 提出谱域感知 Transformer 适配器，引入可学习的奇异值谱位置编码作为归纳偏置，在全谱域进行注意力选择与聚合以维持表征多样性，在四个数据集与三种骨干模型上平均指标提升 9.17%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-30",
+          "source_urls": [
+            "https://arxiv.org/abs/2601.21986v3"
+          ]
+        }
+      },
+      "added_at": "2026-12-30T01:38:15Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2601.21986v3"
       },
       "change_history": [],
       "reading_tier": null

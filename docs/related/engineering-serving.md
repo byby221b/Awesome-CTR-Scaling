@@ -6,7 +6,7 @@
 
 Systems, serving infrastructure and hardware-aware optimization.
 
-63 papers · Updated 2026-12-29
+64 papers · Updated 2026-12-30
 
 <a id="paper-2510-18239"></a>
 
@@ -259,3 +259,7 @@ Systems, serving infrastructure and hardware-aware optimization.
 <a id="paper-2612-35756"></a>
 
 - **DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving**: Offloading Key-Value (KV) caches to host DRAM bottlenecks dense attention on PCIe links, while conventional sparse attention degrades multi-turn accuracy. DemandKV unites learned sparse attention on frozen weights with demand-paged host-GPU caching, retaining a 68-byte per-head routing index in GPU High Bandwidth Memory (HBM) and fetching missed pages concurrently with compute. Across 27B–109B models, it matches full-KV accuracy while delivering 1.23x–3.39x higher goodput than SGLang-HiCache and up to 1.81x higher request capacity. — [Paper](https://arxiv.org/abs/2612.35756) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-41824"></a>
+
+- **SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing**: Long-context KV retrieval faces high per-head selection overhead or coarse page-level approximation errors. SourceKV calibrates target-to-source head routes offline so that only selected source KV heads perform full-history token-level scoring at decode time, while target heads reuse routed token indices with their own KV pairs. At 128K context on an A800 GPU, SourceKV reduces decode latency by 17.7% compared to FreeKV while matching FullKV accuracy. — [Paper](https://arxiv.org/abs/2612.41824) (AAAI 2027). Reading priority: Unrated.
