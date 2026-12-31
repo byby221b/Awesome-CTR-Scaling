@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -78308,6 +78308,320 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2601.21986v3"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.46070",
+      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+      "collection": "core",
+      "category": "foundation-models-multi-scenario",
+      "affiliation": "The Hong Kong Polytechnic University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Foundation Model",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.46070"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Stephen-SMJ/TFM-Rank"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM's predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter and substantially reduces offline preparation costs. Across eight search and recommendation benchmarks and seven context budgets, TFM-Rank ranks first among 28 configurations with a mean NDCG@10 of 0.7167, while TFM-Rank Lite reaches 0.7082 NDCG@10 at much higher efficiency, placing both variants on the accuracy-time Pareto frontier. With TabPFN-3.5, TFM-Rank and TFM-Rank Lite rank 160 queries 7.3x and 48.7x faster than per-query retrieval, respectively.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.46070v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-31T01:38:16Z",
+        "license": null,
+        "source_title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models"
+      },
+      "source_dates": {
+        "published_at": "2026-12-29T06:59:07Z",
+        "updated_at": "2026-12-29T06:59:07Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.46070v1",
+        "verified_at": "2026-12-31T01:38:16Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Tabular foundation models (TFMs) perform in-context learning to rank over candidate feature tables, yet limited context windows bottleneck large-scale search and recommendation. TFM-Rank combines adaptive query clustering, anchored context compression, and a pairwise ranking adapter, while its training-free TFM-Rank Lite variant omits the adapter. Across eight benchmarks, TFM-Rank achieves 0.7167 mean NDCG@10 with 7.3x faster inference than per-query retrieval, and TFM-Rank Lite reaches 0.7082 NDCG@10 at 48.7x speedup.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-31",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.46070v1"
+          ]
+        },
+        "zh": {
+          "text": "表格基础模型（TFM）在大规模搜推排序中受限于窗口长度。TFM-Rank结合查询聚类、锚定压缩与排序适配器构建复用上下文，在8个基准获0.7167平均NDCG@10且提速7.3倍，免训练版提速48.7倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-31",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.46070v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-31T01:38:16Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.46070v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.46318",
+      "title": "ColdCast: Building and Operating a Generative Audience Index for Cold-Start Commerce Videos",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.46318"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "A new commerce video needs an audience before it can collect feedback. We present ColdCast, a deployed system that predicts audiences from video transcripts, product details and any early interactions. A language model generates audience codes for a requested behaviour. We invert these predictions hourly so requests can retrieve videos without running the model. We replay the first prediction for 7,235 videos with no recorded feedback at entry. Under immediate indexing, the share of videos matching an audience that later clicked rose from 0.51% with a two-tower model to 0.78% with ColdCast. Across the full test set, the generator leads by 0.443 percentage points in click recall at equal storage. Matching list lengths by audience and hour reduces this lead to 0.210 points. In a replay of one million inputs with immediate indexing, losses on competing videos offset 71% of the gain at a limit of five videos per audience and 31% at a limit of 70. A separate 20-day two-sided experiment evaluated the full channel, including two vector routes. The seven-day share of videos with a sale rose 2.40%. Gross merchandise value per user rose 6.25% in initial distribution and fell 0.57% across recommended commerce videos. These relative changes lack confidence intervals and cannot isolate the generator's contribution.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.46318v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-31T01:38:16Z",
+        "license": null,
+        "source_title": "ColdCast: Building and Operating a Generative Audience Index for Cold-Start Commerce Videos"
+      },
+      "source_dates": {
+        "published_at": "2026-12-29T09:57:56Z",
+        "updated_at": "2026-12-29T09:57:56Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.46318v1",
+        "verified_at": "2026-12-31T01:38:16Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Cold-start commerce videos lack interaction feedback for initial audience matching. ColdCast uses a language model to generate behavioral audience codes from video transcripts, product metadata, and early signals, then inverts these predictions hourly into a retrieval index for zero-LLM online serving. Across 7,235 cold-start videos, immediate indexing lifts clicked-audience matching from 0.51% with a two-tower baseline to 0.78%, while a 20-day experiment increases seven-day video sales share by 2.40%.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-31",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.46318v1"
+          ]
+        },
+        "zh": {
+          "text": "电商冷启动视频缺乏初始反馈。ColdCast用语言模型从字幕与商品信息生成受众编码，按小时倒排建库以实现在线免模型检索。冷启动点击匹配率由双塔的0.51%升至0.78%，实验7日动销视频占比提升2.40%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-31",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.46318v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-31T01:38:16Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.46318v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.45997",
+      "title": "After Cold Start: Why Post-Cutoff Items Still Miss the Candidate List",
+      "collection": "related",
+      "category": "retrieval-reranking-scaling",
+      "affiliation": "Tongji University; Hunan University",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.45997"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "We replay 575,488 daily recommendation requests across six domains to ask why items first seen after training still miss the candidate list. Of 148,869 target events with at least 20 prior interactions, 54.62% miss the top 120 when we read 32 neighbors per anchor and enable two-hop retrieval. No stream proposes the item in 97.49% of these misses. Most misses on Steam and MovieLens have a direct edge beyond rank 64. Most in four Amazon categories lack a direct edge from recent anchors. In a post hoc experiment, we vary which neighbors at ranks 33-64 can enter. Adding only post-cutoff neighbors raises user-averaged coverage of these well-supported targets by 0.393-4.127 percentage points across the six domains. Adding pre-cutoff neighbors as well costs 0.261-6.062 points relative to this policy. On Steam, selective expansion recovers 4,281 of the 4,330 earlier hits lost under full expansion. Its NDCG@10 point estimate for pre-cutoff items falls in every domain. In a separate fixed-slot test, personal paths beat matched donor paths in all six domains. Recent popularity still beats personal paths by 1.8921 points (95% confidence interval [1.4813, 2.3071]) in the sole locally prespecified comparison on Industrial and Scientific.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.45997v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-31T01:38:16Z",
+        "license": null,
+        "source_title": "After Cold Start: Why Post-Cutoff Items Still Miss the Candidate List"
+      },
+      "source_dates": {
+        "published_at": "2026-12-29T06:03:16Z",
+        "updated_at": "2026-12-29T06:03:16Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.45997v1",
+        "verified_at": "2026-12-31T01:38:16Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Items appearing after model training cutoffs often fail to enter recommendation candidate lists even after accumulating interactions. Replaying 575,488 daily requests across six domains reveals that 54.62% of post-cutoff targets with at least 20 interactions miss the top-120 list under two-hop neighbor retrieval. Selectively expanding neighbor ranks 33 to 64 exclusively for post-cutoff items improves user-averaged target coverage by 0.393 to 4.127 percentage points across domains.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-31",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.45997v1"
+          ]
+        },
+        "zh": {
+          "text": "训练截止后新物品积累交互后仍常漏召回。回放6域575,488次请求发现，满20次交互的新物品双跳检索仍有54.62%未进前120。仅对新物品扩展33-64位近邻，覆盖率提升0.393-4.127个百分点。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-31",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.45997v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-31T01:38:16Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.45997v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.36801",
+      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+      "collection": "related",
+      "category": "other",
+      "affiliation": "Affiliation: University of Parma , Parma , Italy; Affiliation: Universität Klagenfurt , Klagenfurt , Austria",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.36801"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Infraste03/B2B-Parts-Rec"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global network of industrial companies operating in the food and beverage manufacturing sector. After a rigorous anonymization process, we release an analysis pipeline that characterizes the domain's distinctive statistical properties, including a strong popularity skew, marked seasonality, and a pronounced dominance of repeat purchases over item discovery. Furthermore, we provide a reproducible evaluation framework for sequential recommendation models, including a repeat-aware baseline, considering two complementary evaluation protocols. To demonstrate that our dataset indeed contains features suitable for designing novel B2B recommendation models, we conduct experiments with a two-stage hybrid re-ranking approach, FASER (Feature-Augmented Sequential Ranking). FASER combines SASRec with LightGBM and serves as a proof of concept showing that explicitly encoding B2B-specific contextual features, such as machine compatibility and purchase recency, can lead to marked performance gains over existing sequential baselines. All code is publicly available at https://github.com/Infraste03/B2B-Parts-Rec, and the dataset is archived on Zenodo at https://zenodo.org/records/19492687.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.36801v1",
+        "source_version": "v1",
+        "retrieved_at": "2026-12-31T01:38:16Z",
+        "license": null,
+        "source_title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems"
+      },
+      "source_dates": {
+        "published_at": "2026-12-22T00:00:00Z",
+        "updated_at": "2026-12-22T00:00:00Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.36801v1",
+        "verified_at": "2026-12-31T01:38:16Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Public recommendation benchmarks rarely cover Business-to-Business (B2B) industrial procurement, which exhibits strong seasonality and repeat-purchase dominance. This paper releases B2B-Parts-Rec, an anonymized dataset containing 24,512 orders and 285,919 order lines collected over six years, alongside sequential evaluation protocols. Using a two-stage Feature-Augmented Sequential Ranking (FASER) pipeline that pairs SASRec with LightGBM, the authors show that encoding machine compatibility and purchase recency improves B2B ranking accuracy.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-31",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.36801v1"
+          ]
+        },
+        "zh": {
+          "text": "公开推荐基准缺乏高复购的企业间（B2B）工业采购数据。本文发布含24,512笔订单的B2B-Parts-Rec数据集，并用SASRec结合LightGBM的两阶段模型FASER验证了设备兼容与时效特征的排序增益。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-31",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.36801v1"
+          ]
+        }
+      },
+      "added_at": "2026-12-31T01:38:16Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.36801v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2608.01260",
+      "title": "Is Serving-Time Language-Model Inference Necessary for Recommendation? Evidence from Generative and Agentic Settings",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Generative Rec",
+        "Serving"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2608.01260"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Language models (LMs) are increasingly used in recommender systems to generate recommendations or coordinate recommendation tools. However, does their strong performance imply that serving-time LM inference is necessary? We examine this question in the setting of single-turn next-item ranking. We introduce recovery-based mechanism auditing, which tests whether independent alternatives can achieve the accuracy of LM-based recommender systems without the audited inference mechanisms under controlled information and evaluation conditions. For generative recommendation, we propose LIME-Rec, which combines sequential, collaborative, and offline semantic information without autoregressive LM decoding. On three Amazon Reviews datasets (Beauty, Toys, and Sports), LIME-Rec achieves the highest reported mean in all 12 dataset-metric combinations, with up to a 15.2% relative improvement in Recall@10 over GRAM, an LM-based generative recommender. For agentic recommendation, we propose DART-Rec, which replaces LM-based tool control with deterministic fusion and fixed expert selection. On 1,000 Beauty users, given the same candidate items and expert scores, deterministic fusion achieves a 16.7% relative improvement in Recall@10 over a Qwen3-4B controller fine-tuned to imitate the fusion rankings. With at most two tool calls, fixed expert selection matches the LM controllers' Hit@10 outcomes for every user in 17 of 18 comparisons. The two methods can still return different ranked lists. Under the evaluated conditions, independent alternatives can match or exceed the observed ranking accuracy while retaining offline text representations and omitting the audited serving-time LM operations. To support reproducibility, code is available at https://github.com/Double-wk/LIME-Rec.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2608.01260v3",
+        "source_version": "v3",
+        "retrieved_at": "2026-12-31T01:38:16Z",
+        "license": null,
+        "source_title": "Is Serving-Time Language-Model Inference Necessary for Recommendation? Evidence from Generative and Agentic Settings"
+      },
+      "source_dates": {
+        "published_at": "2026-08-02T14:15:50Z",
+        "updated_at": "2026-12-29T04:59:45Z",
+        "source_version": "v3",
+        "source_url": "https://arxiv.org/abs/2608.01260v3",
+        "verified_at": "2026-12-31T01:38:16Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Serving-time language model (LM) inference introduces substantial latency in generative and agentic recommenders. Using recovery-based mechanism auditing for single-turn next-item ranking, this work proposes LIME-Rec to fuse sequential, collaborative, and offline semantic representations without autoregressive decoding, and DART-Rec for deterministic multi-expert fusion. Across three Amazon datasets, LIME-Rec improves Recall@10 by up to 15.2% over GRAM, while DART-Rec outperforms a fine-tuned Qwen3-4B controller by 16.7% in Recall@10.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-31",
+          "source_urls": [
+            "https://arxiv.org/abs/2608.01260v3"
+          ]
+        },
+        "zh": {
+          "text": "在线语言模型（LM）推荐推理开销高。本文提出免自回归解码的LIME-Rec融合离线语义与协同序列特征，以及确定性专家融合DART-Rec，Recall@10较GRAM与Qwen3-4B最高提升15.2%与16.7%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2026-12-31",
+          "source_urls": [
+            "https://arxiv.org/abs/2608.01260v3"
+          ]
+        }
+      },
+      "added_at": "2026-12-31T01:38:16Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2608.01260v3"
       },
       "change_history": [],
       "reading_tier": null

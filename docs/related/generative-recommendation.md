@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-204 papers · Updated 2026-12-30
+205 papers · Updated 2026-12-31
 
 <a id="paper-2605-12617"></a>
 
@@ -823,3 +823,7 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2605-10207"></a>
 
 - **LASAR: Latent Adaptive Semantic Aligned Reasoning for Generative Recommendation**: Explicit token-by-token Chain-of-Thought reasoning incurs prohibitive latency for Semantic ID (SID) generative recommenders. LASAR introduces an SFT-then-RL latent reasoning framework that grounds SID semantics via two-stage SFT, aligns continuous latent steps with CoT segments to prevent representation drift, and employs a Policy Head to adaptively allocate reasoning depth per user. Across four datasets, LASAR outperforms baselines while running over 20x faster than explicit CoT generation. — [Paper](https://arxiv.org/abs/2605.10207) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-46318"></a>
+
+- **ColdCast: Building and Operating a Generative Audience Index for Cold-Start Commerce Videos**: Cold-start commerce videos lack interaction feedback for initial audience matching. ColdCast uses a language model to generate behavioral audience codes from video transcripts, product metadata, and early signals, then inverts these predictions hourly into a retrieval index for zero-LLM online serving. Across 7,235 cold-start videos, immediate indexing lifts clicked-audience matching from 0.51% with a two-tower baseline to 0.78%, while a 20-day experiment increases seven-day video sales share by 2.40%. — [Paper](https://arxiv.org/abs/2612.46318) (arXiv 2026). Reading priority: Unrated.

@@ -6,7 +6,7 @@
 
 Scaling retrieval and reranking stages of recommendation pipelines.
 
-90 papers · Updated 2026-12-30
+91 papers · Updated 2026-12-31
 
 <a id="paper-2603-04816"></a>
 
@@ -367,3 +367,7 @@ Scaling retrieval and reranking stages of recommendation pipelines.
 <a id="paper-2612-36574"></a>
 
 - **BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking**: Pointwise neural rerankers suffer from cross-query score scale drift under shift-invariant listwise objectives, degrading global score thresholding. BandRank couples ListMLE relative ordering with a smooth two-sided softplus penalty anchored over query-shared grade intervals to enforce cross-query score consistency. On MultiVENT 2.0, BandRank improves nDCG@5 by 7.6 points and Recall@5 by 5.1 points while boosting full-pool candidate filtering transferred balanced accuracy by 6.1 points over pointwise BCE. — [Paper](https://arxiv.org/abs/2612.36574) (ICLR 2027). Reading priority: Unrated.
+
+<a id="paper-2612-45997"></a>
+
+- **After Cold Start: Why Post-Cutoff Items Still Miss the Candidate List**: Items appearing after model training cutoffs often fail to enter recommendation candidate lists even after accumulating interactions. Replaying 575,488 daily requests across six domains reveals that 54.62% of post-cutoff targets with at least 20 interactions miss the top-120 list under two-hop neighbor retrieval. Selectively expanding neighbor ranks 33 to 64 exclusively for post-cutoff items improves user-averaged target coverage by 0.393 to 4.127 percentage points across domains. — [Paper](https://arxiv.org/abs/2612.45997) (Tongji University; Hunan University · arXiv 2026). Reading priority: Unrated.

@@ -6,7 +6,7 @@
 
 Adjacent research, diagnostics and other relevant recommendation methods.
 
-49 papers · Updated 2026-12-30
+50 papers · Updated 2026-12-31
 
 <a id="paper-2411-13700"></a>
 
@@ -203,3 +203,7 @@ Adjacent research, diagnostics and other relevant recommendation methods.
 <a id="paper-2612-40880"></a>
 
 - **SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback**: Short user behavior sequences limit sequential recommendation in e-commerce, while existing reverse-order pseudo-interaction augmentations lack alignment with downstream task signals. SARAF (Sequence Augmentation with Reasoning and AI Feedback) extracts contextual user-item features via large language models to generate candidate sequences, then applies an automated ranker and Direct Preference Optimization (DPO) for task alignment. Experiments across multiple public datasets demonstrate consistent performance gains over existing augmentation baselines. — [Paper](https://arxiv.org/abs/2612.40880) (Affiliation: National University of Singapore , Singapore; Affiliation: Singapore Management University , Singapore · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-36801"></a>
+
+- **B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems**: Public recommendation benchmarks rarely cover Business-to-Business (B2B) industrial procurement, which exhibits strong seasonality and repeat-purchase dominance. This paper releases B2B-Parts-Rec, an anonymized dataset containing 24,512 orders and 285,919 order lines collected over six years, alongside sequential evaluation protocols. Using a two-stage Feature-Augmented Sequential Ranking (FASER) pipeline that pairs SASRec with LightGBM, the authors show that encoding machine compatibility and purchase recency improves B2B ranking accuracy. — [Paper](https://arxiv.org/abs/2612.36801) · [Code](https://github.com/Infraste03/B2B-Parts-Rec) (Affiliation: University of Parma , Parma , Italy; Affiliation: Universität Klagenfurt , Klagenfurt , Austria · arXiv 2026). Reading priority: Unrated.
