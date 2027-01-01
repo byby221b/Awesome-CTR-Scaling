@@ -6,7 +6,7 @@
 
 Shared foundations, multi-task learning and transfer across scenarios.
 
-35 papers · Updated 2026-12-31
+35 papers · Updated 2027-01-01
 
 | Paper | Affiliation | Venue | Year | Tags | Links | Key Contribution |
 |:------|:------------|:------|:-----|:-----|:------|:-----------------|

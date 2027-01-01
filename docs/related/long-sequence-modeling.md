@@ -6,7 +6,7 @@
 
 Long-history modeling, memory and compression for user behavior sequences.
 
-37 papers · Updated 2026-12-31
+38 papers · Updated 2027-01-01
 
 <a id="paper-2504-06780"></a>
 
@@ -155,3 +155,7 @@ Long-history modeling, memory and compression for user behavior sequences.
 <a id="paper-2611-40045"></a>
 
 - **Explainability-Guided History Distillation for Efficient Sequential Recommendation**: This retraining-free method scores historical interactions with post-hoc attribution and retains the most predictive positions offline, allowing the unchanged recommender to serve shorter histories. Across four dataset configurations and four backbone paradigms, Integrated Gradient-based selection outperformed recency truncation by an average of 11.5% while reducing inference GFLOPs. It suggests compressing ranking inputs using model-specific contribution estimates; the evidence does not include a production online test. — [Paper](https://arxiv.org/abs/2611.40045) (Capital One, AI Foundations · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-48366"></a>
+
+- **CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation**: Reading thousands of user historical interactions incurs high latency, while catalog-bound item IDs fail to transfer across catalog updates. Content-Anchored Selective Memory Retrieval (CMR) enforces a fixed readout memory budget B and anchors selective retrieval on offline-rebuilt, frozen content keys to prevent learned identifier key degeneration. Evaluated on Amazon Books and Yelp18, CMR outperforms sequential recommendation baselines while keeping catalog transitions restricted to offline key rebuilding. — [Paper](https://arxiv.org/abs/2612.48366) (Affiliation: Zhejiang University of Technology , Hangzhou , China; Affiliation: Zhejiang University of Technology , Zhejiang Key Laboratory of Visual Information Intelligent Processing , Hangzhou , China · arXiv 2026). Reading priority: Unrated.

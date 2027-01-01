@@ -10,11 +10,11 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [ByteDance / TikTok](#company-bytedance-tiktok) (35)
 - [Alibaba](#company-alibaba) (80)
 - [Meituan](#company-meituan) (19)
-- [Tencent](#company-tencent) (47)
+- [Tencent](#company-tencent) (48)
 - [Google](#company-google) (31)
 - [LinkedIn](#company-linkedin) (8)
 - [NetEase](#company-netease) (3)
-- [Kuaishou](#company-kuaishou) (55)
+- [Kuaishou](#company-kuaishou) (57)
 - [Huawei](#company-huawei) (23)
 - [Baidu](#company-baidu) (12)
 - [Shopee](#company-shopee) (5)
@@ -413,6 +413,7 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [More Than a Match: State-Informed Attention for Unified Ranking](topics/unified-feature-sequence-modeling.md#paper-2612-10205) · 2026 · Core
 - [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](topics/efficiency-deployment.md#paper-2612-13790) · 2026 · Core
 - [Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval](related/generative-recommendation.md#paper-2612-30455) · 2026 · Related
+- [Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation](related/generative-recommendation.md#paper-2612-48268) · 2026 · Related
 
 <a id="company-google"></a>
 
@@ -530,6 +531,8 @@ Company membership follows recorded affiliation aliases and preserved company-ov
 - [GradCraft: Elevating Multi-task Recommendations through Holistic Gradient Crafting](topics/foundation-models-multi-scenario.md#paper-2407-19682) · 2024 · Core
 - [LabelCraft: Empowering Short Video Recommendations with Automated Label Crafting](topics/foundation-models-multi-scenario.md#paper-2312-10947) · 2024 · Core
 - [Leveraging Watch-time Feedback for Short-Video Recommendations: A Causal Labeling Framework](related/other.md#paper-2306-17426) · 2023 · Related
+- [From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency](related/generative-recommendation.md#paper-2612-48404) · 2026 · Related
+- [BBQRec: Behavior-Bind Quantization for Multi-Modal Sequential Recommendation](related/generative-recommendation.md#paper-2504-06636) · 2025 · Related
 
 <a id="company-huawei"></a>
 

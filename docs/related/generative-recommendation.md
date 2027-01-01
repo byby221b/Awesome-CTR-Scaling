@@ -6,7 +6,7 @@
 
 Generative retrieval, recommendation and ranking beyond discriminative CTR.
 
-205 papers · Updated 2026-12-31
+209 papers · Updated 2027-01-01
 
 <a id="paper-2605-12617"></a>
 
@@ -827,3 +827,19 @@ Generative retrieval, recommendation and ranking beyond discriminative CTR.
 <a id="paper-2612-46318"></a>
 
 - **ColdCast: Building and Operating a Generative Audience Index for Cold-Start Commerce Videos**: Cold-start commerce videos lack interaction feedback for initial audience matching. ColdCast uses a language model to generate behavioral audience codes from video transcripts, product metadata, and early signals, then inverts these predictions hourly into a retrieval index for zero-LLM online serving. Across 7,235 cold-start videos, immediate indexing lifts clicked-audience matching from 0.51% with a two-tower baseline to 0.78%, while a 20-day experiment increases seven-day video sales share by 2.40%. — [Paper](https://arxiv.org/abs/2612.46318) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-48404"></a>
+
+- **From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency**: Adapting pretrained LLMs to industrial generative retrieval faces challenges in domain grounding, long user profile compression, and high-throughput decoding. KAD introduces WideTuning to expand FFN channels, compresses global user profiles into soft tokens weighted via InterGate intermediate-layer residual fusion, and deploys GRBeam stateless suffix replay to cut wide-beam decoding memory. Deployed on Kuaishou serving over 400M daily users, KAD increases e-commerce advertising revenue by 2.23% in online A/B tests. — [Paper](https://arxiv.org/abs/2612.48404) (Affiliation: Kuaishou Technology , Beijing , China · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2612-48268"></a>
+
+- **Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation**: Autoregressive and multi-step diffusion generative recommenders suffer from high inference latency due to repeated serial backbone evaluations. SwiftDiff proposes a one-pass diffusion framework featuring Joint User-Conditioned Mixture Prediction (JUMP) to model joint Semantic ID distributions across parallel branches, accelerated by FlashJUMP fused GPU operators and History-Aware Tilting (HAT). On six Amazon benchmarks, SwiftDiff improves accuracy while accelerating three diffusion backbones by 23–140x without accuracy loss. — [Paper](https://arxiv.org/abs/2612.48268) (Affiliation: Tencent, China; Affiliation: Nanjing University, China; Affiliation: The Hong Kong Polytechnic University, Hong Kong · arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2601-08764"></a>
+
+- **FusID: Modality-Fused Semantic IDs for Generative Music Recommendation**: Tokenizing item modalities independently in generative recommendation causes cross-modal redundancy and misses inter-modal interactions. FusID jointly encodes multimodal representations, aligns co-occurring item embeddings while suppressing feature redundancy, and applies product quantization to convert fused continuous embeddings into discrete Semantic IDs. On a multimodal playlist continuation benchmark, FusID achieves zero ID conflicts, improves codebook utilization, and outperforms baselines on MRR and Recall@k. — [Paper](https://arxiv.org/abs/2601.08764) (arXiv 2026). Reading priority: Unrated.
+
+<a id="paper-2504-06636"></a>
+
+- **BBQRec: Behavior-Bind Quantization for Multi-Modal Sequential Recommendation**: Existing multimodal generative recommenders fail to decouple behavioral preferences from modality noise during tokenization and discard codebook representations during autoregressive generation. BBQRec isolates behavior-aligned features via residual quantization over a shared behavior-bind codebook, and reuses Stage-I codebook representations through per-head similarity-enhanced self-attention during generation. Experiments on four real-world sequential recommendation datasets confirm consistent accuracy gains without reintroducing dense item-ID tables. — [Paper](https://arxiv.org/abs/2504.06636) (Affiliation: Kuaishou Technology , Beijing , China · arXiv 2025). Reading priority: Unrated.

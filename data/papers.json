@@ -5,7 +5,7 @@
     "description": "Scaling laws and scalable ranking models for industrial recommendation.",
     "repository_url": "https://github.com/byby221b/Awesome-CTR-Scaling",
     "site_url": "https://byby221b.github.io/Awesome-CTR-Scaling/",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "source_commit": "31ad30becff83ca14a01f37fc99d52ba79f85565",
     "scope": "We cover papers that (1) study scaling laws for recommendation models, (2) propose scalable Transformer-based architectures for CTR/ranking, (3) address efficiency challenges in scaling up industrial ranking systems, or (4) explore novel paradigms (e.g., sparse scaling, generative pre-training, foundation models) for scalable recommendation.",
     "history": {
@@ -78622,6 +78622,434 @@
       "added_provenance": {
         "kind": "catalog_entry",
         "source_url": "https://arxiv.org/abs/2608.01260v3"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.49014",
+      "title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Serving",
+        "Long Sequence"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.49014"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "The key-value (KV) cache dominates the memory of long-context inference and is increasingly stored and shared across memory tiers. We present FaP, a training-free transform coder for the KV cache. Tokens of different kinds, such as attention sinks, delimiters and ordinary content, have different statistics, so no single basis suits them all. The coder therefore learns several principal-component bases per layer and codes each token in the one that represents it with the least error. Keys are coded in coordinates compatible with the rotary position embedding (RoPE) and weighted by how much the queries use each direction. FaP then gives each coefficient between 0 and 8 bits, choosing the split that minimises the measured distortion within the bit budget (a Lagrangian rule), and charges every piece of metadata to that budget. We compare it with five published methods under the same prefill, calibration data and bit accounting. The recipe was frozen on four development models and run unchanged on five instruction-tuned models not used in development, one from a new family. At 3 bits, FaP keeps 73-83% of LongBench answers identical to the uncompressed model, against 58-76% for AATC, the strongest published transform coder. The gap is significant on every model after Holm correction, and also at 2.7 bits and under chunked prefill. FaP wins all 20 comparisons with four 3-3.5-bit baselines (KVTC, WUSH-KV, KIVI-style, Hadamard-int3). In official LongBench score we detect no difference from the uncompressed model, nor from FP8, which takes 2.7 times more memory, and FaP stays within 0.6 points of the original on RULER from 4k to 32k tokens. Real byte buffers decode bit-identically at 3.0 bits per element, with a resident cache of 0.19 of fp16. Ablations locate where 3-bit caches fail: metadata cost, attention sinks away from position 0, unseen vocabulary in the first layer, and value sinks.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.49014v1",
+        "source_version": "v1",
+        "retrieved_at": "2027-01-01T01:38:27Z",
+        "license": null,
+        "source_title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache"
+      },
+      "source_dates": {
+        "published_at": "2026-12-30T18:08:29Z",
+        "updated_at": "2026-12-30T18:08:29Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.49014v1",
+        "verified_at": "2027-01-01T01:38:27Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Key-value (KV) cache dominates memory consumption in long-context inference, while heterogeneous token types exhibit distinct statistical distributions. FaP introduces a training-free transform coder that learns multiple principal-component bases per layer in RoPE-compatible coordinates and allocates 0–8 bits per coefficient via Lagrangian distortion minimization. At 3.0 bits per element (0.19x FP16 memory), FaP preserves 73–83% answer match with uncompressed models on LongBench and remains within 0.6 points on RULER up to 32k tokens.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.49014v1"
+          ]
+        },
+        "zh": {
+          "text": "长上下文推理中 KV-Cache 占据主要显存，且不同类型 Token 统计分布差异显著。FaP 提出免训练变换编码器，在兼容 RoPE 的坐标系下每层学习多组主成分基，并通过拉格朗日失真最小化动态分配 0–8 比特。在 3.0 比特（显存仅为 FP16 的 0.19 倍）下，LongBench 答案一致率达 73–83%，32k 长度 RULER 得分损耗在 0.6 以内。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.49014v1"
+          ]
+        }
+      },
+      "added_at": "2027-01-01T01:38:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.49014v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.48404",
+      "title": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Kuaishou Technology , Beijing , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.48404"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Pretrained large language models (LLMs) offer new opportunities for industrial generative retrieval by generating semantic identifiers (SIDs) directly from user context. However, adapting them to production systems presents three challenges: acquiring domain knowledge and recommendation capabilities while preserving general-purpose abilities, effectively leveraging long textual user profiles under limited input budgets, and supporting high-throughput candidate generation. To address these challenges, we propose KAD, a unified LLM-based framework for industrial generative retrieval. First, WideTuning expands pretrained feed-forward networks with trainable channels to provide additional adaptation capacity. Combined with multi-task continued pretraining and retrieval supervised fine-tuning, it supports SID grounding, domain knowledge acquisition, and personalized retrieval while aiming to limit degradation of pretrained capabilities. Second, we compress long global user profiles into a small set of soft tokens and introduce InterGate, a lightweight interaction-driven gating mechanism that dynamically weights each soft token through intermediate-layer residual fusion. Third, GRBeam enables efficient wide-beam SID generation for hybrid-attention LLMs by exploiting stateless suffix replay to reduce decoding-state memory overhead. An online A/B test on Kuaishou shows that KAD increases revenue by 2.23% in e-commerce advertising scenarios. KAD is now deployed across these scenarios on the Kuaishou App, serving over 400 million users daily. Project page: https://github.com/Greek-Guardian/KADllm.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.48404v1",
+        "source_version": "v1",
+        "retrieved_at": "2027-01-01T01:38:27Z",
+        "license": null,
+        "source_title": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency"
+      },
+      "source_dates": {
+        "published_at": "2026-12-30T13:07:31Z",
+        "updated_at": "2026-12-30T13:07:31Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.48404v1",
+        "verified_at": "2027-01-01T01:38:27Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Adapting pretrained LLMs to industrial generative retrieval faces challenges in domain grounding, long user profile compression, and high-throughput decoding. KAD introduces WideTuning to expand FFN channels, compresses global user profiles into soft tokens weighted via InterGate intermediate-layer residual fusion, and deploys GRBeam stateless suffix replay to cut wide-beam decoding memory. Deployed on Kuaishou serving over 400M daily users, KAD increases e-commerce advertising revenue by 2.23% in online A/B tests.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.48404v1"
+          ]
+        },
+        "zh": {
+          "text": "预训练大模型落地工业级生成式召回面临领域对齐、长画像压缩与高吞吐解码瓶颈。KAD 通过 WideTuning 扩展 FFN 通道，将全局长画像压缩为软 Token 并经 InterGate 残差门控动态加权，结合 GRBeam 无状态后缀重放降低宽束搜索显存开销。该框架在快手服务超 4 亿日活用户，电商广告在线 A/B 测试收入提升 2.23%。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.48404v1"
+          ]
+        }
+      },
+      "added_at": "2027-01-01T01:38:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.48404v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.48366",
+      "title": "CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation",
+      "collection": "related",
+      "category": "long-sequence-modeling",
+      "affiliation": "Affiliation: Zhejiang University of Technology , Hangzhou , China; Affiliation: Zhejiang University of Technology , Zhejiang Key Laboratory of Visual Information Intelligent Processing , Hangzhou , China",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.48366"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Long interaction histories are cheap to store and expensive to read. A user's record may hold thousands of entries, most of which bear on none of the next clicks, and every identifier in it is tied to the catalog that issued it. We study next-item prediction under a limited readout budget. The reader must read cheaply, keeping only B earlier entries in memory, and the rule it learns for reading them must carry over to a new catalog, where only the offline keys are rebuilt. No current recommender meets both demands, so gains from longer histories stay unattributable and retrieval does not survive a catalog change. We propose Content-Anchored Selective Memory Retrieval (CMR), a method for sequential recommendation that organizes the readout over a fixed budget as a controlled comparison and anchors the most selective readout on content keys that are frozen and built offline from interaction data. The controlled comparison makes the gain attributable to reading or to selection, the frozen keys make a catalog change cost only their rebuilding, and the content anchoring keeps the readout stable where learned identifier keys degenerate. On the Amazon Books and Yelp18 check-in datasets, CMR outperforms all baselines, and the code is available at https://github.com/wpb2007/CMR.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.48366v1",
+        "source_version": "v1",
+        "retrieved_at": "2027-01-01T01:38:27Z",
+        "license": null,
+        "source_title": "CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-30T12:35:27Z",
+        "updated_at": "2026-12-30T12:35:27Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.48366v1",
+        "verified_at": "2027-01-01T01:38:27Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Reading thousands of user historical interactions incurs high latency, while catalog-bound item IDs fail to transfer across catalog updates. Content-Anchored Selective Memory Retrieval (CMR) enforces a fixed readout memory budget B and anchors selective retrieval on offline-rebuilt, frozen content keys to prevent learned identifier key degeneration. Evaluated on Amazon Books and Yelp18, CMR outperforms sequential recommendation baselines while keeping catalog transitions restricted to offline key rebuilding.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.48366v1"
+          ]
+        },
+        "zh": {
+          "text": "用户超长交互历史读取开销高昂，且绑定旧商品库的 ID 键在商品库更新时易发生退化与失效。内容锚定选择性记忆检索（CMR）在固定读取预算 B 下组织受控检索，将检索锚定于离线构建的冻结内容键，使商品库切换开销收敛至离线重建。在 Amazon Books 与 Yelp18 上，CMR 全面优于现有序列推荐基线。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.48366v1"
+          ]
+        }
+      },
+      "added_at": "2027-01-01T01:38:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.48366v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.48268",
+      "title": "Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Tencent, China; Affiliation: Nanjing University, China; Affiliation: The Hong Kong Polytechnic University, Hong Kong",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.48268"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "The dominant generative recommenders rely on serial decoding. They either emit discrete semantic identifiers (SIDs) autoregressively or recover them via multi-step denoising. Discrete diffusion improves generation consistency under bidirectional context. Yet inference remains sequential, requiring repeated backbone evaluations and incurring growing computational costs as the number of denoising steps or beam width increases. To address this, we propose SwiftDiff, a one-pass diffusion framework that shifts the modeling of cross-position dependence from serial denoising depth to parallel width. At its core, Joint User-Conditioned Mixture Prediction (JUMP) models the joint SID distribution through a user-conditioned mixture of parallel branches sharing a single backbone evaluation. FlashJUMP enables efficient full-catalog scoring through fused GPU operators, while History-Aware Tilting (HAT) further refines the distribution toward preferences learned from historical behavior. On six Amazon benchmarks, SwiftDiff achieves superior accuracy at orders-of-magnitude lower latency. Moreover, JUMP generalizes well as a plug-and-play decoder, accelerating three diffusion backbones by 23-140$\\times$ without accuracy loss.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.48268v1",
+        "source_version": "v1",
+        "retrieved_at": "2027-01-01T01:38:27Z",
+        "license": null,
+        "source_title": "Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-12-30T11:28:02Z",
+        "updated_at": "2026-12-30T11:28:02Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.48268v1",
+        "verified_at": "2027-01-01T01:38:27Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Autoregressive and multi-step diffusion generative recommenders suffer from high inference latency due to repeated serial backbone evaluations. SwiftDiff proposes a one-pass diffusion framework featuring Joint User-Conditioned Mixture Prediction (JUMP) to model joint Semantic ID distributions across parallel branches, accelerated by FlashJUMP fused GPU operators and History-Aware Tilting (HAT). On six Amazon benchmarks, SwiftDiff improves accuracy while accelerating three diffusion backbones by 23–140x without accuracy loss.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.48268v1"
+          ]
+        },
+        "zh": {
+          "text": "自回归与多步扩散生成式推荐依赖串行主干网络评估，推理延迟随步数或束宽显著增长。SwiftDiff 提出单次前向扩散框架，利用联合用户条件混合预测（JUMP）在共享单次主干评估的并行分支中建模联合 SID 分布，并结合 FlashJUMP 融合 GPU 算子与历史感知倾斜（HAT）完成全库打分。在 6 个 Amazon 数据集上，JUMP 作为即插即用解码器可无损加速扩散主干 23–140 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.48268v1"
+          ]
+        }
+      },
+      "added_at": "2027-01-01T01:38:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.48268v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2612.48034",
+      "title": "WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention",
+      "collection": "core",
+      "category": "efficiency-deployment",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Quantization",
+        "Serving",
+        "Attention"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.48034"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Quantizing the key-value (KV) cache to 4 bits substantially reduces memory traffic during large language model decoding. However, the resulting speedup depends on how the GPU distributes work across sequences. In large batches with mixed sequence lengths, existing attention kernels often restrict thread blocks to a single execution wave. This limits the parallelism available to long sequences and leaves much of the GPU idle once shorter sequences finish. We present WaveFit, an INT4 decode attention kernel that adapts parallelism to the sequence lengths in each batch. WaveFit uses smaller thread blocks to double the number of blocks that can execute concurrently on an NVIDIA H200. Its wave-aware split selection assigns more blocks to longer sequences and predicts when the additional parallelism outweighs the cost of extra execution waves and reductions. Across 94 large mixed-length batches, WaveFit achieves a median kernel speedup of 2.87x over FOSCAR. Median effective KV bandwidth rises from 1.56 to 3.89 TB/s. Ablation experiments show that wave-aware split selection contributes most of the performance gain, raising the cumulative speedup from 1.10x with the kernel alone to 2.62x. In vLLM, WaveFit delivers 1.65-1.85x the throughput of FOSCAR when long contexts fill the KV cache.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2612.48034v1",
+        "source_version": "v1",
+        "retrieved_at": "2027-01-01T01:38:27Z",
+        "license": null,
+        "source_title": "WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention"
+      },
+      "source_dates": {
+        "published_at": "2026-12-30T08:57:38Z",
+        "updated_at": "2026-12-30T08:57:38Z",
+        "source_version": "v1",
+        "source_url": "https://arxiv.org/abs/2612.48034v1",
+        "verified_at": "2027-01-01T01:38:27Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing INT4 KV-cache decode attention kernels restrict thread blocks to a single execution wave, leaving GPU resources underutilized in mixed-length batches once short sequences finish. WaveFit halves thread block sizes to double concurrent blocks on NVIDIA H200 and applies wave-aware split selection to dynamically allocate extra blocks to long sequences. Across 94 mixed-length batches, WaveFit achieves a 2.87x median kernel speedup over FOSCAR (3.89 TB/s effective KV bandwidth) and 1.65–1.85x vLLM throughput.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.48034v1"
+          ]
+        },
+        "zh": {
+          "text": "现有 INT4 KV-Cache 解码注意力算子将线程块限制在单执行波次，混合序列长度批次中短序列结束后会产生严重 GPU 空闲。WaveFit 在 NVIDIA H200 上缩减线程块以倍增并发块数，并通过波次感知切分策略向长序列动态倾斜并行度。在 94 个混合长度批次中，算子中位加速比达 FOSCAR 的 2.87 倍（有效带宽达 3.89 TB/s），vLLM 吞吐提升 1.65–1.85 倍。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2612.48034v1"
+          ]
+        }
+      },
+      "added_at": "2027-01-01T01:38:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2612.48034v1"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2601.08764",
+      "title": "FusID: Modality-Fused Semantic IDs for Generative Music Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "",
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2601.08764"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Generative recommendation systems have achieved significant advances by leveraging semantic IDs to represent items. However, existing approaches that tokenize each modality independently face two critical limitations: (1) redundancy across modalities that reduces efficiency, and (2) failure to capture inter-modal interactions that limits item representation. We introduce FusID, a modality-fused semantic ID framework that addresses these limitations through three key components: (i) multimodal fusion that learns unified representations by jointly encoding information across modalities, (ii) representation learning that brings frequently co-occurring item embeddings closer while maintaining distinctiveness and preventing feature redundancy, and (iii) product quantization that converts the fused continuous embeddings into multiple discrete tokens to mitigate ID conflict. Evaluated on a multimodal next-song recommendation (i.e., playlist continuation) benchmark, FusID achieves zero ID conflicts, ensuring that each token sequence maps to exactly one song, mitigates codebook underutilization, and outperforms baselines in terms of MRR and Recall@k (k = 1, 5, 10, 20).",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2601.08764v2",
+        "source_version": "v2",
+        "retrieved_at": "2027-01-01T01:38:27Z",
+        "license": null,
+        "source_title": "FusID: Modality-Fused Semantic IDs for Generative Music Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2026-01-13T17:51:07Z",
+        "updated_at": "2026-12-29T20:44:22Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2601.08764v2",
+        "verified_at": "2027-01-01T01:38:27Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Tokenizing item modalities independently in generative recommendation causes cross-modal redundancy and misses inter-modal interactions. FusID jointly encodes multimodal representations, aligns co-occurring item embeddings while suppressing feature redundancy, and applies product quantization to convert fused continuous embeddings into discrete Semantic IDs. On a multimodal playlist continuation benchmark, FusID achieves zero ID conflicts, improves codebook utilization, and outperforms baselines on MRR and Recall@k.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2601.08764v2"
+          ]
+        },
+        "zh": {
+          "text": "生成式推荐中对多模态特征独立离散化易导致模态间冗余并丢失跨模态交互。FusID 联合编码多模态统一表征，拉近共现物品向量并抑制特征冗余，随后利用乘积量化将连续融合向量转换为离散语义 ID（SID）。在多模态歌单续写基准上，FusID 实现了零 ID 冲突并改善码本利用率，MRR 与 Recall@k 均优于基线。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2601.08764v2"
+          ]
+        }
+      },
+      "added_at": "2027-01-01T01:38:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2601.08764v2"
+      },
+      "change_history": [],
+      "reading_tier": null
+    },
+    {
+      "id": "2504.06636",
+      "title": "BBQRec: Behavior-Bind Quantization for Multi-Modal Sequential Recommendation",
+      "collection": "related",
+      "category": "generative-recommendation",
+      "affiliation": "Affiliation: Kuaishou Technology , Beijing , China",
+      "venue": "arXiv",
+      "year": 2025,
+      "tags": [],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2504.06636"
+        }
+      ],
+      "original_abstract": {
+        "status": "verified",
+        "text": "Sequential recommendation increasingly leverages multi-modal information (e.g., texts and images) to alleviate interaction sparsity. Recent generative approaches typically tokenize items into discrete semantic IDs and autoregressively predict the next item. However, existing approaches suffer from two key limitations: (1) in the tokenizer stage, behavior is often treated as an auxiliary signal or soft constraint, failing to structurally decouple preference patterns from modality noise; (2) in the generative stage, only discrete IDs are retained while the underlying codebook representations are discarded, severing the semantic link established during tokenization. In this paper, we propose the Behavior-Bind Quantized framework for multi-modal Sequential Recommendation (BBQRec), which enforces structural behavior alignment across representation, quantization, and generation. Unlike prior methods that rely on auxiliary regularization, we introduce a decoupling strategy to isolate behavior-aligned features and apply residual quantization via a shared behavior-bind codebook. This ensures multi-modal semantic IDs are intrinsically anchored to user behaviors. To address the semantic loss in generation, we design a codebook-grounded generation mechanism with lightweight per-head similarity-enhanced self-attention that reuses the compact Stage I codebook representations directly at both token and attention levels. This dual design preserves tokenizer-stage semantics while maintaining efficiency and compatibility with autoregressive modeling without reintroducing dense item-ID tables. Extensive experiments on four real-world datasets demonstrate that BBQRec delivers significant improvements over state-of-the-art baselines.",
+        "language": "en",
+        "source_url": "https://arxiv.org/abs/2504.06636v2",
+        "source_version": "v2",
+        "retrieved_at": "2027-01-01T01:38:27Z",
+        "license": null,
+        "source_title": "BBQRec: Behavior-Bind Quantization for Multi-Modal Sequential Recommendation"
+      },
+      "source_dates": {
+        "published_at": "2025-04-09T07:19:48Z",
+        "updated_at": "2026-12-30T15:34:35Z",
+        "source_version": "v2",
+        "source_url": "https://arxiv.org/abs/2504.06636v2",
+        "verified_at": "2027-01-01T01:38:27Z"
+      },
+      "summaries": {
+        "en": {
+          "text": "Existing multimodal generative recommenders fail to decouple behavioral preferences from modality noise during tokenization and discard codebook representations during autoregressive generation. BBQRec isolates behavior-aligned features via residual quantization over a shared behavior-bind codebook, and reuses Stage-I codebook representations through per-head similarity-enhanced self-attention during generation. Experiments on four real-world sequential recommendation datasets confirm consistent accuracy gains without reintroducing dense item-ID tables.",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2504.06636v2"
+          ]
+        },
+        "zh": {
+          "text": "现有多模态生成式推荐在分词阶段未能将行为偏好与模态噪声结构化解耦，且在生成阶段丢弃码本表征导致语义断层。BBQRec 先解耦行为对齐特征并通过共享行为绑定码本执行残差量化，再于自回归生成阶段利用逐头相似度增强自注意力直接复用一阶段紧凑码本表征。在四个真实序列推荐数据集上，BBQRec 无需引入稠密物品 ID 表即可取得显著指标提升。",
+          "basis": "original_abstract",
+          "method": "ai_assisted",
+          "updated_at": "2027-01-01",
+          "source_urls": [
+            "https://arxiv.org/abs/2504.06636v2"
+          ]
+        }
+      },
+      "added_at": "2027-01-01T01:38:27Z",
+      "added_provenance": {
+        "kind": "catalog_entry",
+        "source_url": "https://arxiv.org/abs/2504.06636v2"
       },
       "change_history": [],
       "reading_tier": null
